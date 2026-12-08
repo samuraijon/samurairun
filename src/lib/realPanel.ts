@@ -64,7 +64,8 @@ export const ARCHIVE_WEEKS = ARCHIVE_EVENTS.flatMap((e) =>
 );
 
 export const ARCHIVE_TOTALS = {
-  events: ARCHIVE.coverage.events,
+  eventsAttempted: ARCHIVE.coverage.events,
+  events: ARCHIVE_EVENTS.filter((e) => e.weeks_captured > 0).length,
   weeks: ARCHIVE.coverage.eventWeeks,
   rows: ARCHIVE.coverage.rows,
   shareOfSeason: ARCHIVE.coverage.shareOfYear,
