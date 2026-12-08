@@ -107,9 +107,10 @@ export function Open() {
             does not reproduce results pages or runner identities. The one real-data sample here
             (section 01) is four archived results pages — three Brisbane events and one in Delft —
             reduced to aggregates and anonymised rows, with names, clubs and personal bests discarded
-            at ingestion. A wider panel is read the same way: Internet Archive captures only, one
-            Saturday at a time, de-identified at ingestion (decision D-002), held in the analysis
-            environment, and published only as aggregates and bands at k = 10 (decision D-003).
+            at ingestion. Any wider set is read the same way: Internet Archive captures only, one
+            Saturday at a time, de-identified at ingestion (decision D-002). The 2025 harvest so far
+            stands at 14 events and 24 weeks — 12,688 de-identified rows — and that is a
+            cross-section, not a panel. None of it is published, and none of it appears on this site.
           </p>
           <div className="hr" />
           <div className="grid grid--2">
@@ -124,10 +125,11 @@ export function Open() {
             <div>
               <div className="stat__label">What this phase uses</div>
               <p className="note" style={{ marginTop: 6 }}>
-                A de-identified appearance panel derived from archived pages: event, date, position,
-                sex, age band, age grade, time and cumulative run count. It is an availability
-                sample, not a random sample of parkrun, and individual rows never leave the
-                analysis environment.
+                A de-identified harvest of archived pages: event, date, position, sex, age band, age
+                grade, time and cumulative run count, for 14 events and 24 weeks so far. With one to
+                six weeks per event it is a cross-section, not a panel, and cannot carry the
+                within-panel return hazard. Individual rows never leave the analysis environment and
+                nothing from the harvest is published.
               </p>
             </div>
           </div>

@@ -333,6 +333,7 @@ export function Programme() {
             <PanelHead title="Governance, in plain terms" />
             <ul className="stack" style={{ gap: 9, fontSize: 12.5, color: "var(--muted)" }}>
               <li>No requests to parkrun&rsquo;s live site and no redistribution of results pages. Every real number comes from an Internet Archive capture, with its original URL and capture timestamp recorded.</li>
+              <li>The 2025 archive harvest stands at 14 events and 24 weeks (12,688 de-identified rows). That is a cross-section, not a panel: it cannot support the within-panel return hazard, nothing from it is published, and the real-data section remains the four-event sample.</li>
               <li>Individual-level data is de-identified at ingestion: names, clubs and barcodes are never stored, and linked appearances use a salted key that stays in the analysis environment.</li>
               <li>The site publishes aggregates and banded distributions only; cells below k = 10 are suppressed at export, so no published table can re-identify anyone.</li>
               <li>The Research Board route is recorded as not pursued for this phase. Papers state that, and the archive-derived method is disclosed wherever these data are used.</li>
@@ -348,6 +349,7 @@ export function Programme() {
               <li>Reanalysis weather is a grid cell, not a park; coastal and valley events are modelled less well.</li>
               <li>Suspension and reopening make any long trend a structural-break problem.</li>
               <li>Outside the real-data section, every figure here is simulated; the estimators are real, the observations are not. The four sampled events are the exception, and they are labelled measured.</li>
+              <li>One archived week for stpeters (2025-02-08, 537 rows) was overwritten before the harvester merged by date and has not been recovered; the archive refused the retry. The harvest totals exclude it, so they are not a complete season.</li>
             </ul>
           </Panel>
 
