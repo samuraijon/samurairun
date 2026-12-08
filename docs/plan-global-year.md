@@ -696,6 +696,7 @@ different week cannot displace the first.
 | reading | 6 | 1558 | 2025-03-22, 2025-03-29, 2025-07-12, 2025-07-19, 2025-10-04, 2025-12-25 | cdx |
 | bushy | 3 | 4585 | 2025-07-12, 2025-08-09, 2025-08-30 | cdx-season + availability |
 | finsbury | 3 | 1592 | 2025-05-24, 2025-06-21, 2025-12-27 | cdx |
+| stpeters | 2 | 740 | 2025-04-19, 2025-08-23 | availability |
 | amager | 1 | 131 | 2025-08-23 | availability |
 | banstead | 1 | 271 | 2025-09-20 | availability |
 | brockwell | 1 | 297 | 2025-07-05 | cdx |
@@ -705,17 +706,21 @@ different week cannot displace the first.
 | plymvalley | 1 | 199 | 2025-07-19 | availability |
 | richmond | 1 | 522 | 2025-03-15 | cdx |
 | southampton | 1 | 961 | 2025-08-23 | availability |
-| stpeters | 1 | 346 | 2025-08-23 | availability |
 | townmoor | 1 | 646 | 2025-11-01 | availability |
 
-**Final yield: 14 events, 23 event-weeks, 12,294 de-identified rows.**
+**Final yield: 14 events, 24 event-weeks, 12,688 de-identified rows.**
 
 Bushy's three weeks include the two CDX weeks recorded in §18.8, merged so the
 project carries one number rather than two.
 
 Throughput while responsive: ~4 s per event. The latest pass added **0 events**,
 so attempts stopped rather than retrying a thinning endpoint. State holds
-75 examined events (ok: 13, no-captures: 6, captured-but-not-2025: 2, no-2025-page: 8, enumeration-failed: 46).
+29 examined events (ok: 13, no-captures: 6, captured-but-not-2025: 2, no-2025-page: 8).
+
+**Known loss.** One archived week for `stpeters` (2025-02-08, 537 rows) was
+overwritten by a later pass before the harvester merged per-event records by date.
+A single scheduled retry was refused by the archive, so it is **not recovered**.
+The totals above exclude it and are therefore **not a complete season**.
 
 **This is not a panel and nothing is published.** These events carry one to six
 weeks each, which cannot support a within-panel return hazard. The site still
