@@ -6,12 +6,11 @@
   "spacing_ms": 500,
   "batch_requests": 40,
   "cooldown_ms": 10000,
-  "passes": 5,
   "seconds_per_pass": 240
  },
- "eventsWith2025Data": 13,
- "weeksCollected": 22,
- "rowsCollected": 11985,
+ "eventsWith2025Data": 14,
+ "weeksCollected": 23,
+ "rowsCollected": 12294,
  "events": [
   {
    "slug": "reading",
@@ -96,6 +95,18 @@
    ]
   },
   {
+   "slug": "bromley",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 500,
+   "dates": [
+    "2025-07-19"
+   ],
+   "via": [
+    "availability"
+   ]
+  },
+  {
    "slug": "hackneymarshes",
    "domain": "www.parkrun.org.uk",
    "weeks": 1,
@@ -159,12 +170,12 @@
    "slug": "stpeters",
    "domain": "www.parkrun.com.au",
    "weeks": 1,
-   "rows": 537,
+   "rows": 346,
    "dates": [
-    "2025-02-08"
+    "2025-08-23"
    ],
    "via": [
-    "cdx"
+    "availability"
    ]
   },
   {
@@ -181,15 +192,15 @@
   }
  ],
  "state": {
-  "processed": 76,
+  "processed": 75,
   "statuses": {
-   "ok": 11,
+   "ok": 13,
    "no-captures": 6,
    "captured-but-not-2025": 2,
-   "no-2025-page": 3,
-   "enumeration-failed": 54
+   "no-2025-page": 8,
+   "enumeration-failed": 46
   }
  },
- "status": "yield exhausted; final pass added 0 events. Not a panel. Nothing published.",
+ "status": "yield exhausted; latest pass added 0 events. Not a panel. Nothing published.",
  "resume_schedule": "single request at a time, >=500 ms apart; 10 s cooldown after every 40 requests; 240 s per pass; re-queue only status=enumeration-failed"
 }

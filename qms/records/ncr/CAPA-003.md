@@ -39,7 +39,7 @@ date from the capture timestamp, which silently classified 2018–2024 pages as
 | Event date | The page carries `<span class="format-date">dd/mm/yyyy</span>`. This is authoritative and replaces the capture-date inference. |
 | 2025 yield, bushy | 6 captured pages, **2 dated 2025** (4%), 3,141 de-identified rows. |
 | Full-season attempt, bushy | All 61 captured week URLs replayed: **2 dated 2025**, 8 from other years, 51 without a date span (excluded), **50 of 52 Saturdays missing**. Evidence: `data/parkrun/archive/bushy-2025-season.json`; plan §18.8. |
-| Frame-wide harvest (final) | **13 events, 22 weeks, 11,985 de-identified rows.** Reading 6 weeks (two consecutive pairs), finsbury 3, bushy 3 (two from the §18.8 season run, merged), and one each for amager, banstead, brockwell, hackneymarshes, kingston, plymvalley, richmond, southampton, stpeters, townmoor. Evidence: `data/parkrun/archive/harvest-2025-summary.json`; plan §18.9. |
+| Frame-wide harvest (final) | **14 events, 23 weeks, 12,294 de-identified rows.** Reading 6 weeks (two consecutive pairs), finsbury 3, bushy 3 (two from the §18.8 season run, merged), and one each for amager, banstead, bromley, brockwell, hackneymarshes, kingston, plymvalley, richmond, southampton, stpeters, townmoor. Evidence: `data/parkrun/archive/harvest-2025-summary.json`; plan §18.9. |
 | Access route | Prefix CDX where it answered; otherwise the Wayback availability API on `latestresults`, which stayed responsive on a different backend. Exact-timestamp replay, page `format-date` only. |
 | Spaced schedule | One request at a time, ≥500 ms apart, 10 s cooldown after every 40 requests, 240 s per pass, five passes; only `enumeration-failed` re-queued. ~4.4 s per event while responsive; fifth pass added 0 events, so attempts stopped. |
 | 2025 yield, six other events | 0–5 captured pages each; capture-year counts, so true 2025 figures are lower. |
@@ -84,4 +84,5 @@ Neither has happened yet.
 | 2.0 | 2026-12-07 | Project owner | Replaced the planned route with the measured endpoint matrix and yield |
 | 2.1 | 2026-12-07 | Project owner | Recorded the full-season attempt: 2/52 weeks, 50 missing; season gate unmet |
 | 2.2 | 2026-12-08 | Project owner | Recorded the frame-wide harvest: 6 events / 14 weeks before an archive-side block |
-| 2.3 | 2026-12-08 | Project owner | Final harvest: 13 events / 22 weeks / 11,985 rows via spaced schedule and availability API; bushy season weeks merged; not a panel, nothing published |
+| 2.3 | 2026-12-08 | Project owner | Harvest: 13 events / 22 weeks / 11,985 rows via spaced schedule and availability API; bushy season weeks merged |
+| 2.4 | 2026-12-08 | Project owner | Further pass: 14 events / 23 weeks / 12,294 rows; per-event records now merge instead of overwriting; not a panel, nothing published |

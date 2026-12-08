@@ -677,17 +677,19 @@ CAPA-003 is not met and cannot be met from Internet Archive alone.
 
 ### 18.9 Frame-wide 2025 harvest — final
 
-Second harvest attempt, resuming the existing per-event state (no restart). Per
-event, in order: one light prefix CDX query (`output=cdx`) for captured week
-URLs; if that yields nothing, the Wayback **availability API** on the event's
-`latestresults` URL (a different backend, which stayed responsive while CDX was
-refusing); then one exact-timestamp replay per candidate page. The event date is
-read only from the page's `format-date`; anything outside 2025 is dropped, and no
-date is ever inferred from a capture timestamp.
+Harvest resuming the existing per-event state (no restart). Per event, in order:
+one light prefix CDX query (`output=cdx`) for captured week URLs; if that yields
+nothing, the Wayback **availability API** on the event's `latestresults` URL (a
+different backend, which stayed responsive while CDX was refusing); then one
+exact-timestamp replay per candidate page. The event date is read only from the
+page's `format-date`; anything outside 2025 is dropped, and no date is ever
+inferred from a capture timestamp.
 
-Schedule used: **one request at a time, at least 500 ms apart, a 10 s cooldown
-after every 40 requests, 240 s per pass, five passes.** Only events recorded as
-`enumeration-failed` were re-queued between passes.
+Schedule: **one request at a time, at least 500 ms apart, a 10 s cooldown after
+every 40 requests, 240 s per pass.** Only events recorded as
+`enumeration-failed` are re-queued between passes. A later pass merges into an
+event's existing record instead of overwriting it, so a second capture of a
+different week cannot displace the first.
 
 | Event | 2025 weeks | Rows | Dates | Captured via |
 |---|---|---|---|---|
@@ -697,30 +699,30 @@ after every 40 requests, 240 s per pass, five passes.** Only events recorded as
 | amager | 1 | 131 | 2025-08-23 | availability |
 | banstead | 1 | 271 | 2025-09-20 | availability |
 | brockwell | 1 | 297 | 2025-07-05 | cdx |
+| bromley | 1 | 500 | 2025-07-19 | availability |
 | hackneymarshes | 1 | 319 | 2025-12-20 | cdx |
 | kingston | 1 | 367 | 2025-07-12 | cdx |
 | plymvalley | 1 | 199 | 2025-07-19 | availability |
 | richmond | 1 | 522 | 2025-03-15 | cdx |
 | southampton | 1 | 961 | 2025-08-23 | availability |
-| stpeters | 1 | 537 | 2025-02-08 | cdx |
+| stpeters | 1 | 346 | 2025-08-23 | availability |
 | townmoor | 1 | 646 | 2025-11-01 | availability |
 
-**Final yield: 13 events, 22 event-weeks, 11,985 de-identified rows.**
+**Final yield: 14 events, 23 event-weeks, 12,294 de-identified rows.**
 
-Bushy's three weeks include the two CDX weeks already recorded in §18.8, merged
-here so the project has one number rather than two.
+Bushy's three weeks include the two CDX weeks recorded in §18.8, merged so the
+project carries one number rather than two.
 
-Throughput while responsive: ~4.4 s per event (55 events in 240 s). The fifth
-pass added **0 events**, so attempts stopped there rather than continuing to
-retry a thinning endpoint. State holds 76 examined
-events (ok: 11, no-captures: 6, captured-but-not-2025: 2, no-2025-page: 3, enumeration-failed: 54).
+Throughput while responsive: ~4 s per event. The latest pass added **0 events**,
+so attempts stopped rather than retrying a thinning endpoint. State holds
+75 examined events (ok: 13, no-captures: 6, captured-but-not-2025: 2, no-2025-page: 8, enumeration-failed: 46).
 
-**This is not a panel and nothing is published.** Thirteen events with one to six
-weeks each cannot support a within-panel return hazard. The site still shows its
-four-event sample; none of this archive data is wired into it.
+**This is not a panel and nothing is published.** These events carry one to six
+weeks each, which cannot support a within-panel return hazard. The site still
+shows its four-event sample; none of this archive data is wired into it.
 
 To resume: keep the same state file, re-queue only `enumeration-failed`, and use
 the same schedule (500 ms spacing, 40-request batches, 10 s cooldown) in fresh
 passes after the endpoint has been quiet. At the observed yield of roughly two
-events per fifty examined, the full 3,029-event frame would need many hours of
-spaced passes or archive bulk access (CAPA-003).
+events per fifty examined, the full 3,029-event frame needs many hours of spaced
+passes or archive bulk access (CAPA-003).
