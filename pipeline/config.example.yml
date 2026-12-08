@@ -1,0 +1,67 @@
+# Samurai Run pipeline configuration.
+# Copy to config.yml and edit. Every value here is an analytical choice that
+# belongs in the study protocol; defaults live in src/settings.py.
+
+paths:
+  # Relative paths are resolved against `root`.
+  root: .
+  data_dir: data                 # git-ignored; holds all parkrun-derived files
+  out_dir: data/out
+  cache_dir: data/cache          # on-disk weather/elevation cache
+  events_csv: data/input/event_weeks.csv
+  appearances_csv: data/input/appearances.csv
+  course_geometry_dir: data/input/courses
+  demographics_csv: data/input/small_area_lookup.csv
+  holidays_csv: data/input/holidays.csv
+
+weather:
+  model: era5                    # keep one reanalysis across the whole window
+  start_time_local: "08:30"      # modal start; 09:00 in AU/NZ events
+  window_minutes: 120            # 08:30-10:30 local captures the field
+  antecedent_hours: [24, 72, 168]
+  anomaly_window_days: 28
+  polite_delay_s: 1.5            # sequential requests only
+  max_retries: 4
+  backoff_base_s: 2.0
+  timeout_s: 30
+  cache_ttl_days: 3650
+  offline_seed: 20240101
+
+course:
+  resample_m: 10.0
+  corner_angle_deg: 30.0
+  bearing_smoothing_window: 5
+  elevation_smoothing_window: 5
+  ascent_threshold_m: 2.0
+  lap_close_radius_m: 150.0
+  max_grade_window_m: 100.0
+  # A priori CDS weights; never fitted to finish times.
+  cds_weights:
+    climb: 0.45
+    corner: 0.20
+    meander: 0.20
+    grade: 0.15
+  cds_reference:
+    climb_per_km: 25.0
+    corners: 40.0
+    turn_per_km: 150.0
+    max_grade_pct: 8.0
+
+analysis:
+  study_start: null              # ISO date, e.g. "2015-01-01"
+  study_end: null
+  min_finishers: 10
+  include_cancelled: false
+  temperature_variable: apparent_temperature_c
+
+models:
+  seed: 20240101
+  # Three interior knots give a 4-df natural cubic spline with boundary knots.
+  spline_knot_quantiles: [0.1, 0.5, 0.9]
+  cluster: event_id
+  return_window_weeks: 8
+  dropout_consecutive_misses: 8
+  cv_outer_splits: 4
+  fdr_alpha: 0.05
+  k_anon_min: 10                 # suppression threshold for the web export
+  sensitivity_cds_jitter: 0.10   # +/-10% perturbation of each CDS weight

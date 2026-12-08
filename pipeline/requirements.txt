@@ -1,0 +1,16 @@
+# Samurai Run pipeline — scientific stack.
+# Install with: python3 -m pip install -r requirements.txt
+# The --offline-demo path runs without any of these (standard library only).
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.3
+pyarrow>=14.0
+requests>=2.31
+gpxpy>=1.6
+shapely>=2.0
+python-dateutil>=2.8
+PyYAML>=6.0
+matplotlib>=3.8
+pytest>=7.4

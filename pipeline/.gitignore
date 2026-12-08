@@ -1,0 +1,10 @@
+# Never commit parkrun-derived data, caches or generated outputs.
+data/*
+!data/.gitkeep
+*.parquet
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+config.yml
