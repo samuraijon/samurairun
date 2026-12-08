@@ -130,41 +130,49 @@ selection model, not random sampling, and the plan treats it as one:
 
 ## 4. Collection
 
-### 4.1 Two tiers
+### 4.1 Two tiers, and what the archive actually holds
 
 | Tier | Source page | Requests | Yield |
 |---|---|---|---|
-| **A. Event history** | one archived `results/eventhistory` page per event | 100 | the event's own list of held events with date, event number, finishers, volunteers, male and female counts, first-finisher time (name discarded) |
-| **B. Weekly results** | the archived `results/<date>/` page for each held week | ~4,500–5,200 | one row per timed finisher, allowlisted to the panel schema |
+| **A. Event history** | archived `results/eventhistory/` page | 1 per event | the event's own list of held events: date, event number, finishers, volunteers |
+| **B. Weekly results** | archived `results/<event number>/` page | 1 per held week | one row per timed finisher, allowlisted to the panel schema |
 
-Tier A is the **authoritative held/not-held record**. A week absent from the event
-history is a cancellation or a non-running week; a week present in the event history but
-not captured in the archive is a **coverage gap**. Conflating the two would manufacture
-false dropouts, so the distinction is made at ingest and carried in the coverage grid.
+Tier A was to be the authoritative held/not-held record. Measured on 2026-12-07
+and 2026-12-08: the most recent event-history capture for every event sampled is
+2022, so **Tier A cannot supply a 2025 held/not-held record**. For 2025 a missing
+week is therefore a coverage gap of unknown status, never a cancellation. The
+coverage grid carries `unknown`, not zero, and no dropout is inferred from absence.
 
-### 4.2 Politeness and control
+Week pages are addressed by **event number**, not date. The event date is read
+from the page itself (`<span class="format-date">`); a capture timestamp is never
+used as the event date. That error once admitted 2018–2024 pages as 2025 data and
+is recorded in §18.
 
-- Sequential requests only, one connection, **≥ 3 s** between requests (≤ 20/min).
-- Descriptive `User-Agent` naming the project and a contact address.
-- `Retry-After` honoured; exponential backoff with jitter on 429 and 5xx.
-- **Resumable manifest**: every request records URL, timestamp, status, content digest
-  and outcome, so a run can stop and restart without re-fetching.
-- Responses are parsed and the **HTML discarded**; only the digest and the extracted
-  rows are retained.
-- Nothing is fetched from `parkrun.org.uk`, `parkrun.com`, any country domain, or any
-  third-party mirror. No CAPTCHA is solved. No Save Page Now capture is requested.
-- `info@archive.org` is contacted before the bulk run and the correspondence is logged
-  under QP-05.
+### 4.2 Access route, as measured
+
+- CDX prefix enumeration works only in `output=cdx` form. The JSON form,
+  `page`/`pageSize` and `showResumeKey` return 503 "Temporarily Offline"; the cdx
+  form returns 200 on retry.
+- Replay requires the **exact** capture timestamp (`<ts>id_`). A year-only
+  timestamp returns HTTP 202 with an empty body (bot challenge).
+- Fallback for events whose enumeration is refused: the Wayback **availability
+  API** on `latestresults`, which answers from a different backend.
+- Sequential requests only, **≥ 500 ms** apart, with a **10 s cooldown after every
+  40 requests**; 240 s per pass; resumable per-event state.
+- Descriptive `User-Agent` naming the project. Responses are parsed and the HTML
+  discarded; only the digest and the extracted rows are retained.
+- Nothing is fetched from any parkrun host or any third-party mirror. No CAPTCHA
+  is solved and no Save Page Now capture is requested. `info@archive.org` is
+  contacted before any bulk request, and the correspondence is logged (QP-05).
 
 ### 4.3 Stop rule
 
-Collection halts automatically if **two consecutive batches exceed 10% HTTP 429**. On a
-halt, the run does not resume until the archive's guidance has been re-checked; if the
-limit persists, the plan falls back to **40 events × 52 weeks** (~2,080 pages, a complete
-panel at reduced breadth), and the fallback is logged as a design deviation under QP-08
-rather than silently substituted.
-
----
+Collection halts on **two consecutive refused enumerations**, and the run does not
+retry in a tight loop. It resumes only after the endpoint has been quiet, using
+the same spacing, and only events that actually failed are re-queued. If the limit
+persists, the measured yield is recorded as it stands; the design is not silently
+substituted, and no reduced-breadth sample is ever presented as the registered
+panel.
 
 ## 5. De-identification and key management
 
