@@ -174,8 +174,31 @@ const harvestEvent = async (ev) => {
   if (weeks.length === 0) {
     return { status: enumerationBlocked ? "enumeration-failed" : "no-2025-page", weeks: 0, rows: 0 };
   }
+  // Merge with any earlier run for this event: a later pass may capture a
+  // different week, and overwriting would silently drop the earlier one.
+  const file = path.join(OUT, "harvest", `${ev.slug}.json`);
+  if (fs.existsSync(file)) {
+    const prev = JSON.parse(fs.readFileSync(file, "utf8"));
+    const byDate = new Map(prev.weeks.map((w) => [w.date, w]));
+    for (const w of weeks) {
+      const seenWeek = byDate.get(w.date);
+      if (!seenWeek || (w.finishers ?? 0) > (seenWeek.finishers ?? 0)) byDate.set(w.date, w);
+    }
+    const seenRow = new Set();
+    const merged = [...prev.rows, ...rows].filter((r) => {
+      const key = `${r.k}|${r.date}|${r.pos}`;
+      if (seenRow.has(key)) return false;
+      seenRow.add(key);
+      return true;
+    });
+    const mergedWeeks = [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));
+    for (const w of mergedWeeks) w.finishers = merged.filter((r) => r.date === w.date).length;
+    fs.writeFileSync(file, JSON.stringify({ slug: ev.slug, domain: ev.domain, year: YEAR, weeks: mergedWeeks, rows: merged }));
+    return { status: "ok", weeks: mergedWeeks.length, rows: merged.length };
+  }
+
   const payload = { slug: ev.slug, domain: ev.domain, year: YEAR, weeks, rows };
-  fs.writeFileSync(path.join(OUT, "harvest", `${ev.slug}.json`), JSON.stringify(payload));
+  fs.writeFileSync(file, JSON.stringify(payload));
   return { status: "ok", weeks: weeks.length, rows: rows.length };
 };
 

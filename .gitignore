@@ -14,3 +14,5 @@ data/parkrun/archive/salt
 data/parkrun/archive/*-rows.jsonl
 data/parkrun/archive/harvest/
 data/parkrun/archive/*-progress.json
+data/parkrun/archive/harvest-2025-state.json
+data/parkrun/archive/harvest-2025-run.json
