@@ -519,8 +519,11 @@ rather than as their own heading, because they read as part of that argument:
 | 12 Methods | Programme: SAP summary, assumptions, limitations, reproducibility | `#programme` |
 
 Gate evidence for this delivery is in `qms/records/releases/REL-2026-12-08.md`:
-eight gates at exit 0, including a route crawl of every anchor and a render pass
-at 390 and 1440 px with no clipped, low-contrast or console-error findings.
+nine gates at exit 0, including a route crawl of every anchor, a render pass at
+390 and 1440 px with no clipped, low-contrast or console-error findings, and a
+visitor-level audit (`qa-site`) that fetches every referenced asset, decodes all
+11 sections, rejects placeholder text, and follows all 85 internal links with
+zero broken.
 
 ---
 
