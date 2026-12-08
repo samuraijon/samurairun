@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.check/
+.ssr/
+*.log
+pipeline/data/*
+!pipeline/data/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
+
+# QMS: pseudonym salt and raw archive extracts stay local
+data/parkrun/archive/salt
+data/parkrun/archive/*-rows.jsonl
+data/parkrun/archive/harvest/
+data/parkrun/archive/*-progress.json
