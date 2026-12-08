@@ -1,0 +1,252 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "engine": "chromium HeadlessChrome/158.0.8127.0",
+  "viewports": {
+    "390": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "anchorGap": null,
+      "seal": {
+        "fontLoaded": true,
+        "whitePixels": 51
+      },
+      "screenshots": {
+        "top": [
+          "390-top.png"
+        ],
+        "sample": [
+          "390-sample.png"
+        ],
+        "open": [
+          "390-open.png"
+        ],
+        "variables": [
+          "390-variables.png"
+        ],
+        "terrain": [
+          "390-terrain.png"
+        ],
+        "weather": [
+          "390-weather.png"
+        ],
+        "people": [
+          "390-people.png"
+        ],
+        "benchmark": [
+          "390-benchmark.png"
+        ],
+        "retention": [
+          "390-retention.png"
+        ],
+        "model": [
+          "390-model.png"
+        ],
+        "programme": [
+          "390-programme-a.png",
+          "390-programme-b.png",
+          "390-programme-c.png"
+        ]
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "badRequests": [],
+      "metrics": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "bodyHeight": 54331,
+        "overflow": 0,
+        "sections": [
+          {
+            "id": "top",
+            "h": 844
+          },
+          {
+            "id": "sample",
+            "h": 4925
+          },
+          {
+            "id": "open",
+            "h": 3877
+          },
+          {
+            "id": "variables",
+            "h": 3369
+          },
+          {
+            "id": "terrain",
+            "h": 4553
+          },
+          {
+            "id": "weather",
+            "h": 5178
+          },
+          {
+            "id": "people",
+            "h": 3622
+          },
+          {
+            "id": "benchmark",
+            "h": 3953
+          },
+          {
+            "id": "retention",
+            "h": 3620
+          },
+          {
+            "id": "model",
+            "h": 3769
+          },
+          {
+            "id": "programme",
+            "h": 15722
+          }
+        ],
+        "svgCount": 26,
+        "emptySvg": [],
+        "charts": 21,
+        "wide": [],
+        "clipped": [],
+        "contrast": {
+          "lede": 15.82,
+          "note": 16.98,
+          "claim": 15.82,
+          "statNote": 15.82,
+          "source": 15.82,
+          "darkLede": 16.96,
+          "varCode": 16.98,
+          "darkNote": 15.72,
+          "darkSource": 15.72,
+          "darkToggleIdle": 15.72
+        },
+        "revealPending": 0,
+        "toggleOverflow": 0,
+        "fontFamily": "\"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Helvetica Neue\", Arial, \"Samurai Arrow\", sans-serif"
+      }
+    },
+    "1440": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "anchorGap": 134,
+      "seal": {
+        "fontLoaded": true,
+        "whitePixels": 51
+      },
+      "screenshots": {
+        "top": [
+          "1440-top.png"
+        ],
+        "sample": [
+          "1440-sample.png"
+        ],
+        "open": [
+          "1440-open.png"
+        ],
+        "variables": [
+          "1440-variables.png"
+        ],
+        "terrain": [
+          "1440-terrain.png"
+        ],
+        "weather": [
+          "1440-weather.png"
+        ],
+        "people": [
+          "1440-people.png"
+        ],
+        "benchmark": [
+          "1440-benchmark.png"
+        ],
+        "retention": [
+          "1440-retention.png"
+        ],
+        "model": [
+          "1440-model.png"
+        ],
+        "programme": [
+          "1440-programme.png"
+        ]
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "badRequests": [],
+      "metrics": {
+        "innerWidth": 1440,
+        "clientWidth": 1440,
+        "bodyHeight": 29775,
+        "overflow": 0,
+        "sections": [
+          {
+            "id": "top",
+            "h": 900
+          },
+          {
+            "id": "sample",
+            "h": 2838
+          },
+          {
+            "id": "open",
+            "h": 2159
+          },
+          {
+            "id": "variables",
+            "h": 2160
+          },
+          {
+            "id": "terrain",
+            "h": 2859
+          },
+          {
+            "id": "weather",
+            "h": 2990
+          },
+          {
+            "id": "people",
+            "h": 2078
+          },
+          {
+            "id": "benchmark",
+            "h": 2481
+          },
+          {
+            "id": "retention",
+            "h": 2369
+          },
+          {
+            "id": "model",
+            "h": 2112
+          },
+          {
+            "id": "programme",
+            "h": 6445
+          }
+        ],
+        "svgCount": 26,
+        "emptySvg": [],
+        "charts": 21,
+        "wide": [],
+        "clipped": [],
+        "contrast": {
+          "lede": 15.82,
+          "note": 16.98,
+          "claim": 15.82,
+          "statNote": 15.82,
+          "source": 15.82,
+          "darkLede": 16.96,
+          "varCode": 16.98,
+          "darkNote": 15.72,
+          "darkSource": 15.72,
+          "darkToggleIdle": 15.72
+        },
+        "revealPending": 0,
+        "toggleOverflow": 0,
+        "fontFamily": "\"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Helvetica Neue\", Arial, \"Samurai Arrow\", sans-serif"
+      }
+    }
+  }
+}
