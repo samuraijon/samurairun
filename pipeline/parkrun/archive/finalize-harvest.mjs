@@ -31,6 +31,18 @@ const st = JSON.parse(fs.readFileSync(`${OUT}/harvest-2025-state.json`, "utf8"))
 const statuses = {};
 for (const v of Object.values(st.done)) statuses[v.status] = (statuses[v.status] ?? 0) + 1;
 
+// Known, documented data loss. Kept here so it regenerates with every summary and
+// cannot be quietly dropped from the plan or the site copy.
+const knownLosses = [
+  {
+    event: "stpeters",
+    date: "2025-02-08",
+    rows: 537,
+    cause: "overwritten by a later pass before the harvester merged per-event records by date",
+    recovery: "one scheduled retry refused by the archive (HTTP 503 / timeout); not recovered",
+  },
+];
+
 const summary = {
   generated: new Date().toISOString().slice(0, 10),
   year: 2025,
@@ -41,6 +53,7 @@ const summary = {
   weeksCollected: weeks,
   rowsCollected: rows,
   events: evs,
+  knownLosses,
   state: { processed: Object.keys(st.done).length, statuses },
   status: "yield exhausted; latest pass added 0 events. Not a panel. Nothing published.",
   resume_schedule:
@@ -82,6 +95,11 @@ so attempts stopped rather than retrying a thinning endpoint. State holds
 ${Object.keys(st.done).length} examined events (${Object.entries(statuses)
   .map(([k, v]) => `${k}: ${v}`)
   .join(", ")}).
+
+**Known loss.** One archived week for \`stpeters\` (2025-02-08, 537 rows) was
+overwritten by a later pass before the harvester merged per-event records by date.
+A single scheduled retry was refused by the archive, so it is **not recovered**.
+The totals above exclude it and are therefore **not a complete season**.
 
 **This is not a panel and nothing is published.** These events carry one to six
 weeks each, which cannot support a within-panel return hazard. The site still

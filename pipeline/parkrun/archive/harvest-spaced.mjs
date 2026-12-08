@@ -27,6 +27,7 @@ const args = Object.fromEntries(
   }, []),
 );
 const SECONDS = Number(args.seconds ?? 240);
+const ONLY = (args.only ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 const SPACING = Number(args.spacing ?? 1200);
 const BATCH = Number(args.batch ?? 25);
 const COOLDOWN = Number(args.cooldown ?? 25_000);
@@ -144,7 +145,7 @@ const harvestEvent = async (ev) => {
 
   /* 2 — availability API on latestresults, three points in the year */
   if (weeks.length === 0) {
-    for (const stamp of ["20250701"]) {
+    for (const stamp of ["20250201", "20250701", "20251101"]) {
       const api =
         `https://archive.org/wayback/available?url=${encodeURIComponent(`${ev.domain}/${ev.slug}/results/latestresults/`)}` +
         `&timestamp=${stamp}`;
@@ -213,7 +214,9 @@ for (const [k, v] of Object.entries(state.done)) {
 }
 console.log(`re-queued ${requeued} throttled events (only failures)`);
 
-const pending = events.filter((e) => !state.done[e.slug]);
+const pending = events
+  .filter((e) => !state.done[e.slug])
+  .filter((e) => (ONLY.length ? ONLY.includes(e.slug) : true));
 console.log(`frame ${events.length} | done ${Object.keys(state.done).length} | pending ${pending.length}`);
 console.log(`spacing ${SPACING}ms, cooldown ${COOLDOWN}ms every ${BATCH} requests`);
 
