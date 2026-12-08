@@ -731,3 +731,27 @@ the same schedule (500 ms spacing, 40-request batches, 10 s cooldown) in fresh
 passes after the endpoint has been quiet. At the observed yield of roughly two
 events per fifty examined, the full 3,029-event frame needs many hours of spaced
 passes or archive bulk access (CAPA-003).
+
+---
+
+## 19. Version control and publication
+
+- **Every build or edit is committed and pushed** to `github.com/<account>/samurairun`
+  before the work is reported as done. Commits are small and scoped to one change.
+- The publish step is `npm run publish -- "message"`, implemented in
+  `tools/publish.mjs`. It runs the QMS and claims gates, stages everything,
+  commits with the project author identity, and pushes. A failing gate stops it.
+- **Secrets and local-only artefacts never enter history**: the pseudonym salt,
+  per-event harvest rows, progress files, logs, `node_modules` and `dist`.
+  `.gitignore` enforces this and the publish step re-checks that the salt is
+  ignored before staging anything.
+- No force-push, no history rewrite, and no pushing a failing build.
+- Nothing is pushed without the account owner's credentials. The token lives in
+  the project's secret store, never in a file, a commit or this document.
+
+**Status, 2026-12-08.** No GitHub credentials exist in this environment: there is
+no `gh`, no token, no credential helper and no remote. The repository has **not**
+been created and nothing has been pushed. The policy and the publish step are in
+place, and local commits continue with the existing author identity. The first
+push waits on an authenticated remote; until then `npm run publish` commits
+locally and reports the missing remote rather than failing silently.
