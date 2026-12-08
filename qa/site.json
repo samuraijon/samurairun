@@ -1,0 +1,144 @@
+{
+ "url": "http://127.0.0.1:4173/",
+ "document": {
+  "status": 200,
+  "bytes": 988
+ },
+ "assets": [
+  {
+   "url": "http://127.0.0.1:4173/assets/index-Bezpas5W.js",
+   "status": 200,
+   "type": "text/javascript"
+  },
+  {
+   "url": "http://127.0.0.1:4173/assets/index-pmPkpPZc.css",
+   "status": 200,
+   "type": "text/css"
+  }
+ ],
+ "sections": [
+  {
+   "id": "top",
+   "height": 900,
+   "textLength": 558,
+   "heading": "Samurai\nRun",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "flex",
+   "visibility": "visible"
+  },
+  {
+   "id": "sample",
+   "height": 2838,
+   "textLength": 4552,
+   "heading": "Four Saturdays,\npulled from the source.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "open",
+   "height": 2159,
+   "textLength": 5152,
+   "heading": "The data is public.\nIt is not open.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "variables",
+   "height": 2160,
+   "textLength": 2643,
+   "heading": "Sixty ways to describe\na Saturday morning.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "terrain",
+   "height": 2859,
+   "textLength": 7120,
+   "heading": "A course is a physical\nargument. Score it.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "weather",
+   "height": 2990,
+   "textLength": 3498,
+   "heading": "The one variable you cannot\nrandomise. Until you can.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "people",
+   "height": 2078,
+   "textLength": 3384,
+   "heading": "Who is in the park,\nand who is not.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "benchmark",
+   "height": 2481,
+   "textLength": 4229,
+   "heading": "Five kilometres, measured two ways.\nBoth published. Neither modelled.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "retention",
+   "height": 2968,
+   "textLength": 3501,
+   "heading": "Attendance is a flow.\nPersistence is the stock.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "model",
+   "height": 2112,
+   "textLength": 3196,
+   "heading": "A model is a claim\nabout what matters.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "programme",
+   "height": 6825,
+   "textLength": 25255,
+   "heading": "Eight papers.\nOne dataset. No overclaiming.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  }
+ ],
+ "media": {
+  "images": 0,
+  "svgs": 27,
+  "chartsWithGeometry": 27,
+  "fontsStatus": "loaded"
+ },
+ "links": {
+  "total": 85,
+  "broken": []
+ },
+ "consoleErrors": [],
+ "failedRequests": [],
+ "failures": []
+}

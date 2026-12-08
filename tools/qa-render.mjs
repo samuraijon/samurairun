@@ -65,8 +65,12 @@ process.env.LD_LIBRARY_PATH = [libDir, process.env.LD_LIBRARY_PATH].filter(Boole
 process.env.FONTCONFIG_PATH ??= path.join(os.tmpdir(), "fonts");
 process.env.HOME ??= os.tmpdir();
 
-fs.rmSync(OUT, { recursive: true, force: true });
+// Remove only this tool's screenshots: qa-routes and qa-site write their JSON
+// evidence into the same folder, and that evidence must survive a render run.
 fs.mkdirSync(OUT, { recursive: true });
+for (const entry of fs.readdirSync(OUT)) {
+  if (entry.endsWith(".png")) fs.rmSync(path.join(OUT, entry));
+}
 
 const browser = await puppeteer.launch({
   executablePath: await chromium.executablePath(),
