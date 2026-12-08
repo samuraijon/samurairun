@@ -63,7 +63,7 @@ if (!remote) {
 }
 
 try {
-  run("git", ["push", "-u", "origin", "HEAD"]);
+  run("git", ["push", "-u", "origin", "HEAD:main"]);
   console.log(`pushed to ${remote}`);
 } catch {
   console.log(

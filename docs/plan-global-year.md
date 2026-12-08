@@ -757,3 +757,14 @@ git credential, so `git push` returns authentication failed. The next step is a
 `GITHUB_TOKEN` in the project's secret store; `npm run publish` then pushes.
 Uploading the tree through the API instead would produce one synthetic commit and
 discard the commit history, so it is deliberately not done.
+
+**Verification, 2026-12-08 (second attempt).** Checked for a git credential in
+every place it could reach this workspace: environment variables (none matching
+`GITHUB_TOKEN`, `GH_TOKEN`, `GIT_TOKEN`, `GITHUB_PAT`, or any token name),
+`credential.helper` at local, global and system level (none), `~/.ssh` (absent),
+credential binaries on `PATH` (none), `/run/secrets` (absent), and
+`git ls-remote origin`, which stops at `could not read Username`. The GitHub
+connection is an app installation: it can create repositories and write files
+through its API, but its installation token is never exposed to this shell. The
+publish step now pushes `HEAD:main` so the default branch is right on the first
+successful push.
