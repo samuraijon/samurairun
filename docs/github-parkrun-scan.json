@@ -1,0 +1,2767 @@
+{
+ "scanned": "2026-12-07",
+ "cutoff": "2024-02-08",
+ "queries": [
+  {
+   "q": "parkrun scraper in:name,description,readme",
+   "total": 37,
+   "returned": 37
+  },
+  {
+   "q": "parkrun scrape in:name,description,readme",
+   "total": 92,
+   "returned": 92
+  },
+  {
+   "q": "parkrun results in:name,description",
+   "total": 51,
+   "returned": 51
+  },
+  {
+   "q": "parkrun dataset in:name,description,readme",
+   "total": 64,
+   "returned": 64
+  },
+  {
+   "q": "parkrun data in:name,description",
+   "total": 60,
+   "returned": 60
+  },
+  {
+   "q": "parkrun attendance in:name,description,readme",
+   "total": 18,
+   "returned": 18
+  },
+  {
+   "q": "topic:parkrun",
+   "total": 39,
+   "returned": 39
+  }
+ ],
+ "summary": {
+  "repositoriesReturned": 242,
+  "candidates": 136,
+  "screened": 87,
+  "excluded": 6,
+  "analytic": 81,
+  "scrapers": 66,
+  "withCommittedData": 16,
+  "withRecords": 9,
+  "scraperWithData": 13,
+  "withLicence": 31,
+  "withoutLicence": 50,
+  "createdAfterCutoff": 42,
+  "pushedAfterCutoff": 51,
+  "createdBeforeCutoff": 39,
+  "archived": 2,
+  "withResults": 62,
+  "withAttendance": 5,
+  "withAthletes": 25,
+  "withEventHistory": 6,
+  "createdAfterCutoffWithData": 10,
+  "createdAfterCutoffScrapers": 36,
+  "pushedAfterCutoffWithData": 12,
+  "licenceBreakdown": {
+   "MIT": 24,
+   "none": 50,
+   "NOASSERTION": 1,
+   "GPL-3.0": 3,
+   "EPL-1.0": 1,
+   "GPL-2.0": 1,
+   "Apache-2.0": 1
+  },
+  "dataLicenceBreakdown": {
+   "none": 12,
+   "MIT": 2,
+   "NOASSERTION": 1,
+   "GPL-3.0": 1
+  }
+ },
+ "repositories": [
+  {
+   "full_name": "AussieGuy0/parkrun-parser",
+   "url": "https://github.com/AussieGuy0/parkrun-parser",
+   "description": "A Go program that scrapes and analyzes parkrun results for personal use",
+   "created": "2025-01-27",
+   "pushed": "2025-01-30",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 13,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "DCWelch/parkrun-event-co-director",
+   "url": "https://github.com/DCWelch/parkrun-event-co-director",
+   "description": "parkrun event data organizer and summarizer. Pulls data from the parkrun website, saves it in .csv files on your local machine, and creates some visualizations.",
+   "created": "2025-11-13",
+   "pushed": "2025-11-25",
+   "licence": null,
+   "archived": false,
+   "stars": 2,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "records",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 3,
+   "introMentions": 12,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "DanMesh/ParkrunData",
+   "url": "https://github.com/DanMesh/ParkrunData",
+   "description": "Data scraper for Parkrun results",
+   "created": "2017-02-11",
+   "pushed": "2018-01-30",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "DashPoint-uk/claude-venue-search",
+   "url": "https://github.com/DashPoint-uk/claude-venue-search",
+   "description": "Claude Agent pipeline: UK cities/towns and independent runner-friendly venue CSVs via WebSearch",
+   "created": "2026-02-22",
+   "pushed": "2026-02-22",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "output/batches/venues_west_midlands.csv",
+    "bytes": 20008,
+    "rowsSampled": 37,
+    "looksParkrun": true
+   },
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [],
+   "firstParkrunOffset": 1277,
+   "introMentions": 0,
+   "included": false,
+   "exclusionReason": "first parkrun mention at character 1277, beyond the README introduction"
+  },
+  {
+   "full_name": "DustyRoller/ParkrunAnalyser",
+   "url": "https://github.com/DustyRoller/ParkrunAnalyser",
+   "description": "Analyse Parkrun results",
+   "created": "2026-02-05",
+   "pushed": "2026-12-03",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "ParkrunEventData.sqlite",
+    "bytes": 135168,
+    "rowsSampled": 398,
+    "looksParkrun": false
+   },
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 6,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "Herman-HD/webtext-data",
+   "url": "https://github.com/Herman-HD/webtext-data",
+   "description": "Manual Python web-scrape.",
+   "created": "2018-11-16",
+   "pushed": "2024-08-19",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 106,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "Jaxues/Parkrun-Data-Copy",
+   "url": "https://github.com/Jaxues/Parkrun-Data-Copy",
+   "description": "Copy of Group project I did for DATA201 written in R focused on analysis of Parkrun data",
+   "created": "2025-11-24",
+   "pushed": "2025-11-27",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "parkrun_all.csv",
+    "bytes": 2107689,
+    "rowsSampled": 1438,
+    "looksParkrun": true
+   },
+   "dataFileCount": 2,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [],
+   "firstParkrunOffset": 2,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "parkrun_all.csv",
+     "bytes": 2107689
+    },
+    {
+     "path": "final_parkrun_dataset.csv",
+     "bytes": 960522
+    }
+   ],
+   "dataTotalBytes": 3068211,
+   "dataRowsBest": 15721,
+   "dataRowsBasis": "parkrun_all.csv",
+   "dataRowsMethod": "non-empty lines, header removed",
+   "dataVerdict": "commits parkrun records (15,721 rows in parkrun_all.csv)"
+  },
+  {
+   "full_name": "Jollykai/ParkrunParser",
+   "url": "https://github.com/Jollykai/ParkrunParser",
+   "description": "Parse Parkrun site with results, to check out volunteers, who get achievement in last run",
+   "created": "2022-02-13",
+   "pushed": "2022-02-26",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "volunteers"
+   ],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "LaurenceKellett/Fitness-Tracker",
+   "url": "https://github.com/LaurenceKellett/Fitness-Tracker",
+   "description": "A high-performance, serverless fitness dashboard that pulls activity data from Strava and utilizes Cloudflare Workers AI to provide automated, intelligent, and context-aware coaching insights.",
+   "created": "2026-05-22",
+   "pushed": "2026-12-05",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "package-lock.json",
+    "bytes": 47189,
+    "rowsSampled": 1469,
+    "looksParkrun": false
+   },
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "records"
+   ],
+   "firstParkrunOffset": 94661,
+   "introMentions": 0,
+   "included": false,
+   "exclusionReason": "first parkrun mention at character 94661, beyond the README introduction"
+  },
+  {
+   "full_name": "LukeStanislaus/node-web-scraper",
+   "url": "https://github.com/LukeStanislaus/node-web-scraper",
+   "description": "scrapes parkrun data for the google assistant action",
+   "created": "2019-09-08",
+   "pushed": "2022-12-10",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "errorData.json",
+    "bytes": 213043,
+    "rowsSampled": 1,
+    "looksParkrun": false
+   },
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "LukeWoodward/ResultsTidyup",
+   "url": "https://github.com/LukeWoodward/ResultsTidyup",
+   "description": "parkrun results processing help",
+   "created": "2022-02-18",
+   "pushed": "2026-01-24",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "records",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 710,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "Michael-Hutchinson/parkrun-mcp-server",
+   "url": "https://github.com/Michael-Hutchinson/parkrun-mcp-server",
+   "description": "MCP server for finding parkrun events worldwide. No API key needed.",
+   "created": "2026-04-10",
+   "pushed": "2026-08-04",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "package-lock.json",
+    "bytes": 41556,
+    "rowsSampled": 1177,
+    "looksParkrun": true
+   },
+   "dataFileCount": 0,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [],
+   "firstParkrunOffset": 2,
+   "introMentions": 13,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [],
+   "dataTotalBytes": 0,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": null,
+   "dataVerdict": "only dependency manifests or configuration (largest: package-lock.json)"
+  },
+  {
+   "full_name": "PANDORUM951/parkrun-graph",
+   "url": "https://github.com/PANDORUM951/parkrun-graph",
+   "description": "Parkrun doesn't show a chart of your times over time, only a table. This project takes your parkrun results table and plots your times against date, with PBs highlighted and your current PB in the legend.",
+   "created": "2026-11-14",
+   "pushed": "2026-11-14",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 10,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "Ross117/park-run-results",
+   "url": "https://github.com/Ross117/park-run-results",
+   "description": "A Python script which scrapes and visualises my parkrun results.",
+   "created": "2024-04-23",
+   "pushed": "2024-04-23",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "RossGeordie/parkrun-dataset",
+   "url": "https://github.com/RossGeordie/parkrun-dataset",
+   "description": "After building this in Power BI we have built a this whole pipeline in OpenSource.",
+   "created": "2026-05-26",
+   "pushed": "2026-10-19",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "event history",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 6,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "Rupikasivasubramanian/parkrun-data-analysis",
+   "url": "https://github.com/Rupikasivasubramanian/parkrun-data-analysis",
+   "description": "",
+   "created": "2026-06-23",
+   "pushed": "2026-06-23",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [],
+   "firstParkrunOffset": 3,
+   "introMentions": 5,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "Stephen137/parkrun",
+   "url": "https://github.com/Stephen137/parkrun",
+   "description": "As a parkrun noob, my aim was to gain an insight into the distribution of competitors across age and sex, and running club affiliation. Data cleansing using pandas. Visualizations using Seaborn. Customized functions to automate cleansing and report key metrics",
+   "created": "2023-05-23",
+   "pushed": "2023-05-23",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "records",
+    "clubs"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 5,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "TheTedster/ClubParkrunResultsProcessor",
+   "url": "https://github.com/TheTedster/ClubParkrunResultsProcessor",
+   "description": "",
+   "created": "2021-12-11",
+   "pushed": "2023-07-05",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "ClubParkrunResultsProcessor/testData2.json",
+    "bytes": 22023,
+    "rowsSampled": 662,
+    "looksParkrun": true
+   },
+   "dataFileCount": 0,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "clubs"
+   ],
+   "firstParkrunOffset": 6,
+   "introMentions": 2,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [],
+   "dataTotalBytes": 0,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": null,
+   "dataVerdict": "only test fixtures (largest: ClubParkrunResultsProcessor/testData2.json)"
+  },
+  {
+   "full_name": "ZtheTrain/Australias-parkrun-capital",
+   "url": "https://github.com/ZtheTrain/Australias-parkrun-capital",
+   "description": "Behind the scenes of 'Which course takes the honours in Australia's parkrun capital?'",
+   "created": "2025-07-05",
+   "pushed": "2025-07-10",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "au-parkruns.csv",
+    "bytes": 53510,
+    "rowsSampled": 521,
+    "looksParkrun": true
+   },
+   "dataFileCount": 2,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 14,
+   "introMentions": 10,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "au-parkruns.csv",
+     "bytes": 53510
+    },
+    {
+     "path": "albertmelbourne_scrapingresultseg.csv",
+     "bytes": 48666
+    }
+   ],
+   "dataTotalBytes": 102176,
+   "dataRowsBest": 520,
+   "dataRowsBasis": "au-parkruns.csv",
+   "dataRowsMethod": "non-empty lines, header removed",
+   "dataVerdict": "commits parkrun records (520 rows in au-parkruns.csv)"
+  },
+  {
+   "full_name": "abdulazam1/irish-running-analysis",
+   "url": "https://github.com/abdulazam1/irish-running-analysis",
+   "description": "End-to-end Python data pipeline analysing 50,000+ Irish running results.",
+   "created": "2026-09-18",
+   "pushed": "2026-10-14",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 464,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "accidentalscientist/daily-data-analytics-may2025",
+   "url": "https://github.com/accidentalscientist/daily-data-analytics-may2025",
+   "description": "",
+   "created": "2025-05-01",
+   "pushed": "2026-05-07",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 680,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "andrewbearsley/parkrun-skill",
+   "url": "https://github.com/andrewbearsley/parkrun-skill",
+   "description": "AI agent skill to track and analyze parkrun results. Reads public athlete pages for run history, PBs, age grading, and event tourism stats.",
+   "created": "2026-02-22",
+   "pushed": "2026-02-22",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "records"
+   ],
+   "firstParkrunOffset": 21,
+   "introMentions": 9,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "andrewchart/my-parkrun-data",
+   "url": "https://github.com/andrewchart/my-parkrun-data",
+   "description": "Azure functions app to scrape information from my public Parkrun profile, store it in table storage, and recall it via a simple API.",
+   "created": "2026-08-29",
+   "pushed": "2026-10-03",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "package-lock.json",
+    "bytes": 30898,
+    "rowsSampled": 852,
+    "looksParkrun": true
+   },
+   "dataFileCount": 0,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [],
+   "firstParkrunOffset": 5,
+   "introMentions": 2,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [],
+   "dataTotalBytes": 0,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": null,
+   "dataVerdict": "only dependency manifests or configuration (largest: package-lock.json)"
+  },
+  {
+   "full_name": "anmolk9/scraper",
+   "url": "https://github.com/anmolk9/scraper",
+   "description": "Scrapes parkrun event's history pages for number of times people have volunteered",
+   "created": "2025-01-26",
+   "pushed": "2025-01-26",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "event history",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 18,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "avaisan/parkrun-statistics",
+   "url": "https://github.com/avaisan/parkrun-statistics",
+   "description": "Statistics for ParkRuns in Nordics",
+   "created": "2025-04-20",
+   "pushed": "2026-11-07",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "package-lock.json",
+    "bytes": 311117,
+    "rowsSampled": 5641,
+    "looksParkrun": true
+   },
+   "dataFileCount": 0,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "records"
+   ],
+   "firstParkrunOffset": 3,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [],
+   "dataTotalBytes": 0,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": null,
+   "dataVerdict": "only dependency manifests or configuration (largest: package-lock.json)"
+  },
+  {
+   "full_name": "ben260/parkrun-email-analytics",
+   "url": "https://github.com/ben260/parkrun-email-analytics",
+   "description": "Self-hosted n8n Docker Compose setup with an example workflow for extracting parkrun results from emails using an LLM, and a Python Jupyter notebook for analysing the generated CSV data.",
+   "created": "2026-11-02",
+   "pushed": "2026-11-02",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 9,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "benfl3713/ha_parkrun",
+   "url": "https://github.com/benfl3713/ha_parkrun",
+   "description": "[Vibe Coded] Home assistant plugin to get park run data",
+   "created": "2025-09-28",
+   "pushed": "2025-10-01",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "athletes"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 8,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "c-wilkinson/athlete-activity-dashboard",
+   "url": "https://github.com/c-wilkinson/athlete-activity-dashboard",
+   "description": "A configurable Python dashboard for tracking athletics, running, parkrun and field-event results. Supports Excel, CSV and Google Sheets data, automatic personal best detection, progress charts, season analysis and athlete profile links.",
+   "created": "2026-07-12",
+   "pushed": "2026-07-12",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "juniors"
+   ],
+   "firstParkrunOffset": 89,
+   "introMentions": 2,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "caffreit/Battle-of-the-Sexes-ParkRun",
+   "url": "https://github.com/caffreit/Battle-of-the-Sexes-ParkRun",
+   "description": "A comparison of the data of Males and Females",
+   "created": "2018-04-05",
+   "pushed": "2018-04-06",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "athletes",
+    "clubs"
+   ],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "caffreit/ParkRun_Part_1",
+   "url": "https://github.com/caffreit/ParkRun_Part_1",
+   "description": "The first post of a series analysing the data from the Malahide Park Run.",
+   "created": "2018-03-28",
+   "pushed": "2018-03-31",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "athletes",
+    "clubs"
+   ],
+   "firstParkrunOffset": 240,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "caffreit/Weather_Effects",
+   "url": "https://github.com/caffreit/Weather_Effects",
+   "description": "A post on whether there's weather effects in the ParkRun data",
+   "created": "2018-04-03",
+   "pushed": "2018-04-05",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "athletes",
+    "clubs"
+   ],
+   "firstParkrunOffset": 140,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "catfordfire/parkrun-summary-generator",
+   "url": "https://github.com/catfordfire/parkrun-summary-generator",
+   "description": "Generates a handy parkrun summary report using publicly available information for use on a NAS/docker",
+   "created": "2026-03-04",
+   "pushed": "2026-08-08",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "attendance",
+    "athletes",
+    "event history",
+    "records",
+    "clubs",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 10,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "charlieblindsay/parkrun-database",
+   "url": "https://github.com/charlieblindsay/parkrun-database",
+   "description": "An SQL database which contains the names and postcodes of all parkruns in the UK. It was created using Python & sqlite. Other libaries used were beautifulsoup, requests, selenium and re (regex). ",
+   "created": "2022-04-13",
+   "pushed": "2022-04-21",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "parkruns.db",
+    "bytes": 159744,
+    "rowsSampled": 588,
+    "looksParkrun": true
+   },
+   "dataFileCount": 2,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "parkruns.db",
+     "bytes": 159744
+    },
+    {
+     "path": "uk-parkruns.csv",
+     "bytes": 56684
+    }
+   ],
+   "dataTotalBytes": 216428,
+   "dataRowsBest": 988,
+   "dataRowsBasis": "uk-parkruns.csv",
+   "dataRowsMethod": "non-empty lines, header removed",
+   "dataVerdict": "commits parkrun records (988 rows in uk-parkruns.csv)"
+  },
+  {
+   "full_name": "clare-dott/parkrun",
+   "url": "https://github.com/clare-dott/parkrun",
+   "description": "I am Clare, a pharmacist with a masters degree in pharmaceutics and a keen interest in research, coding and data science, and a love for parkrun. This repository is a collection of some of my personal parkrun data science projects.",
+   "created": "2020-11-04",
+   "pushed": "2020-11-04",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [],
+   "firstParkrunOffset": 2,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "clbutler/parkrun_",
+   "url": "https://github.com/clbutler/parkrun_",
+   "description": "A PowerBI dashboard to analyse lifetime Parkrun statistics",
+   "created": "2025-06-13",
+   "pushed": "2025-06-15",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "parkrun_locations.json",
+    "bytes": 1381450,
+    "rowsSampled": 6764,
+    "looksParkrun": true
+   },
+   "dataFileCount": 1,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "records"
+   ],
+   "firstParkrunOffset": 5,
+   "introMentions": 7,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "parkrun_locations.json",
+     "bytes": 1381450
+    }
+   ],
+   "dataTotalBytes": 1381450,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": "JSON object of records, not countable as rows",
+   "dataVerdict": "commits data; records not countable as rows (1 file)"
+  },
+  {
+   "full_name": "d1sc0/tgf-parkrun-stats",
+   "url": "https://github.com/d1sc0/tgf-parkrun-stats",
+   "description": "Simple script to convert saved parkrun event results pages to csv file ready for analysis",
+   "created": "2022-03-19",
+   "pushed": "2022-03-21",
+   "licence": null,
+   "archived": true,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "athletes",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 18,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "d1sc0/tgf-parkrun-tools",
+   "url": "https://github.com/d1sc0/tgf-parkrun-tools",
+   "description": "2 simple scripts to grab parkrun event results pages and transform into csv files ready for analysis",
+   "created": "2022-03-25",
+   "pushed": "2025-12-21",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "_Experiments/location_data/events.json",
+    "bytes": 1113278,
+    "rowsSampled": 9373,
+    "looksParkrun": true
+   },
+   "dataFileCount": 2,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "event history",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 18,
+   "introMentions": 6,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "_Experiments/location_data/events.json",
+     "bytes": 1113278
+    },
+    {
+     "path": "_Experiments/list.csv",
+     "bytes": 49546
+    }
+   ],
+   "dataTotalBytes": 1162824,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": "JSON object of records, not countable as rows",
+   "dataVerdict": "commits data; records not countable as rows (2 files)"
+  },
+  {
+   "full_name": "dairecoleman/parkrun-app",
+   "url": "https://github.com/dairecoleman/parkrun-app",
+   "description": "Generates a PowerBI Dashboard from my 'All Results' table on parkrun's website.",
+   "created": "2024-02-27",
+   "pushed": "2025-02-10",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "eirkkr/parkscraper",
+   "url": "https://github.com/eirkkr/parkscraper",
+   "description": "For automatically scraping results from Parkrun.",
+   "created": "2020-02-14",
+   "pushed": "2020-02-14",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "eliudio/crawl4ai-project",
+   "url": "https://github.com/eliudio/crawl4ai-project",
+   "description": "",
+   "created": "2026-07-28",
+   "pushed": "2026-08-25",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "clubs"
+   ],
+   "firstParkrunOffset": 397,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "flopp/go-parkrunparser",
+   "url": "https://github.com/flopp/go-parkrunparser",
+   "description": "A Go module to parse various parkrun webpages",
+   "created": "2024-04-26",
+   "pushed": "2026-10-10",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 2,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 58,
+   "introMentions": 11,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "fraz3alpha/running-challenges",
+   "url": "https://github.com/fraz3alpha/running-challenges",
+   "description": "An extension to allow you to complete challenges with your parkrun results",
+   "created": "2018-03-03",
+   "pushed": "2025-02-06",
+   "licence": "NOASSERTION",
+   "archived": false,
+   "stars": 39,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "browser-extensions/common/js/tests/ui-test/supporting-data/sites/images.parkrun.com/contents/events.json",
+    "bytes": 1851977,
+    "rowsSampled": 5719,
+    "looksParkrun": true
+   },
+   "dataFileCount": 0,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 88,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [],
+   "dataTotalBytes": 0,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": null,
+   "dataVerdict": "only test fixtures (largest: browser-extensions/common/js/tests/package-lock.json)"
+  },
+  {
+   "full_name": "hfshr/poweRof10",
+   "url": "https://github.com/hfshr/poweRof10",
+   "description": "Tools to scrape data from athletics rankings website www.thepowerof10.info",
+   "created": "2020-08-02",
+   "pushed": "2024-04-14",
+   "licence": "NOASSERTION",
+   "archived": false,
+   "stars": 3,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "athletes",
+    "clubs"
+   ],
+   "firstParkrunOffset": 2270,
+   "introMentions": 0,
+   "included": false,
+   "exclusionReason": "first parkrun mention at character 2270, beyond the README introduction"
+  },
+  {
+   "full_name": "ian-hamlin/parkrun-offline",
+   "url": "https://github.com/ian-hamlin/parkrun-offline",
+   "description": "parkrun-offline is an app that will download parkrun results to a csv file.",
+   "created": "2019-07-06",
+   "pushed": "2019-07-17",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 2,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 199,
+   "introMentions": 7,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "ichatz/adm",
+   "url": "https://github.com/ichatz/adm",
+   "description": "Lab material for Algorithmic Methods for Data Science course 2015-2020, Data Science master at Sapienza University",
+   "created": "2015-10-20",
+   "pushed": "2020-10-09",
+   "licence": null,
+   "archived": false,
+   "stars": 19,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "data/opendata_suar_gennaio.csv",
+    "bytes": 1610035,
+    "rowsSampled": 1448,
+    "looksParkrun": false
+   },
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [],
+   "firstParkrunOffset": 3417,
+   "introMentions": 0,
+   "included": false,
+   "exclusionReason": "first parkrun mention at character 3417, beyond the README introduction"
+  },
+  {
+   "full_name": "jamesw1892/Parkrun",
+   "url": "https://github.com/jamesw1892/Parkrun",
+   "description": "Calculate and graph interesting stats about parkrun results",
+   "created": "2025-09-28",
+   "pushed": "2026-12-01",
+   "licence": null,
+   "archived": false,
+   "stars": 2,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 6,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "jansen88/parkrun-results",
+   "url": "https://github.com/jansen88/parkrun-results",
+   "description": "Dash web app to visualise and explore parkrun results",
+   "created": "2023-02-03",
+   "pushed": "2024-05-21",
+   "licence": null,
+   "archived": false,
+   "stars": 4,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "attendance"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 12,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "jberaunm/parkrun_scrapper",
+   "url": "https://github.com/jberaunm/parkrun_scrapper",
+   "description": "Script in R that enables web scraping data of all Parkruns in London, and it's historic weather conditions",
+   "created": "2025-03-21",
+   "pushed": "2025-05-18",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 11,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "jobar8/parkrun",
+   "url": "https://github.com/jobar8/parkrun",
+   "description": "This is a collection of simple functions in Python to manipulate and analyse parkrun data",
+   "created": "2016-06-18",
+   "pushed": "2016-06-23",
+   "licence": null,
+   "archived": false,
+   "stars": 6,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 8,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "johnsyweb/eventuate",
+   "url": "https://github.com/johnsyweb/eventuate",
+   "description": "Extracts information from parkrun event result pages for inclusion in reports. It's not a run report generator as such, but will help you write a weekly report for an event.",
+   "created": "2024-05-12",
+   "pushed": "2026-12-06",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 39,
+   "introMentions": 5,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "johnsyweb/tampermonkey-parkrun",
+   "url": "https://github.com/johnsyweb/tampermonkey-parkrun",
+   "description": "A collection of userscripts that enhance parkrun pages with additional statistics, visualisations, and challenges. These scripts work with parkrun event pages, parkrunner profile pages, and results pages, and can be used with any userscript manager",
+   "created": "2024-12-22",
+   "pushed": "2026-12-07",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 9,
+   "introMentions": 8,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "jones139/parkrunDb",
+   "url": "https://github.com/jones139/parkrunDb",
+   "description": "A set of python scripts to maintain a database of parkrun results and calculate statistics that can be used to determine awards for participants etc.",
+   "created": "2018-04-16",
+   "pushed": "2024-04-26",
+   "licence": "GPL-3.0",
+   "archived": false,
+   "stars": 7,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "jorgeramirezHSF/parkrun-phone",
+   "url": "https://github.com/jorgeramirezHSF/parkrun-phone",
+   "description": "Turn any parkrun results page into a shareable summary poster. Chrome extension and phone bookmark. Unofficial.",
+   "created": "2026-12-03",
+   "pushed": "2026-12-03",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "records",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "juniorhamish/ParkRunScraper",
+   "url": "https://github.com/juniorhamish/ParkRunScraper",
+   "description": "",
+   "created": "2025-09-27",
+   "pushed": "2026-02-03",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "clubs"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "jwalkerack/ParkRun_Graphs",
+   "url": "https://github.com/jwalkerack/ParkRun_Graphs",
+   "description": "Application that gives different views of Park Run Data",
+   "created": "2024-02-19",
+   "pushed": "2024-02-19",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "data/openAI_Chatbot.json",
+    "bytes": 38068532,
+    "rowsSampled": 1,
+    "looksParkrun": true
+   },
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "lbeabrowne/personal_parkrun_extractor",
+   "url": "https://github.com/lbeabrowne/personal_parkrun_extractor",
+   "description": "tool to extract data from your own Parkrun results",
+   "created": "2026-04-18",
+   "pushed": "2026-04-18",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 56,
+   "introMentions": 10,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "ldnclj/parkrun-app",
+   "url": "https://github.com/ldnclj/parkrun-app",
+   "description": "An app to get warnings if a certain parkrun is cancelled, started as a web scraper at Clojure Dojo",
+   "created": "2018-09-26",
+   "pushed": "2019-11-11",
+   "licence": "EPL-1.0",
+   "archived": false,
+   "stars": 2,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [],
+   "firstParkrunOffset": 2,
+   "introMentions": 10,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "leebates1/parkrun-bates",
+   "url": "https://github.com/leebates1/parkrun-bates",
+   "description": "Interactive dashboard for the Bates family's Widnes parkrun results",
+   "created": "2026-04-18",
+   "pushed": "2026-10-10",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "scripts/shirts_data.json",
+    "bytes": 323775,
+    "rowsSampled": 1,
+    "looksParkrun": false
+   },
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 15,
+   "introMentions": 7,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "leoz0214/Parkrun-Data-Scraper",
+   "url": "https://github.com/leoz0214/Parkrun-Data-Scraper",
+   "description": "Scrape the historical summary table for a particular Parkrun event and output detailed statistics, with the ability to export to various file types.",
+   "created": "2024-02-24",
+   "pushed": "2024-03-04",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 5,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "attendance",
+    "athletes",
+    "event history",
+    "records",
+    "clubs",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "lmorg/parkrundb",
+   "url": "https://github.com/lmorg/parkrundb",
+   "description": "Creates or updates an sqlite3 database from the Parkrun Results page",
+   "created": "2016-10-10",
+   "pushed": "2017-11-18",
+   "licence": "GPL-3.0",
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 5,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "mattburns/open-parkrun",
+   "url": "https://github.com/mattburns/open-parkrun",
+   "description": "Parkrun race data for personal use only",
+   "created": "2025-06-13",
+   "pushed": "2025-06-14",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "data/json/eastville/57.json",
+    "bytes": 149699,
+    "rowsSampled": 1,
+    "looksParkrun": true
+   },
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 7,
+   "introMentions": 10,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "matthewhillary/parkrun",
+   "url": "https://github.com/matthewhillary/parkrun",
+   "description": "Analysis of parkrun results",
+   "created": "2023-04-21",
+   "pushed": "2025-05-02",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 7,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "ministryofjustice/hub-park-run",
+   "url": "https://github.com/ministryofjustice/hub-park-run",
+   "description": "A simple scraper to collect Parkrun results",
+   "created": "2019-06-10",
+   "pushed": "2019-06-25",
+   "licence": null,
+   "archived": true,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "package-lock.json",
+    "bytes": 55169,
+    "rowsSampled": 1587,
+    "looksParkrun": false
+   },
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 348,
+   "introMentions": 2,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "mrw34/parkrun-to-sqlite",
+   "url": "https://github.com/mrw34/parkrun-to-sqlite",
+   "description": "Create a SQLite database containing your parkruns",
+   "created": "2019-10-19",
+   "pushed": "2024-10-26",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 9,
+   "isScraper": false,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "parkrun_to_sqlite/events.json",
+    "bytes": 813903,
+    "rowsSampled": 1,
+    "looksParkrun": true
+   },
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [],
+   "firstParkrunOffset": 2,
+   "introMentions": 8,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "nathanhigginbotham/wikiscrape",
+   "url": "https://github.com/nathanhigginbotham/wikiscrape",
+   "description": "Scrapes Wikipedia (intended for UK parkrun database)",
+   "created": "2022-11-02",
+   "pushed": "2022-11-16",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [],
+   "firstParkrunOffset": 49,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "nick-a-louse/parkrun-family-dashboard",
+   "url": "https://github.com/nick-a-louse/parkrun-family-dashboard",
+   "description": "Self-hosted dashboard for a family’s parkrun results: latest weekend, PBs, trends, streaks and milestones, with email alerts when new results land. Single Docker container.",
+   "created": "2026-10-14",
+   "pushed": "2026-10-21",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "attendance",
+    "athletes",
+    "juniors"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 7,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "nickbell1234/ParkrunClubReportScraper",
+   "url": "https://github.com/nickbell1234/ParkrunClubReportScraper",
+   "description": "A set of parkrun data analysis tools written in Python",
+   "created": "2022-12-21",
+   "pushed": "2023-01-23",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "parkrunLocations.csv",
+    "bytes": 217113,
+    "rowsSampled": 1736,
+    "looksParkrun": true
+   },
+   "dataFileCount": 4,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "clubs"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "parkrunLocations.csv",
+     "bytes": 217113
+    },
+    {
+     "path": "parkrunUK.csv",
+     "bytes": 85698
+    },
+    {
+     "path": "parkrunData2022_21485.csv",
+     "bytes": 83097
+    },
+    {
+     "path": "Shapes/GBR_adm2.csv",
+     "bytes": 21368
+    }
+   ],
+   "dataTotalBytes": 407276,
+   "dataRowsBest": 1879,
+   "dataRowsBasis": "parkrunLocations.csv",
+   "dataRowsMethod": "non-empty lines, header removed",
+   "dataVerdict": "commits parkrun records (1,879 rows in parkrunLocations.csv)"
+  },
+  {
+   "full_name": "nigelhough/parkrun-scraper",
+   "url": "https://github.com/nigelhough/parkrun-scraper",
+   "description": "A library to responsibly scrape parkrun data",
+   "created": "2022-06-05",
+   "pushed": "2022-06-05",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "clubs"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "olipho/scraping_projects",
+   "url": "https://github.com/olipho/scraping_projects",
+   "description": "",
+   "created": "2020-07-02",
+   "pushed": "2020-09-09",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [],
+   "firstParkrunOffset": 897,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "owen-george/parkrun_analysis",
+   "url": "https://github.com/owen-george/parkrun_analysis",
+   "description": "Scrapes the parkrun website and analyses results. Then produces a model which will predict next run times based on your personal stats.",
+   "created": "2024-12-11",
+   "pushed": "2024-12-20",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "data/clean/cleaned_parkrun.csv",
+    "bytes": 24397568,
+    "rowsSampled": 1394,
+    "looksParkrun": true
+   },
+   "dataFileCount": 12,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "data/clean/cleaned_parkrun.csv",
+     "bytes": 24397568
+    },
+    {
+     "path": "data/clean/cleaned_parkrun_no_current_outliers.csv",
+     "bytes": 23756623
+    },
+    {
+     "path": "data/clean/cleaned_parkrun_no_outliers.csv",
+     "bytes": 23425121
+    },
+    {
+     "path": "data/raw/parkrun_weather.csv",
+     "bytes": 18924967
+    },
+    {
+     "path": "data/raw/parkrun_full_data.csv",
+     "bytes": 15397019
+    },
+    {
+     "path": "data/raw/parkrun_1-771_data.csv",
+     "bytes": 14114793
+    },
+    {
+     "path": "data/raw/parkrun_1-635_data.csv",
+     "bytes": 11365064
+    },
+    {
+     "path": "data/clean/runner_stats.csv",
+     "bytes": 851307
+    },
+    {
+     "path": "figures/optimised_pred_vs_actual.csv",
+     "bytes": 790685
+    },
+    {
+     "path": "data/raw/parkrun_1-116_data.csv",
+     "bytes": 678677
+    },
+    {
+     "path": "data/clean/event_data.csv",
+     "bytes": 51298
+    },
+    {
+     "path": "data/raw/date_weather.csv",
+     "bytes": 20261
+    }
+   ],
+   "dataTotalBytes": 133773383,
+   "dataRowsBest": 157970,
+   "dataRowsBasis": "data/clean/cleaned_parkrun.csv",
+   "dataRowsMethod": "non-empty lines, header removed",
+   "dataVerdict": "commits parkrun records (157,970 rows in data/clean/cleaned_parkrun.csv)"
+  },
+  {
+   "full_name": "pcmichaels/ParkRunCalculator",
+   "url": "https://github.com/pcmichaels/ParkRunCalculator",
+   "description": "Programatically interact with the PR data set and works out best way to complete challenges",
+   "created": "2026-07-11",
+   "pushed": "2026-07-11",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "src/package-lock.json",
+    "bytes": 70809,
+    "rowsSampled": 2095,
+    "looksParkrun": true
+   },
+   "dataFileCount": 0,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 6,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [],
+   "dataTotalBytes": 0,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": null,
+   "dataVerdict": "only dependency manifests or configuration (largest: src/package-lock.json)"
+  },
+  {
+   "full_name": "pqzdev/strava_results",
+   "url": "https://github.com/pqzdev/strava_results",
+   "description": "Race results aggregator for running club - Strava integration with Cloudflare Workers",
+   "created": "2025-11-10",
+   "pushed": "2026-11-03",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 2,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": {
+    "path": "ml/data/all_races_raw.json",
+    "bytes": 25250387,
+    "rowsSampled": 86,
+    "looksParkrun": true
+   },
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "clubs"
+   ],
+   "firstParkrunOffset": 128,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "richardcrowley/parkrun-capstone",
+   "url": "https://github.com/richardcrowley/parkrun-capstone",
+   "description": "Parkrun Predictor - Data Science Capstone Project",
+   "created": "2020-12-21",
+   "pushed": "2021-03-15",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "attendance",
+    "athletes",
+    "event history",
+    "clubs",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 45,
+   "introMentions": 6,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "scottedkeenan/parkrun-scraper",
+   "url": "https://github.com/scottedkeenan/parkrun-scraper",
+   "description": "Selenium based automation to get parkrun results",
+   "created": "2020-02-03",
+   "pushed": "2020-09-12",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "slugbucket/sj-parkrun-parser",
+   "url": "https://github.com/slugbucket/sj-parkrun-parser",
+   "description": "Retrieving consolidated Parkrun results for inclusion in weekly rundonw reports for the running club",
+   "created": "2023-03-30",
+   "pushed": "2023-03-30",
+   "licence": "GPL-2.0",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "clubs"
+   ],
+   "firstParkrunOffset": 5,
+   "introMentions": 2,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "sophieed/parkrun",
+   "url": "https://github.com/sophieed/parkrun",
+   "description": "R code to scrape data from the parkrun website for analysis",
+   "created": "2025-03-24",
+   "pushed": "2025-05-04",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [],
+   "firstParkrunOffset": 2,
+   "introMentions": 2,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "spencermeyer/Ruby_Webscraping",
+   "url": "https://github.com/spencermeyer/Ruby_Webscraping",
+   "description": "A Webscraping Application using Rails 5.",
+   "created": "2017-02-11",
+   "pushed": "2023-01-03",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "clubs"
+   ],
+   "firstParkrunOffset": 168,
+   "introMentions": 1,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "taffycheez/Parkrun-data-analysis",
+   "url": "https://github.com/taffycheez/Parkrun-data-analysis",
+   "description": "Group project completed as part of the DATA201 (Data Wrangling) course at the University of Canterbury. Involved cleaning a messy dataset of runner data for parkruns in Christchurch and analysing using R to create a stakeholder report. I contributed almost all of the data cleaning and oversaw the report writing, as well as some analysis.",
+   "created": "2025-12-12",
+   "pushed": "2025-12-12",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "data/clean_data/parkrun_clean.csv",
+    "bytes": 1142614,
+    "rowsSampled": 2723,
+    "looksParkrun": true
+   },
+   "dataFileCount": 68,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "clubs"
+   ],
+   "firstParkrunOffset": 207,
+   "introMentions": 4,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "data/clean_data/parkrun_clean.csv",
+     "bytes": 1142614
+    },
+    {
+     "path": "data/unclean_data/hagley_results_518.csv",
+     "bytes": 192960
+    },
+    {
+     "path": "data/unclean_data/hagley_results_520.csv",
+     "bytes": 182063
+    },
+    {
+     "path": "data/unclean_data/hagley_results_519.csv",
+     "bytes": 166772
+    },
+    {
+     "path": "data/unclean_data/hagley_results_528.csv",
+     "bytes": 146236
+    },
+    {
+     "path": "data/unclean_data/hagley_results_526.csv",
+     "bytes": 141036
+    },
+    {
+     "path": "data/unclean_data/riverlution_results_1.csv",
+     "bytes": 135306
+    },
+    {
+     "path": "data/unclean_data/hagley_results_522.csv",
+     "bytes": 133767
+    },
+    {
+     "path": "data/unclean_data/hagley_results_527.csv",
+     "bytes": 130059
+    },
+    {
+     "path": "data/unclean_data/hagley_results_523.csv",
+     "bytes": 129672
+    },
+    {
+     "path": "data/unclean_data/hagley_results_524.csv",
+     "bytes": 113180
+    },
+    {
+     "path": "data/unclean_data/hagley_results_521.csv",
+     "bytes": 111830
+    },
+    {
+     "path": "data/unclean_data/hagley_results_525.csv",
+     "bytes": 111517
+    },
+    {
+     "path": "data/unclean_data/foster_results_300.csv",
+     "bytes": 96293
+    },
+    {
+     "path": "data/unclean_data/riverlution_results_8.csv",
+     "bytes": 93886
+    },
+    {
+     "path": "data/unclean_data/foster_results_301.csv",
+     "bytes": 75804
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_436.csv",
+     "bytes": 66639
+    },
+    {
+     "path": "data/unclean_data/riverlution_results_2.csv",
+     "bytes": 64679
+    },
+    {
+     "path": "data/unclean_data/foster_results_304.csv",
+     "bytes": 62741
+    },
+    {
+     "path": "data/unclean_data/riverlution_results_6.csv",
+     "bytes": 61934
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_69.csv",
+     "bytes": 60780
+    },
+    {
+     "path": "data/unclean_data/riverlution_results_7.csv",
+     "bytes": 60490
+    },
+    {
+     "path": "data/unclean_data/riverlution_results_4.csv",
+     "bytes": 60088
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_150.csv",
+     "bytes": 58442
+    },
+    {
+     "path": "data/unclean_data/riverlution_results_5.csv",
+     "bytes": 57170
+    },
+    {
+     "path": "data/unclean_data/riverlution_results_3.csv",
+     "bytes": 55728
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_433.csv",
+     "bytes": 55685
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_143.csv",
+     "bytes": 55508
+    },
+    {
+     "path": "data/unclean_data/foster_results_303.csv",
+     "bytes": 54260
+    },
+    {
+     "path": "data/unclean_data/foster_results_307.csv",
+     "bytes": 53859
+    },
+    {
+     "path": "data/unclean_data/foster_results_306.csv",
+     "bytes": 53675
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_60.csv",
+     "bytes": 51258
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_59.csv",
+     "bytes": 50577
+    },
+    {
+     "path": "data/unclean_data/foster_results_309.csv",
+     "bytes": 50489
+    },
+    {
+     "path": "data/unclean_data/foster_results_310.csv",
+     "bytes": 49838
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_142.csv",
+     "bytes": 48736
+    },
+    {
+     "path": "data/unclean_data/foster_results_302.csv",
+     "bytes": 47348
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_68.csv",
+     "bytes": 47284
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_439.csv",
+     "bytes": 47188
+    },
+    {
+     "path": "data/unclean_data/foster_results_305.csv",
+     "bytes": 45741
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_440.csv",
+     "bytes": 45474
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_67.csv",
+     "bytes": 45378
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_66.csv",
+     "bytes": 43891
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_61.csv",
+     "bytes": 42743
+    },
+    {
+     "path": "data/unclean_data/foster_results_308.csv",
+     "bytes": 41527
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_441.csv",
+     "bytes": 41348
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_437.csv",
+     "bytes": 40565
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_63.csv",
+     "bytes": 38996
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_432.csv",
+     "bytes": 38500
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_65.csv",
+     "bytes": 38223
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_438.csv",
+     "bytes": 37804
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_62.csv",
+     "bytes": 35614
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_442.csv",
+     "bytes": 35558
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_152.csv",
+     "bytes": 35395
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_435.csv",
+     "bytes": 34470
+    },
+    {
+     "path": "data/unclean_data/halswellquarry_results_34.csv",
+     "bytes": 32650
+    },
+    {
+     "path": "data/unclean_data/scarborough_results_64.csv",
+     "bytes": 32135
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_149.csv",
+     "bytes": 31490
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_151.csv",
+     "bytes": 29343
+    },
+    {
+     "path": "data/unclean_data/halswellquarry_results_43.csv",
+     "bytes": 29226
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_146.csv",
+     "bytes": 29200
+    },
+    {
+     "path": "data/unclean_data/halswellquarry_results_41.csv",
+     "bytes": 28532
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_144.csv",
+     "bytes": 28325
+    },
+    {
+     "path": "data/unclean_data/pegasus_results_434.csv",
+     "bytes": 28224
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_148.csv",
+     "bytes": 27481
+    },
+    {
+     "path": "data/unclean_data/halswellquarry_results_42.csv",
+     "bytes": 21818
+    },
+    {
+     "path": "data/unclean_data/halswellquarry_results_33.csv",
+     "bytes": 21797
+    },
+    {
+     "path": "data/unclean_data/broadpark_results_147.csv",
+     "bytes": 21273
+    }
+   ],
+   "dataTotalBytes": 5380112,
+   "dataRowsBest": 15721,
+   "dataRowsBasis": "data/clean_data/parkrun_clean.csv",
+   "dataRowsMethod": "non-empty lines, header removed",
+   "dataVerdict": "commits parkrun records (15,721 rows in data/clean_data/parkrun_clean.csv)"
+  },
+  {
+   "full_name": "tobycrisford/parkrunanalysis",
+   "url": "https://github.com/tobycrisford/parkrunanalysis",
+   "description": "Some analysis of parkrun data - web scraping, statistical tests, and an attempt at correcting times for course conditions",
+   "created": "2019-12-30",
+   "pushed": "2020-02-25",
+   "licence": null,
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [],
+   "firstParkrunOffset": -1,
+   "introMentions": 0,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "tophe112-source/mapsee-aggregator",
+   "url": "https://github.com/tophe112-source/mapsee-aggregator",
+   "description": "Open-source event aggregator: imports publicly advertised community events (city open data, iCal calendars, ticketing APIs) into a normalized store. Powers mapsee.me",
+   "created": "2026-07-27",
+   "pushed": "2026-12-06",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "curation_ledger.json",
+    "bytes": 36444065,
+    "rowsSampled": 7244,
+    "looksParkrun": true
+   },
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes",
+    "clubs",
+    "volunteers"
+   ],
+   "firstParkrunOffset": 6827,
+   "introMentions": 0,
+   "included": false,
+   "exclusionReason": "first parkrun mention at character 6827, beyond the README introduction"
+  },
+  {
+   "full_name": "transientlunatic/running",
+   "url": "https://github.com/transientlunatic/running",
+   "description": "Data analysis related to running",
+   "created": "2025-12-26",
+   "pushed": "2026-10-17",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "clubs"
+   ],
+   "firstParkrunOffset": 1852,
+   "introMentions": 0,
+   "included": false,
+   "exclusionReason": "first parkrun mention at character 1852, beyond the README introduction"
+  },
+  {
+   "full_name": "tshurlock/ParkRunResults",
+   "url": "https://github.com/tshurlock/ParkRunResults",
+   "description": "Scrape your parkrun results from their website, write to postgreSQL and then report in powerBI",
+   "created": "2023-11-13",
+   "pushed": "2023-11-13",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 2,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "tshurlock/ParkRunResultsPipeline",
+   "url": "https://github.com/tshurlock/ParkRunResultsPipeline",
+   "description": "scrape parkrun results",
+   "created": "2023-11-13",
+   "pushed": "2024-03-11",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 3,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "velikodniy/parkruns",
+   "url": "https://github.com/velikodniy/parkruns",
+   "description": "A static dashboard displaying my parkrun results",
+   "created": "2026-07-03",
+   "pushed": "2026-12-02",
+   "licence": null,
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "package-lock.json",
+    "bytes": 152654,
+    "rowsSampled": 4518,
+    "looksParkrun": true
+   },
+   "dataFileCount": 0,
+   "createdAfterCutoff": true,
+   "pushedAfterCutoff": true,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 10,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [],
+   "dataTotalBytes": 0,
+   "dataRowsBest": null,
+   "dataRowsBasis": null,
+   "dataRowsMethod": null,
+   "dataVerdict": "only dependency manifests or configuration (largest: package-lock.json)"
+  },
+  {
+   "full_name": "willcanniford/park-run",
+   "url": "https://github.com/willcanniford/park-run",
+   "description": "Web scraper to pull data about park runs ",
+   "created": "2020-01-30",
+   "pushed": "2020-01-30",
+   "licence": "MIT",
+   "archived": false,
+   "stars": 0,
+   "isScraper": true,
+   "mentionsData": false,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "athletes"
+   ],
+   "firstParkrunOffset": 58,
+   "introMentions": 5,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "willie-engelbrecht/parkrun-parse",
+   "url": "https://github.com/willie-engelbrecht/parkrun-parse",
+   "description": "Parse Park Run results into CSV and line graph",
+   "created": "2019-05-23",
+   "pushed": "2019-05-24",
+   "licence": "Apache-2.0",
+   "archived": false,
+   "stars": 1,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": false,
+   "dataSample": null,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 12,
+   "included": true,
+   "exclusionReason": null
+  },
+  {
+   "full_name": "wjsutton/parkrun_parser",
+   "url": "https://github.com/wjsutton/parkrun_parser",
+   "description": "Extracting data from parkrun.org to build a data source for my running club",
+   "created": "2018-09-10",
+   "pushed": "2021-10-04",
+   "licence": "GPL-3.0",
+   "archived": false,
+   "stars": 8,
+   "isScraper": true,
+   "mentionsData": true,
+   "dataCommitted": true,
+   "dataSample": {
+    "path": "wtc_parkrun_report.csv",
+    "bytes": 34022,
+    "rowsSampled": 277,
+    "looksParkrun": true
+   },
+   "dataFileCount": 1,
+   "createdAfterCutoff": false,
+   "pushedAfterCutoff": false,
+   "tags": [
+    "results",
+    "clubs"
+   ],
+   "firstParkrunOffset": 2,
+   "introMentions": 9,
+   "included": true,
+   "exclusionReason": null,
+   "dataFiles": [
+    {
+     "path": "wtc_parkrun_report.csv",
+     "bytes": 34022
+    }
+   ],
+   "dataTotalBytes": 34022,
+   "dataRowsBest": 276,
+   "dataRowsBasis": "wtc_parkrun_report.csv",
+   "dataRowsMethod": "non-empty lines, header removed",
+   "dataVerdict": "commits parkrun records (276 rows in wtc_parkrun_report.csv)"
+  }
+ ]
+}
