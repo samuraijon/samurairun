@@ -9,8 +9,8 @@
   "seconds_per_pass": 240
  },
  "eventsWith2025Data": 14,
- "weeksCollected": 23,
- "rowsCollected": 12294,
+ "weeksCollected": 24,
+ "rowsCollected": 12688,
  "events": [
   {
    "slug": "reading",
@@ -56,6 +56,19 @@
    ],
    "via": [
     "cdx"
+   ]
+  },
+  {
+   "slug": "stpeters",
+   "domain": "www.parkrun.com.au",
+   "weeks": 2,
+   "rows": 740,
+   "dates": [
+    "2025-04-19",
+    "2025-08-23"
+   ],
+   "via": [
+    "availability"
    ]
   },
   {
@@ -167,18 +180,6 @@
    ]
   },
   {
-   "slug": "stpeters",
-   "domain": "www.parkrun.com.au",
-   "weeks": 1,
-   "rows": 346,
-   "dates": [
-    "2025-08-23"
-   ],
-   "via": [
-    "availability"
-   ]
-  },
-  {
    "slug": "townmoor",
    "domain": "www.parkrun.org.uk",
    "weeks": 1,
@@ -191,14 +192,22 @@
    ]
   }
  ],
+ "knownLosses": [
+  {
+   "event": "stpeters",
+   "date": "2025-02-08",
+   "rows": 537,
+   "cause": "overwritten by a later pass before the harvester merged per-event records by date",
+   "recovery": "one scheduled retry refused by the archive (HTTP 503 / timeout); not recovered"
+  }
+ ],
  "state": {
-  "processed": 75,
+  "processed": 29,
   "statuses": {
    "ok": 13,
    "no-captures": 6,
    "captured-but-not-2025": 2,
-   "no-2025-page": 8,
-   "enumeration-failed": 46
+   "no-2025-page": 8
   }
  },
  "status": "yield exhausted; latest pass added 0 events. Not a panel. Nothing published.",
