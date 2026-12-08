@@ -11,8 +11,9 @@
    "slug": "amager",
    "domain": "www.parkrun.dk",
    "attempts": [],
-   "status": "no captures",
-   "detail": "CDX holds no 2025 /results/ capture for www.parkrun.dk/amager"
+   "status": "captured",
+   "detail": "1 week(s) held from an earlier availability capture; CDX holds no numbered 2025 results page",
+   "weeks_held": 1
   },
   {
    "slug": "banstead",
@@ -43,8 +44,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "3 week(s) held; no new capture in the final pass",
+   "weeks_held": 3
   },
   {
    "slug": "brockwell",
@@ -59,15 +61,17 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "1 week(s) held; no new capture in the final pass",
+   "weeks_held": 1
   },
   {
    "slug": "bromley",
    "domain": "www.parkrun.org.uk",
    "attempts": [],
-   "status": "no captures",
-   "detail": "CDX holds no 2025 /results/ capture for www.parkrun.org.uk/bromley"
+   "status": "captured",
+   "detail": "1 week(s) held from an earlier availability capture; CDX holds no numbered 2025 results page",
+   "weeks_held": 1
   },
   {
    "slug": "bushy",
@@ -122,8 +126,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "3 week(s) held; no new capture in the final pass",
+   "weeks_held": 3
   },
   {
    "slug": "coventry",
@@ -137,7 +142,8 @@
     }
    ],
    "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "detail": "every candidate was a duplicate, unusable, or failed",
+   "weeks_held": 0
   },
   {
    "slug": "finsbury",
@@ -208,8 +214,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "3 week(s) held; no new capture in the final pass",
+   "weeks_held": 3
   },
   {
    "slug": "hackneymarshes",
@@ -232,8 +239,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "2 week(s) held; no new capture in the final pass",
+   "weeks_held": 2
   },
   {
    "slug": "kingston",
@@ -256,8 +264,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "1 week(s) held; no new capture in the final pass",
+   "weeks_held": 1
   },
   {
    "slug": "plymvalley",
@@ -280,8 +289,9 @@
      "verdict": "capture out of year"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "1 week(s) held; no new capture in the final pass",
+   "weeks_held": 1
   },
   {
    "slug": "preston",
@@ -297,7 +307,8 @@
     }
    ],
    "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "detail": "every candidate was a duplicate, unusable, or failed",
+   "weeks_held": 0
   },
   {
    "slug": "reading",
@@ -370,8 +381,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "6 week(s) held; no new capture in the final pass",
+   "weeks_held": 6
   },
   {
    "slug": "richmond",
@@ -386,8 +398,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "1 week(s) held; no new capture in the final pass",
+   "weeks_held": 1
   },
   {
    "slug": "southampton",
@@ -450,8 +463,9 @@
      "verdict": "capture out of year"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "1 week(s) held; no new capture in the final pass",
+   "weeks_held": 1
   },
   {
    "slug": "stpeters",
@@ -482,8 +496,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "3 week(s) held; no new capture in the final pass",
+   "weeks_held": 3
   },
   {
    "slug": "townmoor",
@@ -754,8 +769,9 @@
      "verdict": "duplicate of held week"
     }
    ],
-   "status": "no new weeks",
-   "detail": "every candidate was a duplicate, unusable, or failed"
+   "status": "captured",
+   "detail": "19 week(s) held; no new capture in the final pass",
+   "weeks_held": 19
   }
  ]
 }

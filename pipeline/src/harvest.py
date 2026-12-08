@@ -240,9 +240,13 @@ def harvest_event(
         taken += 1
         time.sleep(spacing)
 
+    verdict["weeks_held"] = len(weeks)
     if taken:
         verdict["status"] = "captured"
-        verdict["detail"] = f"{taken} new week(s) added"
+        verdict["detail"] = f"{taken} new week(s) added; {len(weeks)} held"
+    elif weeks:
+        verdict["status"] = "captured"
+        verdict["detail"] = f"{len(weeks)} week(s) already held; no new capture this pass"
     elif verdict["attempts"]:
         verdict["status"] = "no new weeks"
         verdict["detail"] = "every candidate was a duplicate, unusable, or failed"
@@ -250,7 +254,40 @@ def harvest_event(
     return {"slug": slug, "domain": domain, "year": year, "weeks": weeks, "rows": rows}, verdict
 
 
+def finalise_verdicts(harvest_dir: Path, verdict_path: Path) -> int:
+    """Recompute ``weeks_held`` and status from the harvest files, no network."""
+    payload = json.loads(verdict_path.read_text())
+    for verdict in payload["events"]:
+        path = harvest_dir / f"{verdict['slug']}.json"
+        weeks = 0
+        if path.exists():
+            weeks = len(json.loads(path.read_text()).get("weeks") or [])
+        verdict["weeks_held"] = weeks
+        if weeks and verdict["status"] in ("no new weeks", "captured"):
+            verdict["status"] = "captured"
+            if "held" not in verdict.get("detail", ""):
+                verdict["detail"] = f"{weeks} week(s) held; no new capture in the final pass"
+        elif weeks and verdict["status"] == "no captures":
+            # CDX holds no numbered 2025 page, but an earlier availability
+            # capture is still a captured week: the verdict must not deny it.
+            verdict["status"] = "captured"
+            verdict["detail"] = (
+                f"{weeks} week(s) held from an earlier availability capture; "
+                "CDX holds no numbered 2025 results page"
+            )
+    verdict_path.write_text(json.dumps(payload, indent=1) + "\n")
+    return 0
+
+
 def main(argv: Sequence[str] | None = None) -> int:
+    parser0 = argparse.ArgumentParser(add_help=False)
+    parser0.add_argument("--finalise-only", action="store_true")
+    parser0.add_argument("--harvest", default="data/parkrun/archive/harvest")
+    parser0.add_argument("--verdicts", default="data/parkrun/archive/harvest-2025-verdicts.json")
+    pre, _ = parser0.parse_known_args(argv)
+    if pre.finalise_only:
+        return finalise_verdicts(Path(pre.harvest), Path(pre.verdicts))
+
     parser = argparse.ArgumentParser(description="Bounded Wayback harvest of parkrun results")
     parser.add_argument("--events", required=True, help="comma-separated slugs")
     parser.add_argument("--year", type=int, default=2025)
