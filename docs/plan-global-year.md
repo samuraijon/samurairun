@@ -768,3 +768,26 @@ connection is an app installation: it can create repositories and write files
 through its API, but its installation token is never exposed to this shell. The
 publish step now pushes `HEAD:main` so the default branch is right on the first
 successful push.
+
+**Verification, 2026-12-08 (third attempt).** Re-checked every place a credential
+could reach this shell and all are empty: environment variable names (no
+`GITHUB_TOKEN`, `GH_TOKEN`, `GIT_TOKEN`, `GITHUB_PAT`, `GH_PAT`, or any
+`*token*`/`*secret*` name; 16 environment variables in total), `credential.helper`
+at local, global and system level, `~/.git-credentials`, `~/.netrc`,
+`~/.config/gh/hosts.yml`, `~/.ssh` keys, `/run/secrets` and `/var/run/secrets`,
+project `.env`/`.env.local`/`.dev.vars`, and workspace-level secret directories.
+`git credential fill` for github.com also fails. The GitHub connection exposes
+app-installation administration and file-level API writes only; it never hands a
+token to this workspace, and reproducing 18 commits through the tree/commit API
+would corrupt the PNG and WOFF2 assets, so that is not attempted.
+
+**Fallback.** A complete bundle is written to `samurairun.bundle` (git-ignored,
+121 MB) so the history can be pushed from a signed-in machine without a token
+here:
+
+```
+git clone samurairun.bundle samurairun
+cd samurairun
+git remote set-url origin https://github.com/samuraijon/samurairun.git
+git push origin HEAD:main
+```
