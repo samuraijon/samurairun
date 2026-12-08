@@ -56,9 +56,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable, Mapping, Sequence
+from zoneinfo import ZoneInfo
 
 ARCHIVE_URL = "https://archive-api.open-meteo.com/v1/archive"
 USER_AGENT = "samurai-run-research/0.2 (environmental covariates; contact via repo)"
@@ -127,17 +128,28 @@ def _fractional_year(day_of_year: int, hour: float) -> float:
     return 2.0 * math.pi / 365.0 * (day_of_year - 1 + (hour - 12.0) / 24.0)
 
 
-def solar_position(
-    local_dt: datetime, lat: float, lon: float, utc_offset_seconds: int
-) -> tuple[float, float]:
-    """Return (elevation_deg, azimuth_deg) for a local wall-clock datetime.
+def solar_position(when_utc: datetime, lat: float, lon: float) -> tuple[float, float]:
+    """Return (elevation_deg, azimuth_deg) for a timezone-aware UTC instant.
 
-    Azimuth is degrees clockwise from north.  Elevation is negative before
-    sunrise and after sunset, which is what makes "was the start in daylight"
-    a numeric feature rather than a flag.
+    Azimuth is degrees clockwise from **north** (0 = north, 90 = east,
+    180 = south, 270 = west).  The bare NOAA equation is measured westward
+    from south, so the +180 rotation is part of the contract, not a detail: an
+    unrotated value reports 291 deg for a 09:00 summer start that is really at
+    111 deg.
+
+    Elevation is negative before sunrise and after sunset, which is what makes
+    "was the start in daylight" a numeric feature rather than a flag.
+
+    The caller must pass UTC.  The archive returns UTC timestamps even when it
+    labels the series with a timezone, so converting to UTC is the caller's job
+    (see ``build_rows``); feeding local clock time here silently shifts every
+    solar value by the UTC offset.
     """
-    day_of_year = local_dt.timetuple().tm_yday
-    hour = local_dt.hour + local_dt.minute / 60.0
+    if when_utc.tzinfo is None:
+        raise ValueError("solar_position requires a timezone-aware UTC datetime")
+    when_utc = when_utc.astimezone(timezone.utc)
+    day_of_year = when_utc.timetuple().tm_yday
+    hour = when_utc.hour + when_utc.minute / 60.0
     gamma = _fractional_year(day_of_year, hour)
 
     eqtime = 229.18 * (
@@ -157,9 +169,9 @@ def solar_position(
         + 0.00148 * math.sin(3 * gamma)
     )
 
-    tz_hours = utc_offset_seconds / 3600.0
+    tz_hours = 0.0  # when_utc is UTC, so there is no timezone term
     time_offset = eqtime + 4.0 * lon - 60.0 * tz_hours
-    true_solar_time = local_dt.hour * 60.0 + local_dt.minute + time_offset
+    true_solar_time = when_utc.hour * 60.0 + when_utc.minute + time_offset
     hour_angle = math.radians(true_solar_time / 4.0 - 180.0)
 
     lat_r = math.radians(lat)
@@ -170,17 +182,64 @@ def solar_position(
     zenith = math.acos(cos_zenith)
     elevation = 90.0 - math.degrees(zenith)
 
-    azimuth = math.degrees(
-        math.atan2(
-            math.sin(hour_angle),
-            math.cos(hour_angle) * math.sin(lat_r) - math.tan(decl) * math.cos(lat_r),
+    azimuth = (
+        math.degrees(
+            math.atan2(
+                math.sin(hour_angle),
+                math.cos(hour_angle) * math.sin(lat_r) - math.tan(decl) * math.cos(lat_r),
+            )
         )
+        + 180.0
     ) % 360.0
     return elevation, azimuth
 
 
 def _parse_local(value: str) -> datetime:
     return datetime.fromisoformat(value)
+
+
+def _parse_api_time(value: str, archive_tz: timezone) -> datetime:
+    """Parse an archive timestamp into an aware instant.
+
+    The archive returns naive strings in a **fixed-offset** zone announced by
+    ``utc_offset_seconds``, and which zone that is depends on the location:
+
+    * a zone without DST (Brisbane, +36000) comes back as local wall-clock;
+    * a zone with DST (London) cannot be expressed as one offset for a year, so
+      the API falls back to UTC (+0) and its summer times look like 03:44.
+
+    Attaching the announced offset is therefore the only conversion that works
+    for both.  Assuming UTC breaks Brisbane by ten hours; assuming local wall
+    clock breaks London by one hour for half the year.
+    """
+    parsed = datetime.fromisoformat(value)
+    if parsed.tzinfo is None:
+        return parsed.replace(tzinfo=archive_tz)
+    return parsed.astimezone(timezone.utc)
+
+
+def _to_local_iso(when_utc: datetime, zone: ZoneInfo) -> str:
+    return when_utc.astimezone(zone).strftime("%Y-%m-%dT%H:%M")
+
+
+def mark_unavailable(
+    rows: Sequence[Mapping[str, Any]], fields: Sequence[str], unavailable: list[str]
+) -> list[str]:
+    """Record fields that are entirely null as unavailable, in place.
+
+    A variable can be accepted by the API and still come back null for every
+    row of a grid: ``uv_index_max`` does exactly that on the ERA5 archive.  An
+    all-null column is a gap that must be *recorded*; a partly populated column
+    is a gap that must be *reported as missing values* and is therefore not
+    added here.
+    """
+    for field in fields:
+        if field in unavailable:
+            continue
+        values = [row.get(field) for row in rows]
+        if values and all(v is None for v in values):
+            unavailable.append(field)
+    return unavailable
 
 
 # --------------------------------------------------------------------------- #
@@ -240,19 +299,16 @@ class EventSite:
     lon: float
 
 
-def _hour_index(times: Sequence[str], target: datetime) -> int:
-    """Index of the hour containing ``target`` (times are local ISO hours)."""
-    iso = target.strftime("%Y-%m-%dT%H:00")
-    try:
-        return list(times).index(iso)
-    except ValueError:
-        # Nearest available hour, so a DST edge never drops a whole week.
-        best, best_gap = 0, None
-        for i, t in enumerate(times):
-            gap = abs((_parse_local(t) - target).total_seconds())
-            if best_gap is None or gap < best_gap:
-                best, best_gap = i, gap
-        return best
+def _hour_index(times: Sequence[str], target_utc: datetime, archive_tz: timezone) -> int:
+    """Index of the hour containing ``target_utc`` in an archive-local axis."""
+    best, best_gap = 0, None
+    for i, t in enumerate(times):
+        gap = abs((_parse_api_time(t, archive_tz) - target_utc).total_seconds())
+        if gap == 0:
+            return i
+        if best_gap is None or gap < best_gap:
+            best, best_gap = i, gap
+    return best
 
 
 def _window(values: Sequence[float | None], index: int, hours: int) -> list[float]:
@@ -297,13 +353,36 @@ def build_rows(
     if not times:
         raise EnvironmentError(f"{site.slug}: archive returned no hourly series")
 
-    utc_offset = int(payload.get("utc_offset_seconds", 0))
+    # The offset the archive actually applied to its naive timestamps.
+    archive_tz = timezone(timedelta(seconds=int(payload.get("utc_offset_seconds") or 0)))
+    tz_name = payload.get("timezone") or "UTC"
+    try:
+        local_zone = ZoneInfo(tz_name)
+    except Exception:  # unknown zone name: fall back but never silently guess an offset
+        local_zone = ZoneInfo("UTC")
+        tz_name = "UTC"
     hourly_ext = (extended or {}).get("hourly") or {}
     daily_ext = (extended or {}).get("daily") or {}
     daily_times: list[str] = daily.get("time") or []
 
     def series(name: str, source: Mapping[str, Any] = hourly) -> list[Any]:
         return list(source.get(name) or [])
+
+    # Daily entries are indexed by *UTC* date.  A 07:00 Saturday start in
+    # Brisbane is 21:00 UTC on Friday, so the sun times that belong to the local
+    # event date can sit in the previous UTC day's entry.  Key the daily block
+    # by the local date of sunrise and look up by that, never by the raw index.
+    daily_by_local_date: dict[str, tuple[int, datetime, datetime]] = {}
+    raw_sunrises = daily.get("sunrise") or []
+    raw_sunsets = daily.get("sunset") or []
+    for index, raw_sunrise in enumerate(raw_sunrises):
+        raw_sunset = raw_sunsets[index] if index < len(raw_sunsets) else None
+        if not raw_sunrise or not raw_sunset:
+            continue
+        sunrise_utc = _parse_api_time(raw_sunrise, archive_tz)
+        sunset_utc = _parse_api_time(raw_sunset, archive_tz)
+        local_date = sunrise_utc.astimezone(local_zone).date().isoformat()
+        daily_by_local_date[local_date] = (index, sunrise_utc, sunset_utc)
 
     rows: list[dict[str, Any]] = []
     day = date(year, 1, 1)
@@ -312,8 +391,11 @@ def build_rows(
             day += timedelta(days=1)
             continue
 
-        start = datetime(day.year, day.month, day.day, start_hour)
-        idx = _hour_index(times, start)
+        # The archive's hourly axis is UTC; the start hour is a local clock time.
+        # Convert rather than assume, or every summer week is sampled an hour late.
+        start_local = datetime(day.year, day.month, day.day, start_hour, tzinfo=local_zone)
+        start_utc = start_local.astimezone(timezone.utc)
+        idx = _hour_index(times, start_utc, archive_tz)
         hours = WINDOW_MINUTES // 60 + 1
 
         temp = _window(series("temperature_2m"), idx, hours)
@@ -345,15 +427,15 @@ def build_rows(
             ]
             return round(sum(float(v) for v in values), 2) if values else None
 
-        di = daily_times.index(day.isoformat()) if day.isoformat() in daily_times else None
+        entry = daily_by_local_date.get(day.isoformat())
+        di = entry[0] if entry else None
         solar_noon = None
         sunrise = sunset = None
         daylight_s = sunshine_s = None
         uv_max = None
         t_max = t_min = None
-        if di is not None:
-            sunrise = (daily.get("sunrise") or [None])[di] if di < len(daily.get("sunrise") or []) else None
-            sunset = (daily.get("sunset") or [None])[di] if di < len(daily.get("sunset") or []) else None
+        if entry is not None:
+            _, sunrise_utc, sunset_utc = entry
             daylight_s = series("daylight_duration", daily)[di]
             sunshine_s = series("sunshine_duration", daily)[di]
             t_max = series("temperature_2m_max", daily)[di]
@@ -361,20 +443,21 @@ def build_rows(
             uv_series = series("uv_index_max", daily_ext)
             if di < len(uv_series):
                 uv_max = uv_series[di]
-            if sunrise and sunset:
-                solar_noon = (
-                    _parse_local(sunrise)
-                    + (_parse_local(sunset) - _parse_local(sunrise)) / 2
-                ).strftime("%H:%M")
+            sunrise = _to_local_iso(sunrise_utc, local_zone)
+            sunset = _to_local_iso(sunset_utc, local_zone)
+            solar_noon = _to_local_iso(
+                sunrise_utc + (sunset_utc - sunrise_utc) / 2, local_zone
+            ).split("T")[1]
 
-        elevation, azimuth = solar_position(start, site.lat, site.lon, utc_offset)
+        elevation, azimuth = solar_position(start_utc, site.lat, site.lon)
 
         t_mean = _mean(temp)
         rh_mean = _mean(humidity)
         row: dict[str, Any] = {
             "event_id": site.slug,
             "event_date": day.isoformat(),
-            "start_local": start.strftime("%Y-%m-%dT%H:%M"),
+            "start_local": start_local.strftime("%Y-%m-%dT%H:%M"),
+            "start_utc": start_utc.strftime("%Y-%m-%dT%H:%M"),
             "start_hour": start_hour,
             # --- heat and humidity (weather.py-compatible names) ---
             "temperature_c": round(t_mean, 2) if t_mean is not None else None,
@@ -470,10 +553,18 @@ def fetch_site(site: EventSite, year: int) -> dict[str, Any]:
     # A variable can be accepted by the API and still come back entirely null for
     # this grid (uv_index_max does exactly that on the ERA5 archive).  Treat
     # "all null" as unavailable so the gap is recorded rather than inferred.
-    for field in ("uv_index_max", "shortwave_wm2", "direct_normal_irradiance_wm2",
-                  "vapour_pressure_deficit_kpa", "et0_mm", "soil_moisture_0_7cm"):
-        if all(row.get(field) is None for row in rows) and field not in unavailable:
-            unavailable.append(field)
+    mark_unavailable(
+        rows,
+        (
+            "uv_index_max",
+            "shortwave_wm2",
+            "direct_normal_irradiance_wm2",
+            "vapour_pressure_deficit_kpa",
+            "et0_mm",
+            "soil_moisture_0_7cm",
+        ),
+        unavailable,
+    )
 
     return {
         "id": f"environment-{site.slug}-{year}",
@@ -484,6 +575,7 @@ def fetch_site(site: EventSite, year: int) -> dict[str, Any]:
         "lon": site.lon,
         "timezone": tz,
         "utc_offset_seconds": core.get("utc_offset_seconds"),
+        "archive_times": "naive timestamps in the fixed-offset zone announced by utc_offset_seconds (UTC when the location observes DST); local times derived with zoneinfo",
         "elevation_m": core.get("elevation"),
         "start_hour_local": start_hour,
         "window_minutes": WINDOW_MINUTES,

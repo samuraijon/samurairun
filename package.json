@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "qa:provenance": "node tools/qa-provenance.mjs",
+    "qa:environment": "PYTHONPATH=pipeline python3 -m unittest discover -s pipeline/tests -p test_environment.py",
     "publish": "node tools/publish.mjs"
   },
   "dependencies": {

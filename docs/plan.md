@@ -632,6 +632,14 @@ specified in §5.2.1; the solar ephemeris is cross-checked against the archive's
 own sunrise/sunset, and sun elevation is computed locally from NOAA's algorithm
 so it is available even where the archive omits an ephemeris.
 
+Timestamps need one careful conversion. The archive returns naive timestamps in
+a *fixed-offset* zone announced by `utc_offset_seconds`: local wall clock where
+the zone has no DST (Brisbane, +36000), and UTC where it does (London, +0, so a
+summer sunrise reads 03:44 rather than 04:44 BST). The offset from the response
+is attached, then converted to the named zone for reporting; anything else —
+assuming UTC, or assuming the label means local time — shifts London by an hour
+for half the year or Brisbane by ten hours all year.
+
 Two requests per event (core, then extended). A variable the grid does not serve
 is recorded in `variables.unavailable` — `uv_index_max` is one, since the ERA5
 archive returns it as null even when accepted. A silent null would be an
@@ -651,6 +659,10 @@ inferred gap; a recorded one is a gap.
 312 event-weeks, 0 fetch failures, written to `data/environment/<slug>-2025.json`
 with an index at `data/environment/index.json`. Retrieved by
 `PYTHONPATH=pipeline python3 -m src.environment --events ... --year 2025`.
+
+The files were regenerated on 2026-12-08 after the unit tests exposed three
+defects in the first pass (§15.10). Committed values and code therefore agree;
+the provenance gate still classifies all seven files as `open` (CC-BY).
 
 ### 15.5 Course geometry ladder
 
@@ -710,6 +722,7 @@ and are deferred until the real panel exists.
 | Gate | Assertion |
 |---|---|
 | `qa-provenance` | registry completeness, openness discipline, no restricted reads from `src/` |
+| `qa:environment` | offline unit tests for the environmental module: solar position against physics anchors, fixed-offset time conversion, unavailable-field detection, committed-data consistency, 52-Saturday completeness |
 | `qa-courses` (planned) | every GPX parses, length within tolerance or flagged, attribution present |
 
 The existing gates are unchanged: `qa-qms`, `qa-claims`, `qa-coverage`,
@@ -721,6 +734,27 @@ The existing gates are unchanged: `qa-qms`, `qa-claims`, `qa-coverage`,
 Results data (posture B or C), publication of OSM-derived geometry under ODbL
 (`REG-02` L7 currently states none is published), the repository licence, and any
 claim on the site that asserts a figure is real rather than simulated.
+
+### 15.10 Defects found by the tests, and what changed
+
+The first version of this module had no test at all, and the numbers it wrote
+looked plausible because the errors were seasonal and latitude-dependent.
+
+| Defect | Symptom | Fix |
+|---|---|---|
+| Timestamps assumed to be UTC | London summer sampled an hour late (09:00 UTC = 10:00 BST); Brisbane sampled ten hours late | Attach `utc_offset_seconds` to the naive axis, then convert to the named zone via `zoneinfo`; `start_utc` is now recorded explicitly |
+| Azimuth measured from south | A 09:00 summer start reported 291° where the sun is at 97° east | Rotate the NOAA result by 180° so azimuth is clockwise from north |
+| Daily sun times looked up by UTC date | A 07:00 Brisbane start picked the previous day's sunrise, reporting 16:37 for a 06:37 sunrise | Key the daily block by the **local** date of sunrise and look up by that |
+| All-null columns passed through as values | `uv_index_max` was null in every row with no record that it was unavailable | `mark_unavailable` records all-null columns; partial nulls stay as missing values |
+
+`pipeline/tests/test_environment.py` runs offline and covers: solstice maximum
+elevation at both event latitudes (summer and winter) against the geometric
+anchor `90 - |lat - declination|`; azimuth at solar noon; the sun's -0.833°
+elevation at the archive's published sunrise (an independent ephemeris); the
+sign flip across sunrise; the fixed-offset and DST conversions on specific
+Saturdays; `mark_unavailable` firing and not firing; sunrise < solar noon <
+sunset, daylight duration versus the interval, and start-hour elevation sign in
+the committed files; and exactly 52 Saturday rows per year.
 
 ---
 
