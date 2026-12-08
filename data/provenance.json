@@ -210,7 +210,7 @@
       "id": "parkrun-archive-panel",
       "label": "2025 archive results panel (event-week aggregates, published)",
       "paths": [
-        "data/real/*.json"
+        "data/real/panel-2025.json"
       ],
       "source": "Internet Archive captures of parkrun event results pages",
       "method": "De-identified rows reduced to event-week aggregates at k >= 10; completeness checked against the page's finisher count",
@@ -223,6 +223,42 @@
       "retrieved": "2026-12-08",
       "code": "pipeline/src/panel.py",
       "notes": "Aggregates only; rows stay in the git-ignored harvest. 46 event-weeks / 24,363 rows from 16 targets (D-006 sweep). Published with the needs-review tag and explicit coverage (46 of 832 event-weeks)."
+    },
+    {
+      "id": "analysis-2025",
+      "label": "Paper analysis: coverage, distributions, variance decomposition and repeat-runner week effects",
+      "paths": [
+        "data/real/analysis-2025.json"
+      ],
+      "source": "Derived from the 2025 archive panel",
+      "method": "Cluster bootstrap by event-week (1,000) and by runner (200); permutation null (199); nested variance components; within-runner week effects on age grade",
+      "licence": "parkrun content; no reuse licence granted",
+      "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
+      "openness": "needs-review",
+      "redistribution": false,
+      "personLevel": false,
+      "kMin": 10,
+      "retrieved": "2026-12-08",
+      "code": "pipeline/src/analysis.py",
+      "notes": "Aggregates only. The repeat-runner model publishes variance components and week effects, never a runner estimate. Weather is reported as not estimable (three Bushy weeks)."
+    },
+    {
+      "id": "model-benchmark-2025",
+      "label": "Pre-registered model benchmark: quantile models and additive runner-plus-week evaluation",
+      "paths": [
+        "data/real/model-benchmark.json"
+      ],
+      "source": "Derived from the 2025 archive panel",
+      "method": "5-fold GroupKFold by event-week; pinball loss; held-out appearances for warm and cold start; deterministic seeds",
+      "licence": "parkrun content; no reuse licence granted",
+      "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
+      "openness": "needs-review",
+      "redistribution": false,
+      "personLevel": false,
+      "kMin": 10,
+      "retrieved": "2026-12-08",
+      "code": "pipeline/src/model_benchmark.py; docs/model-card.md",
+      "notes": "Metrics and configuration only. No per-runner prediction, embedding or trajectory is written. The MLP did not beat the linear comparator, so no improvement is claimed."
     }
   ]
 }

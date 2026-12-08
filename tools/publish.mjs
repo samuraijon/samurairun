@@ -37,6 +37,7 @@ if (!skipChecks) {
   run("node", ["tools/qa-claims.mjs"]);
   run("node", ["tools/qa-panel.mjs"]);
   run("node", ["tools/qa-courses.mjs"]);
+  run("node", ["tools/qa-paper.mjs"]);
 }
 
 /* 3 — commit */

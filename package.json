@@ -13,7 +13,8 @@
     "qa:environment": "PYTHONPATH=pipeline python3 -m unittest discover -s pipeline/tests -p test_environment.py",
     "publish": "node tools/publish.mjs",
     "qa:panel": "node tools/qa-panel.mjs",
-    "qa:courses": "node tools/qa-courses.mjs"
+    "qa:courses": "node tools/qa-courses.mjs",
+    "qa:paper": "node tools/qa-paper.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

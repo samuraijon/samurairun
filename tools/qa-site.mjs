@@ -109,18 +109,49 @@ note(response?.status() === 200, `page status ${response?.status()}`);
 /* reveal-on-scroll sections must be visible once scrolled through */
 const ids = await page.evaluate(() => Array.from(document.querySelectorAll("[id]")).map((e) => e.id));
 const sectionIds = ids.filter((id) =>
-  ["top", "sample", "archive", "open", "variables", "terrain", "weather", "people", "benchmark", "retention", "model", "programme"].includes(
-    id,
-  ),
+  [
+    "top",
+    "abstract",
+    "background",
+    "methods",
+    "results",
+    "papermodel",
+    "limitations",
+    "reproduce",
+    "appendix-data",
+    "appendix-sandbox",
+    "appendix-programme",
+    "sample",
+    "archive",
+    "open",
+    "variables",
+    "terrain",
+    "weather",
+    "people",
+    "benchmark",
+    "retention",
+    "model",
+    "programme",
+  ].includes(id),
 );
-const expectedCount = 12;
+const expectedCount = 22;
 note(
   sectionIds.length === expectedCount,
   `expected ${expectedCount} sections, found ${sectionIds.length}: ${sectionIds.join(", ")}`,
 );
 
 const EXPECTED = {
-  top: [/Samurai[\s\S]{0,4}Run/i, /parkrun/i, /five-kilometre/i],
+  top: [/archive captures/i, /parkrun/i, /measurement study/i],
+  abstract: [/24,363/i, /46 usable event-weeks/i, /5\.5%/],
+  background: [/composition|identification/i, /weather/i],
+  methods: [/pre-registered|analysis plan/i, /at least 10|k ≥ 10/],
+  results: [/28:08/i, /event-week/i],
+  papermodel: [/pinball/i, /MLP|neural/i],
+  limitations: [/not estimable|coverage|sampling/i, /geometry|course/i],
+  reproduce: [/analysis-2025\.json/i, /D-007|analysis plan/i],
+  "appendix-data": [/Appendix A/i, /evidence base/i],
+  "appendix-sandbox": [/simulated/i, /not evidence/i],
+  "appendix-programme": [/Appendix C/i, /references/i],
   sample: [/12,688|archived/i, /2025/i],
   archive: [/24,363/i, /event-week|Saturdays/i],
   open: [/licen[cs]e|scrap|archive/i],

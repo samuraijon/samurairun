@@ -1,17 +1,14 @@
 import { useEffect, useState } from "react";
 
 const LINKS = [
-  { id: "sample", label: "Sample" },
-  { id: "archive", label: "Archive 2025" },
-  { id: "open", label: "Openness" },
-  { id: "variables", label: "Variables" },
-  { id: "terrain", label: "Terrain" },
-  { id: "weather", label: "Weather" },
-  { id: "people", label: "People" },
-  { id: "benchmark", label: "Benchmark" },
-  { id: "retention", label: "Retention" },
-  { id: "model", label: "Model" },
-  { id: "programme", label: "Programme" },
+  { id: "abstract", label: "Abstract" },
+  { id: "methods", label: "Methods" },
+  { id: "results", label: "Results" },
+  { id: "papermodel", label: "Model" },
+  { id: "limitations", label: "Limitations" },
+  { id: "appendix-data", label: "Data" },
+  { id: "appendix-sandbox", label: "Sandbox" },
+  { id: "programme", label: "References" },
 ];
 
 export function Nav() {
@@ -54,8 +51,8 @@ export function Nav() {
             </a>
           ))}
         </nav>
-        <a className="nav__badge" href="#open" title="What is real and what is simulated on this site">
-          Real + simulated
+        <a className="nav__badge" href="#appendix-sandbox" title="What is real and what is simulated on this site">
+          Paper + sandbox
         </a>
       </div>
       <div className="nav__progress" style={{ width: `${progress * 100}%` }} />

@@ -126,6 +126,9 @@ two directions.
 | D-002 | Archive-only acquisition method | `qms/records/decisions/D-002.md` |
 | D-003 | Publication rule for individual-level data | `qms/records/decisions/D-003.md` |
 | D-004 | Quality objectives for the first cycle | `qms/records/decisions/D-004.md` |
+| D-005 | Archived results and course geometry, executed | `docs/plan.md` §15.11 |
+| D-006 | Bounded sweep and geometry rung 2 | `docs/plan.md` §15.12 |
+| D-007 | Paper presentation, repeat-runner linkage and model benchmark | `qms/records/decisions/D-007.md` |
 | AUD-2026-01 | Internal audit 1/2026 | `qms/records/audits/AUD-2026-01.md` |
 | NCR-001 | Individual-record guard inspected only five items | `qms/records/ncr/NCR-001.md` |
 | NCR-002 | Provenance chain not implemented | `qms/records/ncr/NCR-002.md` |

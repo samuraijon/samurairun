@@ -48,6 +48,8 @@ list `tools/qa-qms.mjs` validates.
 | T19 | Two internal audits per year | QP-15, REG-08 | QP-15, WI-17 | Audit reports | `qa-qms` |
 | T20 | Management review each quarter with fixed agenda | QP-16 | QP-16, WI-18 | Minutes | `qa-qms` |
 | T21 | Documents have owner, approver, version, review date | QP-01, D-004 #7 | QP-01 | Front matter in every document | `qa-qms` |
+| T25 | Every published paper number is rebuilt from a data artefact, and Results contains no simulated figure | D-007, plan §16.5 | QP-13 | `data/real/analysis-2025.json`, `model-benchmark.json`, figure captions | `qa-paper` |
+| T26 | Repeat-runner linkage is local only; no runner-level estimate is published | D-003, D-007 | QP-09 | Aggregates at k ≥ 10; salt custody | `qa-qms`, `qa-panel` |
 | T22 | Panel and salt destroyed 12 months after publication | REG-06 | QP-18, WI-14 | Destruction certificate (F-23 attachment) | Audit check |
 | T23 | No redistribution of results pages | D-002, D-003 | QP-13 | Release artefact list | `qa-qms` |
 | T24 | Papers state that no Board approval was sought | D-001 | QP-13, QP-16 | Data statement | Audit check |

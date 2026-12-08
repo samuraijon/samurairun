@@ -1,10 +1,10 @@
 {
  "registry": "data/provenance.json",
- "datasets": 11,
- "files": 51,
+ "datasets": 13,
+ "files": 53,
  "byOpenness": {
   "open": 3,
-  "needs-review": 8
+  "needs-review": 10
  },
  "coverage": [
   {
@@ -124,7 +124,17 @@
   },
   {
    "id": "parkrun-archive-panel",
-   "glob": "data/real/*.json",
+   "glob": "data/real/panel-2025.json",
+   "files": 1
+  },
+  {
+   "id": "analysis-2025",
+   "glob": "data/real/analysis-2025.json",
+   "files": 1
+  },
+  {
+   "id": "model-benchmark-2025",
+   "glob": "data/real/model-benchmark.json",
    "files": 1
   }
  ],

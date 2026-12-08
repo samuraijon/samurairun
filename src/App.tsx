@@ -1,8 +1,8 @@
 import { Nav } from "./components/Nav";
-import { Hero } from "./sections/Hero";
-import { Open } from "./sections/Open";
+import { Paper } from "./sections/Paper";
 import { Sample } from "./sections/Sample";
 import { Archive } from "./sections/Archive";
+import { Open } from "./sections/Open";
 import { Variables } from "./sections/Variables";
 import { Terrain } from "./sections/Terrain";
 import { Weather } from "./sections/Weather";
@@ -12,6 +12,31 @@ import { Retention } from "./sections/Retention";
 import { Model } from "./sections/Model";
 import { Programme } from "./sections/Programme";
 import { CORPUS_STATS } from "./lib/corpus";
+import type { ReactNode } from "react";
+
+function AppendixBanner({
+  id,
+  kicker,
+  title,
+  children,
+  warn = false,
+}: {
+  id: string;
+  kicker: string;
+  title: string;
+  children: ReactNode;
+  warn?: boolean;
+}) {
+  return (
+    <div id={id} className={`appendix-banner ${warn ? "appendix-banner--warn" : ""}`}>
+      <div className="appendix-banner__inner">
+        <div className="appendix-banner__kicker">{kicker}</div>
+        <h2>{title}</h2>
+        <p>{children}</p>
+      </div>
+    </div>
+  );
+}
 
 function Footer() {
   return (
@@ -26,36 +51,36 @@ function Footer() {
               real figures come from Internet Archive captures, reduced to aggregates only.
             </p>
             <p style={{ marginTop: 10 }}>
-              Most charts are computed in the browser from a seeded simulation of{" "}
-              {CORPUS_STATS.events} composite events and {CORPUS_STATS.weeks.toLocaleString("en-GB")}{" "}
-              event-weeks; the real-data section is computed from archived results pages and ERA5.
-              Estimators, not observations, are the contribution.
+              The paper reports real archive data only. The design sandbox in Appendix B is a
+              seeded simulation of {CORPUS_STATS.events} composite events; it demonstrates
+              estimators and is never used as evidence.
             </p>
           </div>
           <div className="footer__col">
-            <div className="footer__title">The instrument</div>
+            <div className="footer__title">The paper</div>
             <ul>
-              <li><a href="#open">Data access</a></li>
-              <li><a href="#variables">Variables</a></li>
-              <li><a href="#terrain">Course lab</a></li>
-              <li><a href="#weather">Weather</a></li>
+              <li><a href="#abstract">Abstract</a></li>
+              <li><a href="#methods">Data &amp; methods</a></li>
+              <li><a href="#results">Results</a></li>
+              <li><a href="#papermodel">The model question</a></li>
+              <li><a href="#limitations">Limitations</a></li>
+              <li><a href="#reproduce">Reproducibility</a></li>
             </ul>
           </div>
           <div className="footer__col">
-            <div className="footer__title">The programme</div>
+            <div className="footer__title">Appendices</div>
             <ul>
-              <li><a href="#people">People &amp; place</a></li>
-              <li><a href="#retention">Retention</a></li>
-              <li><a href="#model">Prediction</a></li>
-              <li><a href="#programme">Papers &amp; methods</a></li>
+              <li><a href="#appendix-data">A · Data &amp; provenance</a></li>
+              <li><a href="#appendix-sandbox">B · Design sandbox</a></li>
+              <li><a href="#programme">C · Programme &amp; references</a></li>
             </ul>
           </div>
           <div className="footer__col">
             <div className="footer__title">Colophon</div>
             <p>
-              React + Vite, no chart library, no tracking. Weather: ERA5 via Open-Meteo (CC-BY 4.0),
-              including the historical joins. Geometry: OpenStreetMap (ODbL) when real courses are joined. Land outlines:
-              Natural Earth, public domain. Arrow glyph: Noto Sans Math (OFL 1.1).
+              React + Vite, no chart library, no tracking. Weather: ERA5 via Open-Meteo (CC-BY 4.0).
+              Geometry: OpenStreetMap (ODbL) where a course passes the acceptance band — none does.
+              Land outlines: Natural Earth, public domain.
             </p>
             <p style={{ marginTop: 8 }} className="mono">
               seed {20260812}
@@ -64,7 +89,7 @@ function Footer() {
         </div>
         <div className="footer__base">
           <span>© 2026 Samurai Run</span>
-          <span>Real sample + simulated corpus · v0.1</span>
+          <span>Working paper v0.1 · real data + simulated sandbox</span>
           <span>Made for argument, not for hype</span>
         </div>
       </div>
@@ -77,18 +102,59 @@ export default function App() {
     <>
       <Nav />
       <main>
-        <Hero />
-      <Sample />
-        <Archive />
-        <Open />
-        <Variables />
-        <Terrain />
-        <Weather />
-        <People />
-        <Benchmark />
-        <Retention />
-        <Model />
-        <Programme />
+        <Paper />
+
+        <div className="appendix" id="appendix">
+          <AppendixBanner
+            id="appendix-data"
+            kicker="Appendix A"
+            title="Data, provenance and the four-event pilot"
+          >
+            The evidence base behind the paper: the four-event pilot sample,
+            the archive panel in full, the transcribed benchmarks and the access
+            position. Nothing here is simulated. Each section is descriptive and
+            carries its own coverage statement, and the panel table is the same
+            artefact the paper's figures are rebuilt from.
+          </AppendixBanner>
+          <Sample />
+          <Archive />
+          <Benchmark />
+          <Open />
+
+          <AppendixBanner
+            id="appendix-sandbox"
+            kicker="Appendix B · simulated"
+            title="Design sandbox — not evidence"
+            warn
+          >
+            Everything in this appendix is generated by the site's seeded
+            simulation of {CORPUS_STATS.events} composite events and{" "}
+            {CORPUS_STATS.weeks.toLocaleString("en-GB")} event-weeks. It
+            demonstrates estimators, study designs and failure modes. It is not
+            an observation of any real parkrun event and no figure here appears
+            in the paper's Results.
+          </AppendixBanner>
+          <Variables />
+          <Terrain />
+          <Weather />
+          <People />
+          <Retention />
+          <Model />
+
+          <AppendixBanner
+            id="appendix-programme"
+            kicker="Appendix C"
+            title="Programme, literature and references"
+          >
+            The executed search protocol, the evidence table, the full
+            reference list behind the paper's citations and the quality
+            programme that governs release. The paper's inline citations [R1]–
+            [R56] resolve here, and every release gate, test and audit trail runs
+            from the same register, so a reader can check any number against its
+            source.
+          </AppendixBanner>
+          <Programme />
+        </div>
       </main>
       <Footer />
     </>

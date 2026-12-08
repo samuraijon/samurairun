@@ -1,0 +1,1766 @@
+{
+ "id": "analysis-2025",
+ "label": "Samurai Run \u2014 2025 archive panel analysis",
+ "generated": "2026-12-08",
+ "method": "Archive-only harvest reduced to de-identified rows; event-week aggregates at k >= 10; completeness at 2 % of the page's finisher count; cluster bootstrap by event-week (1,000) and by runner (200); permutation null (199).",
+ "source": {
+  "name": "Internet Archive captures of parkrun result pages",
+  "licence": "parkrun content; no reuse licence granted",
+  "openness": "needs-review",
+  "redistribution": false
+ },
+ "release_rules": {
+  "minCell": 10,
+  "aggregatesOnly": true,
+  "personLevel": false
+ },
+ "coverage": {
+  "events_attempted": 16,
+  "events_with_captures": 14,
+  "event_weeks": 46,
+  "rows": 24363,
+  "saturdays": 52,
+  "share_of_possible": 0.055,
+  "events": [
+   {
+    "event": "townmoor",
+    "weeks": 19,
+    "rows": 10862,
+    "coverage": 0.365,
+    "median_field": 588.0,
+    "max_field": 849,
+    "first_week": "2025-01-04",
+    "last_week": "2025-12-13",
+    "median_secs": 1666.0,
+    "dates": [
+     "2025-01-04",
+     "2025-01-18",
+     "2025-03-01",
+     "2025-04-12",
+     "2025-04-19",
+     "2025-07-05",
+     "2025-08-30",
+     "2025-09-06",
+     "2025-09-13",
+     "2025-09-27",
+     "2025-10-04",
+     "2025-10-11",
+     "2025-10-18",
+     "2025-10-25",
+     "2025-11-01",
+     "2025-11-08",
+     "2025-11-29",
+     "2025-12-06",
+     "2025-12-13"
+    ]
+   },
+   {
+    "event": "reading",
+    "weeks": 6,
+    "rows": 1558,
+    "coverage": 0.115,
+    "median_field": 238.0,
+    "max_field": 385,
+    "first_week": "2025-03-22",
+    "last_week": "2025-12-25",
+    "median_secs": 1672.5,
+    "dates": [
+     "2025-03-22",
+     "2025-03-29",
+     "2025-07-12",
+     "2025-07-19",
+     "2025-10-04",
+     "2025-12-25"
+    ]
+   },
+   {
+    "event": "bushy",
+    "weeks": 3,
+    "rows": 4585,
+    "coverage": 0.058,
+    "median_field": 1444.0,
+    "max_field": 1760,
+    "first_week": "2025-07-12",
+    "last_week": "2025-08-30",
+    "median_secs": 1708.0,
+    "dates": [
+     "2025-07-12",
+     "2025-08-09",
+     "2025-08-30"
+    ]
+   },
+   {
+    "event": "finsbury",
+    "weeks": 3,
+    "rows": 1592,
+    "coverage": 0.058,
+    "median_field": 642.0,
+    "max_field": 707,
+    "first_week": "2025-05-24",
+    "last_week": "2025-12-27",
+    "median_secs": 1699.0,
+    "dates": [
+     "2025-05-24",
+     "2025-06-21",
+     "2025-12-27"
+    ]
+   },
+   {
+    "event": "stpeters",
+    "weeks": 3,
+    "rows": 1277,
+    "coverage": 0.058,
+    "median_field": 394.0,
+    "max_field": 537,
+    "first_week": "2025-02-08",
+    "last_week": "2025-08-23",
+    "median_secs": 1765.0,
+    "dates": [
+     "2025-02-08",
+     "2025-04-19",
+     "2025-08-23"
+    ]
+   },
+   {
+    "event": "banstead",
+    "weeks": 3,
+    "rows": 787,
+    "coverage": 0.058,
+    "median_field": 271.0,
+    "max_field": 332,
+    "first_week": "2025-07-12",
+    "last_week": "2025-10-11",
+    "median_secs": 1734.0,
+    "dates": [
+     "2025-07-12",
+     "2025-09-20",
+     "2025-10-11"
+    ]
+   },
+   {
+    "event": "hackneymarshes",
+    "weeks": 2,
+    "rows": 725,
+    "coverage": 0.038,
+    "median_field": 362.0,
+    "max_field": 406,
+    "first_week": "2025-01-25",
+    "last_week": "2025-12-20",
+    "median_secs": 1633.0,
+    "dates": [
+     "2025-01-25",
+     "2025-12-20"
+    ]
+   },
+   {
+    "event": "southampton",
+    "weeks": 1,
+    "rows": 961,
+    "coverage": 0.019,
+    "median_field": 961.0,
+    "max_field": 961,
+    "first_week": "2025-08-23",
+    "last_week": "2025-08-23",
+    "median_secs": 1748.0,
+    "dates": [
+     "2025-08-23"
+    ]
+   },
+   {
+    "event": "richmond",
+    "weeks": 1,
+    "rows": 522,
+    "coverage": 0.019,
+    "median_field": 522.0,
+    "max_field": 522,
+    "first_week": "2025-03-15",
+    "last_week": "2025-03-15",
+    "median_secs": 1771.0,
+    "dates": [
+     "2025-03-15"
+    ]
+   },
+   {
+    "event": "bromley",
+    "weeks": 1,
+    "rows": 500,
+    "coverage": 0.019,
+    "median_field": 500.0,
+    "max_field": 500,
+    "first_week": "2025-07-19",
+    "last_week": "2025-07-19",
+    "median_secs": 1615.0,
+    "dates": [
+     "2025-07-19"
+    ]
+   },
+   {
+    "event": "kingston",
+    "weeks": 1,
+    "rows": 367,
+    "coverage": 0.019,
+    "median_field": 367.0,
+    "max_field": 367,
+    "first_week": "2025-07-12",
+    "last_week": "2025-07-12",
+    "median_secs": 1681.0,
+    "dates": [
+     "2025-07-12"
+    ]
+   },
+   {
+    "event": "brockwell",
+    "weeks": 1,
+    "rows": 297,
+    "coverage": 0.019,
+    "median_field": 297.0,
+    "max_field": 297,
+    "first_week": "2025-07-05",
+    "last_week": "2025-07-05",
+    "median_secs": 1640.0,
+    "dates": [
+     "2025-07-05"
+    ]
+   },
+   {
+    "event": "plymvalley",
+    "weeks": 1,
+    "rows": 199,
+    "coverage": 0.019,
+    "median_field": 199.0,
+    "max_field": 199,
+    "first_week": "2025-07-19",
+    "last_week": "2025-07-19",
+    "median_secs": 1729.0,
+    "dates": [
+     "2025-07-19"
+    ]
+   },
+   {
+    "event": "amager",
+    "weeks": 1,
+    "rows": 131,
+    "coverage": 0.019,
+    "median_field": 131.0,
+    "max_field": 131,
+    "first_week": "2025-08-23",
+    "last_week": "2025-08-23",
+    "median_secs": 1661.0,
+    "dates": [
+     "2025-08-23"
+    ]
+   }
+  ],
+  "dates_captured": 46,
+  "first_week": "2025-01-04",
+  "last_week": "2025-12-27"
+ },
+ "distributions": {
+  "pooled": {
+   "n": 24363,
+   "suppressed": false,
+   "p10": 1296.0,
+   "p25": 1464.0,
+   "median": 1688.0,
+   "p75": 1936.0,
+   "p90": 2249.0,
+   "mean": 1747.6,
+   "sd": 430.3
+  },
+  "pooled_grade": {
+   "n": 24303,
+   "suppressed": false,
+   "p10": 41.0,
+   "p25": 47.0,
+   "median": 53.7,
+   "p75": 61.2,
+   "p90": 67.8,
+   "mean": 54.0,
+   "sd": 10.5
+  },
+  "first_timer_share": 0.198,
+  "pb_share": 0.118,
+  "by_sex": [
+   {
+    "sex": "F",
+    "n": 10051,
+    "suppressed": false,
+    "p10": 1494.0,
+    "p25": 1658.0,
+    "median": 1846.0,
+    "p75": 2097.0,
+    "p90": 2444.0,
+    "mean": 1924.7,
+    "sd": 428.5,
+    "share": 0.413
+   },
+   {
+    "sex": "M",
+    "n": 14203,
+    "suppressed": false,
+    "p10": 1236.0,
+    "p25": 1373.0,
+    "median": 1557.0,
+    "p75": 1777.0,
+    "p90": 2062.0,
+    "mean": 1621.7,
+    "sd": 384.9,
+    "share": 0.583
+   }
+  ],
+  "age_sex": {
+   "bands": [
+    "10",
+    "11-14",
+    "15-17",
+    "18-19",
+    "20-24",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64",
+    "65-69",
+    "70-74",
+    "75-79",
+    "80-84",
+    "85-89",
+    "90-94",
+    "95-99"
+   ],
+   "male": [
+    1860.0,
+    1581.5,
+    1398.0,
+    1414.0,
+    1457.5,
+    1521.0,
+    1479.5,
+    1486.5,
+    1523.0,
+    1543.0,
+    1579.5,
+    1589.0,
+    1643.0,
+    1738.0,
+    1831.0,
+    2040.0,
+    2239.0,
+    2998.5,
+    null,
+    null
+   ],
+   "female": [
+    1988.0,
+    1750.0,
+    1828.0,
+    1792.5,
+    1782.0,
+    1801.0,
+    1788.0,
+    1802.0,
+    1838.5,
+    1845.0,
+    1904.0,
+    1944.0,
+    2002.0,
+    2092.0,
+    2241.0,
+    2367.5,
+    2593.5,
+    null,
+    null,
+    null
+   ]
+  },
+  "by_event": [
+   {
+    "event": "townmoor",
+    "weeks": 19,
+    "rows": 10862,
+    "p10": 1289.0,
+    "median": 1666.0,
+    "p90": 2146.0,
+    "median_field": 588.0
+   },
+   {
+    "event": "reading",
+    "weeks": 6,
+    "rows": 1558,
+    "p10": 1315.0,
+    "median": 1672.5,
+    "p90": 2250.3,
+    "median_field": 238.0
+   },
+   {
+    "event": "bushy",
+    "weeks": 3,
+    "rows": 4585,
+    "p10": 1296.4,
+    "median": 1708.0,
+    "p90": 2470.6,
+    "median_field": 1444.0
+   },
+   {
+    "event": "finsbury",
+    "weeks": 3,
+    "rows": 1592,
+    "p10": 1307.0,
+    "median": 1699.0,
+    "p90": 2185.7,
+    "median_field": 642.0
+   },
+   {
+    "event": "stpeters",
+    "weeks": 3,
+    "rows": 1277,
+    "p10": 1332.6,
+    "median": 1765.0,
+    "p90": 2429.8,
+    "median_field": 394.0
+   },
+   {
+    "event": "banstead",
+    "weeks": 3,
+    "rows": 787,
+    "p10": 1343.8,
+    "median": 1734.0,
+    "p90": 2424.0,
+    "median_field": 271.0
+   },
+   {
+    "event": "hackneymarshes",
+    "weeks": 2,
+    "rows": 725,
+    "p10": 1277.2,
+    "median": 1633.0,
+    "p90": 2070.0,
+    "median_field": 362.0
+   },
+   {
+    "event": "southampton",
+    "weeks": 1,
+    "rows": 961,
+    "p10": 1289.0,
+    "median": 1748.0,
+    "p90": 2355.0,
+    "median_field": 961.0
+   },
+   {
+    "event": "richmond",
+    "weeks": 1,
+    "rows": 522,
+    "p10": 1308.0,
+    "median": 1771.0,
+    "p90": 2448.0,
+    "median_field": 522.0
+   },
+   {
+    "event": "bromley",
+    "weeks": 1,
+    "rows": 500,
+    "p10": 1271.0,
+    "median": 1615.0,
+    "p90": 2265.6,
+    "median_field": 500.0
+   },
+   {
+    "event": "kingston",
+    "weeks": 1,
+    "rows": 367,
+    "p10": 1284.2,
+    "median": 1681.0,
+    "p90": 2181.4,
+    "median_field": 367.0
+   },
+   {
+    "event": "brockwell",
+    "weeks": 1,
+    "rows": 297,
+    "p10": 1244.6,
+    "median": 1640.0,
+    "p90": 2087.2,
+    "median_field": 297.0
+   },
+   {
+    "event": "plymvalley",
+    "weeks": 1,
+    "rows": 199,
+    "p10": 1322.8,
+    "median": 1729.0,
+    "p90": 2375.4,
+    "median_field": 199.0
+   },
+   {
+    "event": "amager",
+    "weeks": 1,
+    "rows": 131,
+    "p10": 1299.0,
+    "median": 1661.0,
+    "p90": 2151.0,
+    "median_field": 131.0
+   }
+  ],
+  "points": [
+   {
+    "event": "amager",
+    "date": "2025-08-23",
+    "field": 131,
+    "median_secs": 1661.0
+   },
+   {
+    "event": "banstead",
+    "date": "2025-07-12",
+    "field": 332,
+    "median_secs": 1708.5
+   },
+   {
+    "event": "banstead",
+    "date": "2025-09-20",
+    "field": 271,
+    "median_secs": 1776.0
+   },
+   {
+    "event": "banstead",
+    "date": "2025-10-11",
+    "field": 184,
+    "median_secs": 1698.5
+   },
+   {
+    "event": "brockwell",
+    "date": "2025-07-05",
+    "field": 297,
+    "median_secs": 1640.0
+   },
+   {
+    "event": "bromley",
+    "date": "2025-07-19",
+    "field": 500,
+    "median_secs": 1615.0
+   },
+   {
+    "event": "bushy",
+    "date": "2025-07-12",
+    "field": 1381,
+    "median_secs": 1717.0
+   },
+   {
+    "event": "bushy",
+    "date": "2025-08-09",
+    "field": 1444,
+    "median_secs": 1701.0
+   },
+   {
+    "event": "bushy",
+    "date": "2025-08-30",
+    "field": 1760,
+    "median_secs": 1708.0
+   },
+   {
+    "event": "finsbury",
+    "date": "2025-05-24",
+    "field": 642,
+    "median_secs": 1677.5
+   },
+   {
+    "event": "finsbury",
+    "date": "2025-06-21",
+    "field": 707,
+    "median_secs": 1711.0
+   },
+   {
+    "event": "finsbury",
+    "date": "2025-12-27",
+    "field": 243,
+    "median_secs": 1716.0
+   },
+   {
+    "event": "hackneymarshes",
+    "date": "2025-01-25",
+    "field": 406,
+    "median_secs": 1609.0
+   },
+   {
+    "event": "hackneymarshes",
+    "date": "2025-12-20",
+    "field": 319,
+    "median_secs": 1671.0
+   },
+   {
+    "event": "kingston",
+    "date": "2025-07-12",
+    "field": 367,
+    "median_secs": 1681.0
+   },
+   {
+    "event": "plymvalley",
+    "date": "2025-07-19",
+    "field": 199,
+    "median_secs": 1729.0
+   },
+   {
+    "event": "reading",
+    "date": "2025-03-22",
+    "field": 195,
+    "median_secs": 1694.0
+   },
+   {
+    "event": "reading",
+    "date": "2025-03-29",
+    "field": 385,
+    "median_secs": 1620.0
+   },
+   {
+    "event": "reading",
+    "date": "2025-07-12",
+    "field": 347,
+    "median_secs": 1687.0
+   },
+   {
+    "event": "reading",
+    "date": "2025-07-19",
+    "field": 201,
+    "median_secs": 1651.0
+   },
+   {
+    "event": "reading",
+    "date": "2025-10-04",
+    "field": 276,
+    "median_secs": 1696.5
+   },
+   {
+    "event": "reading",
+    "date": "2025-12-25",
+    "field": 154,
+    "median_secs": 1718.5
+   },
+   {
+    "event": "richmond",
+    "date": "2025-03-15",
+    "field": 522,
+    "median_secs": 1771.0
+   },
+   {
+    "event": "southampton",
+    "date": "2025-08-23",
+    "field": 961,
+    "median_secs": 1748.0
+   },
+   {
+    "event": "stpeters",
+    "date": "2025-02-08",
+    "field": 537,
+    "median_secs": 1764.0
+   },
+   {
+    "event": "stpeters",
+    "date": "2025-04-19",
+    "field": 394,
+    "median_secs": 1762.5
+   },
+   {
+    "event": "stpeters",
+    "date": "2025-08-23",
+    "field": 346,
+    "median_secs": 1769.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-01-04",
+    "field": 605,
+    "median_secs": 1666.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-01-18",
+    "field": 595,
+    "median_secs": 1687.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-03-01",
+    "field": 475,
+    "median_secs": 1626.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-04-12",
+    "field": 552,
+    "median_secs": 1620.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-04-19",
+    "field": 475,
+    "median_secs": 1661.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-07-05",
+    "field": 476,
+    "median_secs": 1723.5
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-08-30",
+    "field": 529,
+    "median_secs": 1670.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-09-06",
+    "field": 849,
+    "median_secs": 1773.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-09-13",
+    "field": 603,
+    "median_secs": 1715.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-09-27",
+    "field": 606,
+    "median_secs": 1691.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-10-04",
+    "field": 601,
+    "median_secs": 1667.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-10-11",
+    "field": 577,
+    "median_secs": 1623.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-10-18",
+    "field": 588,
+    "median_secs": 1634.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-10-25",
+    "field": 546,
+    "median_secs": 1657.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-11-01",
+    "field": 646,
+    "median_secs": 1619.5
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-11-08",
+    "field": 627,
+    "median_secs": 1666.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-11-29",
+    "field": 588,
+    "median_secs": 1620.0
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-12-06",
+    "field": 502,
+    "median_secs": 1644.5
+   },
+   {
+    "event": "townmoor",
+    "date": "2025-12-13",
+    "field": 422,
+    "median_secs": 1623.5
+   }
+  ]
+ },
+ "bootstrap": {
+  "median_secs": {
+   "lo": 1674.0,
+   "hi": 1702.0,
+   "replicates": 1000
+  },
+  "median_grade": {
+   "lo": 53.27,
+   "hi": 54.215,
+   "replicates": 1000
+  },
+  "first_timer_share": {
+   "lo": 0.183,
+   "hi": 0.216,
+   "replicates": 1000
+  },
+  "pb_share": {
+   "lo": 0.106,
+   "hi": 0.131,
+   "replicates": 1000
+  },
+  "field": {
+   "lo": 442.816,
+   "hi": 629.828,
+   "replicates": 1000
+  }
+ },
+ "variance": {
+  "row_time": {
+   "n": 24363,
+   "events": 14,
+   "weeks": 46,
+   "event_share": 0.012,
+   "week_share": 0.007,
+   "row_share": 0.981,
+   "sd_event": 46.77,
+   "sd_week": 36.01,
+   "sd_row": 426.46
+  },
+  "row_grade": {
+   "n": 24303,
+   "events": 14,
+   "weeks": 46,
+   "event_share": 0.01,
+   "week_share": 0.009,
+   "row_share": 0.981,
+   "sd_event": 1.05,
+   "sd_week": 1.01,
+   "sd_row": 10.43
+  },
+  "panel": [
+   {
+    "outcome": "field",
+    "n": 46,
+    "events": 14,
+    "icc": 0.877,
+    "between_sd": 310.76,
+    "within_sd": 116.51
+   },
+   {
+    "outcome": "median time",
+    "n": 46,
+    "events": 14,
+    "icc": 0.428,
+    "between_sd": 32.13,
+    "within_sd": 37.15
+   }
+  ]
+ },
+ "repeat": {
+  "primary": {
+   "event": "townmoor",
+   "label": "age grade",
+   "outcome": "grade",
+   "runners": 1752,
+   "appearances": 6829,
+   "weeks": 18,
+   "reference_week": "2025-01-04",
+   "r2": 0.039,
+   "r2_lo": 0.031,
+   "r2_hi": 0.057,
+   "week_effect_sd": 0.82,
+   "week_effect_sd_boot": 0.85,
+   "residual_sd": 3.48,
+   "p_permutation": 0.005,
+   "permutations": 199,
+   "shares": {
+    "runner": 0.877,
+    "week": 0.005,
+    "residual": 0.119
+   },
+   "week_effects": [
+    {
+     "date": "2025-01-04",
+     "effect": 0.0,
+     "runners": 340
+    },
+    {
+     "date": "2025-01-18",
+     "effect": 0.48,
+     "runners": 394
+    },
+    {
+     "date": "2025-03-01",
+     "effect": 1.58,
+     "runners": 298
+    },
+    {
+     "date": "2025-04-12",
+     "effect": 1.24,
+     "runners": 355
+    },
+    {
+     "date": "2025-04-19",
+     "effect": 2.2,
+     "runners": 279
+    },
+    {
+     "date": "2025-07-05",
+     "effect": -0.92,
+     "runners": 304
+    },
+    {
+     "date": "2025-08-30",
+     "effect": 1.03,
+     "runners": 381
+    },
+    {
+     "date": "2025-09-06",
+     "effect": 0.68,
+     "runners": 414
+    },
+    {
+     "date": "2025-09-13",
+     "effect": 1.15,
+     "runners": 443
+    },
+    {
+     "date": "2025-09-27",
+     "effect": 1.26,
+     "runners": 454
+    },
+    {
+     "date": "2025-10-04",
+     "effect": -0.04,
+     "runners": 371
+    },
+    {
+     "date": "2025-10-11",
+     "effect": 1.68,
+     "runners": 434
+    },
+    {
+     "date": "2025-10-18",
+     "effect": 1.86,
+     "runners": 415
+    },
+    {
+     "date": "2025-10-25",
+     "effect": 1.19,
+     "runners": 380
+    },
+    {
+     "date": "2025-11-08",
+     "effect": 1.55,
+     "runners": 439
+    },
+    {
+     "date": "2025-11-29",
+     "effect": 2.64,
+     "runners": 426
+    },
+    {
+     "date": "2025-12-06",
+     "effect": 1.52,
+     "runners": 371
+    },
+    {
+     "date": "2025-12-13",
+     "effect": 1.92,
+     "runners": 331
+    }
+   ]
+  },
+  "events": [
+   {
+    "event": "bushy",
+    "label": "age grade",
+    "outcome": "grade",
+    "runners": 844,
+    "appearances": 1914,
+    "weeks": 3,
+    "reference_week": "2025-07-12",
+    "r2": 0.053,
+    "r2_lo": 0.032,
+    "r2_hi": 0.084,
+    "week_effect_sd": 0.1,
+    "week_effect_sd_boot": 0.12,
+    "residual_sd": 3.28,
+    "p_permutation": 0.005,
+    "permutations": 199,
+    "shares": {
+     "runner": 0.906,
+     "week": 0.005,
+     "residual": 0.089
+    },
+    "week_effects": [
+     {
+      "date": "2025-07-12",
+      "effect": 0.0,
+      "runners": 583
+     },
+     {
+      "date": "2025-08-09",
+      "effect": 1.99,
+      "runners": 630
+     },
+     {
+      "date": "2025-08-30",
+      "effect": 1.78,
+      "runners": 701
+     }
+    ]
+   },
+   {
+    "event": "bushy",
+    "label": "finish time",
+    "outcome": "secs",
+    "runners": 845,
+    "appearances": 1916,
+    "weeks": 3,
+    "reference_week": "2025-07-12",
+    "r2": 0.035,
+    "r2_lo": 0.014,
+    "r2_hi": 0.064,
+    "week_effect_sd": 4.45,
+    "week_effect_sd_boot": 6.44,
+    "residual_sd": 181.36,
+    "p_permutation": 0.005,
+    "permutations": 199,
+    "shares": {
+     "runner": 0.864,
+     "week": 0.005,
+     "residual": 0.131
+    },
+    "week_effects": [
+     {
+      "date": "2025-07-12",
+      "effect": 0.0,
+      "runners": 583
+     },
+     {
+      "date": "2025-08-09",
+      "effect": -87.64,
+      "runners": 631
+     },
+     {
+      "date": "2025-08-30",
+      "effect": -78.74,
+      "runners": 702
+     }
+    ]
+   },
+   {
+    "event": "finsbury",
+    "label": "age grade",
+    "outcome": "grade",
+    "runners": 181,
+    "appearances": 391,
+    "weeks": 3,
+    "reference_week": "2025-05-24",
+    "r2": 0.012,
+    "r2_lo": 0.001,
+    "r2_hi": 0.064,
+    "week_effect_sd": 0.18,
+    "week_effect_sd_boot": 0.35,
+    "residual_sd": 3.14,
+    "p_permutation": 0.33,
+    "permutations": 199,
+    "shares": {
+     "runner": 0.882,
+     "week": 0.001,
+     "residual": 0.117
+    },
+    "week_effects": [
+     {
+      "date": "2025-05-24",
+      "effect": 0.0,
+      "runners": 158
+     },
+     {
+      "date": "2025-06-21",
+      "effect": -0.65,
+      "runners": 166
+     },
+     {
+      "date": "2025-12-27",
+      "effect": -1.02,
+      "runners": 67
+     }
+    ]
+   },
+   {
+    "event": "finsbury",
+    "label": "finish time",
+    "outcome": "secs",
+    "runners": 183,
+    "appearances": 395,
+    "weeks": 3,
+    "reference_week": "2025-05-24",
+    "r2": 0.015,
+    "r2_lo": 0.001,
+    "r2_hi": 0.069,
+    "week_effect_sd": 14.88,
+    "week_effect_sd_boot": 19.77,
+    "residual_sd": 138.51,
+    "p_permutation": 0.295,
+    "permutations": 199,
+    "shares": {
+     "runner": 0.858,
+     "week": 0.002,
+     "residual": 0.14
+    },
+    "week_effects": [
+     {
+      "date": "2025-05-24",
+      "effect": 0.0,
+      "runners": 160
+     },
+     {
+      "date": "2025-06-21",
+      "effect": 26.09,
+      "runners": 168
+     },
+     {
+      "date": "2025-12-27",
+      "effect": 55.84,
+      "runners": 67
+     }
+    ]
+   },
+   {
+    "event": "reading",
+    "label": "age grade",
+    "outcome": "grade",
+    "runners": 228,
+    "appearances": 642,
+    "weeks": 6,
+    "reference_week": "2025-03-22",
+    "r2": 0.078,
+    "r2_lo": 0.032,
+    "r2_hi": 0.156,
+    "week_effect_sd": 1.36,
+    "week_effect_sd_boot": 1.37,
+    "residual_sd": 3.39,
+    "p_permutation": 0.005,
+    "permutations": 199,
+    "shares": {
+     "runner": 0.868,
+     "week": 0.01,
+     "residual": 0.122
+    },
+    "week_effects": [
+     {
+      "date": "2025-03-22",
+      "effect": 0.0,
+      "runners": 86
+     },
+     {
+      "date": "2025-03-29",
+      "effect": 1.88,
+      "runners": 136
+     },
+     {
+      "date": "2025-07-12",
+      "effect": -0.27,
+      "runners": 140
+     },
+     {
+      "date": "2025-07-19",
+      "effect": 1.03,
+      "runners": 102
+     },
+     {
+      "date": "2025-10-04",
+      "effect": 0.25,
+      "runners": 120
+     },
+     {
+      "date": "2025-12-25",
+      "effect": -2.16,
+      "runners": 58
+     }
+    ]
+   },
+   {
+    "event": "reading",
+    "label": "finish time",
+    "outcome": "secs",
+    "runners": 228,
+    "appearances": 642,
+    "weeks": 6,
+    "reference_week": "2025-03-22",
+    "r2": 0.052,
+    "r2_lo": 0.017,
+    "r2_hi": 0.132,
+    "week_effect_sd": 59.33,
+    "week_effect_sd_boot": 61.65,
+    "residual_sd": 173.8,
+    "p_permutation": 0.005,
+    "permutations": 199,
+    "shares": {
+     "runner": 0.797,
+     "week": 0.011,
+     "residual": 0.192
+    },
+    "week_effects": [
+     {
+      "date": "2025-03-22",
+      "effect": 0.0,
+      "runners": 86
+     },
+     {
+      "date": "2025-03-29",
+      "effect": -53.25,
+      "runners": 136
+     },
+     {
+      "date": "2025-07-12",
+      "effect": 27.48,
+      "runners": 140
+     },
+     {
+      "date": "2025-07-19",
+      "effect": -21.76,
+      "runners": 102
+     },
+     {
+      "date": "2025-10-04",
+      "effect": 13.57,
+      "runners": 120
+     },
+     {
+      "date": "2025-12-25",
+      "effect": 122.09,
+      "runners": 58
+     }
+    ]
+   },
+   {
+    "event": "townmoor",
+    "label": "finish time",
+    "outcome": "secs",
+    "runners": 1756,
+    "appearances": 6842,
+    "weeks": 18,
+    "reference_week": "2025-01-04",
+    "r2": 0.023,
+    "r2_lo": 0.018,
+    "r2_hi": 0.036,
+    "week_effect_sd": 25.12,
+    "week_effect_sd_boot": 26.76,
+    "residual_sd": 138.52,
+    "p_permutation": 0.005,
+    "permutations": 199,
+    "shares": {
+     "runner": 0.859,
+     "week": 0.003,
+     "residual": 0.137
+    },
+    "week_effects": [
+     {
+      "date": "2025-01-04",
+      "effect": 0.0,
+      "runners": 341
+     },
+     {
+      "date": "2025-01-18",
+      "effect": -7.02,
+      "runners": 394
+     },
+     {
+      "date": "2025-03-01",
+      "effect": -51.34,
+      "runners": 299
+     },
+     {
+      "date": "2025-04-12",
+      "effect": -25.1,
+      "runners": 356
+     },
+     {
+      "date": "2025-04-19",
+      "effect": -65.62,
+      "runners": 279
+     },
+     {
+      "date": "2025-07-05",
+      "effect": 30.29,
+      "runners": 305
+     },
+     {
+      "date": "2025-08-30",
+      "effect": -14.38,
+      "runners": 381
+     },
+     {
+      "date": "2025-09-06",
+      "effect": -5.77,
+      "runners": 414
+     },
+     {
+      "date": "2025-09-13",
+      "effect": -24.02,
+      "runners": 444
+     },
+     {
+      "date": "2025-09-27",
+      "effect": -24.1,
+      "runners": 454
+     },
+     {
+      "date": "2025-10-04",
+      "effect": 14.27,
+      "runners": 373
+     },
+     {
+      "date": "2025-10-11",
+      "effect": -43.56,
+      "runners": 435
+     },
+     {
+      "date": "2025-10-18",
+      "effect": -43.87,
+      "runners": 417
+     },
+     {
+      "date": "2025-10-25",
+      "effect": -28.85,
+      "runners": 381
+     },
+     {
+      "date": "2025-11-08",
+      "effect": -37.06,
+      "runners": 439
+     },
+     {
+      "date": "2025-11-29",
+      "effect": -69.65,
+      "runners": 427
+     },
+     {
+      "date": "2025-12-06",
+      "effect": -30.77,
+      "runners": 371
+     },
+     {
+      "date": "2025-12-13",
+      "effect": -38.59,
+      "runners": 332
+     }
+    ]
+   }
+  ],
+  "method": "Within-runner demeaning of the outcome and week dummies; cluster bootstrap over runners; week labels permuted within runner for the null."
+ },
+ "cross_event": {
+  "runners": 207,
+  "pairs": 207,
+  "suppressed": false,
+  "contrasts": [
+   {
+    "a": "amager",
+    "b": "bushy",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "banstead",
+    "b": "bromley",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "banstead",
+    "b": "bushy",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "banstead",
+    "b": "hackneymarshes",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "banstead",
+    "b": "kingston",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "banstead",
+    "b": "reading",
+    "runners": 6,
+    "suppressed": true
+   },
+   {
+    "a": "banstead",
+    "b": "stpeters",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "banstead",
+    "b": "townmoor",
+    "runners": 16,
+    "mean_difference": 3.51,
+    "lo": -11.63,
+    "hi": 25.35
+   },
+   {
+    "a": "brockwell",
+    "b": "bromley",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "brockwell",
+    "b": "bushy",
+    "runners": 6,
+    "suppressed": true
+   },
+   {
+    "a": "brockwell",
+    "b": "finsbury",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "brockwell",
+    "b": "hackneymarshes",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "brockwell",
+    "b": "reading",
+    "runners": 3,
+    "suppressed": true
+   },
+   {
+    "a": "brockwell",
+    "b": "richmond",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "brockwell",
+    "b": "stpeters",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "bromley",
+    "b": "bushy",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "bromley",
+    "b": "finsbury",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "bromley",
+    "b": "reading",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "bromley",
+    "b": "southampton",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "bushy",
+    "b": "finsbury",
+    "runners": 11,
+    "mean_difference": -5.77,
+    "lo": -27.89,
+    "hi": 13.05
+   },
+   {
+    "a": "bushy",
+    "b": "hackneymarshes",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "bushy",
+    "b": "kingston",
+    "runners": 37,
+    "mean_difference": -0.79,
+    "lo": -19.03,
+    "hi": 12.15
+   },
+   {
+    "a": "bushy",
+    "b": "plymvalley",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "bushy",
+    "b": "reading",
+    "runners": 16,
+    "mean_difference": -0.5,
+    "lo": -10.4,
+    "hi": 10.17
+   },
+   {
+    "a": "bushy",
+    "b": "richmond",
+    "runners": 20,
+    "mean_difference": -2.47,
+    "lo": -30.24,
+    "hi": 27.05
+   },
+   {
+    "a": "bushy",
+    "b": "southampton",
+    "runners": 5,
+    "suppressed": true
+   },
+   {
+    "a": "bushy",
+    "b": "stpeters",
+    "runners": 5,
+    "suppressed": true
+   },
+   {
+    "a": "bushy",
+    "b": "townmoor",
+    "runners": 6,
+    "suppressed": true
+   },
+   {
+    "a": "finsbury",
+    "b": "hackneymarshes",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "finsbury",
+    "b": "kingston",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "finsbury",
+    "b": "plymvalley",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "finsbury",
+    "b": "reading",
+    "runners": 4,
+    "suppressed": true
+   },
+   {
+    "a": "finsbury",
+    "b": "richmond",
+    "runners": 4,
+    "suppressed": true
+   },
+   {
+    "a": "finsbury",
+    "b": "southampton",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "finsbury",
+    "b": "stpeters",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "finsbury",
+    "b": "townmoor",
+    "runners": 7,
+    "suppressed": true
+   },
+   {
+    "a": "hackneymarshes",
+    "b": "stpeters",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "hackneymarshes",
+    "b": "townmoor",
+    "runners": 5,
+    "suppressed": true
+   },
+   {
+    "a": "kingston",
+    "b": "reading",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "kingston",
+    "b": "richmond",
+    "runners": 4,
+    "suppressed": true
+   },
+   {
+    "a": "kingston",
+    "b": "southampton",
+    "runners": 3,
+    "suppressed": true
+   },
+   {
+    "a": "kingston",
+    "b": "townmoor",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "plymvalley",
+    "b": "reading",
+    "runners": 1,
+    "suppressed": true
+   },
+   {
+    "a": "reading",
+    "b": "richmond",
+    "runners": 3,
+    "suppressed": true
+   },
+   {
+    "a": "reading",
+    "b": "southampton",
+    "runners": 3,
+    "suppressed": true
+   },
+   {
+    "a": "richmond",
+    "b": "southampton",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "richmond",
+    "b": "townmoor",
+    "runners": 2,
+    "suppressed": true
+   },
+   {
+    "a": "stpeters",
+    "b": "townmoor",
+    "runners": 4,
+    "suppressed": true
+   }
+  ]
+ },
+ "weather": {
+  "events_joined": [
+   {
+    "event": "bushy",
+    "environment_weeks": 52,
+    "captured_weeks": 3,
+    "overlap": 3
+   }
+  ],
+  "events_without_overlap": [
+   {
+    "event": "chermside",
+    "environment_weeks": 52,
+    "captured_weeks": 0,
+    "overlap": 0
+   },
+   {
+    "event": "delftsehout",
+    "environment_weeks": 52,
+    "captured_weeks": 0,
+    "overlap": 0
+   },
+   {
+    "event": "newfarm",
+    "environment_weeks": 52,
+    "captured_weeks": 0,
+    "overlap": 0
+   },
+   {
+    "event": "southbank",
+    "environment_weeks": 52,
+    "captured_weeks": 0,
+    "overlap": 0
+   },
+   {
+    "event": "wimbledon",
+    "environment_weeks": 52,
+    "captured_weeks": 0,
+    "overlap": 0
+   }
+  ],
+  "overlap_weeks": 3,
+  "joined": [
+   {
+    "event": "bushy",
+    "date": "2025-07-12",
+    "temperature_c": 24.1,
+    "apparent_c": 24.35,
+    "wind_kmh": 5.3,
+    "precipitation_mm": 0.0,
+    "field": 1381,
+    "median_secs": 1717.0
+   },
+   {
+    "event": "bushy",
+    "date": "2025-08-09",
+    "temperature_c": 19.0,
+    "apparent_c": 17.5,
+    "wind_kmh": 11.7,
+    "precipitation_mm": 0.0,
+    "field": 1444,
+    "median_secs": 1701.0
+   },
+   {
+    "event": "bushy",
+    "date": "2025-08-30",
+    "temperature_c": 16.65,
+    "apparent_c": 16.3,
+    "wind_kmh": 9.8,
+    "precipitation_mm": 0.0,
+    "field": 1760,
+    "median_secs": 1708.0
+   }
+  ],
+  "mde_per_10c_secs": 41.5,
+  "between_week_sd_secs": 41.7,
+  "temperature_var_per_10c": 0.417,
+  "required_weeks": {
+   "effect": 0.01,
+   "weeks": 119
+  },
+  "estimable": false
+ },
+ "selection": {
+  "row_concentration_hhi": 0.25,
+  "top_event_share": 0.446,
+  "top_event": "townmoor",
+  "weeks_by_month": {
+   "1": 3,
+   "2": 1,
+   "3": 4,
+   "4": 3,
+   "5": 1,
+   "6": 1,
+   "7": 9,
+   "8": 6,
+   "9": 4,
+   "10": 6,
+   "11": 3,
+   "12": 5
+  }
+ },
+ "analysis_plan": {
+  "primary": "Week-effect variance on age grade, within runner, Townmoor",
+  "primary_events": ">= 3 usable weeks and >= 10 repeat runners",
+  "secondary": "exploratory, BH-controlled",
+  "weather": "not estimable at this overlap; MDE reported",
+  "multiplicity": "one primary outcome; all others exploratory"
+ }
+}

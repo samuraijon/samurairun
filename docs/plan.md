@@ -847,4 +847,125 @@ no person-level publication.
 
 ---
 
+## 16. Decision D-007 — the paper, the repeat-runner design, and a bounded model benchmark
+
+Owner instruction, 2026-12-08: *"plan how you are gonna present the data and what analysis
+youre gonna do like a scentific paper. what stats are you gonna run. what plots to make. can
+we make a deep learning model out of this, and what for? redo the main page for that."* The
+owner accepted the three proposed choices the same day (paper replaces the landing page; the
+salted hash may be used locally for within-runner estimates; both model tasks are built as
+deterministic benchmarks). This decision is written **before** either analysis is run.
+
+### 16.1 What the data can carry, stated before results
+
+The archive panel holds 46 event-weeks across 14 events and 24,363 de-identified finisher
+rows — 5.5 % of the 832 possible 2025 event-weeks, with Townmoor contributing 19 weeks and
+45 % of rows. Of the six events carrying ERA5 files, only **Bushy (3 captured weeks)** is in
+the panel, so no weather effect is estimable; the paper reports the overlap and a minimum
+detectable effect instead of a coefficient. No course passed rung 2, so geometry remains a
+verdict, not a covariate. The paper is therefore a **measurement and data-descriptor study**,
+not an environmental-effects study, and says so in its abstract.
+
+### 16.2 Primary estimand — the repeat-runner week effect
+
+The harvest writes `k = sha256(SALT:name)[:16]`, stable across weeks. This is used **locally
+only**, under D-003, to identify runners with two or more appearances at the same event.
+The primary estimand is the variance of week effects in
+`outcome ~ runner fixed effect + week fixed effect`, with **age grade as the primary
+outcome** and finish time secondary, estimated within-runner by demeaning and regressing on
+week dummies. Inference: cluster bootstrap over runners (200 replicates) and a permutation
+null that shuffles week labels within runner (199 permutations). Published output is limited
+to variance components, week effects and R²; **no runner-level estimate, trajectory or key
+is released**, and no published cell has fewer than k = 10 supporting runners. Events with
+fewer than 3 usable weeks or fewer than 10 repeat runners are not modelled and are recorded
+as such.
+
+### 16.3 Secondary analyses (exploratory, BH-controlled)
+
+Coverage and selection (capture rate per event, row concentration, date spread); finish-time
+and age-grade distributions by event, sex and age band with cells suppressed below k = 10;
+cluster bootstrap by event-week (1,000 replicates) for pooled statistics; nested variance
+decomposition (event / week-within-event / row) for time and age grade, and one-way ICC for
+event-week aggregates; field size against median time within event; cross-event repeat
+runners as paired within-runner contrasts, suppressed if fewer than 10 runners contribute;
+descriptive calibration against the transcribed Pedlar medians (27:47 overall, 25:20 male,
+31:00 female), explicitly not a test. One primary outcome only; everything else is labelled
+exploratory and BH-adjusted.
+
+### 16.4 The model benchmark
+
+**Task A** predicts the finish-time distribution (τ = 0.1, 0.5, 0.9) from age band, sex,
+runs-to-date band, first-timer and PB flags, field size and event. Baselines: empirical
+conditional quantiles and linear quantile regression; ceiling: histogram gradient boosting
+with quantile loss; challenger: a small two-hidden-layer MLP trained on pinball loss in
+NumPy (fixed seeds, CPU only, no new dependency). Validation is 5-fold **grouped by
+event-week**, plus leave-one-event-out. The pre-registered criterion is that the MLP must
+reduce pinball loss by at least 5 % against linear quantile regression to be reported as an
+improvement; otherwise the paper reports a negative result.
+
+**Task B** asks how much of a finish time is the runner and how much is the day. The additive
+runner-plus-week model is fitted on 80 % of repeat appearances and evaluated on held-out
+appearances, warm-start (runner seen) and cold-start (runner unseen), against an event-mean
+baseline. No per-runner prediction is published.
+
+**Rejected, with reasons in the paper:** attendance or retention forecasting (46 event-weeks),
+course-difficulty learning (0 accepted geometries), sequential per-runner models (no history
+beyond runs-to-date). A power calculation states the coverage that would be required.
+
+### 16.5 Site change
+
+The landing page becomes the paper: masthead, structured abstract, numbered sections,
+figures with captions stating n and source, limitations and reproducibility, with the
+instrument moved to **Appendix A (design sandbox, simulated)** and the existing data and
+programme sections to Appendix B/C. Results may display only numbers rebuilt from
+`data/real/analysis-2025.json` or `data/real/model-benchmark.json`. A new gate, `qa:paper`,
+fails when a displayed number, figure caption or suppression rule disagrees with those
+artefacts, or when a simulated figure appears in Results.
+
+### 16.6 Execution record (D-007)
+
+Executed 2026-12-08, after this section was written. One deviation is recorded rather than
+smoothed: the repeat-runner model drops weeks with fewer than k = 10 repeat appearances, so
+Townmoor contributes **18** usable weeks, not 19 (the 1 November capture has four repeat
+appearances). The cross-event analysis publishes pair-level contrasts, not one row per
+runner, so no cell rests on fewer than ten runners.
+
+**Artefacts.** `data/real/analysis-2025.json` and `data/real/model-benchmark.json`, produced
+by `pipeline/src/analysis.py` and `pipeline/src/model_benchmark.py`; model card in
+`docs/model-card.md`.
+
+**Panel.** 46 event-weeks, 24,363 rows, 14 of 16 events, 5.5 % of 832 possible weeks;
+Townmoor 44.6 % of rows; three weather-joined weeks (all Bushy); 0 of 16 courses publishable.
+Pooled median finish time 28:08 (p10 21:36, p90 37:29), median age grade 53.7 %, first-timers
+19.8 %, PBs 11.8 %.
+
+**Variance.** Field size is 87.7 % between-event (ICC); median finish time 42.8 %;
+individual finish time 1.2 % event and 0.7 % week; individual age grade 1.0 % event and
+0.9 % week.
+
+**Primary.** Townmoor age grade, within runner: 1,752 runners, 6,829 repeat appearances,
+18 weeks. Week effects explain 3.9 % of within-runner variance (95 % CI 3.1–5.7),
+permutation p = 0.005 (199 permutations); week-effect SD 0.82 age-grade points against
+residual SD 3.48. Of total variance, 87.7 % is between runners, 0.5 % the week and 11.9 %
+within-runner noise. Replication: Bushy 5.3 %, Reading 7.8 %, Finsbury 1.2 % (p = 0.33,
+three weeks, 181 runners).
+
+**Weather.** Not estimable: three Bushy weeks. Minimum detectable effect 41.5 s per 10 °C
+per event-week; a 1 % effect would need about 119 event-weeks at 80 % power.
+
+**Models.** Grouped 5-fold CV by event-week, 24,363 appearances. Pinball loss: constant
+quantiles 102.0 s, linear quantile regression 86.3 s, histogram gradient boosting 86.3 s,
+quantile MLP 88.7 s. The MLP is 2.8 % **worse** than the pre-registered comparator, so no
+improvement is claimed; its 80 % interval covers 74.4 % against 79.4 % for the linear model.
+Additive runner-plus-week, held-out appearances: warm-start skill 38–60 % by event,
+cold-start skill approximately zero (−3.9 % to +4.2 %).
+
+**Site.** The landing page is the paper (§1–§6, eight figures); the instrument is Appendix B
+(simulated) and the data sections are Appendix A. `tools/qa-paper.mjs` rebuilds the displayed
+numbers from the artefacts and rejects a simulated figure or causal environmental claim in
+Results. Gate results and the deployment receipt are recorded in the release record; nothing
+in Results is hand-typed.
+
+---
+
 *This plan is written to be falsifiable. Every estimand has a stated design, every design has stated assumptions, and every assumption has a pre-specified sensitivity analysis. Where the programme cannot support a claim, it says so.*
