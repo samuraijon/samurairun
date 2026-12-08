@@ -1,0 +1,13 @@
+{
+ "note": "Records the deterministic title screen excluded that a manual review restored, with the reason. Applied by tools/report-search-protocol.mjs, tools/write-search-protocol.mjs and tools/update-review-section3.mjs so the flow, the register and the review report the same numbers. A recovery moves a record from the title-screen exclusion tally into the assessed tally; it never changes the screened total.",
+ "records": [
+  {
+   "doi": "10.1371/journal.pgph.0000138",
+   "title": "The health benefits of volunteering at a free, weekly, 5 km event in the UK: A cross-sectional study of volunteers at parkrun",
+   "year": "2022",
+   "code": "I",
+   "reason": "S4 misfire: the title's 'health benefits' phrase triggered the health-outcome rule, but the study's outcome is volunteering itself \u2014 who volunteers, why, and how volunteering relates to participation \u2014 which is inside the participation stream and was the purpose of search block F. Primary empirical study, parkrun-specific, quantitative, published 2022, so every inclusion criterion in \u00a73.4 is met.",
+   "rule": "S4"
+  }
+ ]
+}

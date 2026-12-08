@@ -1,0 +1,69 @@
+{
+ "note": "Exact strings executed by tools/run-search-protocol.mjs. Written by extracting the BLOCKS constant so the protocol document quotes what the script actually sent.",
+ "blocks": [
+  {
+   "id": "A",
+   "theme": "Anchor — parkrun / park run / parkrunner (all outcomes)",
+   "pubmed": "(\"parkrun\"[Title/Abstract] OR \"park run\"[Title/Abstract] OR \"parkrunner\"[Title/Abstract])",
+   "epmc": "TITLE_ABS:\"parkrun\" OR TITLE_ABS:\"park run\"",
+   "openalex": "title_and_abstract.search:parkrun",
+   "crossref": "parkrun"
+  },
+  {
+   "id": "B",
+   "theme": "Attendance, participation, adherence, dropout, retention",
+   "pubmed": "(\"parkrun\"[Title/Abstract] OR \"park run\"[Title/Abstract] OR \"parkrunner\"[Title/Abstract]) AND (attendance[Title/Abstract] OR participation[Title/Abstract] OR adherence[Title/Abstract] OR retention[Title/Abstract] OR dropout[Title/Abstract] OR \"drop-out\"[Title/Abstract])",
+   "epmc": "TITLE_ABS:\"parkrun\" AND (TITLE_ABS:\"attendance\" OR TITLE_ABS:\"participation\" OR TITLE_ABS:\"adherence\" OR TITLE_ABS:\"retention\" OR TITLE_ABS:\"dropout\")",
+   "openalex": "title_and_abstract.search:parkrun,title_and_abstract.search:attendance",
+   "crossref": null
+  },
+  {
+   "id": "C",
+   "theme": "Weather, temperature, precipitation, seasonality",
+   "pubmed": "(\"parkrun\"[Title/Abstract] OR \"park run\"[Title/Abstract] OR \"parkrunner\"[Title/Abstract] OR \"mass participation\"[Title/Abstract]) AND (weather[Title/Abstract] OR temperature[Title/Abstract] OR precipitation[Title/Abstract] OR rainfall[Title/Abstract] OR humidity[Title/Abstract] OR season*[Title/Abstract] OR climate[Title/Abstract])",
+   "epmc": "TITLE_ABS:\"parkrun\" AND (TITLE_ABS:\"weather\" OR TITLE_ABS:\"temperature\" OR TITLE_ABS:\"precipitation\" OR TITLE_ABS:\"rainfall\" OR TITLE_ABS:\"humidity\" OR TITLE_ABS:\"seasonal\" OR TITLE_ABS:\"climate\")",
+   "openalex": "title_and_abstract.search:parkrun,title_and_abstract.search:weather",
+   "crossref": null
+  },
+  {
+   "id": "D1",
+   "theme": "Course geometry, elevation, gradient, terrain (parkrun)",
+   "pubmed": "(\"parkrun\"[Title/Abstract] OR \"park run\"[Title/Abstract]) AND (elevation[Title/Abstract] OR gradient[Title/Abstract] OR course[Title/Abstract] OR terrain[Title/Abstract] OR topography[Title/Abstract])",
+   "epmc": "TITLE_ABS:\"parkrun\" AND (TITLE_ABS:\"elevation\" OR TITLE_ABS:\"gradient\" OR TITLE_ABS:\"course\" OR TITLE_ABS:\"terrain\" OR TITLE_ABS:\"topography\")",
+   "openalex": "title_and_abstract.search:parkrun,title_and_abstract.search:elevation",
+   "crossref": null
+  },
+  {
+   "id": "D2",
+   "theme": "Parameter transfer — marathon / road race and environment",
+   "pubmed": "(marathon[Title/Abstract] OR \"road race\"[Title/Abstract] OR \"distance running\"[Title/Abstract]) AND (\"wet bulb\"[Title/Abstract] OR WBGT[Title/Abstract] OR \"course elevation\"[Title/Abstract] OR gradient[Title/Abstract] OR \"race time\"[Title/Abstract])",
+   "epmc": "TITLE_ABS:\"marathon\" AND (TITLE_ABS:\"wet bulb\" OR TITLE_ABS:\"WBGT\" OR TITLE_ABS:\"course elevation\" OR TITLE_ABS:\"gradient\" OR TITLE_ABS:\"temperature\")",
+   "openalex": "title_and_abstract.search:marathon,title_and_abstract.search:weather",
+   "crossref": null
+  },
+  {
+   "id": "E",
+   "theme": "Socioeconomic, demographic and ethnic correlates",
+   "pubmed": "(\"parkrun\"[Title/Abstract] OR \"park run\"[Title/Abstract]) AND (deprivation[Title/Abstract] OR socioeconomic[Title/Abstract] OR \"socio-economic\"[Title/Abstract] OR inequalit*[Title/Abstract] OR demographic*[Title/Abstract] OR ethnic*[Title/Abstract] OR \"index of multiple deprivation\"[Title/Abstract])",
+   "epmc": "TITLE_ABS:\"parkrun\" AND (TITLE_ABS:\"deprivation\" OR TITLE_ABS:\"socioeconomic\" OR TITLE_ABS:\"inequality\" OR TITLE_ABS:\"demographic\" OR TITLE_ABS:\"ethnic\")",
+   "openalex": "title_and_abstract.search:parkrun,title_and_abstract.search:deprivation",
+   "crossref": null
+  },
+  {
+   "id": "F",
+   "theme": "Volunteering",
+   "pubmed": "(\"parkrun\"[Title/Abstract] OR \"park run\"[Title/Abstract]) AND (volunteer*[Title/Abstract])",
+   "epmc": "TITLE_ABS:\"parkrun\" AND (TITLE_ABS:\"volunteer\" OR TITLE_ABS:\"volunteering\")",
+   "openalex": "title_and_abstract.search:parkrun,title_and_abstract.search:volunteer",
+   "crossref": null
+  },
+  {
+   "id": "G",
+   "theme": "Tourism, travel and event-location factors",
+   "pubmed": "(\"parkrun\"[Title/Abstract] OR \"park run\"[Title/Abstract]) AND (tourism[Title/Abstract] OR tourist*[Title/Abstract] OR travel[Title/Abstract] OR \"location\"[Title/Abstract] OR \"destination\"[Title/Abstract])",
+   "epmc": "TITLE_ABS:\"parkrun\" AND (TITLE_ABS:\"tourism\" OR TITLE_ABS:\"travel\" OR TITLE_ABS:\"location\" OR TITLE_ABS:\"destination\")",
+   "openalex": "title_and_abstract.search:parkrun,title_and_abstract.search:tourism",
+   "crossref": null
+  }
+ ]
+}
