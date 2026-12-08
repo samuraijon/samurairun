@@ -1,0 +1,761 @@
+{
+ "generated": "2026-12-08",
+ "year": 2025,
+ "method": "CDX enumeration of /results/ captures, exact-timestamp replay (id_), table parse; names hashed and discarded",
+ "bounds": {
+  "maxPerEvent": 40,
+  "spacingSeconds": 0.8
+ },
+ "events": [
+  {
+   "slug": "amager",
+   "domain": "www.parkrun.dk",
+   "attempts": [],
+   "status": "no captures",
+   "detail": "CDX holds no 2025 /results/ capture for www.parkrun.dk/amager"
+  },
+  {
+   "slug": "banstead",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250123230828",
+     "url": "https://www.parkrun.org.uk/banstead/results/835/",
+     "date": "2024-09-21",
+     "number": 835,
+     "rows": 173,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250717012622",
+     "url": "https://www.parkrun.org.uk/banstead/results/878/",
+     "date": "2025-07-12",
+     "number": 878,
+     "rows": 332,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251017113407",
+     "url": "https://www.parkrun.org.uk/banstead/results/891/",
+     "date": "2025-10-11",
+     "number": 891,
+     "rows": 184,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "brockwell",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250716023529",
+     "url": "https://www.parkrun.org.uk/brockwell/results/640/",
+     "date": "2025-07-05",
+     "number": 640,
+     "rows": 297,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "bromley",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [],
+   "status": "no captures",
+   "detail": "CDX holds no 2025 /results/ capture for www.parkrun.org.uk/bromley"
+  },
+  {
+   "slug": "bushy",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20251230185213",
+     "url": "https://www.parkrun.org.uk/bushy/results/746/",
+     "date": "2018-08-04",
+     "number": 746,
+     "rows": 949,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250723032858",
+     "url": "https://www.parkrun.org.uk/bushy/results/870/",
+     "date": "2022-04-02",
+     "number": 870,
+     "rows": 878,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123234628",
+     "url": "https://www.parkrun.org.uk/bushy/results/923/",
+     "date": "2023-03-25",
+     "number": 923,
+     "rows": 1098,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20251105150928",
+     "url": "https://www.parkrun.org.uk/bushy/results/1008/",
+     "date": "2024-10-26",
+     "number": 1008,
+     "rows": 1494,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250716112124",
+     "url": "https://www.parkrun.org.uk/bushy/results/1045/",
+     "date": "2025-07-12",
+     "number": 1045,
+     "rows": 1381,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230010348",
+     "url": "https://www.parkrun.org.uk/bushy/results/1052/",
+     "date": "2025-08-30",
+     "number": 1052,
+     "rows": 1760,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "coventry",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250920153836",
+     "url": "https://www.parkrun.org.uk/coventry/results/712/",
+     "verdict": "fetch failed",
+     "status": 404
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "finsbury",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250223110604",
+     "url": "https://www.parkrun.org.uk/finsbury/results/566/",
+     "date": "2022-11-05",
+     "number": 566,
+     "rows": 432,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250225233134",
+     "url": "https://www.parkrun.org.uk/finsbury/results/567/",
+     "date": "2022-11-12",
+     "number": 567,
+     "rows": 459,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250225152602",
+     "url": "https://www.parkrun.org.uk/finsbury/results/569/",
+     "date": "2022-11-26",
+     "number": 569,
+     "rows": 443,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250223110620",
+     "url": "https://www.parkrun.org.uk/finsbury/results/583/",
+     "date": "2023-03-04",
+     "number": 583,
+     "rows": 504,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250223222207",
+     "url": "https://www.parkrun.org.uk/finsbury/results/593/",
+     "date": "2023-05-27",
+     "number": 593,
+     "rows": 531,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250722233959",
+     "url": "https://www.parkrun.org.uk/finsbury/results/685/",
+     "date": "2025-05-24",
+     "number": 685,
+     "rows": 642,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250722234245",
+     "url": "https://www.parkrun.org.uk/finsbury/results/689/",
+     "date": "2025-06-21",
+     "number": 689,
+     "rows": 707,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013753",
+     "url": "https://www.parkrun.org.uk/finsbury/results/710/",
+     "date": "2025-12-27",
+     "number": 710,
+     "rows": 243,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "hackneymarshes",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20251230023354",
+     "url": "https://www.parkrun.org.uk/hackneymarshes/results/690/",
+     "date": "2025-01-25",
+     "number": 690,
+     "rows": 406,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251228005902",
+     "url": "https://www.parkrun.org.uk/hackneymarshes/results/737/",
+     "date": "2025-12-20",
+     "number": 737,
+     "rows": 319,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "kingston",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250123232524",
+     "url": "https://www.parkrun.org.uk/kingston/results/652/",
+     "date": "2024-03-09",
+     "number": 652,
+     "rows": 414,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250716112125",
+     "url": "https://www.parkrun.org.uk/kingston/results/721/",
+     "date": "2025-07-12",
+     "number": 721,
+     "rows": 367,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "plymvalley",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250722185741",
+     "url": "https://www.parkrun.org.uk/plymvalley/results/245/",
+     "date": "2017-05-13",
+     "number": 245,
+     "rows": 204,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250722185730",
+     "url": "https://www.parkrun.org.uk/plymvalley/results/303/",
+     "date": "2018-06-23",
+     "number": 303,
+     "rows": 214,
+     "verdict": "capture out of year"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "preston",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250125222837",
+     "url": "https://www.parkrun.org.uk/preston/results/207/",
+     "date": "2016-07-16",
+     "number": 207,
+     "rows": 245,
+     "verdict": "capture out of year"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "reading",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250323144339",
+     "url": "https://www.parkrun.org.uk/reading/results/655/",
+     "date": "2025-03-22",
+     "number": 655,
+     "rows": 195,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250330115540",
+     "url": "https://www.parkrun.org.uk/reading/results/656/",
+     "date": "2025-03-29",
+     "number": 656,
+     "rows": 385,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250716121627",
+     "url": "https://www.parkrun.org.uk/reading/results/669/",
+     "date": "2025-07-12",
+     "number": 669,
+     "rows": 347,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250719110149",
+     "url": "https://www.parkrun.org.uk/reading/results/670/",
+     "date": "2025-07-19",
+     "number": 670,
+     "rows": 201,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250920125803",
+     "url": "https://www.parkrun.org.uk/reading/results/678/",
+     "verdict": "fetch failed",
+     "status": 404
+    },
+    {
+     "capture": "20250920151020",
+     "url": "https://www.parkrun.org.uk/reading/results/679/",
+     "verdict": "fetch failed",
+     "status": 404
+    },
+    {
+     "capture": "20250928181311",
+     "url": "https://www.parkrun.org.uk/reading/results/680/",
+     "verdict": "fetch failed",
+     "status": 404
+    },
+    {
+     "capture": "20251006111159",
+     "url": "https://www.parkrun.org.uk/reading/results/681/",
+     "date": "2025-10-04",
+     "number": 681,
+     "rows": 276,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230202243",
+     "url": "https://www.parkrun.org.uk/reading/results/693/",
+     "date": "2025-12-25",
+     "number": 693,
+     "rows": 154,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "richmond",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20251230210351",
+     "url": "https://www.parkrun.org.uk/richmond/results/853/",
+     "date": "2025-03-15",
+     "number": 853,
+     "rows": 522,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "southampton",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250723030827",
+     "url": "https://www.parkrun.org.uk/southampton/results/499/",
+     "date": "2023-06-17",
+     "number": 499,
+     "rows": 790,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250216222352",
+     "url": "https://www.parkrun.org.uk/southampton/results/511/",
+     "date": "2023-09-16",
+     "number": 511,
+     "rows": 832,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250216222845",
+     "url": "https://www.parkrun.org.uk/southampton/results/512/",
+     "date": "2023-09-23",
+     "number": 512,
+     "rows": 829,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250216223233",
+     "url": "https://www.parkrun.org.uk/southampton/results/514/",
+     "date": "2023-10-07",
+     "number": 514,
+     "rows": 802,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250216223609",
+     "url": "https://www.parkrun.org.uk/southampton/results/519/",
+     "date": "2023-11-11",
+     "number": 519,
+     "rows": 970,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250216223825",
+     "url": "https://www.parkrun.org.uk/southampton/results/534/",
+     "date": "2024-02-10",
+     "number": 534,
+     "rows": 1071,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250216223833",
+     "url": "https://www.parkrun.org.uk/southampton/results/542/",
+     "date": "2024-04-06",
+     "number": 542,
+     "rows": 864,
+     "verdict": "capture out of year"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "stpeters",
+   "domain": "www.parkrun.com.au",
+   "attempts": [
+    {
+     "capture": "20250123225435",
+     "url": "https://www.parkrun.com.au/stpeters/results/476/",
+     "date": "2022-07-30",
+     "number": 476,
+     "rows": 219,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250224032324",
+     "url": "https://www.parkrun.com.au/stpeters/results/499/",
+     "date": "2023-01-01",
+     "number": 499,
+     "rows": 247,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250419190924",
+     "url": "https://www.parkrun.com.au/stpeters/results/611/",
+     "date": "2025-02-08",
+     "number": 611,
+     "rows": 537,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  },
+  {
+   "slug": "townmoor",
+   "domain": "www.parkrun.org.uk",
+   "attempts": [
+    {
+     "capture": "20250124195512",
+     "url": "https://www.parkrun.org.uk/townmoor/results/543/",
+     "date": "2022-06-04",
+     "number": 543,
+     "rows": 436,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250124200412",
+     "url": "https://www.parkrun.org.uk/townmoor/results/583/",
+     "date": "2023-05-27",
+     "number": 583,
+     "rows": 516,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123212725",
+     "url": "https://www.parkrun.org.uk/townmoor/results/612/",
+     "date": "2024-02-24",
+     "number": 612,
+     "rows": 440,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250124201451",
+     "url": "https://www.parkrun.org.uk/townmoor/results/616/",
+     "date": "2024-03-23",
+     "number": 616,
+     "rows": 422,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123212419",
+     "url": "https://www.parkrun.org.uk/townmoor/results/617/",
+     "date": "2024-03-30",
+     "number": 617,
+     "rows": 430,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123212409",
+     "url": "https://www.parkrun.org.uk/townmoor/results/626/",
+     "date": "2024-06-01",
+     "number": 626,
+     "rows": 600,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123212358",
+     "url": "https://www.parkrun.org.uk/townmoor/results/630/",
+     "date": "2024-08-10",
+     "number": 630,
+     "rows": 429,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123212334",
+     "url": "https://www.parkrun.org.uk/townmoor/results/631/",
+     "date": "2024-08-17",
+     "number": 631,
+     "rows": 455,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123212122",
+     "url": "https://www.parkrun.org.uk/townmoor/results/632/",
+     "date": "2024-08-24",
+     "number": 632,
+     "rows": 436,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123212035",
+     "url": "https://www.parkrun.org.uk/townmoor/results/633/",
+     "date": "2024-08-31",
+     "number": 633,
+     "rows": 445,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123212035",
+     "url": "https://www.parkrun.org.uk/townmoor/results/635/",
+     "date": "2024-09-14",
+     "number": 635,
+     "rows": 563,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123211709",
+     "url": "https://www.parkrun.org.uk/townmoor/results/643/",
+     "date": "2024-11-09",
+     "number": 643,
+     "rows": 545,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123211719",
+     "url": "https://www.parkrun.org.uk/townmoor/results/647/",
+     "date": "2024-12-21",
+     "number": 647,
+     "rows": 356,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123210455",
+     "url": "https://www.parkrun.org.uk/townmoor/results/648/",
+     "date": "2024-12-28",
+     "number": 648,
+     "rows": 457,
+     "verdict": "capture out of year"
+    },
+    {
+     "capture": "20250123210450",
+     "url": "https://www.parkrun.org.uk/townmoor/results/649/",
+     "date": "2025-01-04",
+     "number": 649,
+     "rows": 605,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250123210444",
+     "url": "https://www.parkrun.org.uk/townmoor/results/650/",
+     "date": "2025-01-18",
+     "number": 650,
+     "rows": 595,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250419184433",
+     "url": "https://www.parkrun.org.uk/townmoor/results/655/",
+     "date": "2025-03-01",
+     "number": 655,
+     "rows": 475,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250419184437",
+     "url": "https://www.parkrun.org.uk/townmoor/results/660/",
+     "date": "2025-04-12",
+     "number": 660,
+     "rows": 552,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250419184524",
+     "url": "https://www.parkrun.org.uk/townmoor/results/661/",
+     "date": "2025-04-19",
+     "number": 661,
+     "rows": 475,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20250716023534",
+     "url": "https://www.parkrun.org.uk/townmoor/results/669/",
+     "date": "2025-07-05",
+     "number": 669,
+     "rows": 476,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013747",
+     "url": "https://www.parkrun.org.uk/townmoor/results/673/",
+     "date": "2025-08-30",
+     "number": 673,
+     "rows": 529,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013242",
+     "url": "https://www.parkrun.org.uk/townmoor/results/674/",
+     "date": "2025-09-06",
+     "number": 674,
+     "rows": 849,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013331",
+     "url": "https://www.parkrun.org.uk/townmoor/results/675/",
+     "date": "2025-09-13",
+     "number": 675,
+     "rows": 603,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013233",
+     "url": "https://www.parkrun.org.uk/townmoor/results/677/",
+     "date": "2025-09-27",
+     "number": 677,
+     "rows": 606,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013231",
+     "url": "https://www.parkrun.org.uk/townmoor/results/678/",
+     "date": "2025-10-04",
+     "number": 678,
+     "rows": 601,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013214",
+     "url": "https://www.parkrun.org.uk/townmoor/results/679/",
+     "date": "2025-10-11",
+     "number": 679,
+     "rows": 577,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013313",
+     "url": "https://www.parkrun.org.uk/townmoor/results/680/",
+     "date": "2025-10-18",
+     "number": 680,
+     "rows": 588,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013159",
+     "url": "https://www.parkrun.org.uk/townmoor/results/681/",
+     "date": "2025-10-25",
+     "number": 681,
+     "rows": 546,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013007",
+     "url": "https://www.parkrun.org.uk/townmoor/results/682/",
+     "date": "2025-11-01",
+     "number": 682,
+     "rows": 646,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230012915",
+     "url": "https://www.parkrun.org.uk/townmoor/results/683/",
+     "date": "2025-11-08",
+     "number": 683,
+     "rows": 627,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230013014",
+     "url": "https://www.parkrun.org.uk/townmoor/results/685/",
+     "date": "2025-11-29",
+     "number": 685,
+     "rows": 588,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230012934",
+     "url": "https://www.parkrun.org.uk/townmoor/results/686/",
+     "date": "2025-12-06",
+     "number": 686,
+     "rows": 502,
+     "verdict": "duplicate of held week"
+    },
+    {
+     "capture": "20251230012848",
+     "url": "https://www.parkrun.org.uk/townmoor/results/687/",
+     "date": "2025-12-13",
+     "number": 687,
+     "rows": 422,
+     "verdict": "duplicate of held week"
+    }
+   ],
+   "status": "no new weeks",
+   "detail": "every candidate was a duplicate, unusable, or failed"
+  }
+ ]
+}

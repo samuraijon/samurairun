@@ -772,14 +772,15 @@ dataset carries `needs-review` until the redistribution question is settled. The
 enforced in code (`data/real/panel-2025.json`'s `release_rules`, checked by `qa:panel`),
 not in prose.
 
-**Results harvest, executed.** 16 events, 24 event-weeks, 12,688 de-identified rows from
-Internet Archive captures, retrieved 2026-12-07/08. `pipeline/src/panel.py` reduces them to
+**Results harvest, executed.** The first pass inherited 16 events, 24 event-weeks and
+12,688 rows; the D-006 sweep (§15.12) widened this to 46 event-weeks and 24,363 rows. `pipeline/src/panel.py` reduces them to
 `data/real/panel-2025.json`; completeness is checked against each page's own finisher count
 (> 2 % disagreement marks the capture unusable). One harvest defect was found and handled:
 St Peters filed two weeks' rows under a single event number, so rows are grouped by date.
 
-**What the panel can support.** 24 of 832 possible event-weeks (2.9 %), three events with
-three or more weeks. Field sizes, finish-time quantiles, first-timer/PB/sex shares, and a
+**What the panel can support.** 46 of 832 possible event-weeks (5.5 %), five events with
+three or more weeks. Still a cross-section: no event has more than 19 captured Saturdays of
+52, so season trends and within-panel hazards remain unsupported. Field sizes, finish-time quantiles, first-timer/PB/sex shares, and a
 descriptive field-size vs median-time correlation are publishable. Within-panel return
 hazards, season trends, and anything about the 808 unarchived event-weeks are not.
 
@@ -799,6 +800,50 @@ captured Saturday, finish-time p10–median–p90 by event, first-timer/PB/sex s
 and exclusions, and the ERA5 temperature and start-hour solar-elevation joins for London
 and Brisbane. The Openness section's previous sentence that "none of it appears on this
 site" was false the moment this shipped and was corrected in the same commit.
+
+### 15.12 Decision D-006 — the sweep and rung 2, authorised before execution
+
+The first D-005 pass published 24 event-weeks from a harvest it inherited; it did not run
+a sweep of its own, and geometry stopped at `network=parkrun` relations. Both gaps are
+authorised here, before either is run, with their bounds fixed in advance.
+
+**Extension 1 — a bounded sweep.** Targets: the 16 events already held. Window: 2025 only.
+Bounds: at most 40 result pages per event, 0.8 s between archive requests, exact-timestamp
+replay (`id_`), never a request to a parkrun host. A CDX probe found 79 distinct 2025
+result pages across those events, so the sweep terminates on exhausted candidates, not on a
+coverage target. Every target gets a verdict in `harvest-2025-verdicts.json`: `captured`,
+`no captures`, `capture unusable`, or `fetch failed`. Parsing keeps the existing row shape
+(name and club discarded, salted hash retained) and the panel keeps its date-based row
+grouping and 2 % completeness tolerance.
+
+**Extension 2 — geometry rung 2.** For all 16 events, discover not only `network=parkrun`
+relations but named `route=running|fitness_trail` routes within 3 km, assemble them with the
+same endpoint-continuity rule, and cross-check any in-band loop against the archived
+`/course/` page's stated lap count or distance. The publication rule is unchanged and now
+explicit: **a shape may be published only if its measured length is within 5,000 m ± 2 %
+(after any lap multiplication) and its source terms permit redistribution.** OSM/ODbL
+qualifies with attribution; parkrun page text and third-party GPX libraries do not, so they
+are recorded as verdicts and never republished. Where no candidate exists, the row records
+the measured distance of the nearest candidate and why it failed — `no relation`,
+`open path`, `disjoint members`, `wrong event`, or `source terms`.
+
+**Execution record (D-006).** Three sweeps were needed because the first two exposed defects
+in the harvester rather than in the archive: pages whose time cell carries a trailing "New
+PB!" badge defeated the time regex, and some captures replay with `Content-Encoding: gzip`
+left on, so the parser saw binary. Both were fixed (compact-value extraction; gzip
+detection), plus an out-of-year guard — early Bushy/Townmoor captures legitimately contain
+2024/2022 result pages. Final sweep result: 46 event-weeks held across 16 targets, up from
+24; Townmoor alone contributes 19. Per-target verdicts in `harvest-2025-verdicts.json`:
+`captured` (with weeks), `no captures` (Bromley, Amager — CDX holds none for 2025),
+`capture out of year`, `capture unusable`, `fetch failed` (archive throttling after four
+retries, recorded rather than retried forever). Rung 2 geometry ran for all 16 events: 14
+produced a measured candidate and 2 had none; every candidate failed the band or the
+source test, so nothing was published (Kingston 7,170 m disjoint, Preston 5,273 m disjoint,
+Reading's nearest route 39 km, Southampton 34 km, Banstead 80 km and 1.8 km off-coordinate,
+Finsbury/Richmond matched master relations with no way geometry).
+
+Nothing in this decision widens scope: no additional events, no Save Page Now, no CAPTCHA,
+no person-level publication.
 
 ---
 

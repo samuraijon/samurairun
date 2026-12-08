@@ -6,7 +6,7 @@
  },
  "assets": [
   {
-   "url": "http://127.0.0.1:4173/assets/index-C9Z5soPk.js",
+   "url": "http://127.0.0.1:4173/assets/index-Dd0VWLUz.js",
    "status": 200,
    "type": "text/javascript"
   },
@@ -39,9 +39,9 @@
   },
   {
    "id": "archive",
-   "height": 2910,
-   "textLength": 5287,
-   "heading": "Fourteen events,\ntwenty-four Saturdays.",
+   "height": 3408,
+   "textLength": 5930,
+   "heading": "14 events,\n46 captured Saturdays.",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
@@ -50,7 +50,7 @@
   {
    "id": "open",
    "height": 2176,
-   "textLength": 5258,
+   "textLength": 5263,
    "heading": "The data is public.\nIt is not open.",
    "headingVisible": true,
    "opacity": 1,

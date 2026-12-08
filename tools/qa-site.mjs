@@ -122,7 +122,7 @@ note(
 const EXPECTED = {
   top: [/Samurai[\s\S]{0,4}Run/i, /parkrun/i, /five-kilometre/i],
   sample: [/12,688|archived/i, /2025/i],
-  archive: [/12,688/i, /event-week|Saturdays/i],
+  archive: [/24,363/i, /event-week|Saturdays/i],
   open: [/licen[cs]e|scrap|archive/i],
   variables: [/variable|CDS|feature/i],
   terrain: [/CDS|gradient|geometry/i],

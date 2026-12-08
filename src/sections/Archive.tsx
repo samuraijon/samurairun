@@ -73,12 +73,12 @@ export function Archive() {
       eyebrow="Real results · 2025 archive panel"
       title={
         <>
-          Fourteen events,
+          {ARCHIVE_TOTALS.events} events,
           <br />
-          twenty-four Saturdays.
+          {ARCHIVE_TOTALS.weeks} captured Saturdays.
         </>
       }
-      lede="The four-event sample in section 01 was a pilot. This is the harvest behind it: every 2025 results page the Internet Archive had captured for sixteen parkruns, parsed to de-identified rows and reduced to event-week aggregates here. Two of the sixteen (Coventry, Preston) returned no captures, so fourteen contribute. It is still a sample — 24 of 832 possible event-weeks — and every panel below says so."
+      lede={`The four-event sample in section 01 was a pilot. This is the harvest behind it: every 2025 results page the Internet Archive holds for ${ARCHIVE_TOTALS.eventsAttempted} parkruns, replayed this pass and parsed to de-identified rows, then reduced to event-week aggregates here. ${ARCHIVE_TOTALS.eventsAttempted - ARCHIVE_TOTALS.events} of those events returned nothing usable, so ${ARCHIVE_TOTALS.events} contribute. It is still a sample — ${ARCHIVE_TOTALS.weeks} of ${ARCHIVE_TOTALS.eventsAttempted * ARCHIVE.coverage.saturdaysInYear} possible event-weeks — and every panel below says so.`}
     >
       <div className="grid grid--4 grid--stats" style={{ gap: 18, marginBottom: 20 }}>
         <Stat
@@ -96,7 +96,7 @@ export function Archive() {
         <Stat
           value={pct(ARCHIVE_TOTALS.shareOfSeason)}
           label="of a full season"
-          note={`24 of ${ARCHIVE_TOTALS.eventsAttempted * ARCHIVE.coverage.saturdaysInYear} event-weeks`}
+          note={`${ARCHIVE_TOTALS.weeks} of ${ARCHIVE_TOTALS.eventsAttempted * ARCHIVE.coverage.saturdaysInYear} event-weeks`}
           provenance="derived"
           accent
         />

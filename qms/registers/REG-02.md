@@ -25,7 +25,7 @@ conservative reading is applied.
 | L4 | UK GDPR / Data Protection Act 2018 | Personal data must be lawful, minimised, retained no longer than necessary | Pseudonymous panel; no identifiers at rest; DPIA; retention and destruction schedule | DPIA required before collection, QP-18 |
 | L5 | Research ethics | Research on public data still needs a proportionate ethics position | Internal ethics note; no participant contact; no re-identification attempt | Pending before collection |
 | L6 | Open-Meteo terms / CC-BY 4.0 | Free tier is non-commercial; attribution required | Attribution on every figure; cached; no commercial use | Recorded |
-| L7 | OpenStreetMap ODbL 1.0 | Share-alike on derived databases | No OSM-derived database published in this phase | Recorded |
+| L7 | OpenStreetMap ODbL 1.0 | Share-alike on derived databases | No OSM-derived database published: rung 1 and rung 2 tried all 16 events, none passed the 5 km ± 2 % band (D-006, `data/courses/index.json`) | Recorded |
 | L8 | Internet Archive terms and automated-access guidance | Rate limits and 429 protections; bulk use should be identified and polite | Sequential, identified, paced, stop rule; contact recorded before bulk run | Recorded, D-002 |
 | L9 | Open Government Licence (ONS), ABS, ACS | Attribution | Attribution where used | Recorded |
 | L10 | parkrun brand guidance | "parkrun" one word, lower-case p, including sentence start | Applied on site and in papers | Recorded |

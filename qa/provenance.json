@@ -1,7 +1,7 @@
 {
  "registry": "data/provenance.json",
  "datasets": 11,
- "files": 50,
+ "files": 51,
  "byOpenness": {
   "open": 3,
   "needs-review": 8
@@ -60,6 +60,11 @@
   {
    "id": "parkrun-archive-harvest",
    "glob": "data/parkrun/archive/harvest-2025-summary.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/harvest-2025-verdicts.json",
    "files": 1
   },
   {

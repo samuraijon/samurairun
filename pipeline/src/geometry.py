@@ -39,6 +39,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import re
 import sys
 import time
 import urllib.error
@@ -63,7 +64,14 @@ TARGET_LENGTH_M = 5000.0
 LENGTH_TOLERANCE_M = 100.0
 CLOSURE_TOLERANCE_M = 50.0
 MAX_LAPS = 4
-SEARCH_RADIUS_M = 2500
+SEARCH_RADIUS_M = 3000
+WAYBACK_CDX = "http://web.archive.org/cdx/search/cdx"
+
+# Rung 2 widens the candidate set beyond `network=parkrun`: a running or
+# fitness-trail route whose name matches the event, or whose geometry sits on
+# the event, can still be the course.  Everything found this way is judged by
+# the same 5 km band, so widening discovery cannot widen acceptance.
+ROUTE_TAGS = ("running", "fitness_trail")
 
 Point = tuple[float, float]
 
@@ -279,10 +287,12 @@ def discover_batch(sites: Sequence["Site"]) -> dict[str, list[dict[str, Any]]]:
 def _bbox_candidates(site: "Site") -> list[dict[str, Any]]:
     """Relations touching a small bbox, from the OSM map API.
 
-    This is the reliable path: one request, a few hundred kB, no mirror lottery.
-    The bbox is halved once if the area is too dense for the API's node limit.
+    Rung 1 looked only for the word *parkrun* in the tags.  Rung 2 also keeps
+    named running/fitness-trail routes, because most parkrun courses are mapped
+    as ordinary running routes rather than as parkrun relations.
     """
-    for delta in (0.012, 0.006, 0.003):
+    needle = site.slug.replace("-", "").replace("_", "").lower()
+    for delta in (0.02, 0.012, 0.006, 0.003):
         bbox = f"{site.lon - delta},{site.lat - delta},{site.lon + delta},{site.lat + delta}"
         try:
             root = ET.fromstring(_get(f"{OSM_API}/map?bbox={bbox}"))
@@ -296,34 +306,49 @@ def _bbox_candidates(site: "Site") -> list[dict[str, Any]]:
         for relation in root.findall("relation"):
             tags = {t.get("k"): t.get("v") for t in relation.findall("tag")}
             blob = " ".join(str(v) for v in tags.values()).lower()
+            name = str(tags.get("name", "")).lower().replace(" ", "").replace("-", "")
+            route = str(tags.get("route", ""))
+            matched_by = None
             if "parkrun" in blob:
-                found.append({"type": "relation", "id": int(relation.get("id") or 0), "tags": tags})
+                matched_by = "parkrun-tag"
+            elif needle and needle in name:
+                matched_by = "name-match"
+            elif route in ROUTE_TAGS:
+                matched_by = f"route={route}"
+            if matched_by:
+                found.append(
+                    {"type": "relation", "id": int(relation.get("id") or 0), "tags": tags, "matched_by": matched_by}
+                )
         if found:
             return found
     return []
 
 
-def _relation_candidates(site: "Site") -> list[dict[str, Any]]:
-    """Find parkrun route relations near the event's published coordinate."""
+def _relation_candidates(site: "Site") -> tuple[list[dict[str, Any]], bool]:
+    """Find candidate route relations near the event's published coordinate.
+
+    Returns the candidates and whether discovery actually ran, so a mirror
+    outage is reported as an outage rather than as "nothing mapped here".
+    """
     found = _bbox_candidates(site)
     if found:
-        return found
+        return found, True
     queries = (
         f'[out:json][timeout:60];relation(around:{SEARCH_RADIUS_M},{site.lat},{site.lon})["network"="parkrun"];out tags center;',
         f'[out:json][timeout:60];relation(around:{SEARCH_RADIUS_M},{site.lat},{site.lon})["name"~"parkrun",i];out tags center;',
+        f'[out:json][timeout:60];relation(around:800,{site.lat},{site.lon})["route"~"running|fitness_trail"];out tags center;',
     )
-    # One mirror, one attempt: Overpass is a fallback here, not the workhorse.
+    reachable = False
     for query in queries:
         payload = _overpass(query, attempts_per_mirror=1, mirrors=OVERPASS_MIRRORS[:1])
-        if not payload:
+        if payload is None:
             continue
+        reachable = True
         elements = payload.get("elements") or []
         if elements:
-            return elements
+            return elements, True
         time.sleep(1.0)
-
-    # Last resort: a small bbox from the OSM API, scanned for parkrun tags.
-    return []
+    return [], reachable
 
 
 def _choose(candidates: Sequence[dict[str, Any]], site: "Site") -> dict[str, Any] | None:
@@ -362,6 +387,80 @@ def _choose(candidates: Sequence[dict[str, Any]], site: "Site") -> dict[str, Any
     if not candidates:
         return None
     return sorted(candidates, key=score)[0]
+
+
+LAP_WORDS = {
+    "one": 1,
+    "two": 2,
+    "three": 3,
+    "four": 4,
+    "single": 1,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+}
+
+
+def _plain_text(html: str) -> str:
+    text = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", html, flags=re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text)
+
+
+def course_facts(site: "Site") -> dict[str, Any]:
+    """Lap count and distance from the event's own archived course page.
+
+    Used only as an independent check on the geometry's lap inference: the page
+    is read, two numbers are extracted, and no page text is stored.  If the
+    event states its lap structure and the geometry disagrees, the geometry is
+    wrong — parkrun measures the course, we do not.
+    """
+    if not site.domain:
+        return {"checked": False, "reason": "no domain recorded"}
+    page = f"https://{site.domain}/{site.slug}/course/"
+    params = urllib.parse.urlencode(
+        {
+            "url": page,
+            "output": "json",
+            "from": "2024",
+            "to": "2026",
+            "filter": "statuscode:200",
+            "limit": "-5",
+            "fl": "timestamp,original",
+        }
+    )
+    try:
+        rows = json.loads(_get(f"{WAYBACK_CDX}?{params}", timeout=60))
+    except Exception:
+        return {"checked": False, "reason": "cdx unavailable"}
+    rows = rows[1:] if rows else []
+    if not rows:
+        return {"checked": False, "reason": "no archived course page"}
+    timestamp, original = rows[-1][0], rows[-1][1]
+    replay = f"https://web.archive.org/web/{timestamp}id_/{original}"
+    try:
+        html = _get(replay, timeout=60).decode("utf-8", "replace")
+    except Exception:
+        return {"checked": False, "reason": "course page fetch failed", "capture": timestamp}
+    text = _plain_text(html)
+    laps = None
+    match = re.search(r"\b(one|two|three|four|single|[1-4])\s*(?:laps?|loops?|circuits?)\b", text, re.I)
+    if match:
+        laps = LAP_WORDS.get(match.group(1).lower())
+    distance_km = None
+    km = re.search(r"\b(\d(?:[.,]\d+)?)\s*km\b", text, re.I)
+    if km:
+        try:
+            distance_km = float(km.group(1).replace(",", "."))
+        except ValueError:
+            distance_km = None
+    return {
+        "checked": True,
+        "capture": timestamp,
+        "laps": laps,
+        "distance_km": distance_km,
+    }
 
 
 def _fetch_relation_parts(relation_id: int) -> tuple[ET.Element, dict[str, list[str]], dict[str, Point]]:
@@ -410,14 +509,26 @@ class Site:
     slug: str
     lat: float
     lon: float
+    domain: str = ""
 
 
 def _sites(frame_path: Path, harvest_dir: Path, only: Iterable[str] | None) -> list[Site]:
     frame = json.loads(frame_path.read_text())
     coords = {e["slug"]: (float(e["lat"]), float(e["lon"])) for e in frame.get("events", [])}
-    slugs = sorted(p.stem for p in harvest_dir.glob("*.json"))
+    domains: dict[str, str] = {}
+    slugs: list[str] = []
+    for path in sorted(harvest_dir.glob("*.json")):
+        slugs.append(path.stem)
+        try:
+            domains[path.stem] = str(json.loads(path.read_text()).get("domain") or "")
+        except Exception:
+            pass
     wanted = set(only) if only else set(slugs)
-    return [Site(slug=s, lat=coords[s][0], lon=coords[s][1]) for s in sorted(wanted) if s in coords]
+    return [
+        Site(slug=s, lat=coords[s][0], lon=coords[s][1], domain=domains.get(s, ""))
+        for s in sorted(wanted)
+        if s in coords
+    ]
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -448,21 +559,26 @@ def main(argv: Sequence[str] | None = None) -> int:
         row: dict[str, Any] = {
             "slug": site.slug,
             "status": "rejected",
-            "reason": "no parkrun relation found within 2.5 km",
+            "reason": "no parkrun or running-route relation within 3 km",
+            "rung": 2,
             "relation_id": None,
             "length_m": None,
             "loop_length_m": None,
             "closure_m": None,
             "laps": None,
             "points": 0,
-            "method": "osm-relation",
+            "method": "osm-relation-or-running-route",
+            "source_terms": "ODbL 1.0 (OpenStreetMap contributors) — redistributable with attribution",
+            "course_page": None,
             "retrieved": date.today().isoformat(),
             "licence": "ODbL 1.0 (OpenStreetMap contributors)",
             "review": "needs-review",
         }
 
         try:
-            candidates = _relation_candidates(site)
+            candidates, discovery_ok = _relation_candidates(site)
+            if not candidates and not discovery_ok:
+                row["reason"] = "no relation found; overpass mirrors unavailable (not evidence of absence)"
             chosen = _choose(candidates, site)
             if chosen:
                 relation_id = int(chosen["id"])
@@ -475,8 +591,9 @@ def main(argv: Sequence[str] | None = None) -> int:
                 if relation_name and needle not in relation_name.lower().replace(" ", "").replace("-", ""):
                     row.update(
                         status="rejected",
-                        reason=f"nearest relation is \"{relation_name}\", not this event",
+                        reason=f'no relation for this event within 3 km; nearest is "{relation_name}"',
                         relation_id=relation_id,
+                        matched_by=chosen.get("matched_by"),
                     )
                     index["events"] = [r for r in index["events"] if r["slug"] != site.slug] + [row]
                     index_path.write_text(json.dumps(index, indent=1) + "\n")
@@ -486,32 +603,76 @@ def main(argv: Sequence[str] | None = None) -> int:
                 # Geometry must stand at the event, not merely be the nearest
                 # relation to it.
                 offset = min((haversine_m((site.lat, site.lon), p) for p in points), default=float("inf"))
-                verdict = judge(points, max_join_gap)
-                row["join_gap_m"] = round(max_join_gap, 1)
-                if offset > 1200.0:
+                if not points:
                     verdict = Verdict(
                         "rejected",
-                        f"geometry is {offset:.0f} m from the event coordinate (max 1200 m)",
+                        f"relation {relation_id} returned no usable way geometry "
+                        "(master or incomplete relation)",
+                        0,
+                        0.0,
+                        0.0,
+                        0.0,
+                    )
+                else:
+                    verdict = judge(points, max_join_gap)
+                row["join_gap_m"] = round(max_join_gap, 1)
+                if points and offset > 1200.0:
+                    verdict = Verdict(
+                        "rejected",
+                        f"nearest route measures {verdict.length_m:.0f} m and lies {offset:.0f} m "
+                        f"from the event coordinate (max 1200 m)",
                         0,
                         verdict.length_m,
                         verdict.loop_length_m,
                         verdict.closure_m,
                     )
-                row.update(
-                    status=verdict.status,
-                    reason=verdict.reason,
-                    length_m=round(verdict.length_m, 1),
-                    loop_length_m=round(verdict.loop_length_m, 1),
-                    closure_m=round(verdict.closure_m, 1),
-                    laps=verdict.laps or None,
-                    points=len(points),
+                row["matched_by"] = chosen.get("matched_by") or (
+                    "parkrun-tag" if tags.get("network") == "parkrun" else "route-tag"
                 )
+                row["offset_m"] = round(offset, 1) if math.isfinite(offset) else None
+                row["length_m"] = round(verdict.length_m, 1)
+                row["loop_length_m"] = round(verdict.loop_length_m, 1)
+                row["closure_m"] = round(verdict.closure_m, 1)
+                row["laps"] = verdict.laps or None
+                row["points"] = len(points)
+
+                # Independent check from the event's own archived course page:
+                # if the event says how many laps its course is, and the shape
+                # implies a different number, the shape is not the course.
+                if verdict.status == "accepted":
+                    facts = course_facts(site)
+                    row["course_page"] = facts
+                    stated = facts.get("laps")
+                    stated_km = facts.get("distance_km")
+                    if stated and int(stated) != verdict.laps:
+                        verdict = Verdict(
+                            "rejected",
+                            f"course page states {stated} lap(s); geometry implies {verdict.laps}",
+                            0,
+                            verdict.length_m,
+                            verdict.loop_length_m,
+                            verdict.closure_m,
+                        )
+                    elif stated_km and abs(float(stated_km) * 1000 - verdict.length_m) > LENGTH_TOLERANCE_M:
+                        verdict = Verdict(
+                            "rejected",
+                            f"course page states {stated_km} km; geometry measures {verdict.length_m:.0f} m",
+                            0,
+                            verdict.length_m,
+                            verdict.loop_length_m,
+                            verdict.closure_m,
+                        )
+                    time.sleep(1.0)
+
+                row.update(status=verdict.status, reason=verdict.reason, laps=verdict.laps or None)
                 if verdict.status == "accepted":
                     loop = points if verdict.closure_m > CLOSURE_TOLERANCE_M else points[:-1]
                     repeated: list[Point] = []
                     for lap in range(verdict.laps):
                         repeated.extend(loop if lap == verdict.laps - 1 else loop + [loop[0]])
                     write_gpx(out_dir / f"{site.slug}.gpx", site, _dedupe(repeated), verdict.laps, verdict.length_m, relation_id)
+                elif (out_dir / f"{site.slug}.gpx").exists():
+                    (out_dir / f"{site.slug}.gpx").unlink()
         except Exception as exc:  # one event must never abort the run
             row["reason"] = f"error: {type(exc).__name__}: {exc}"[:200]
 

@@ -1,5 +1,6 @@
 import { Chip, DataTable, Note, Panel, PanelHead, Section, Stat } from "../components/ui";
 import { CORPUS_STATS } from "../lib/corpus";
+import { ARCHIVE_TOTALS } from "../lib/realPanel";
 import { fmtInt } from "../lib/format";
 
 const RUNGS = [
@@ -109,8 +110,9 @@ export function Open() {
             reduced to aggregates and anonymised rows, with names, clubs and personal bests discarded
             at ingestion. Any wider set is read the same way: Internet Archive captures only, one
             Saturday at a time, de-identified at ingestion (decision D-002). The 2025 harvest stands
-            at 16 events and 24 weeks — 12,688 de-identified rows — and that is a cross-section, not a
-            panel. Its <strong>aggregates</strong> are published in section 02, at k ≥ 10, with
+            at {ARCHIVE_TOTALS.events} events and {ARCHIVE_TOTALS.weeks} weeks —{" "}
+            {ARCHIVE_TOTALS.rows.toLocaleString("en-GB")} de-identified rows — and that is a
+            cross-section, not a panel. Its <strong>aggregates</strong> are published in section 02, at k ≥ 10, with
             coverage stated on every chart (decision D-005); its rows stay in the analysis
             environment.
           </p>
@@ -128,9 +130,9 @@ export function Open() {
               <div className="stat__label">What this phase uses</div>
               <p className="note" style={{ marginTop: 6 }}>
                 A de-identified harvest of archived pages: event, date, position, sex, age band, age
-                grade, time and cumulative run count, for 16 events and 24 weeks so far. With one to
-                six weeks per event it is a cross-section, not a panel, and cannot carry the
-                within-panel return hazard. Individual rows never leave the analysis environment;
+                grade, time and cumulative run count, for {ARCHIVE_TOTALS.events} events and{" "}
+                {ARCHIVE_TOTALS.weeks} weeks so far. With one to nineteen weeks per event it is a
+                cross-section, not a panel, and cannot carry the within-panel return hazard. Individual rows never leave the analysis environment;
                 only event-week aggregates, suppressed below ten, are published.
               </p>
             </div>

@@ -79,6 +79,7 @@
         "data/parkrun/archive/harvest-2025-run.json",
         "data/parkrun/archive/harvest-2025-state.json",
         "data/parkrun/archive/harvest-2025-summary.json",
+        "data/parkrun/archive/harvest-2025-verdicts.json",
         "data/parkrun/archive/parkrun-events-2026-11-24.json"
       ],
       "source": "Internet Archive captures of parkrun event pages and the archived parkrun event listing",
@@ -91,7 +92,7 @@
       "kMin": null,
       "retrieved": "2026-12-07",
       "code": "pipeline/parkrun/harvest (collection only)",
-      "notes": "Operational records of the harvest, not analytical data. Aggregates only."
+      "notes": "Operational records of the harvest, not analytical data. The 2026-12-08 D-006 sweep recorded a verdict for all 16 targets (captured / no captures / out of year / unusable / fetch failed) in harvest-2025-verdicts.json; coverage rose from 24 to 46 event-weeks."
     },
     {
       "id": "parkrun-raw-results",
@@ -203,7 +204,7 @@
       "kMin": null,
       "retrieved": "2026-12-08",
       "code": "pipeline/src/geometry.py",
-      "notes": "ODbL share-alike: publishing these files obliges us to license them ODbL; REG-02 L7 says none is published, and nothing has passed QA. 2026-12-08 run over all 16 harvested events: 5 relations found, 0 accepted (Kingston 6,713 m open, Brockwell 3,296 m open, Hackney Marshes disjoint, Finsbury matched Highbury Fields, Delftse Hout 2.66 km loop fails 2 laps), 11 events with no relation within 2.5 km. Verdicts in data/courses/index.json."
+      "notes": "ODbL share-alike: publishing these files obliges us to license them ODbL. Rung 2 (named running/fitness routes within 3 km, course-page lap cross-check) ran for all 16 events on 2026-12-08: 0 accepted. Kingston 7,170 m disjoint, Preston 5,273 m disjoint, Reading 39 km, Southampton 34 km, Banstead 80 km, Finsbury/Richmond master relations with no geometry, Bushy/Townmoor no relation within 3 km, Bromley/Amager no captures-scale candidate. No .gpx is published; REG-02 L7 unchanged."
     },
     {
       "id": "parkrun-archive-panel",
@@ -221,7 +222,7 @@
       "kMin": 10,
       "retrieved": "2026-12-08",
       "code": "pipeline/src/panel.py",
-      "notes": "Aggregates only; rows stay in the git-ignored harvest. Published on the site with the needs-review tag and explicit coverage (24 of 832 event-weeks)."
+      "notes": "Aggregates only; rows stay in the git-ignored harvest. 46 event-weeks / 24,363 rows from 16 targets (D-006 sweep). Published with the needs-review tag and explicit coverage (46 of 832 event-weeks)."
     }
   ]
 }
