@@ -1,0 +1,121 @@
+{
+  "id": "runrepeat-us-5k-age-sex-2018",
+  "label": "US 5K mean finish time by age group and sex, 2018",
+  "scope": "Race finishers at US 5 km road races, 2018, as published. The source states that parkrun 5K data was not included.",
+  "source": {
+    "publisher": "RunRepeat, in collaboration with the IAAF",
+    "pageTitle": "133 stats on 5K running races in the US",
+    "pageAuthor": "Vania Nikolova, Ph.D.",
+    "url": "https://runrepeat.com/the-us-5k-stats-page",
+    "published": "2019-11-19",
+    "updated": "2023-11-03",
+    "retrieved": "2026-12-07",
+    "printedTables": [
+      "female finish times by age group 5k us",
+      "male finish times 5K US"
+    ],
+    "figureColumn": "2018",
+    "licence": "Feel free to use this information as long as you link to the original source.",
+    "exclusion": "Parkrun 5K data was not included as the timing on these races is started for the entire group and not as individuals cross a dedicated start line."
+  },
+  "measure": "Mean finish time of US 5 km race finishers",
+  "aggregation": "Mean, by age group and sex; the 2018 column of each printed table",
+  "notes": [
+    "Means, not medians. The page states 'Average 5k finish time for men: 35:22 min' and 'Average 5k finish time for women: 41:21', which are the all-age 2018 figures and sit between the age-band cells.",
+    "US race results only; the page excludes elite runners, walking events and parkrun (parkrun timing is not chip-per-runner).",
+    "The page's prose says the male 50s average rose to 36:24; the table's 2018 cell reads 36:34. The table is transcribed here, and the discrepancy is stated on the page rather than resolved silently.",
+    "Age bands are printed as '<20', '20-29', '30-39', '40-49', '50-59', '>60'; displayed as '<20' and '60+'."
+  ],
+  "bands": [
+    {
+      "key": "<20",
+      "label": "<20"
+    },
+    {
+      "key": "20-29",
+      "label": "20–29"
+    },
+    {
+      "key": "30-39",
+      "label": "30–39"
+    },
+    {
+      "key": "40-49",
+      "label": "40–49"
+    },
+    {
+      "key": "50-59",
+      "label": "50–59"
+    },
+    {
+      "key": ">60",
+      "label": "60+"
+    }
+  ],
+  "series": {
+    "female": [
+      {
+        "band": "<20",
+        "printed": "38:38",
+        "seconds": 2318
+      },
+      {
+        "band": "20-29",
+        "printed": "38:44",
+        "seconds": 2324
+      },
+      {
+        "band": "30-39",
+        "printed": "40:13",
+        "seconds": 2413
+      },
+      {
+        "band": "40-49",
+        "printed": "41:40",
+        "seconds": 2500
+      },
+      {
+        "band": "50-59",
+        "printed": "43:57",
+        "seconds": 2637
+      },
+      {
+        "band": ">60",
+        "printed": "48:41",
+        "seconds": 2921
+      }
+    ],
+    "male": [
+      {
+        "band": "<20",
+        "printed": "31:28",
+        "seconds": 1888
+      },
+      {
+        "band": "20-29",
+        "printed": "33:19",
+        "seconds": 1999
+      },
+      {
+        "band": "30-39",
+        "printed": "34:36",
+        "seconds": 2076
+      },
+      {
+        "band": "40-49",
+        "printed": "35:24",
+        "seconds": 2124
+      },
+      {
+        "band": "50-59",
+        "printed": "36:34",
+        "seconds": 2194
+      },
+      {
+        "band": ">60",
+        "printed": "40:42",
+        "seconds": 2442
+      }
+    ]
+  }
+}

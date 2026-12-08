@@ -1,0 +1,15 @@
+{
+ "at": "2026-12-08T00:35:45.323Z",
+ "processed": 54,
+ "eventsProcessed": 76,
+ "eventsWith2025Weeks": 11,
+ "weeksCollected": 16,
+ "rowsCollected": 6715,
+ "statuses": {
+  "ok": 11,
+  "no-captures": 6,
+  "captured-but-not-2025": 2,
+  "no-2025-page": 3,
+  "enumeration-failed": 54
+ }
+}

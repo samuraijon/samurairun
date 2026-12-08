@@ -1,0 +1,60 @@
+{
+  "id": "pedlar-2021-uk-parkrun-medians",
+  "label": "UK parkrun 5K finish time, median by sex, 2014–2019",
+  "scope": "All UK 5 km parkrun participations 2014–2019, after the authors' cleaning (junior and unidentified records removed), as marked in Table 1. This is parkrun itself — an observational population description, not an estimate from a model.",
+  "source": {
+    "authors": "Pedlar CR, Myrissa K, Barry M, Khwaja IG, Simpkin AJ, Newell J, Scarrott C, Whyte GP, Kipps C, Baggish AL",
+    "title": "Medical encounters at community-based physical activity events (parkrun) in the UK",
+    "journal": "British Journal of Sports Medicine",
+    "volume": "55",
+    "issue": "24",
+    "pages": "1420–1426",
+    "published": "2021-08-04",
+    "doi": "10.1136/bjsports-2021-104256",
+    "doiUrl": "https://doi.org/10.1136/bjsports-2021-104256",
+    "retrievedFrom": "https://discovery.ucl.ac.uk/id/eprint/10141873/1/Kipps_BJSM%20Parkrun%20manuscript_post-acceptance.pdf",
+    "retrievedFromLabel": "UCL Discovery, accepted manuscript (July 2021)",
+    "retrieved": "2026-12-07",
+    "tableTitle": "Table 1: Descriptive information on UK 5km parkrun data (702 locations) and as stratified by participant sex during the 6-year time period (2014 - 2019).",
+    "rowLabel": "Finish time in mm:ss median (interquartile range)",
+    "licence": "No licence statement appears on the deposited accepted manuscript; cite the published article (doi:10.1136/bjsports-2021-104256)."
+  },
+  "population": {
+    "participations": 29476294,
+    "participants": 2090129,
+    "locations": 702,
+    "period": "2014–2019",
+    "country": "United Kingdom",
+    "sexSplitByRun": "male:female = 57:43"
+  },
+  "measure": "Median finish time in mm:ss, with interquartile range",
+  "series": {
+    "overall": {
+      "label": "All",
+      "printed": "27:47",
+      "seconds": 1667,
+      "iqrPrinted": ["24:08", "32:05"],
+      "iqrSeconds": [1448, 1925]
+    },
+    "male": {
+      "label": "Men",
+      "printed": "25:20",
+      "seconds": 1520,
+      "iqrPrinted": ["22:34", "28:46"],
+      "iqrSeconds": [1354, 1726]
+    },
+    "female": {
+      "label": "Women",
+      "printed": "31:00",
+      "seconds": 1860,
+      "iqrPrinted": ["27:45", "35:00"],
+      "iqrSeconds": [1665, 2100]
+    }
+  },
+  "notes": [
+    "The same medians appear in the Results prose: men 25:20 (IQR 22:34, 28:46) and women 31:00 (27:45, 35:00); the overall figure 27:47 (24:08–32:05) is printed only in Table 1.",
+    "Table 1 marks the data it kept in bold after cleaning; the finish-time row is among those kept.",
+    "Medians are not means. The site's other benchmark (US timed races, 2018) reports means, so the two are never blended.",
+    "Age is not broken down in this table; the site's age×sex benchmark comes from the separate US race dataset."
+  ]
+}

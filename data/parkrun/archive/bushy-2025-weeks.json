@@ -1,0 +1,59 @@
+{
+ "slug": "bushy",
+ "domain": "www.parkrun.org.uk",
+ "year": "2025",
+ "retrieved": "2026-12-07",
+ "enumerationAttempts": 2,
+ "pagesCaptured": 6,
+ "weeksInYear": 2,
+ "weeksOutOfYear": 4,
+ "coverage": 0.038,
+ "rowCount": 3141,
+ "throttledPages": 0,
+ "outOfYear": [
+  {
+   "number": 746,
+   "capture": "20251230185213",
+   "eventDate": "2018-08-04"
+  },
+  {
+   "number": 870,
+   "capture": "20250723032858",
+   "eventDate": "2022-04-02"
+  },
+  {
+   "number": 923,
+   "capture": "20250123234628",
+   "eventDate": "2023-03-25"
+  },
+  {
+   "number": 1008,
+   "capture": "20251105150928",
+   "eventDate": "2024-10-26"
+  }
+ ],
+ "weeks": [
+  {
+   "event": "bushy",
+   "domain": "www.parkrun.org.uk",
+   "number": 1045,
+   "capture": "20250716112124",
+   "url": "https://www.parkrun.org.uk/bushy/results/1045/",
+   "date": "2025-07-12",
+   "date_source": "page_format_date",
+   "finishers": 1381,
+   "digest": "21ce13ebafac4721de7b4ccad2ea632f043ae9d791b221fc2b2c36edcd8cae82"
+  },
+  {
+   "event": "bushy",
+   "domain": "www.parkrun.org.uk",
+   "number": 1052,
+   "capture": "20251230010348",
+   "url": "https://www.parkrun.org.uk/bushy/results/1052/",
+   "date": "2025-08-30",
+   "date_source": "page_format_date",
+   "finishers": 1760,
+   "digest": "42e9b7c0d5dd15bad2505b173aa9d751a3f4fcd12877a5b79c45459015a5b8c5"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "parkrun-sample-weather",
+ "retrieved": "2026-12-07",
+ "source": "Open-Meteo historical weather API (ERA5 / ERA5-Land reanalysis)",
+ "attribution": "Open-Meteo.com, CC-BY 4.0",
+ "api": "https://archive-api.open-meteo.com/v1/archive",
+ "joinRule": "Event date and local start hour (07:00 Australia/Brisbane, 09:00 Europe/Amsterdam) at the coordinates Open-Meteo geocoding returns for the city; reanalysis grid, not a park-level measurement.",
+ "cities": {
+  "Delft": {
+   "lat": 52.00667,
+   "lon": 4.35556,
+   "tz": "Europe/Amsterdam",
+   "startHour": 9
+  },
+  "Brisbane": {
+   "lat": -27.46794,
+   "lon": 153.02809,
+   "tz": "Australia/Brisbane",
+   "startHour": 7
+  }
+ },
+ "events": [
+  {
+   "slug": "southbank",
+   "name": "South Bank parkrun",
+   "city": "Brisbane, QLD",
+   "date": "2021-10-16",
+   "localTime": "2021-10-16T07:00",
+   "place": {
+    "lat": -27.45167,
+    "lon": 153.02014,
+    "elevation": 27
+   },
+   "values": {
+    "temperature": 17,
+    "apparent": 15,
+    "precipitation": 0,
+    "wind": 8.5,
+    "humidity": 52,
+    "code": 0
+   },
+   "units": {
+    "time": "iso8601",
+    "temperature_2m": "°C",
+    "apparent_temperature": "°C",
+    "precipitation": "mm",
+    "wind_speed_10m": "km/h",
+    "relative_humidity_2m": "%",
+    "weather_code": "wmo code"
+   }
+  },
+  {
+   "slug": "newfarm",
+   "name": "New Farm parkrun",
+   "city": "Brisbane, QLD",
+   "date": "2021-09-18",
+   "localTime": "2021-09-18T07:00",
+   "place": {
+    "lat": -27.45167,
+    "lon": 153.02014,
+    "elevation": 27
+   },
+   "values": {
+    "temperature": 16,
+    "apparent": 15.7,
+    "precipitation": 0,
+    "wind": 5.6,
+    "humidity": 77,
+    "code": 0
+   },
+   "units": {
+    "time": "iso8601",
+    "temperature_2m": "°C",
+    "apparent_temperature": "°C",
+    "precipitation": "mm",
+    "wind_speed_10m": "km/h",
+    "relative_humidity_2m": "%",
+    "weather_code": "wmo code"
+   }
+  },
+  {
+   "slug": "chermside",
+   "name": "Chermside parkrun",
+   "city": "Brisbane, QLD",
+   "date": "2021-09-18",
+   "localTime": "2021-09-18T07:00",
+   "place": {
+    "lat": -27.45167,
+    "lon": 153.02014,
+    "elevation": 27
+   },
+   "values": {
+    "temperature": 16,
+    "apparent": 15.7,
+    "precipitation": 0,
+    "wind": 5.6,
+    "humidity": 77,
+    "code": 0
+   },
+   "units": {
+    "time": "iso8601",
+    "temperature_2m": "°C",
+    "apparent_temperature": "°C",
+    "precipitation": "mm",
+    "wind_speed_10m": "km/h",
+    "relative_humidity_2m": "%",
+    "weather_code": "wmo code"
+   }
+  },
+  {
+   "slug": "delftsehout",
+   "name": "Delftse Hout parkrun",
+   "city": "Delft",
+   "date": "2025-08-23",
+   "localTime": "2025-08-23T09:00",
+   "place": {
+    "lat": 51.98594,
+    "lon": 4.293578,
+    "elevation": 4
+   },
+   "values": {
+    "temperature": 16.7,
+    "apparent": 14.4,
+    "precipitation": 0,
+    "wind": 13.3,
+    "humidity": 59,
+    "code": 3
+   },
+   "units": {
+    "time": "iso8601",
+    "temperature_2m": "°C",
+    "apparent_temperature": "°C",
+    "precipitation": "mm",
+    "wind_speed_10m": "km/h",
+    "relative_humidity_2m": "%",
+    "weather_code": "wmo code"
+   }
+  }
+ ]
+}

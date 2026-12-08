@@ -1,0 +1,100 @@
+{
+ "slug": "bushy",
+ "domain": "www.parkrun.org.uk",
+ "started": "2026-12-07T23:06:07.021Z",
+ "weeks": {
+  "918": {
+   "status": "not-captured"
+  },
+  "919": {
+   "status": "not-captured"
+  },
+  "920": {
+   "status": "not-captured"
+  },
+  "921": {
+   "status": "not-captured"
+  },
+  "922": {
+   "status": "not-captured"
+  },
+  "923": {
+   "status": "ok",
+   "timestamp": "20250123234628",
+   "finishers": 1098,
+   "digest": "74fd980629179f5669b60e3e810381e861de5ff9ae71d230d82ee5897145aef7"
+  },
+  "924": {
+   "status": "not-captured"
+  },
+  "925": {
+   "status": "not-captured"
+  },
+  "926": {
+   "status": "not-captured"
+  },
+  "927": {
+   "status": "not-captured"
+  },
+  "928": {
+   "status": "not-captured"
+  },
+  "929": {
+   "status": "not-captured"
+  },
+  "930": {
+   "status": "not-captured"
+  },
+  "931": {
+   "status": "not-captured"
+  },
+  "932": {
+   "status": "not-captured"
+  },
+  "933": {
+   "status": "not-captured"
+  },
+  "934": {
+   "status": "not-captured"
+  },
+  "935": {
+   "status": "not-captured"
+  },
+  "936": {
+   "status": "not-captured"
+  },
+  "937": {
+   "status": "not-captured"
+  },
+  "938": {
+   "status": "not-captured"
+  },
+  "939": {
+   "status": "not-captured"
+  },
+  "940": {
+   "status": "not-captured"
+  },
+  "941": {
+   "status": "not-captured"
+  },
+  "942": {
+   "status": "not-captured"
+  },
+  "943": {
+   "status": "not-captured"
+  },
+  "944": {
+   "status": "not-captured"
+  },
+  "945": {
+   "status": "not-captured"
+  },
+  "946": {
+   "status": "not-captured"
+  },
+  "947": {
+   "status": "not-captured"
+  }
+ }
+}

@@ -1,0 +1,820 @@
+{
+ "slug": "delftsehout",
+ "name": "Delftse Hout parkrun",
+ "city": "Delft",
+ "country": "Netherlands",
+ "date": "2025-08-23",
+ "number": 172,
+ "finishers": 70,
+ "positions": 85,
+ "untimedPositions": 15,
+ "men": 47,
+ "women": 22,
+ "unknownSex": 1,
+ "womenShare": 0.314,
+ "ageKnown": 69,
+ "fastestSeconds": 1039,
+ "medianSeconds": 1664,
+ "meanSeconds": 1751,
+ "ecdf": [
+  [
+   900,
+   0
+  ],
+  [
+   960,
+   0
+  ],
+  [
+   1020,
+   0
+  ],
+  [
+   1080,
+   1.4
+  ],
+  [
+   1140,
+   8.6
+  ],
+  [
+   1200,
+   10
+  ],
+  [
+   1260,
+   12.9
+  ],
+  [
+   1320,
+   17.1
+  ],
+  [
+   1380,
+   20
+  ],
+  [
+   1440,
+   31.4
+  ],
+  [
+   1500,
+   37.1
+  ],
+  [
+   1560,
+   38.6
+  ],
+  [
+   1620,
+   45.7
+  ],
+  [
+   1680,
+   51.4
+  ],
+  [
+   1740,
+   57.1
+  ],
+  [
+   1800,
+   62.9
+  ],
+  [
+   1860,
+   70
+  ],
+  [
+   1920,
+   75.7
+  ],
+  [
+   1980,
+   75.7
+  ],
+  [
+   2040,
+   81.4
+  ],
+  [
+   2100,
+   82.9
+  ],
+  [
+   2160,
+   82.9
+  ],
+  [
+   2220,
+   82.9
+  ],
+  [
+   2280,
+   82.9
+  ],
+  [
+   2340,
+   82.9
+  ],
+  [
+   2400,
+   84.3
+  ],
+  [
+   2460,
+   92.9
+  ],
+  [
+   2520,
+   92.9
+  ],
+  [
+   2580,
+   95.7
+  ],
+  [
+   2640,
+   95.7
+  ],
+  [
+   2700,
+   95.7
+  ],
+  [
+   2760,
+   95.7
+  ],
+  [
+   2820,
+   95.7
+  ],
+  [
+   2880,
+   95.7
+  ],
+  [
+   2940,
+   95.7
+  ],
+  [
+   3000,
+   98.6
+  ],
+  [
+   3060,
+   98.6
+  ],
+  [
+   3120,
+   98.6
+  ],
+  [
+   3180,
+   98.6
+  ],
+  [
+   3240,
+   98.6
+  ],
+  [
+   3300,
+   98.6
+  ],
+  [
+   3360,
+   98.6
+  ],
+  [
+   3420,
+   98.6
+  ],
+  [
+   3480,
+   98.6
+  ],
+  [
+   3540,
+   98.6
+  ],
+  [
+   3600,
+   98.6
+  ],
+  [
+   3660,
+   98.6
+  ],
+  [
+   3720,
+   98.6
+  ],
+  [
+   3780,
+   100
+  ],
+  [
+   3840,
+   100
+  ],
+  [
+   3900,
+   100
+  ],
+  [
+   3960,
+   100
+  ],
+  [
+   4020,
+   100
+  ],
+  [
+   4080,
+   100
+  ],
+  [
+   4140,
+   100
+  ],
+  [
+   4200,
+   100
+  ]
+ ],
+ "rows": [
+  {
+   "pos": 1,
+   "sex": "M",
+   "sexPos": 1,
+   "ageGroup": "VM35-39",
+   "ageGrade": 77.67,
+   "seconds": 1039
+  },
+  {
+   "pos": 2,
+   "sex": "M",
+   "sexPos": 2,
+   "ageGroup": "SM30-34",
+   "ageGrade": 71.12,
+   "seconds": 1094
+  },
+  {
+   "pos": 3,
+   "sex": "M",
+   "sexPos": 3,
+   "ageGroup": "SM30-34",
+   "ageGrade": 70.78,
+   "seconds": 1102
+  },
+  {
+   "pos": 4,
+   "sex": "M",
+   "sexPos": 4,
+   "ageGroup": "SM30-34",
+   "ageGrade": 71.35,
+   "seconds": 1103
+  },
+  {
+   "pos": 5,
+   "sex": "M",
+   "sexPos": 5,
+   "ageGroup": "VM35-39",
+   "ageGrade": 70.88,
+   "seconds": 1116
+  },
+  {
+   "pos": 6,
+   "sex": "M",
+   "sexPos": 6,
+   "ageGroup": "VM45-49",
+   "ageGrade": 76.72,
+   "seconds": 1117
+  },
+  {
+   "pos": 7,
+   "sex": "M",
+   "sexPos": 7,
+   "ageGroup": "VM35-39",
+   "ageGrade": 66.78,
+   "seconds": 1192
+  },
+  {
+   "pos": 8,
+   "sex": "M",
+   "sexPos": 8,
+   "ageGroup": "VM50-54",
+   "ageGrade": 72.73,
+   "seconds": 1247
+  },
+  {
+   "pos": 9,
+   "sex": "M",
+   "sexPos": 9,
+   "ageGroup": "SM30-34",
+   "ageGrade": 62.08,
+   "seconds": 1250
+  },
+  {
+   "pos": 10,
+   "sex": "M",
+   "sexPos": 10,
+   "ageGroup": "VM40-44",
+   "ageGrade": 66.61,
+   "seconds": 1267
+  },
+  {
+   "pos": 11,
+   "sex": "F",
+   "sexPos": 1,
+   "ageGroup": "VV55-59",
+   "ageGrade": 84.01,
+   "seconds": 1276
+  },
+  {
+   "pos": 14,
+   "sex": "M",
+   "sexPos": 11,
+   "ageGroup": "VM35-39",
+   "ageGrade": 61.83,
+   "seconds": 1315
+  },
+  {
+   "pos": 15,
+   "sex": "M",
+   "sexPos": 12,
+   "ageGroup": "SM25-29",
+   "ageGrade": 57.36,
+   "seconds": 1351
+  },
+  {
+   "pos": 16,
+   "sex": "M",
+   "sexPos": 13,
+   "ageGroup": "SM20-24",
+   "ageGrade": 56.51,
+   "seconds": 1375
+  },
+  {
+   "pos": 17,
+   "sex": "M",
+   "sexPos": 14,
+   "ageGroup": "SM25-29",
+   "ageGrade": 55.92,
+   "seconds": 1384
+  },
+  {
+   "pos": 18,
+   "sex": "F",
+   "sexPos": 2,
+   "ageGroup": "VV35-39",
+   "ageGrade": 65.56,
+   "seconds": 1385
+  },
+  {
+   "pos": 19,
+   "sex": "F",
+   "sexPos": 3,
+   "ageGroup": "VV35-39",
+   "ageGrade": 65.05,
+   "seconds": 1402
+  },
+  {
+   "pos": 20,
+   "sex": "M",
+   "sexPos": 15,
+   "ageGroup": "VM45-49",
+   "ageGrade": 61.63,
+   "seconds": 1402
+  },
+  {
+   "pos": 21,
+   "sex": "M",
+   "sexPos": 16,
+   "ageGroup": "VM65-69",
+   "ageGrade": 71.7,
+   "seconds": 1403
+  },
+  {
+   "pos": 22,
+   "sex": "M",
+   "sexPos": 17,
+   "ageGroup": "SM25-29",
+   "ageGrade": 54.97,
+   "seconds": 1408
+  },
+  {
+   "pos": 23,
+   "sex": "M",
+   "sexPos": 18,
+   "ageGroup": "VM45-49",
+   "ageGrade": 61.25,
+   "seconds": 1422
+  },
+  {
+   "pos": 24,
+   "sex": "M",
+   "sexPos": 19,
+   "ageGroup": "VM50-54",
+   "ageGrade": 63.74,
+   "seconds": 1434
+  },
+  {
+   "pos": 25,
+   "sex": "M",
+   "sexPos": 20,
+   "ageGroup": "VM55-59",
+   "ageGrade": 64.73,
+   "seconds": 1449
+  },
+  {
+   "pos": 26,
+   "sex": "M",
+   "sexPos": 21,
+   "ageGroup": "VM60-64",
+   "ageGrade": 65.26,
+   "seconds": 1474
+  },
+  {
+   "pos": 27,
+   "sex": "F",
+   "sexPos": 4,
+   "ageGroup": "VV45-49",
+   "ageGrade": 65.54,
+   "seconds": 1483
+  },
+  {
+   "pos": 28,
+   "sex": "M",
+   "sexPos": 22,
+   "ageGroup": "VM55-59",
+   "ageGrade": 64.24,
+   "seconds": 1485
+  },
+  {
+   "pos": 30,
+   "sex": "M",
+   "sexPos": 23,
+   "ageGroup": "SM20-24",
+   "ageGrade": 50.13,
+   "seconds": 1544
+  },
+  {
+   "pos": 32,
+   "sex": "M",
+   "sexPos": 24,
+   "ageGroup": "SM30-34",
+   "ageGrade": 50.22,
+   "seconds": 1567
+  },
+  {
+   "pos": 33,
+   "sex": "M",
+   "sexPos": 25,
+   "ageGroup": "SM30-34",
+   "ageGrade": 49.52,
+   "seconds": 1571
+  },
+  {
+   "pos": 35,
+   "sex": "M",
+   "sexPos": 26,
+   "ageGroup": "SM20-24",
+   "ageGrade": 48.89,
+   "seconds": 1583
+  },
+  {
+   "pos": 36,
+   "sex": "M",
+   "sexPos": 27,
+   "ageGroup": "VM60-64",
+   "ageGrade": 60.05,
+   "seconds": 1602
+  },
+  {
+   "pos": 37,
+   "sex": "M",
+   "sexPos": 28,
+   "ageGroup": "SM20-24",
+   "ageGrade": 48.63,
+   "seconds": 1608
+  },
+  {
+   "pos": 38,
+   "sex": "M",
+   "sexPos": 29,
+   "ageGroup": "SM25-29",
+   "ageGrade": 47.4,
+   "seconds": 1633
+  },
+  {
+   "pos": 41,
+   "sex": "F",
+   "sexPos": 5,
+   "ageGroup": "VV60-64",
+   "ageGrade": 71.49,
+   "seconds": 1652
+  },
+  {
+   "pos": 42,
+   "sex": "M",
+   "sexPos": 30,
+   "ageGroup": "SM20-24",
+   "ageGrade": 46.82,
+   "seconds": 1653
+  },
+  {
+   "pos": 43,
+   "sex": "F",
+   "sexPos": 6,
+   "ageGroup": "SV25-29",
+   "ageGrade": 53.05,
+   "seconds": 1674
+  },
+  {
+   "pos": 44,
+   "sex": "M",
+   "sexPos": 31,
+   "ageGroup": "VM35-39",
+   "ageGrade": 46.94,
+   "seconds": 1685
+  },
+  {
+   "pos": 46,
+   "sex": "M",
+   "sexPos": 32,
+   "ageGroup": "VM50-54",
+   "ageGrade": 53.23,
+   "seconds": 1704
+  },
+  {
+   "pos": 47,
+   "sex": "M",
+   "sexPos": 33,
+   "ageGroup": "SM20-24",
+   "ageGrade": 45.34,
+   "seconds": 1707
+  },
+  {
+   "pos": 48,
+   "sex": "M",
+   "sexPos": 34,
+   "ageGroup": "VM65-69",
+   "ageGrade": 57.92,
+   "seconds": 1737
+  },
+  {
+   "pos": 49,
+   "sex": "M",
+   "sexPos": 35,
+   "ageGroup": "SM25-29",
+   "ageGrade": 44.28,
+   "seconds": 1748
+  },
+  {
+   "pos": 50,
+   "sex": "M",
+   "sexPos": 36,
+   "ageGroup": "VM45-49",
+   "ageGrade": 48.76,
+   "seconds": 1772
+  },
+  {
+   "pos": 51,
+   "sex": "F",
+   "sexPos": 7,
+   "ageGroup": "VV45-49",
+   "ageGrade": 55.36,
+   "seconds": 1774
+  },
+  {
+   "pos": 53,
+   "sex": "M",
+   "sexPos": 37,
+   "ageGroup": "VM40-44",
+   "ageGrade": 46.17,
+   "seconds": 1787
+  },
+  {
+   "pos": 55,
+   "sex": "F",
+   "sexPos": 8,
+   "ageGroup": "SV25-29",
+   "ageGrade": 49.06,
+   "seconds": 1810
+  },
+  {
+   "pos": 56,
+   "sex": "M",
+   "sexPos": 38,
+   "ageGroup": "VM65-69",
+   "ageGrade": 55.46,
+   "seconds": 1814
+  },
+  {
+   "pos": 58,
+   "sex": "F",
+   "sexPos": 9,
+   "ageGroup": "VV50-54",
+   "ageGrade": 57.66,
+   "seconds": 1835
+  },
+  {
+   "pos": 59,
+   "sex": "F",
+   "sexPos": 10,
+   "ageGroup": "SV20-24",
+   "ageGrade": 48.39,
+   "seconds": 1835
+  },
+  {
+   "pos": 60,
+   "sex": "F",
+   "sexPos": 11,
+   "ageGroup": "VV50-54",
+   "ageGrade": 56.33,
+   "seconds": 1855
+  },
+  {
+   "pos": 61,
+   "sex": "F",
+   "sexPos": 12,
+   "ageGroup": "SV30-34",
+   "ageGrade": 47.44,
+   "seconds": 1876
+  },
+  {
+   "pos": 62,
+   "sex": "F",
+   "sexPos": 13,
+   "ageGroup": "SV18-19",
+   "ageGrade": 47.39,
+   "seconds": 1880
+  },
+  {
+   "pos": 63,
+   "sex": "M",
+   "sexPos": 39,
+   "ageGroup": "VM50-54",
+   "ageGrade": 47.31,
+   "seconds": 1917
+  },
+  {
+   "pos": 64,
+   "sex": "M",
+   "sexPos": 40,
+   "ageGroup": "VM55-59",
+   "ageGrade": 48.07,
+   "seconds": 1918
+  },
+  {
+   "pos": 65,
+   "sex": "F",
+   "sexPos": 14,
+   "ageGroup": "SV20-24",
+   "ageGrade": 44.76,
+   "seconds": 1984
+  },
+  {
+   "pos": 66,
+   "sex": "F",
+   "sexPos": 15,
+   "ageGroup": "VV55-59",
+   "ageGrade": 53.71,
+   "seconds": 2022
+  },
+  {
+   "pos": 67,
+   "sex": "F",
+   "sexPos": 16,
+   "ageGroup": "VV50-54",
+   "ageGrade": 52.12,
+   "seconds": 2030
+  },
+  {
+   "pos": 68,
+   "sex": "M",
+   "sexPos": 41,
+   "ageGroup": "VM65-69",
+   "ageGrade": 50.94,
+   "seconds": 2032
+  },
+  {
+   "pos": 69,
+   "sex": "F",
+   "sexPos": 17,
+   "ageGroup": "VV50-54",
+   "ageGrade": 48.25,
+   "seconds": 2085
+  },
+  {
+   "pos": 71,
+   "sex": "F",
+   "sexPos": 18,
+   "ageGroup": "VV50-54",
+   "ageGrade": 44.38,
+   "seconds": 2384
+  },
+  {
+   "pos": 72,
+   "sex": "F",
+   "sexPos": 19,
+   "ageGroup": "VV60-64",
+   "ageGrade": 48.34,
+   "seconds": 2408
+  },
+  {
+   "pos": 73,
+   "sex": "F",
+   "sexPos": 20,
+   "ageGroup": "JV15-17",
+   "ageGrade": 37.65,
+   "seconds": 2409
+  },
+  {
+   "pos": 75,
+   "sex": "M",
+   "sexPos": 42,
+   "ageGroup": "VM55-59",
+   "ageGrade": 37.86,
+   "seconds": 2435
+  },
+  {
+   "pos": 76,
+   "sex": "F",
+   "sexPos": 21,
+   "ageGroup": "VV45-49",
+   "ageGrade": 40.8,
+   "seconds": 2436
+  },
+  {
+   "pos": 77,
+   "sex": "M",
+   "sexPos": 43,
+   "ageGroup": "VM55-59",
+   "ageGrade": 37.69,
+   "seconds": 2446
+  },
+  {
+   "pos": 78,
+   "sex": "M",
+   "sexPos": 44,
+   "ageGroup": "JM11-14",
+   "ageGrade": 37.52,
+   "seconds": 2447
+  },
+  {
+   "pos": 79,
+   "sex": "F",
+   "sexPos": 22,
+   "ageGroup": "VV45-49",
+   "ageGrade": 38.86,
+   "seconds": 2527
+  },
+  {
+   "pos": 80,
+   "sex": "M",
+   "sexPos": 45,
+   "ageGroup": "JM11-14",
+   "ageGrade": 34.41,
+   "seconds": 2528
+  },
+  {
+   "pos": 82,
+   "sex": "M",
+   "sexPos": 46,
+   "ageGroup": "VM55-59",
+   "ageGrade": 31.03,
+   "seconds": 2971
+  },
+  {
+   "pos": 83,
+   "sex": "M",
+   "sexPos": 47,
+   "ageGroup": "SM30-34",
+   "ageGrade": 26.11,
+   "seconds": 2972
+  },
+  {
+   "pos": 84,
+   "sex": null,
+   "sexPos": null,
+   "ageGroup": null,
+   "ageGrade": null,
+   "seconds": 3743
+  }
+ ],
+ "source": {
+  "originalUrl": "https://www.parkrun.co.nl/delftsehout/results/latestresults/",
+  "snapshotUrl": "https://web.archive.org/web/20250826221220/https://www.parkrun.co.nl/delftsehout/results/latestresults/",
+  "captured": "2025-08-26T22:12:20Z",
+  "retrieved": "2026-12-07",
+  "pageRowCount": 85,
+  "method": "Internet Archive capture of the event results page, parsed in a headless browser",
+  "fieldsDropped": [
+   "runner name",
+   "club",
+   "personal best"
+  ]
+ }
+}

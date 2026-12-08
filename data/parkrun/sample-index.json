@@ -1,0 +1,1049 @@
+{
+ "id": "parkrun-sample-4-events",
+ "retrieved": "2026-12-07",
+ "label": "Four parkrun events, real results",
+ "scope": "A convenience sample of one Saturday at four events: three in Brisbane and one in Delft. Not a corpus, not representative of parkrun, and not a time series. Each event is one archived capture of its own results page.",
+ "method": "Results pages were read from Internet Archive captures because live parkrun pages answer automated requests with a bot challenge. Rows were parsed in a headless browser; names, clubs and PBs were discarded at ingestion.",
+ "terms": "parkrun publishes results per event. This sample keeps aggregates and anonymised per-runner rows (position, sex, age band, time) for analysis and does not reproduce full results pages or personal identifiers. Any wider collection should follow parkrun's terms.",
+ "totals": {
+  "events": 4,
+  "finishers": 982,
+  "medianSeconds": 1740,
+  "men": 537,
+  "women": 442
+ },
+ "events": [
+  {
+   "slug": "southbank",
+   "name": "South Bank parkrun",
+   "city": "Brisbane, QLD",
+   "country": "Australia",
+   "date": "2021-10-16",
+   "number": 421,
+   "finishers": 368,
+   "positions": 444,
+   "untimedPositions": 76,
+   "men": 197,
+   "women": 170,
+   "unknownSex": 1,
+   "womenShare": 0.462,
+   "ageKnown": 361,
+   "fastestSeconds": 1034,
+   "medianSeconds": 1824,
+   "meanSeconds": 1932,
+   "ecdf": [
+    [
+     900,
+     0
+    ],
+    [
+     960,
+     0
+    ],
+    [
+     1020,
+     0
+    ],
+    [
+     1080,
+     0.8
+    ],
+    [
+     1140,
+     1.9
+    ],
+    [
+     1200,
+     3.5
+    ],
+    [
+     1260,
+     4.6
+    ],
+    [
+     1320,
+     9.2
+    ],
+    [
+     1380,
+     12
+    ],
+    [
+     1440,
+     16.6
+    ],
+    [
+     1500,
+     19
+    ],
+    [
+     1560,
+     25.5
+    ],
+    [
+     1620,
+     31.5
+    ],
+    [
+     1680,
+     37.2
+    ],
+    [
+     1740,
+     42.4
+    ],
+    [
+     1800,
+     47.3
+    ],
+    [
+     1860,
+     51.9
+    ],
+    [
+     1920,
+     57.9
+    ],
+    [
+     1980,
+     61.1
+    ],
+    [
+     2040,
+     65.2
+    ],
+    [
+     2100,
+     70.7
+    ],
+    [
+     2160,
+     75
+    ],
+    [
+     2220,
+     76.4
+    ],
+    [
+     2280,
+     79.1
+    ],
+    [
+     2340,
+     81
+    ],
+    [
+     2400,
+     82.1
+    ],
+    [
+     2460,
+     83.4
+    ],
+    [
+     2520,
+     84.8
+    ],
+    [
+     2580,
+     87.5
+    ],
+    [
+     2640,
+     89.1
+    ],
+    [
+     2700,
+     91
+    ],
+    [
+     2760,
+     92.1
+    ],
+    [
+     2820,
+     92.9
+    ],
+    [
+     2880,
+     94
+    ],
+    [
+     2940,
+     94.8
+    ],
+    [
+     3000,
+     95.1
+    ],
+    [
+     3060,
+     95.9
+    ],
+    [
+     3120,
+     96.5
+    ],
+    [
+     3180,
+     96.5
+    ],
+    [
+     3240,
+     96.7
+    ],
+    [
+     3300,
+     97.6
+    ],
+    [
+     3360,
+     98.6
+    ],
+    [
+     3420,
+     98.6
+    ],
+    [
+     3480,
+     98.6
+    ],
+    [
+     3540,
+     98.6
+    ],
+    [
+     3600,
+     98.9
+    ],
+    [
+     3660,
+     98.9
+    ],
+    [
+     3720,
+     98.9
+    ],
+    [
+     3780,
+     98.9
+    ],
+    [
+     3840,
+     98.9
+    ],
+    [
+     3900,
+     99.5
+    ],
+    [
+     3960,
+     100
+    ],
+    [
+     4020,
+     100
+    ],
+    [
+     4080,
+     100
+    ],
+    [
+     4140,
+     100
+    ],
+    [
+     4200,
+     100
+    ]
+   ],
+   "source": {
+    "originalUrl": "https://www.parkrun.com.au/southbank/results/latestresults/",
+    "snapshotUrl": "https://web.archive.org/web/20211022202859/https://www.parkrun.com.au/southbank/results/latestresults/",
+    "captured": "2021-10-22T20:28:59Z",
+    "retrieved": "2026-12-07",
+    "pageRowCount": 444,
+    "method": "Internet Archive capture of the event results page, parsed in a headless browser",
+    "fieldsDropped": [
+     "runner name",
+     "club",
+     "personal best"
+    ]
+   }
+  },
+  {
+   "slug": "newfarm",
+   "name": "New Farm parkrun",
+   "city": "Brisbane, QLD",
+   "country": "Australia",
+   "date": "2021-09-18",
+   "number": 469,
+   "finishers": 372,
+   "positions": 454,
+   "untimedPositions": 82,
+   "men": 209,
+   "women": 162,
+   "unknownSex": 1,
+   "womenShare": 0.435,
+   "ageKnown": 364,
+   "fastestSeconds": 961,
+   "medianSeconds": 1690,
+   "meanSeconds": 1798,
+   "ecdf": [
+    [
+     900,
+     0
+    ],
+    [
+     960,
+     0
+    ],
+    [
+     1020,
+     0.3
+    ],
+    [
+     1080,
+     0.8
+    ],
+    [
+     1140,
+     2.2
+    ],
+    [
+     1200,
+     4.6
+    ],
+    [
+     1260,
+     6.2
+    ],
+    [
+     1320,
+     12.1
+    ],
+    [
+     1380,
+     18.3
+    ],
+    [
+     1440,
+     22.3
+    ],
+    [
+     1500,
+     29.3
+    ],
+    [
+     1560,
+     36
+    ],
+    [
+     1620,
+     42.2
+    ],
+    [
+     1680,
+     49.5
+    ],
+    [
+     1740,
+     55.6
+    ],
+    [
+     1800,
+     63.2
+    ],
+    [
+     1860,
+     67.5
+    ],
+    [
+     1920,
+     70.7
+    ],
+    [
+     1980,
+     76.1
+    ],
+    [
+     2040,
+     78.5
+    ],
+    [
+     2100,
+     82
+    ],
+    [
+     2160,
+     83.9
+    ],
+    [
+     2220,
+     86
+    ],
+    [
+     2280,
+     87.9
+    ],
+    [
+     2340,
+     87.9
+    ],
+    [
+     2400,
+     88.7
+    ],
+    [
+     2460,
+     89
+    ],
+    [
+     2520,
+     89.5
+    ],
+    [
+     2580,
+     90.3
+    ],
+    [
+     2640,
+     90.6
+    ],
+    [
+     2700,
+     92.5
+    ],
+    [
+     2760,
+     93
+    ],
+    [
+     2820,
+     93.5
+    ],
+    [
+     2880,
+     94.1
+    ],
+    [
+     2940,
+     94.9
+    ],
+    [
+     3000,
+     95.4
+    ],
+    [
+     3060,
+     95.4
+    ],
+    [
+     3120,
+     96.5
+    ],
+    [
+     3180,
+     96.5
+    ],
+    [
+     3240,
+     97.6
+    ],
+    [
+     3300,
+     98.1
+    ],
+    [
+     3360,
+     98.7
+    ],
+    [
+     3420,
+     98.7
+    ],
+    [
+     3480,
+     98.9
+    ],
+    [
+     3540,
+     99.5
+    ],
+    [
+     3600,
+     100
+    ],
+    [
+     3660,
+     100
+    ],
+    [
+     3720,
+     100
+    ],
+    [
+     3780,
+     100
+    ],
+    [
+     3840,
+     100
+    ],
+    [
+     3900,
+     100
+    ],
+    [
+     3960,
+     100
+    ],
+    [
+     4020,
+     100
+    ],
+    [
+     4080,
+     100
+    ],
+    [
+     4140,
+     100
+    ],
+    [
+     4200,
+     100
+    ]
+   ],
+   "source": {
+    "originalUrl": "https://www.parkrun.com.au/newfarm/results/latestresults/",
+    "snapshotUrl": "https://web.archive.org/web/20210924024629/https://www.parkrun.com.au/newfarm/results/latestresults/",
+    "captured": "2021-09-24T02:46:29Z",
+    "retrieved": "2026-12-07",
+    "pageRowCount": 454,
+    "method": "Internet Archive capture of the event results page, parsed in a headless browser",
+    "fieldsDropped": [
+     "runner name",
+     "club",
+     "personal best"
+    ]
+   }
+  },
+  {
+   "slug": "chermside",
+   "name": "Chermside parkrun",
+   "city": "Brisbane, QLD",
+   "country": "Australia",
+   "date": "2021-09-18",
+   "number": 269,
+   "finishers": 172,
+   "positions": 179,
+   "untimedPositions": 7,
+   "men": 84,
+   "women": 88,
+   "unknownSex": 0,
+   "womenShare": 0.512,
+   "ageKnown": 168,
+   "fastestSeconds": 1131,
+   "medianSeconds": 1734,
+   "meanSeconds": 1915,
+   "ecdf": [
+    [
+     900,
+     0
+    ],
+    [
+     960,
+     0
+    ],
+    [
+     1020,
+     0
+    ],
+    [
+     1080,
+     0
+    ],
+    [
+     1140,
+     1.2
+    ],
+    [
+     1200,
+     2.3
+    ],
+    [
+     1260,
+     2.9
+    ],
+    [
+     1320,
+     7
+    ],
+    [
+     1380,
+     12.8
+    ],
+    [
+     1440,
+     15.1
+    ],
+    [
+     1500,
+     22.7
+    ],
+    [
+     1560,
+     32
+    ],
+    [
+     1620,
+     36
+    ],
+    [
+     1680,
+     43
+    ],
+    [
+     1740,
+     51.2
+    ],
+    [
+     1800,
+     57.6
+    ],
+    [
+     1860,
+     61
+    ],
+    [
+     1920,
+     62.2
+    ],
+    [
+     1980,
+     66.3
+    ],
+    [
+     2040,
+     71.5
+    ],
+    [
+     2100,
+     72.7
+    ],
+    [
+     2160,
+     72.7
+    ],
+    [
+     2220,
+     73.3
+    ],
+    [
+     2280,
+     74.4
+    ],
+    [
+     2340,
+     77.9
+    ],
+    [
+     2400,
+     81.4
+    ],
+    [
+     2460,
+     83.1
+    ],
+    [
+     2520,
+     83.7
+    ],
+    [
+     2580,
+     84.9
+    ],
+    [
+     2640,
+     85.5
+    ],
+    [
+     2700,
+     85.5
+    ],
+    [
+     2760,
+     87.2
+    ],
+    [
+     2820,
+     87.8
+    ],
+    [
+     2880,
+     89.5
+    ],
+    [
+     2940,
+     92.4
+    ],
+    [
+     3000,
+     93.6
+    ],
+    [
+     3060,
+     95.9
+    ],
+    [
+     3120,
+     96.5
+    ],
+    [
+     3180,
+     100
+    ],
+    [
+     3240,
+     100
+    ],
+    [
+     3300,
+     100
+    ],
+    [
+     3360,
+     100
+    ],
+    [
+     3420,
+     100
+    ],
+    [
+     3480,
+     100
+    ],
+    [
+     3540,
+     100
+    ],
+    [
+     3600,
+     100
+    ],
+    [
+     3660,
+     100
+    ],
+    [
+     3720,
+     100
+    ],
+    [
+     3780,
+     100
+    ],
+    [
+     3840,
+     100
+    ],
+    [
+     3900,
+     100
+    ],
+    [
+     3960,
+     100
+    ],
+    [
+     4020,
+     100
+    ],
+    [
+     4080,
+     100
+    ],
+    [
+     4140,
+     100
+    ],
+    [
+     4200,
+     100
+    ]
+   ],
+   "source": {
+    "originalUrl": "https://www.parkrun.com.au/chermside/results/latestresults/",
+    "snapshotUrl": "https://web.archive.org/web/20210924032347/https://www.parkrun.com.au/chermside/results/latestresults/",
+    "captured": "2021-09-24T03:23:47Z",
+    "retrieved": "2026-12-07",
+    "pageRowCount": 179,
+    "method": "Internet Archive capture of the event results page, parsed in a headless browser",
+    "fieldsDropped": [
+     "runner name",
+     "club",
+     "personal best"
+    ]
+   }
+  },
+  {
+   "slug": "delftsehout",
+   "name": "Delftse Hout parkrun",
+   "city": "Delft",
+   "country": "Netherlands",
+   "date": "2025-08-23",
+   "number": 172,
+   "finishers": 70,
+   "positions": 85,
+   "untimedPositions": 15,
+   "men": 47,
+   "women": 22,
+   "unknownSex": 1,
+   "womenShare": 0.314,
+   "ageKnown": 69,
+   "fastestSeconds": 1039,
+   "medianSeconds": 1664,
+   "meanSeconds": 1751,
+   "ecdf": [
+    [
+     900,
+     0
+    ],
+    [
+     960,
+     0
+    ],
+    [
+     1020,
+     0
+    ],
+    [
+     1080,
+     1.4
+    ],
+    [
+     1140,
+     8.6
+    ],
+    [
+     1200,
+     10
+    ],
+    [
+     1260,
+     12.9
+    ],
+    [
+     1320,
+     17.1
+    ],
+    [
+     1380,
+     20
+    ],
+    [
+     1440,
+     31.4
+    ],
+    [
+     1500,
+     37.1
+    ],
+    [
+     1560,
+     38.6
+    ],
+    [
+     1620,
+     45.7
+    ],
+    [
+     1680,
+     51.4
+    ],
+    [
+     1740,
+     57.1
+    ],
+    [
+     1800,
+     62.9
+    ],
+    [
+     1860,
+     70
+    ],
+    [
+     1920,
+     75.7
+    ],
+    [
+     1980,
+     75.7
+    ],
+    [
+     2040,
+     81.4
+    ],
+    [
+     2100,
+     82.9
+    ],
+    [
+     2160,
+     82.9
+    ],
+    [
+     2220,
+     82.9
+    ],
+    [
+     2280,
+     82.9
+    ],
+    [
+     2340,
+     82.9
+    ],
+    [
+     2400,
+     84.3
+    ],
+    [
+     2460,
+     92.9
+    ],
+    [
+     2520,
+     92.9
+    ],
+    [
+     2580,
+     95.7
+    ],
+    [
+     2640,
+     95.7
+    ],
+    [
+     2700,
+     95.7
+    ],
+    [
+     2760,
+     95.7
+    ],
+    [
+     2820,
+     95.7
+    ],
+    [
+     2880,
+     95.7
+    ],
+    [
+     2940,
+     95.7
+    ],
+    [
+     3000,
+     98.6
+    ],
+    [
+     3060,
+     98.6
+    ],
+    [
+     3120,
+     98.6
+    ],
+    [
+     3180,
+     98.6
+    ],
+    [
+     3240,
+     98.6
+    ],
+    [
+     3300,
+     98.6
+    ],
+    [
+     3360,
+     98.6
+    ],
+    [
+     3420,
+     98.6
+    ],
+    [
+     3480,
+     98.6
+    ],
+    [
+     3540,
+     98.6
+    ],
+    [
+     3600,
+     98.6
+    ],
+    [
+     3660,
+     98.6
+    ],
+    [
+     3720,
+     98.6
+    ],
+    [
+     3780,
+     100
+    ],
+    [
+     3840,
+     100
+    ],
+    [
+     3900,
+     100
+    ],
+    [
+     3960,
+     100
+    ],
+    [
+     4020,
+     100
+    ],
+    [
+     4080,
+     100
+    ],
+    [
+     4140,
+     100
+    ],
+    [
+     4200,
+     100
+    ]
+   ],
+   "source": {
+    "originalUrl": "https://www.parkrun.co.nl/delftsehout/results/latestresults/",
+    "snapshotUrl": "https://web.archive.org/web/20250826221220/https://www.parkrun.co.nl/delftsehout/results/latestresults/",
+    "captured": "2025-08-26T22:12:20Z",
+    "retrieved": "2026-12-07",
+    "pageRowCount": 85,
+    "method": "Internet Archive capture of the event results page, parsed in a headless browser",
+    "fieldsDropped": [
+     "runner name",
+     "club",
+     "personal best"
+    ]
+   }
+  }
+ ]
+}

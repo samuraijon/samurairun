@@ -1,0 +1,296 @@
+{
+ "event": "bushy",
+ "domain": "www.parkrun.org.uk",
+ "year": 2025,
+ "retrieved": "2026-12-07",
+ "dateSource": "page_format_date",
+ "enumeration": {
+  "rows": 4000,
+  "distinctWeekUrls": 61,
+  "attempts": 1
+ },
+ "saturdaysInYear": 52,
+ "weeksFound": 2,
+ "coverage": 0.038,
+ "weeksMissing": 50,
+ "missingSaturdays": [
+  "2025-01-04",
+  "2025-01-11",
+  "2025-01-18",
+  "2025-01-25",
+  "2025-02-01",
+  "2025-02-08",
+  "2025-02-15",
+  "2025-02-22",
+  "2025-03-01",
+  "2025-03-08",
+  "2025-03-15",
+  "2025-03-22",
+  "2025-03-29",
+  "2025-04-05",
+  "2025-04-12",
+  "2025-04-19",
+  "2025-04-26",
+  "2025-05-03",
+  "2025-05-10",
+  "2025-05-17",
+  "2025-05-24",
+  "2025-05-31",
+  "2025-06-07",
+  "2025-06-14",
+  "2025-06-21",
+  "2025-06-28",
+  "2025-07-05",
+  "2025-07-19",
+  "2025-07-26",
+  "2025-08-02",
+  "2025-08-09",
+  "2025-08-16",
+  "2025-08-23",
+  "2025-09-06",
+  "2025-09-13",
+  "2025-09-20",
+  "2025-09-27",
+  "2025-10-04",
+  "2025-10-11",
+  "2025-10-18",
+  "2025-10-25",
+  "2025-11-01",
+  "2025-11-08",
+  "2025-11-15",
+  "2025-11-22",
+  "2025-11-29",
+  "2025-12-06",
+  "2025-12-13",
+  "2025-12-20",
+  "2025-12-27"
+ ],
+ "weeksOutsideSaturdaySchedule": [],
+ "pagesFromOtherYears": 8,
+ "pageFailures": 51,
+ "failureDetail": [
+  {
+   "number": 825,
+   "status": "undated"
+  },
+  {
+   "number": 826,
+   "status": "undated"
+  },
+  {
+   "number": 827,
+   "status": "undated"
+  },
+  {
+   "number": 828,
+   "status": "undated"
+  },
+  {
+   "number": 829,
+   "status": "undated"
+  },
+  {
+   "number": 830,
+   "status": "undated"
+  },
+  {
+   "number": 831,
+   "status": "undated"
+  },
+  {
+   "number": 833,
+   "status": "undated"
+  },
+  {
+   "number": 835,
+   "status": "undated"
+  },
+  {
+   "number": 836,
+   "status": "undated"
+  },
+  {
+   "number": 837,
+   "status": "undated"
+  },
+  {
+   "number": 838,
+   "status": "undated"
+  },
+  {
+   "number": 839,
+   "status": "undated"
+  },
+  {
+   "number": 840,
+   "status": "undated"
+  },
+  {
+   "number": 841,
+   "status": "undated"
+  },
+  {
+   "number": 842,
+   "status": "undated"
+  },
+  {
+   "number": 843,
+   "status": "undated"
+  },
+  {
+   "number": 844,
+   "status": "undated"
+  },
+  {
+   "number": 845,
+   "status": "undated"
+  },
+  {
+   "number": 846,
+   "status": "undated"
+  },
+  {
+   "number": 847,
+   "status": "undated"
+  },
+  {
+   "number": 848,
+   "status": "undated"
+  },
+  {
+   "number": 849,
+   "status": "undated"
+  },
+  {
+   "number": 850,
+   "status": "undated"
+  },
+  {
+   "number": 851,
+   "status": "undated"
+  },
+  {
+   "number": 852,
+   "status": "undated"
+  },
+  {
+   "number": 853,
+   "status": "undated"
+  },
+  {
+   "number": 854,
+   "status": "undated"
+  },
+  {
+   "number": 855,
+   "status": "undated"
+  },
+  {
+   "number": 856,
+   "status": "undated"
+  },
+  {
+   "number": 857,
+   "status": "undated"
+  },
+  {
+   "number": 858,
+   "status": "undated"
+  },
+  {
+   "number": 859,
+   "status": "undated"
+  },
+  {
+   "number": 860,
+   "status": "undated"
+  },
+  {
+   "number": 861,
+   "status": "undated"
+  },
+  {
+   "number": 862,
+   "status": "undated"
+  },
+  {
+   "number": 863,
+   "status": "undated"
+  },
+  {
+   "number": 864,
+   "status": "undated"
+  },
+  {
+   "number": 865,
+   "status": "undated"
+  },
+  {
+   "number": 866,
+   "status": "undated"
+  },
+  {
+   "number": 867,
+   "status": "undated"
+  },
+  {
+   "number": 868,
+   "status": "undated"
+  },
+  {
+   "number": 869,
+   "status": "undated"
+  },
+  {
+   "number": 871,
+   "status": "undated"
+  },
+  {
+   "number": 872,
+   "status": "undated"
+  },
+  {
+   "number": 873,
+   "status": "undated"
+  },
+  {
+   "number": 874,
+   "status": "undated"
+  },
+  {
+   "number": 875,
+   "status": "undated"
+  },
+  {
+   "number": 876,
+   "status": "undated"
+  },
+  {
+   "number": 1082,
+   "status": "undated"
+  },
+  {
+   "number": 1106,
+   "status": "undated"
+  }
+ ],
+ "totalRows": 3141,
+ "weeks": [
+  {
+   "number": 1045,
+   "status": "in-year",
+   "date": "2025-07-12",
+   "capture": "20250716112124",
+   "finishers": 1381,
+   "digest": "21ce13ebafac4721de7b4ccad2ea632f043ae9d791b221fc2b2c36edcd8cae82"
+  },
+  {
+   "number": 1052,
+   "status": "in-year",
+   "date": "2025-08-30",
+   "capture": "20251230010348",
+   "finishers": 1760,
+   "digest": "42e9b7c0d5dd15bad2505b173aa9d751a3f4fcd12877a5b79c45459015a5b8c5"
+  }
+ ]
+}

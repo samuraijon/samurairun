@@ -1,0 +1,3236 @@
+{
+ "slug": "newfarm",
+ "name": "New Farm parkrun",
+ "city": "Brisbane, QLD",
+ "country": "Australia",
+ "date": "2021-09-18",
+ "number": 469,
+ "finishers": 372,
+ "positions": 454,
+ "untimedPositions": 82,
+ "men": 209,
+ "women": 162,
+ "unknownSex": 1,
+ "womenShare": 0.435,
+ "ageKnown": 364,
+ "fastestSeconds": 961,
+ "medianSeconds": 1690,
+ "meanSeconds": 1798,
+ "ecdf": [
+  [
+   900,
+   0
+  ],
+  [
+   960,
+   0
+  ],
+  [
+   1020,
+   0.3
+  ],
+  [
+   1080,
+   0.8
+  ],
+  [
+   1140,
+   2.2
+  ],
+  [
+   1200,
+   4.6
+  ],
+  [
+   1260,
+   6.2
+  ],
+  [
+   1320,
+   12.1
+  ],
+  [
+   1380,
+   18.3
+  ],
+  [
+   1440,
+   22.3
+  ],
+  [
+   1500,
+   29.3
+  ],
+  [
+   1560,
+   36
+  ],
+  [
+   1620,
+   42.2
+  ],
+  [
+   1680,
+   49.5
+  ],
+  [
+   1740,
+   55.6
+  ],
+  [
+   1800,
+   63.2
+  ],
+  [
+   1860,
+   67.5
+  ],
+  [
+   1920,
+   70.7
+  ],
+  [
+   1980,
+   76.1
+  ],
+  [
+   2040,
+   78.5
+  ],
+  [
+   2100,
+   82
+  ],
+  [
+   2160,
+   83.9
+  ],
+  [
+   2220,
+   86
+  ],
+  [
+   2280,
+   87.9
+  ],
+  [
+   2340,
+   87.9
+  ],
+  [
+   2400,
+   88.7
+  ],
+  [
+   2460,
+   89
+  ],
+  [
+   2520,
+   89.5
+  ],
+  [
+   2580,
+   90.3
+  ],
+  [
+   2640,
+   90.6
+  ],
+  [
+   2700,
+   92.5
+  ],
+  [
+   2760,
+   93
+  ],
+  [
+   2820,
+   93.5
+  ],
+  [
+   2880,
+   94.1
+  ],
+  [
+   2940,
+   94.9
+  ],
+  [
+   3000,
+   95.4
+  ],
+  [
+   3060,
+   95.4
+  ],
+  [
+   3120,
+   96.5
+  ],
+  [
+   3180,
+   96.5
+  ],
+  [
+   3240,
+   97.6
+  ],
+  [
+   3300,
+   98.1
+  ],
+  [
+   3360,
+   98.7
+  ],
+  [
+   3420,
+   98.7
+  ],
+  [
+   3480,
+   98.9
+  ],
+  [
+   3540,
+   99.5
+  ],
+  [
+   3600,
+   100
+  ],
+  [
+   3660,
+   100
+  ],
+  [
+   3720,
+   100
+  ],
+  [
+   3780,
+   100
+  ],
+  [
+   3840,
+   100
+  ],
+  [
+   3900,
+   100
+  ],
+  [
+   3960,
+   100
+  ],
+  [
+   4020,
+   100
+  ],
+  [
+   4080,
+   100
+  ],
+  [
+   4140,
+   100
+  ],
+  [
+   4200,
+   100
+  ]
+ ],
+ "rows": [
+  {
+   "pos": 1,
+   "sex": "M",
+   "sexPos": 1,
+   "ageGroup": "SM18-19",
+   "ageGrade": 82.31,
+   "seconds": 961
+  },
+  {
+   "pos": 2,
+   "sex": "M",
+   "sexPos": 2,
+   "ageGroup": "SM18-19",
+   "ageGrade": 77.02,
+   "seconds": 1027
+  },
+  {
+   "pos": 4,
+   "sex": "M",
+   "sexPos": 3,
+   "ageGroup": "VM45-49",
+   "ageGrade": 81.59,
+   "seconds": 1043
+  },
+  {
+   "pos": 7,
+   "sex": "M",
+   "sexPos": 4,
+   "ageGroup": "VM40-44",
+   "ageGrade": 74.42,
+   "seconds": 1126
+  },
+  {
+   "pos": 8,
+   "sex": "M",
+   "sexPos": 5,
+   "ageGroup": "SM25-29",
+   "ageGrade": 68.56,
+   "seconds": 1129
+  },
+  {
+   "pos": 9,
+   "sex": "M",
+   "sexPos": 6,
+   "ageGroup": "VM40-44",
+   "ageGrade": 72.69,
+   "seconds": 1135
+  },
+  {
+   "pos": 10,
+   "sex": "M",
+   "sexPos": 7,
+   "ageGroup": "VM45-49",
+   "ageGrade": 76.61,
+   "seconds": 1137
+  },
+  {
+   "pos": 11,
+   "sex": "M",
+   "sexPos": 8,
+   "ageGroup": "SM30-34",
+   "ageGrade": 69.04,
+   "seconds": 1140
+  },
+  {
+   "pos": 12,
+   "sex": "M",
+   "sexPos": 9,
+   "ageGroup": "VM35-39",
+   "ageGrade": 70.82,
+   "seconds": 1148
+  },
+  {
+   "pos": 13,
+   "sex": "M",
+   "sexPos": 10,
+   "ageGroup": "SM30-34",
+   "ageGrade": 66.16,
+   "seconds": 1173
+  },
+  {
+   "pos": 14,
+   "sex": "M",
+   "sexPos": 11,
+   "ageGroup": "VM45-49",
+   "ageGrade": 72.75,
+   "seconds": 1178
+  },
+  {
+   "pos": 15,
+   "sex": "M",
+   "sexPos": 12,
+   "ageGroup": "SM25-29",
+   "ageGrade": 65.7,
+   "seconds": 1178
+  },
+  {
+   "pos": 16,
+   "sex": "M",
+   "sexPos": 13,
+   "ageGroup": "VM40-44",
+   "ageGrade": 71.28,
+   "seconds": 1184
+  },
+  {
+   "pos": 17,
+   "sex": null,
+   "sexPos": null,
+   "ageGroup": null,
+   "ageGrade": null,
+   "seconds": 1185
+  },
+  {
+   "pos": 18,
+   "sex": "M",
+   "sexPos": 14,
+   "ageGroup": "VM35-39",
+   "ageGrade": 67.42,
+   "seconds": 1197
+  },
+  {
+   "pos": 19,
+   "sex": "M",
+   "sexPos": 15,
+   "ageGroup": "VM35-39",
+   "ageGrade": 67.92,
+   "seconds": 1197
+  },
+  {
+   "pos": 20,
+   "sex": "M",
+   "sexPos": 16,
+   "ageGroup": "SM30-34",
+   "ageGrade": 65.64,
+   "seconds": 1199
+  },
+  {
+   "pos": 21,
+   "sex": "M",
+   "sexPos": 17,
+   "ageGroup": "SM20-24",
+   "ageGrade": 64.45,
+   "seconds": 1201
+  },
+  {
+   "pos": 22,
+   "sex": "M",
+   "sexPos": 18,
+   "ageGroup": "VM35-39",
+   "ageGrade": 65.25,
+   "seconds": 1220
+  },
+  {
+   "pos": 23,
+   "sex": "M",
+   "sexPos": 19,
+   "ageGroup": "VM35-39",
+   "ageGrade": 64.47,
+   "seconds": 1227
+  },
+  {
+   "pos": 24,
+   "sex": "M",
+   "sexPos": 20,
+   "ageGroup": "VM40-44",
+   "ageGrade": 66.05,
+   "seconds": 1240
+  },
+  {
+   "pos": 25,
+   "sex": "F",
+   "sexPos": 1,
+   "ageGroup": "SW25-29",
+   "ageGrade": 71.38,
+   "seconds": 1244
+  },
+  {
+   "pos": 27,
+   "sex": "M",
+   "sexPos": 21,
+   "ageGroup": "VM40-44",
+   "ageGrade": 66.37,
+   "seconds": 1252
+  },
+  {
+   "pos": 29,
+   "sex": "M",
+   "sexPos": 22,
+   "ageGroup": "VM50-54",
+   "ageGrade": 71.18,
+   "seconds": 1263
+  },
+  {
+   "pos": 30,
+   "sex": "M",
+   "sexPos": 23,
+   "ageGroup": "SM30-34",
+   "ageGrade": 61.71,
+   "seconds": 1264
+  },
+  {
+   "pos": 31,
+   "sex": "M",
+   "sexPos": 24,
+   "ageGroup": "SM30-34",
+   "ageGrade": 61.15,
+   "seconds": 1269
+  },
+  {
+   "pos": 32,
+   "sex": "F",
+   "sexPos": 2,
+   "ageGroup": "SW25-29",
+   "ageGrade": 69.59,
+   "seconds": 1276
+  },
+  {
+   "pos": 34,
+   "sex": "M",
+   "sexPos": 25,
+   "ageGroup": "VM55-59",
+   "ageGrade": 73.11,
+   "seconds": 1283
+  },
+  {
+   "pos": 35,
+   "sex": "M",
+   "sexPos": 26,
+   "ageGroup": "VM35-39",
+   "ageGrade": 63.32,
+   "seconds": 1284
+  },
+  {
+   "pos": 36,
+   "sex": "M",
+   "sexPos": 27,
+   "ageGroup": "SM25-29",
+   "ageGrade": 60.31,
+   "seconds": 1285
+  },
+  {
+   "pos": 37,
+   "sex": "F",
+   "sexPos": 3,
+   "ageGroup": "SW25-29",
+   "ageGrade": 68.52,
+   "seconds": 1296
+  },
+  {
+   "pos": 38,
+   "sex": "M",
+   "sexPos": 28,
+   "ageGroup": "SM30-34",
+   "ageGrade": 60.68,
+   "seconds": 1297
+  },
+  {
+   "pos": 39,
+   "sex": "M",
+   "sexPos": 29,
+   "ageGroup": "VM55-59",
+   "ageGrade": 72.27,
+   "seconds": 1298
+  },
+  {
+   "pos": 40,
+   "sex": "M",
+   "sexPos": 30,
+   "ageGroup": "VM35-39",
+   "ageGrade": 60.89,
+   "seconds": 1299
+  },
+  {
+   "pos": 41,
+   "sex": "M",
+   "sexPos": 31,
+   "ageGroup": "VM35-39",
+   "ageGrade": 61.23,
+   "seconds": 1300
+  },
+  {
+   "pos": 42,
+   "sex": "M",
+   "sexPos": 32,
+   "ageGroup": "SM25-29",
+   "ageGrade": 59.49,
+   "seconds": 1301
+  },
+  {
+   "pos": 43,
+   "sex": "M",
+   "sexPos": 33,
+   "ageGroup": "VM45-49",
+   "ageGrade": 65.36,
+   "seconds": 1302
+  },
+  {
+   "pos": 44,
+   "sex": "M",
+   "sexPos": 34,
+   "ageGroup": "SM25-29",
+   "ageGrade": 59.4,
+   "seconds": 1303
+  },
+  {
+   "pos": 45,
+   "sex": "M",
+   "sexPos": 35,
+   "ageGroup": "JM15-17",
+   "ageGrade": 62.12,
+   "seconds": 1304
+  },
+  {
+   "pos": 46,
+   "sex": "M",
+   "sexPos": 36,
+   "ageGroup": "VM45-49",
+   "ageGrade": 65.06,
+   "seconds": 1308
+  },
+  {
+   "pos": 47,
+   "sex": "M",
+   "sexPos": 37,
+   "ageGroup": "SM25-29",
+   "ageGrade": 59.13,
+   "seconds": 1309
+  },
+  {
+   "pos": 48,
+   "sex": "M",
+   "sexPos": 38,
+   "ageGroup": "VM40-44",
+   "ageGrade": 63.44,
+   "seconds": 1310
+  },
+  {
+   "pos": 49,
+   "sex": "M",
+   "sexPos": 39,
+   "ageGroup": "VM50-54",
+   "ageGrade": 69.18,
+   "seconds": 1311
+  },
+  {
+   "pos": 50,
+   "sex": "M",
+   "sexPos": 40,
+   "ageGroup": "SM25-29",
+   "ageGrade": 58.85,
+   "seconds": 1317
+  },
+  {
+   "pos": 51,
+   "sex": "M",
+   "sexPos": 41,
+   "ageGroup": "VM60-64",
+   "ageGrade": 74.85,
+   "seconds": 1320
+  },
+  {
+   "pos": 52,
+   "sex": "M",
+   "sexPos": 42,
+   "ageGroup": "SM25-29",
+   "ageGrade": 58.59,
+   "seconds": 1321
+  },
+  {
+   "pos": 53,
+   "sex": "F",
+   "sexPos": 4,
+   "ageGroup": "SW20-24",
+   "ageGrade": 67.17,
+   "seconds": 1322
+  },
+  {
+   "pos": 54,
+   "sex": "M",
+   "sexPos": 43,
+   "ageGroup": "VM55-59",
+   "ageGrade": 71.95,
+   "seconds": 1326
+  },
+  {
+   "pos": 55,
+   "sex": "M",
+   "sexPos": 44,
+   "ageGroup": "SM25-29",
+   "ageGrade": 58.33,
+   "seconds": 1327
+  },
+  {
+   "pos": 56,
+   "sex": "M",
+   "sexPos": 45,
+   "ageGroup": "VM45-49",
+   "ageGrade": 64.03,
+   "seconds": 1329
+  },
+  {
+   "pos": 57,
+   "sex": "M",
+   "sexPos": 46,
+   "ageGroup": "SM30-34",
+   "ageGrade": 58.6,
+   "seconds": 1331
+  },
+  {
+   "pos": 58,
+   "sex": "M",
+   "sexPos": 47,
+   "ageGroup": "VM40-44",
+   "ageGrade": 62.39,
+   "seconds": 1332
+  },
+  {
+   "pos": 59,
+   "sex": "M",
+   "sexPos": 48,
+   "ageGroup": "VM50-54",
+   "ageGrade": 67.84,
+   "seconds": 1337
+  },
+  {
+   "pos": 61,
+   "sex": "M",
+   "sexPos": 49,
+   "ageGroup": "SM30-34",
+   "ageGrade": 58.12,
+   "seconds": 1342
+  },
+  {
+   "pos": 63,
+   "sex": "F",
+   "sexPos": 5,
+   "ageGroup": "VW35-39",
+   "ageGrade": 66.57,
+   "seconds": 1352
+  },
+  {
+   "pos": 64,
+   "sex": "M",
+   "sexPos": 50,
+   "ageGroup": "SM30-34",
+   "ageGrade": 57.5,
+   "seconds": 1353
+  },
+  {
+   "pos": 65,
+   "sex": "M",
+   "sexPos": 51,
+   "ageGroup": "VM50-54",
+   "ageGrade": 66.3,
+   "seconds": 1356
+  },
+  {
+   "pos": 66,
+   "sex": "M",
+   "sexPos": 52,
+   "ageGroup": "VM40-44",
+   "ageGrade": 60.26,
+   "seconds": 1359
+  },
+  {
+   "pos": 67,
+   "sex": "M",
+   "sexPos": 53,
+   "ageGroup": "JM11-14",
+   "ageGrade": 65.49,
+   "seconds": 1362
+  },
+  {
+   "pos": 68,
+   "sex": "F",
+   "sexPos": 6,
+   "ageGroup": "SW20-24",
+   "ageGrade": 65.1,
+   "seconds": 1364
+  },
+  {
+   "pos": 69,
+   "sex": "F",
+   "sexPos": 7,
+   "ageGroup": "VW45-49",
+   "ageGrade": 69.66,
+   "seconds": 1368
+  },
+  {
+   "pos": 70,
+   "sex": "M",
+   "sexPos": 54,
+   "ageGroup": "VM55-59",
+   "ageGrade": 68.52,
+   "seconds": 1369
+  },
+  {
+   "pos": 72,
+   "sex": "F",
+   "sexPos": 8,
+   "ageGroup": "VW55-59",
+   "ageGrade": 82.57,
+   "seconds": 1371
+  },
+  {
+   "pos": 73,
+   "sex": "F",
+   "sexPos": 9,
+   "ageGroup": "SW25-29",
+   "ageGrade": 64.77,
+   "seconds": 1371
+  },
+  {
+   "pos": 74,
+   "sex": "M",
+   "sexPos": 55,
+   "ageGroup": "SM25-29",
+   "ageGrade": 56.41,
+   "seconds": 1372
+  },
+  {
+   "pos": 75,
+   "sex": "M",
+   "sexPos": 56,
+   "ageGroup": "SM25-29",
+   "ageGrade": 56.37,
+   "seconds": 1373
+  },
+  {
+   "pos": 76,
+   "sex": "M",
+   "sexPos": 57,
+   "ageGroup": "VM35-39",
+   "ageGrade": 59.13,
+   "seconds": 1375
+  },
+  {
+   "pos": 77,
+   "sex": "F",
+   "sexPos": 10,
+   "ageGroup": "SW25-29",
+   "ageGrade": 64.35,
+   "seconds": 1380
+  },
+  {
+   "pos": 78,
+   "sex": "M",
+   "sexPos": 58,
+   "ageGroup": "VM40-44",
+   "ageGrade": 61.07,
+   "seconds": 1382
+  },
+  {
+   "pos": 79,
+   "sex": "M",
+   "sexPos": 59,
+   "ageGroup": "VM40-44",
+   "ageGrade": 59.09,
+   "seconds": 1386
+  },
+  {
+   "pos": 80,
+   "sex": "M",
+   "sexPos": 60,
+   "ageGroup": "JM11-14",
+   "ageGrade": 62.37,
+   "seconds": 1395
+  },
+  {
+   "pos": 81,
+   "sex": "M",
+   "sexPos": 61,
+   "ageGroup": "VM45-49",
+   "ageGrade": 61.39,
+   "seconds": 1396
+  },
+  {
+   "pos": 82,
+   "sex": "M",
+   "sexPos": 62,
+   "ageGroup": "VM35-39",
+   "ageGrade": 57.4,
+   "seconds": 1406
+  },
+  {
+   "pos": 83,
+   "sex": "F",
+   "sexPos": 11,
+   "ageGroup": "SW25-29",
+   "ageGrade": 63.11,
+   "seconds": 1407
+  },
+  {
+   "pos": 86,
+   "sex": "M",
+   "sexPos": 63,
+   "ageGroup": "SM25-29",
+   "ageGrade": 54.85,
+   "seconds": 1411
+  },
+  {
+   "pos": 87,
+   "sex": "F",
+   "sexPos": 12,
+   "ageGroup": "VW45-49",
+   "ageGrade": 67.54,
+   "seconds": 1411
+  },
+  {
+   "pos": 88,
+   "sex": "M",
+   "sexPos": 64,
+   "ageGroup": "VM50-54",
+   "ageGrade": 64.69,
+   "seconds": 1413
+  },
+  {
+   "pos": 89,
+   "sex": "M",
+   "sexPos": 65,
+   "ageGroup": "VM45-49",
+   "ageGrade": 60.14,
+   "seconds": 1415
+  },
+  {
+   "pos": 91,
+   "sex": "M",
+   "sexPos": 66,
+   "ageGroup": "VM35-39",
+   "ageGrade": 57.29,
+   "seconds": 1419
+  },
+  {
+   "pos": 92,
+   "sex": "F",
+   "sexPos": 13,
+   "ageGroup": "SW25-29",
+   "ageGrade": 62.45,
+   "seconds": 1422
+  },
+  {
+   "pos": 93,
+   "sex": "M",
+   "sexPos": 67,
+   "ageGroup": "SM25-29",
+   "ageGrade": 54.32,
+   "seconds": 1425
+  },
+  {
+   "pos": 94,
+   "sex": "F",
+   "sexPos": 14,
+   "ageGroup": "SW30-34",
+   "ageGrade": 62.3,
+   "seconds": 1427
+  },
+  {
+   "pos": 96,
+   "sex": "M",
+   "sexPos": 68,
+   "ageGroup": "VM55-59",
+   "ageGrade": 64.48,
+   "seconds": 1430
+  },
+  {
+   "pos": 97,
+   "sex": "M",
+   "sexPos": 69,
+   "ageGroup": "VM55-59",
+   "ageGrade": 65,
+   "seconds": 1443
+  },
+  {
+   "pos": 98,
+   "sex": "F",
+   "sexPos": 15,
+   "ageGroup": "VW45-49",
+   "ageGrade": 68.01,
+   "seconds": 1444
+  },
+  {
+   "pos": 99,
+   "sex": "M",
+   "sexPos": 70,
+   "ageGroup": "VM50-54",
+   "ageGrade": 62.68,
+   "seconds": 1447
+  },
+  {
+   "pos": 100,
+   "sex": "M",
+   "sexPos": 71,
+   "ageGroup": "VM50-54",
+   "ageGrade": 63.08,
+   "seconds": 1449
+  },
+  {
+   "pos": 101,
+   "sex": "M",
+   "sexPos": 72,
+   "ageGroup": "VM55-59",
+   "ageGrade": 63.37,
+   "seconds": 1455
+  },
+  {
+   "pos": 102,
+   "sex": "F",
+   "sexPos": 16,
+   "ageGroup": "SW25-29",
+   "ageGrade": 60.99,
+   "seconds": 1456
+  },
+  {
+   "pos": 103,
+   "sex": "F",
+   "sexPos": 17,
+   "ageGroup": "SW25-29",
+   "ageGrade": 60.95,
+   "seconds": 1457
+  },
+  {
+   "pos": 104,
+   "sex": "F",
+   "sexPos": 18,
+   "ageGroup": "SW25-29",
+   "ageGrade": 60.86,
+   "seconds": 1459
+  },
+  {
+   "pos": 105,
+   "sex": "M",
+   "sexPos": 73,
+   "ageGroup": "SM25-29",
+   "ageGrade": 52.9,
+   "seconds": 1463
+  },
+  {
+   "pos": 106,
+   "sex": "M",
+   "sexPos": 74,
+   "ageGroup": "VM40-44",
+   "ageGrade": 57.2,
+   "seconds": 1465
+  },
+  {
+   "pos": 109,
+   "sex": "M",
+   "sexPos": 75,
+   "ageGroup": "VM60-64",
+   "ageGrade": 66.14,
+   "seconds": 1468
+  },
+  {
+   "pos": 110,
+   "sex": "M",
+   "sexPos": 76,
+   "ageGroup": "VM60-64",
+   "ageGrade": 65.49,
+   "seconds": 1469
+  },
+  {
+   "pos": 111,
+   "sex": "M",
+   "sexPos": 77,
+   "ageGroup": "VM40-44",
+   "ageGrade": 57.41,
+   "seconds": 1470
+  },
+  {
+   "pos": 112,
+   "sex": "M",
+   "sexPos": 78,
+   "ageGroup": "VM35-39",
+   "ageGrade": 53.77,
+   "seconds": 1471
+  },
+  {
+   "pos": 113,
+   "sex": "F",
+   "sexPos": 19,
+   "ageGroup": "SW20-24",
+   "ageGrade": 60.37,
+   "seconds": 1471
+  },
+  {
+   "pos": 114,
+   "sex": "M",
+   "sexPos": 79,
+   "ageGroup": "VM40-44",
+   "ageGrade": 55.64,
+   "seconds": 1472
+  },
+  {
+   "pos": 115,
+   "sex": "M",
+   "sexPos": 80,
+   "ageGroup": "SM30-34",
+   "ageGrade": 53.12,
+   "seconds": 1474
+  },
+  {
+   "pos": 117,
+   "sex": "F",
+   "sexPos": 20,
+   "ageGroup": "SW20-24",
+   "ageGrade": 60.12,
+   "seconds": 1477
+  },
+  {
+   "pos": 119,
+   "sex": "F",
+   "sexPos": 21,
+   "ageGroup": "SW25-29",
+   "ageGrade": 60.04,
+   "seconds": 1479
+  },
+  {
+   "pos": 121,
+   "sex": "F",
+   "sexPos": 22,
+   "ageGroup": "VW35-39",
+   "ageGrade": 61.23,
+   "seconds": 1483
+  },
+  {
+   "pos": 123,
+   "sex": "F",
+   "sexPos": 23,
+   "ageGroup": "VW35-39",
+   "ageGrade": 61.1,
+   "seconds": 1486
+  },
+  {
+   "pos": 125,
+   "sex": "M",
+   "sexPos": 81,
+   "ageGroup": "VM45-49",
+   "ageGrade": 58.53,
+   "seconds": 1488
+  },
+  {
+   "pos": 126,
+   "sex": "M",
+   "sexPos": 82,
+   "ageGroup": "SM30-34",
+   "ageGrade": 52.41,
+   "seconds": 1494
+  },
+  {
+   "pos": 127,
+   "sex": "M",
+   "sexPos": 83,
+   "ageGroup": "SM25-29",
+   "ageGrade": 51.84,
+   "seconds": 1495
+  },
+  {
+   "pos": 128,
+   "sex": "M",
+   "sexPos": 84,
+   "ageGroup": "VM55-59",
+   "ageGrade": 62.66,
+   "seconds": 1497
+  },
+  {
+   "pos": 129,
+   "sex": "F",
+   "sexPos": 24,
+   "ageGroup": "VW45-49",
+   "ageGrade": 66.36,
+   "seconds": 1498
+  },
+  {
+   "pos": 133,
+   "sex": "M",
+   "sexPos": 85,
+   "ageGroup": "VM35-39",
+   "ageGrade": 53.26,
+   "seconds": 1504
+  },
+  {
+   "pos": 134,
+   "sex": "M",
+   "sexPos": 86,
+   "ageGroup": "VM55-59",
+   "ageGrade": 61.26,
+   "seconds": 1505
+  },
+  {
+   "pos": 136,
+   "sex": "F",
+   "sexPos": 25,
+   "ageGroup": "SW30-34",
+   "ageGrade": 59.13,
+   "seconds": 1512
+  },
+  {
+   "pos": 140,
+   "sex": "M",
+   "sexPos": 87,
+   "ageGroup": "VM45-49",
+   "ageGrade": 57.95,
+   "seconds": 1515
+  },
+  {
+   "pos": 141,
+   "sex": "M",
+   "sexPos": 88,
+   "ageGroup": "VM55-59",
+   "ageGrade": 62.44,
+   "seconds": 1515
+  },
+  {
+   "pos": 142,
+   "sex": "M",
+   "sexPos": 89,
+   "ageGroup": "VM45-49",
+   "ageGrade": 57.92,
+   "seconds": 1516
+  },
+  {
+   "pos": 143,
+   "sex": "M",
+   "sexPos": 90,
+   "ageGroup": "VM50-54",
+   "ageGrade": 58.38,
+   "seconds": 1516
+  },
+  {
+   "pos": 145,
+   "sex": "M",
+   "sexPos": 91,
+   "ageGroup": "VM40-44",
+   "ageGrade": 54.64,
+   "seconds": 1521
+  },
+  {
+   "pos": 146,
+   "sex": "M",
+   "sexPos": 92,
+   "ageGroup": "VM50-54",
+   "ageGrade": 58.61,
+   "seconds": 1522
+  },
+  {
+   "pos": 147,
+   "sex": "M",
+   "sexPos": 93,
+   "ageGroup": "SM30-34",
+   "ageGrade": 51.44,
+   "seconds": 1530
+  },
+  {
+   "pos": 148,
+   "sex": "F",
+   "sexPos": 26,
+   "ageGroup": "SW20-24",
+   "ageGrade": 58,
+   "seconds": 1531
+  },
+  {
+   "pos": 149,
+   "sex": "F",
+   "sexPos": 27,
+   "ageGroup": "SW20-24",
+   "ageGrade": 57.96,
+   "seconds": 1532
+  },
+  {
+   "pos": 150,
+   "sex": "M",
+   "sexPos": 94,
+   "ageGroup": "VM50-54",
+   "ageGrade": 58.19,
+   "seconds": 1533
+  },
+  {
+   "pos": 151,
+   "sex": "M",
+   "sexPos": 95,
+   "ageGroup": null,
+   "ageGrade": 77.57,
+   "seconds": 1534
+  },
+  {
+   "pos": 152,
+   "sex": "M",
+   "sexPos": 96,
+   "ageGroup": "VM50-54",
+   "ageGrade": 57.62,
+   "seconds": 1536
+  },
+  {
+   "pos": 153,
+   "sex": "M",
+   "sexPos": 97,
+   "ageGroup": "VM45-49",
+   "ageGrade": 55.76,
+   "seconds": 1537
+  },
+  {
+   "pos": 154,
+   "sex": "F",
+   "sexPos": 28,
+   "ageGroup": "JW11-14",
+   "ageGrade": 61.23,
+   "seconds": 1540
+  },
+  {
+   "pos": 155,
+   "sex": "F",
+   "sexPos": 29,
+   "ageGroup": "SW30-34",
+   "ageGrade": 57.4,
+   "seconds": 1547
+  },
+  {
+   "pos": 157,
+   "sex": "M",
+   "sexPos": 98,
+   "ageGroup": "VM50-54",
+   "ageGrade": 58.55,
+   "seconds": 1549
+  },
+  {
+   "pos": 158,
+   "sex": "F",
+   "sexPos": 30,
+   "ageGroup": "VW50-54",
+   "ageGrade": 68.26,
+   "seconds": 1550
+  },
+  {
+   "pos": 159,
+   "sex": "M",
+   "sexPos": 99,
+   "ageGroup": "VM60-64",
+   "ageGrade": 62.56,
+   "seconds": 1552
+  },
+  {
+   "pos": 160,
+   "sex": "M",
+   "sexPos": 100,
+   "ageGroup": "VM60-64",
+   "ageGrade": 61.94,
+   "seconds": 1553
+  },
+  {
+   "pos": 161,
+   "sex": "M",
+   "sexPos": 101,
+   "ageGroup": "SM30-34",
+   "ageGrade": 50.35,
+   "seconds": 1555
+  },
+  {
+   "pos": 162,
+   "sex": "M",
+   "sexPos": 102,
+   "ageGroup": "VM45-49",
+   "ageGrade": 55.98,
+   "seconds": 1556
+  },
+  {
+   "pos": 163,
+   "sex": "M",
+   "sexPos": 103,
+   "ageGroup": "SM25-29",
+   "ageGrade": 49.71,
+   "seconds": 1557
+  },
+  {
+   "pos": 165,
+   "sex": "M",
+   "sexPos": 104,
+   "ageGroup": "VM55-59",
+   "ageGrade": 59.54,
+   "seconds": 1562
+  },
+  {
+   "pos": 167,
+   "sex": "M",
+   "sexPos": 105,
+   "ageGroup": "SM25-29",
+   "ageGrade": 49.33,
+   "seconds": 1569
+  },
+  {
+   "pos": 168,
+   "sex": "F",
+   "sexPos": 31,
+   "ageGroup": "SW30-34",
+   "ageGrade": 56.52,
+   "seconds": 1571
+  },
+  {
+   "pos": 169,
+   "sex": "M",
+   "sexPos": 106,
+   "ageGroup": "VM40-44",
+   "ageGrade": 52.1,
+   "seconds": 1572
+  },
+  {
+   "pos": 170,
+   "sex": "F",
+   "sexPos": 32,
+   "ageGroup": "VW35-39",
+   "ageGrade": 57.22,
+   "seconds": 1573
+  },
+  {
+   "pos": 171,
+   "sex": "M",
+   "sexPos": 107,
+   "ageGroup": "VM50-54",
+   "ageGrade": 58.07,
+   "seconds": 1574
+  },
+  {
+   "pos": 172,
+   "sex": "F",
+   "sexPos": 33,
+   "ageGroup": "SW20-24",
+   "ageGrade": 56.35,
+   "seconds": 1576
+  },
+  {
+   "pos": 173,
+   "sex": "M",
+   "sexPos": 108,
+   "ageGroup": "VM55-59",
+   "ageGrade": 59.01,
+   "seconds": 1576
+  },
+  {
+   "pos": 174,
+   "sex": "F",
+   "sexPos": 34,
+   "ageGroup": "SW25-29",
+   "ageGrade": 56.27,
+   "seconds": 1578
+  },
+  {
+   "pos": 176,
+   "sex": "M",
+   "sexPos": 109,
+   "ageGroup": "VM35-39",
+   "ageGrade": 51.04,
+   "seconds": 1581
+  },
+  {
+   "pos": 177,
+   "sex": "M",
+   "sexPos": 110,
+   "ageGroup": "VM40-44",
+   "ageGrade": 53.28,
+   "seconds": 1584
+  },
+  {
+   "pos": 180,
+   "sex": "F",
+   "sexPos": 35,
+   "ageGroup": "SW25-29",
+   "ageGrade": 55.95,
+   "seconds": 1587
+  },
+  {
+   "pos": 181,
+   "sex": "F",
+   "sexPos": 36,
+   "ageGroup": "SW25-29",
+   "ageGrade": 55.92,
+   "seconds": 1588
+  },
+  {
+   "pos": 182,
+   "sex": "M",
+   "sexPos": 111,
+   "ageGroup": "VM35-39",
+   "ageGrade": 50.44,
+   "seconds": 1588
+  },
+  {
+   "pos": 183,
+   "sex": "M",
+   "sexPos": 112,
+   "ageGroup": "VM50-54",
+   "ageGrade": 56.14,
+   "seconds": 1589
+  },
+  {
+   "pos": 184,
+   "sex": "F",
+   "sexPos": 37,
+   "ageGroup": "SW18-19",
+   "ageGrade": 56.44,
+   "seconds": 1591
+  },
+  {
+   "pos": 185,
+   "sex": "F",
+   "sexPos": 38,
+   "ageGroup": "VW35-39",
+   "ageGrade": 56.72,
+   "seconds": 1592
+  },
+  {
+   "pos": 186,
+   "sex": "M",
+   "sexPos": 113,
+   "ageGroup": "VM50-54",
+   "ageGrade": 56.72,
+   "seconds": 1599
+  },
+  {
+   "pos": 187,
+   "sex": "M",
+   "sexPos": 114,
+   "ageGroup": "SM25-29",
+   "ageGrade": 48.31,
+   "seconds": 1602
+  },
+  {
+   "pos": 188,
+   "sex": "M",
+   "sexPos": 115,
+   "ageGroup": "SM30-34",
+   "ageGrade": 48.85,
+   "seconds": 1603
+  },
+  {
+   "pos": 189,
+   "sex": "F",
+   "sexPos": 39,
+   "ageGroup": "SW25-29",
+   "ageGrade": 55.29,
+   "seconds": 1606
+  },
+  {
+   "pos": 190,
+   "sex": "F",
+   "sexPos": 40,
+   "ageGroup": "VW50-54",
+   "ageGrade": 64.99,
+   "seconds": 1608
+  },
+  {
+   "pos": 192,
+   "sex": "M",
+   "sexPos": 116,
+   "ageGroup": "JM11-14",
+   "ageGrade": 52.66,
+   "seconds": 1616
+  },
+  {
+   "pos": 193,
+   "sex": "M",
+   "sexPos": 117,
+   "ageGroup": "SM25-29",
+   "ageGrade": 47.75,
+   "seconds": 1621
+  },
+  {
+   "pos": 194,
+   "sex": "F",
+   "sexPos": 41,
+   "ageGroup": "VW55-59",
+   "ageGrade": 66.01,
+   "seconds": 1624
+  },
+  {
+   "pos": 196,
+   "sex": "F",
+   "sexPos": 42,
+   "ageGroup": "VW45-49",
+   "ageGrade": 59.78,
+   "seconds": 1626
+  },
+  {
+   "pos": 197,
+   "sex": "M",
+   "sexPos": 118,
+   "ageGroup": "VM40-44",
+   "ageGrade": 51.47,
+   "seconds": 1628
+  },
+  {
+   "pos": 198,
+   "sex": "M",
+   "sexPos": 119,
+   "ageGroup": "VM45-49",
+   "ageGrade": 53.87,
+   "seconds": 1630
+  },
+  {
+   "pos": 199,
+   "sex": "F",
+   "sexPos": 43,
+   "ageGroup": "VW35-39",
+   "ageGrade": 55.92,
+   "seconds": 1631
+  },
+  {
+   "pos": 200,
+   "sex": "M",
+   "sexPos": 120,
+   "ageGroup": "VM40-44",
+   "ageGrade": 51.75,
+   "seconds": 1631
+  },
+  {
+   "pos": 202,
+   "sex": "M",
+   "sexPos": 121,
+   "ageGroup": "SM20-24",
+   "ageGrade": 47.28,
+   "seconds": 1637
+  },
+  {
+   "pos": 204,
+   "sex": "M",
+   "sexPos": 122,
+   "ageGroup": "JM11-14",
+   "ageGrade": 53.11,
+   "seconds": 1638
+  },
+  {
+   "pos": 205,
+   "sex": "F",
+   "sexPos": 44,
+   "ageGroup": "SW20-24",
+   "ageGrade": 54.15,
+   "seconds": 1640
+  },
+  {
+   "pos": 206,
+   "sex": "F",
+   "sexPos": 45,
+   "ageGroup": "VW55-59",
+   "ageGrade": 68.01,
+   "seconds": 1641
+  },
+  {
+   "pos": 207,
+   "sex": "M",
+   "sexPos": 123,
+   "ageGroup": "VM55-59",
+   "ageGrade": 56.08,
+   "seconds": 1644
+  },
+  {
+   "pos": 208,
+   "sex": "F",
+   "sexPos": 46,
+   "ageGroup": "VW40-44",
+   "ageGrade": 55.6,
+   "seconds": 1651
+  },
+  {
+   "pos": 209,
+   "sex": "F",
+   "sexPos": 47,
+   "ageGroup": "VW50-54",
+   "ageGrade": 62.41,
+   "seconds": 1652
+  },
+  {
+   "pos": 210,
+   "sex": "M",
+   "sexPos": 124,
+   "ageGroup": "VM60-64",
+   "ageGrade": 58.13,
+   "seconds": 1655
+  },
+  {
+   "pos": 212,
+   "sex": "M",
+   "sexPos": 125,
+   "ageGroup": "SM30-34",
+   "ageGrade": 47.07,
+   "seconds": 1657
+  },
+  {
+   "pos": 213,
+   "sex": "M",
+   "sexPos": 126,
+   "ageGroup": "VM60-64",
+   "ageGrade": 59.05,
+   "seconds": 1658
+  },
+  {
+   "pos": 215,
+   "sex": "F",
+   "sexPos": 48,
+   "ageGroup": "VW50-54",
+   "ageGrade": 62,
+   "seconds": 1663
+  },
+  {
+   "pos": 216,
+   "sex": "M",
+   "sexPos": 127,
+   "ageGroup": "VM35-39",
+   "ageGrade": 48.11,
+   "seconds": 1665
+  },
+  {
+   "pos": 218,
+   "sex": "F",
+   "sexPos": 49,
+   "ageGroup": "VW50-54",
+   "ageGrade": 62.69,
+   "seconds": 1667
+  },
+  {
+   "pos": 219,
+   "sex": "M",
+   "sexPos": 128,
+   "ageGroup": "VM50-54",
+   "ageGrade": 53.06,
+   "seconds": 1668
+  },
+  {
+   "pos": 220,
+   "sex": "M",
+   "sexPos": 129,
+   "ageGroup": "VM40-44",
+   "ageGrade": 50.21,
+   "seconds": 1669
+  },
+  {
+   "pos": 221,
+   "sex": "M",
+   "sexPos": 130,
+   "ageGroup": "VM55-59",
+   "ageGrade": 57.13,
+   "seconds": 1670
+  },
+  {
+   "pos": 222,
+   "sex": "F",
+   "sexPos": 50,
+   "ageGroup": "VW55-59",
+   "ageGrade": 65.89,
+   "seconds": 1671
+  },
+  {
+   "pos": 223,
+   "sex": "M",
+   "sexPos": 131,
+   "ageGroup": "SM30-34",
+   "ageGrade": 46.65,
+   "seconds": 1672
+  },
+  {
+   "pos": 224,
+   "sex": "M",
+   "sexPos": 132,
+   "ageGroup": "VM55-59",
+   "ageGrade": 56.99,
+   "seconds": 1674
+  },
+  {
+   "pos": 225,
+   "sex": "M",
+   "sexPos": 133,
+   "ageGroup": "VM55-59",
+   "ageGrade": 55.46,
+   "seconds": 1677
+  },
+  {
+   "pos": 227,
+   "sex": "M",
+   "sexPos": 134,
+   "ageGroup": "VM40-44",
+   "ageGrade": 49.26,
+   "seconds": 1687
+  },
+  {
+   "pos": 228,
+   "sex": "M",
+   "sexPos": 135,
+   "ageGroup": "VM65-69",
+   "ageGrade": 61.28,
+   "seconds": 1689
+  },
+  {
+   "pos": 229,
+   "sex": "M",
+   "sexPos": 136,
+   "ageGroup": "JM11-14",
+   "ageGrade": 51.48,
+   "seconds": 1690
+  },
+  {
+   "pos": 230,
+   "sex": "F",
+   "sexPos": 51,
+   "ageGroup": "VW40-44",
+   "ageGrade": 55.38,
+   "seconds": 1692
+  },
+  {
+   "pos": 231,
+   "sex": "F",
+   "sexPos": 52,
+   "ageGroup": "SW30-34",
+   "ageGrade": 52.57,
+   "seconds": 1693
+  },
+  {
+   "pos": 232,
+   "sex": "F",
+   "sexPos": 53,
+   "ageGroup": "VW35-39",
+   "ageGrade": 52.92,
+   "seconds": 1695
+  },
+  {
+   "pos": 233,
+   "sex": "M",
+   "sexPos": 137,
+   "ageGroup": "VM40-44",
+   "ageGrade": 49.76,
+   "seconds": 1696
+  },
+  {
+   "pos": 234,
+   "sex": "M",
+   "sexPos": 138,
+   "ageGroup": "SM30-34",
+   "ageGrade": 45.67,
+   "seconds": 1699
+  },
+  {
+   "pos": 235,
+   "sex": "F",
+   "sexPos": 54,
+   "ageGroup": "SW30-34",
+   "ageGrade": 52.38,
+   "seconds": 1699
+  },
+  {
+   "pos": 236,
+   "sex": "M",
+   "sexPos": 139,
+   "ageGroup": "VM50-54",
+   "ageGrade": 52.82,
+   "seconds": 1702
+  },
+  {
+   "pos": 237,
+   "sex": "F",
+   "sexPos": 55,
+   "ageGroup": "SW30-34",
+   "ageGrade": 52.17,
+   "seconds": 1704
+  },
+  {
+   "pos": 238,
+   "sex": "M",
+   "sexPos": 140,
+   "ageGroup": "VM55-59",
+   "ageGrade": 54.98,
+   "seconds": 1706
+  },
+  {
+   "pos": 239,
+   "sex": "M",
+   "sexPos": 141,
+   "ageGroup": "SM30-34",
+   "ageGrade": 45.58,
+   "seconds": 1707
+  },
+  {
+   "pos": 242,
+   "sex": "F",
+   "sexPos": 56,
+   "ageGroup": "VW45-49",
+   "ageGrade": 58.09,
+   "seconds": 1711
+  },
+  {
+   "pos": 243,
+   "sex": "F",
+   "sexPos": 57,
+   "ageGroup": "VW45-49",
+   "ageGrade": 57.36,
+   "seconds": 1712
+  },
+  {
+   "pos": 244,
+   "sex": "M",
+   "sexPos": 142,
+   "ageGroup": "SM30-34",
+   "ageGrade": 45.39,
+   "seconds": 1714
+  },
+  {
+   "pos": 245,
+   "sex": "M",
+   "sexPos": 143,
+   "ageGroup": "JM11-14",
+   "ageGrade": 49.53,
+   "seconds": 1718
+  },
+  {
+   "pos": 246,
+   "sex": "F",
+   "sexPos": 58,
+   "ageGroup": "VW50-54",
+   "ageGrade": 59.12,
+   "seconds": 1722
+  },
+  {
+   "pos": 247,
+   "sex": "M",
+   "sexPos": 144,
+   "ageGroup": "VM50-54",
+   "ageGrade": 51.77,
+   "seconds": 1723
+  },
+  {
+   "pos": 248,
+   "sex": "F",
+   "sexPos": 59,
+   "ageGroup": "VW40-44",
+   "ageGrade": 53.13,
+   "seconds": 1728
+  },
+  {
+   "pos": 249,
+   "sex": "F",
+   "sexPos": 60,
+   "ageGroup": "VW35-39",
+   "ageGrade": 51.7,
+   "seconds": 1735
+  },
+  {
+   "pos": 250,
+   "sex": "M",
+   "sexPos": 145,
+   "ageGroup": "VM50-54",
+   "ageGrade": 50.98,
+   "seconds": 1736
+  },
+  {
+   "pos": 251,
+   "sex": "F",
+   "sexPos": 61,
+   "ageGroup": "SW25-29",
+   "ageGrade": 51.06,
+   "seconds": 1739
+  },
+  {
+   "pos": 252,
+   "sex": "M",
+   "sexPos": 146,
+   "ageGroup": "SM25-29",
+   "ageGrade": 44.46,
+   "seconds": 1741
+  },
+  {
+   "pos": 253,
+   "sex": "M",
+   "sexPos": 147,
+   "ageGroup": "VM40-44",
+   "ageGrade": 48.39,
+   "seconds": 1744
+  },
+  {
+   "pos": 254,
+   "sex": "F",
+   "sexPos": 62,
+   "ageGroup": "SW25-29",
+   "ageGrade": 50.86,
+   "seconds": 1746
+  },
+  {
+   "pos": 255,
+   "sex": "F",
+   "sexPos": 63,
+   "ageGroup": "VW40-44",
+   "ageGrade": 53.2,
+   "seconds": 1748
+  },
+  {
+   "pos": 256,
+   "sex": "F",
+   "sexPos": 64,
+   "ageGroup": "SW30-34",
+   "ageGrade": 51.14,
+   "seconds": 1748
+  },
+  {
+   "pos": 257,
+   "sex": "M",
+   "sexPos": 148,
+   "ageGroup": "SM18-19",
+   "ageGrade": 45.61,
+   "seconds": 1754
+  },
+  {
+   "pos": 258,
+   "sex": "F",
+   "sexPos": 65,
+   "ageGroup": "VW50-54",
+   "ageGrade": 57.19,
+   "seconds": 1759
+  },
+  {
+   "pos": 260,
+   "sex": "M",
+   "sexPos": 149,
+   "ageGroup": "SM30-34",
+   "ageGrade": 44.09,
+   "seconds": 1760
+  },
+  {
+   "pos": 261,
+   "sex": "M",
+   "sexPos": 150,
+   "ageGroup": "VM55-59",
+   "ageGrade": 53.3,
+   "seconds": 1760
+  },
+  {
+   "pos": 263,
+   "sex": "F",
+   "sexPos": 66,
+   "ageGroup": "VW35-39",
+   "ageGrade": 50.88,
+   "seconds": 1763
+  },
+  {
+   "pos": 264,
+   "sex": "M",
+   "sexPos": 151,
+   "ageGroup": "VM60-64",
+   "ageGrade": 54.54,
+   "seconds": 1764
+  },
+  {
+   "pos": 265,
+   "sex": "F",
+   "sexPos": 67,
+   "ageGroup": "VW40-44",
+   "ageGrade": 52.29,
+   "seconds": 1765
+  },
+  {
+   "pos": 266,
+   "sex": "M",
+   "sexPos": 152,
+   "ageGroup": "VM40-44",
+   "ageGrade": 47.45,
+   "seconds": 1766
+  },
+  {
+   "pos": 267,
+   "sex": "M",
+   "sexPos": 153,
+   "ageGroup": "SM25-29",
+   "ageGrade": 43.73,
+   "seconds": 1770
+  },
+  {
+   "pos": 268,
+   "sex": "F",
+   "sexPos": 68,
+   "ageGroup": "VW55-59",
+   "ageGrade": 63.02,
+   "seconds": 1771
+  },
+  {
+   "pos": 269,
+   "sex": "F",
+   "sexPos": 69,
+   "ageGroup": "JW15-17",
+   "ageGrade": 52.48,
+   "seconds": 1772
+  },
+  {
+   "pos": 270,
+   "sex": "F",
+   "sexPos": 70,
+   "ageGroup": "VW45-49",
+   "ageGrade": 56.06,
+   "seconds": 1773
+  },
+  {
+   "pos": 271,
+   "sex": "M",
+   "sexPos": 154,
+   "ageGroup": "SM25-29",
+   "ageGrade": 43.63,
+   "seconds": 1774
+  },
+  {
+   "pos": 272,
+   "sex": "M",
+   "sexPos": 155,
+   "ageGroup": "VM70-74",
+   "ageGrade": 61.09,
+   "seconds": 1776
+  },
+  {
+   "pos": 273,
+   "sex": "M",
+   "sexPos": 156,
+   "ageGroup": "VM55-59",
+   "ageGrade": 53.66,
+   "seconds": 1778
+  },
+  {
+   "pos": 275,
+   "sex": "M",
+   "sexPos": 157,
+   "ageGroup": "VM65-69",
+   "ageGrade": 56.42,
+   "seconds": 1783
+  },
+  {
+   "pos": 276,
+   "sex": "M",
+   "sexPos": 158,
+   "ageGroup": "VM65-69",
+   "ageGrade": 58.6,
+   "seconds": 1785
+  },
+  {
+   "pos": 277,
+   "sex": "M",
+   "sexPos": 159,
+   "ageGroup": "VM55-59",
+   "ageGrade": 51.59,
+   "seconds": 1787
+  },
+  {
+   "pos": 278,
+   "sex": "M",
+   "sexPos": 160,
+   "ageGroup": "VM40-44",
+   "ageGrade": 46.12,
+   "seconds": 1789
+  },
+  {
+   "pos": 279,
+   "sex": "M",
+   "sexPos": 161,
+   "ageGroup": "VM35-39",
+   "ageGrade": 44.77,
+   "seconds": 1789
+  },
+  {
+   "pos": 283,
+   "sex": "F",
+   "sexPos": 71,
+   "ageGroup": "VW45-49",
+   "ageGrade": 53.47,
+   "seconds": 1799
+  },
+  {
+   "pos": 284,
+   "sex": "M",
+   "sexPos": 162,
+   "ageGroup": "SM30-34",
+   "ageGrade": 43.75,
+   "seconds": 1799
+  },
+  {
+   "pos": 285,
+   "sex": "M",
+   "sexPos": 163,
+   "ageGroup": "VM35-39",
+   "ageGrade": 44.22,
+   "seconds": 1800
+  },
+  {
+   "pos": 286,
+   "sex": "F",
+   "sexPos": 72,
+   "ageGroup": "VW60-64",
+   "ageGrade": 65.47,
+   "seconds": 1804
+  },
+  {
+   "pos": 288,
+   "sex": "M",
+   "sexPos": 164,
+   "ageGroup": "SM30-34",
+   "ageGrade": 43.05,
+   "seconds": 1807
+  },
+  {
+   "pos": 291,
+   "sex": "F",
+   "sexPos": 73,
+   "ageGroup": "SW30-34",
+   "ageGrade": 49.03,
+   "seconds": 1811
+  },
+  {
+   "pos": 292,
+   "sex": "F",
+   "sexPos": 74,
+   "ageGroup": "VW55-59",
+   "ageGrade": 61.56,
+   "seconds": 1813
+  },
+  {
+   "pos": 294,
+   "sex": "F",
+   "sexPos": 75,
+   "ageGroup": "SW25-29",
+   "ageGrade": 48.93,
+   "seconds": 1815
+  },
+  {
+   "pos": 295,
+   "sex": "M",
+   "sexPos": 165,
+   "ageGroup": "VM50-54",
+   "ageGrade": 50.36,
+   "seconds": 1815
+  },
+  {
+   "pos": 296,
+   "sex": "F",
+   "sexPos": 76,
+   "ageGroup": "SW25-29",
+   "ageGrade": 48.9,
+   "seconds": 1816
+  },
+  {
+   "pos": 297,
+   "sex": "M",
+   "sexPos": 166,
+   "ageGroup": "VM45-49",
+   "ageGrade": 47.19,
+   "seconds": 1816
+  },
+  {
+   "pos": 298,
+   "sex": "M",
+   "sexPos": 167,
+   "ageGroup": "SM25-29",
+   "ageGrade": 42.48,
+   "seconds": 1822
+  },
+  {
+   "pos": 299,
+   "sex": "F",
+   "sexPos": 77,
+   "ageGroup": "VW35-39",
+   "ageGrade": 49.97,
+   "seconds": 1825
+  },
+  {
+   "pos": 300,
+   "sex": "M",
+   "sexPos": 168,
+   "ageGroup": "VM55-59",
+   "ageGrade": 50.96,
+   "seconds": 1825
+  },
+  {
+   "pos": 301,
+   "sex": "M",
+   "sexPos": 169,
+   "ageGroup": "VM55-59",
+   "ageGrade": 51.72,
+   "seconds": 1829
+  },
+  {
+   "pos": 302,
+   "sex": "M",
+   "sexPos": 170,
+   "ageGroup": "SM30-34",
+   "ageGrade": 42.89,
+   "seconds": 1835
+  },
+  {
+   "pos": 303,
+   "sex": "M",
+   "sexPos": 171,
+   "ageGroup": "VM50-54",
+   "ageGrade": 47.99,
+   "seconds": 1844
+  },
+  {
+   "pos": 304,
+   "sex": "M",
+   "sexPos": 172,
+   "ageGroup": "VM60-64",
+   "ageGrade": 52.57,
+   "seconds": 1847
+  },
+  {
+   "pos": 305,
+   "sex": "F",
+   "sexPos": 78,
+   "ageGroup": "SW30-34",
+   "ageGrade": 48.22,
+   "seconds": 1854
+  },
+  {
+   "pos": 306,
+   "sex": "M",
+   "sexPos": 173,
+   "ageGroup": "VM55-59",
+   "ageGrade": 50.72,
+   "seconds": 1865
+  },
+  {
+   "pos": 307,
+   "sex": "F",
+   "sexPos": 79,
+   "ageGroup": "VW50-54",
+   "ageGrade": 54.53,
+   "seconds": 1867
+  },
+  {
+   "pos": 308,
+   "sex": "F",
+   "sexPos": 80,
+   "ageGroup": "SW20-24",
+   "ageGrade": 47.54,
+   "seconds": 1868
+  },
+  {
+   "pos": 309,
+   "sex": "F",
+   "sexPos": 81,
+   "ageGroup": "SW20-24",
+   "ageGrade": 47.51,
+   "seconds": 1869
+  },
+  {
+   "pos": 313,
+   "sex": "M",
+   "sexPos": 174,
+   "ageGroup": "JM15-17",
+   "ageGrade": 43.75,
+   "seconds": 1879
+  },
+  {
+   "pos": 314,
+   "sex": "F",
+   "sexPos": 82,
+   "ageGroup": "VW50-54",
+   "ageGrade": 54.06,
+   "seconds": 1883
+  },
+  {
+   "pos": 315,
+   "sex": "F",
+   "sexPos": 83,
+   "ageGroup": "SW25-29",
+   "ageGrade": 47.11,
+   "seconds": 1885
+  },
+  {
+   "pos": 319,
+   "sex": "F",
+   "sexPos": 84,
+   "ageGroup": "SW25-29",
+   "ageGrade": 46.88,
+   "seconds": 1894
+  },
+  {
+   "pos": 320,
+   "sex": "F",
+   "sexPos": 85,
+   "ageGroup": "VW50-54",
+   "ageGrade": 54.94,
+   "seconds": 1902
+  },
+  {
+   "pos": 321,
+   "sex": "M",
+   "sexPos": 175,
+   "ageGroup": "VM55-59",
+   "ageGrade": 50,
+   "seconds": 1908
+  },
+  {
+   "pos": 322,
+   "sex": "F",
+   "sexPos": 86,
+   "ageGroup": "VW35-39",
+   "ageGrade": 47.06,
+   "seconds": 1919
+  },
+  {
+   "pos": 323,
+   "sex": "F",
+   "sexPos": 87,
+   "ageGroup": "VW60-64",
+   "ageGrade": 61.51,
+   "seconds": 1920
+  },
+  {
+   "pos": 324,
+   "sex": "F",
+   "sexPos": 88,
+   "ageGroup": "VW50-54",
+   "ageGrade": 53.64,
+   "seconds": 1922
+  },
+  {
+   "pos": 325,
+   "sex": "F",
+   "sexPos": 89,
+   "ageGroup": "VW45-49",
+   "ageGrade": 51.07,
+   "seconds": 1923
+  },
+  {
+   "pos": 326,
+   "sex": "F",
+   "sexPos": 90,
+   "ageGroup": "VW45-49",
+   "ageGrade": 49.51,
+   "seconds": 1925
+  },
+  {
+   "pos": 327,
+   "sex": "F",
+   "sexPos": 91,
+   "ageGroup": "VW50-54",
+   "ageGrade": 52.18,
+   "seconds": 1928
+  },
+  {
+   "pos": 328,
+   "sex": "F",
+   "sexPos": 92,
+   "ageGroup": "SW20-24",
+   "ageGrade": 46.03,
+   "seconds": 1929
+  },
+  {
+   "pos": 330,
+   "sex": "F",
+   "sexPos": 93,
+   "ageGroup": "VW35-39",
+   "ageGrade": 46.54,
+   "seconds": 1934
+  },
+  {
+   "pos": 331,
+   "sex": "F",
+   "sexPos": 94,
+   "ageGroup": "VW35-39",
+   "ageGrade": 46.54,
+   "seconds": 1934
+  },
+  {
+   "pos": 333,
+   "sex": "F",
+   "sexPos": 95,
+   "ageGroup": "SW20-24",
+   "ageGrade": 45.8,
+   "seconds": 1939
+  },
+  {
+   "pos": 334,
+   "sex": "F",
+   "sexPos": 96,
+   "ageGroup": "SW30-34",
+   "ageGrade": 45.75,
+   "seconds": 1941
+  },
+  {
+   "pos": 335,
+   "sex": "F",
+   "sexPos": 97,
+   "ageGroup": "VW50-54",
+   "ageGrade": 53.09,
+   "seconds": 1942
+  },
+  {
+   "pos": 336,
+   "sex": "M",
+   "sexPos": 176,
+   "ageGroup": "VM50-54",
+   "ageGrade": 45.48,
+   "seconds": 1946
+  },
+  {
+   "pos": 338,
+   "sex": "M",
+   "sexPos": 177,
+   "ageGroup": "VM70-74",
+   "ageGrade": 54.7,
+   "seconds": 1958
+  },
+  {
+   "pos": 340,
+   "sex": "M",
+   "sexPos": 178,
+   "ageGroup": "VM40-44",
+   "ageGrade": 42.69,
+   "seconds": 1963
+  },
+  {
+   "pos": 342,
+   "sex": "M",
+   "sexPos": 179,
+   "ageGroup": "VM35-39",
+   "ageGrade": 41.01,
+   "seconds": 1968
+  },
+  {
+   "pos": 343,
+   "sex": "M",
+   "sexPos": 180,
+   "ageGroup": "VM45-49",
+   "ageGrade": 43.22,
+   "seconds": 1969
+  },
+  {
+   "pos": 344,
+   "sex": "F",
+   "sexPos": 98,
+   "ageGroup": null,
+   "ageGrade": 55.18,
+   "seconds": 1970
+  },
+  {
+   "pos": 345,
+   "sex": "F",
+   "sexPos": 99,
+   "ageGroup": null,
+   "ageGrade": 53.42,
+   "seconds": 1971
+  },
+  {
+   "pos": 346,
+   "sex": "M",
+   "sexPos": 181,
+   "ageGroup": "VM50-54",
+   "ageGrade": 44.88,
+   "seconds": 1972
+  },
+  {
+   "pos": 347,
+   "sex": "M",
+   "sexPos": 182,
+   "ageGroup": "VM50-54",
+   "ageGrade": 45.88,
+   "seconds": 1977
+  },
+  {
+   "pos": 349,
+   "sex": "F",
+   "sexPos": 100,
+   "ageGroup": "SW25-29",
+   "ageGrade": 44.87,
+   "seconds": 1979
+  },
+  {
+   "pos": 350,
+   "sex": "F",
+   "sexPos": 101,
+   "ageGroup": "VW50-54",
+   "ageGrade": 50.78,
+   "seconds": 1981
+  },
+  {
+   "pos": 351,
+   "sex": "M",
+   "sexPos": 183,
+   "ageGroup": "SM18-19",
+   "ageGrade": 40.38,
+   "seconds": 1981
+  },
+  {
+   "pos": 352,
+   "sex": "F",
+   "sexPos": 102,
+   "ageGroup": "VW55-59",
+   "ageGrade": 53.95,
+   "seconds": 1987
+  },
+  {
+   "pos": 355,
+   "sex": "F",
+   "sexPos": 103,
+   "ageGroup": "SW30-34",
+   "ageGrade": 44.51,
+   "seconds": 2004
+  },
+  {
+   "pos": 356,
+   "sex": "M",
+   "sexPos": 184,
+   "ageGroup": "VM50-54",
+   "ageGrade": 45.01,
+   "seconds": 2015
+  },
+  {
+   "pos": 357,
+   "sex": "F",
+   "sexPos": 104,
+   "ageGroup": "JW15-17",
+   "ageGrade": 45.33,
+   "seconds": 2025
+  },
+  {
+   "pos": 358,
+   "sex": "F",
+   "sexPos": 105,
+   "ageGroup": "VW45-49",
+   "ageGrade": 49.06,
+   "seconds": 2026
+  },
+  {
+   "pos": 359,
+   "sex": "F",
+   "sexPos": 106,
+   "ageGroup": "SW25-29",
+   "ageGrade": 43.77,
+   "seconds": 2029
+  },
+  {
+   "pos": 360,
+   "sex": "M",
+   "sexPos": 185,
+   "ageGroup": "SM25-29",
+   "ageGrade": 38.2,
+   "seconds": 2029
+  },
+  {
+   "pos": 361,
+   "sex": "F",
+   "sexPos": 107,
+   "ageGroup": "VW35-39",
+   "ageGrade": 44.4,
+   "seconds": 2045
+  },
+  {
+   "pos": 362,
+   "sex": "F",
+   "sexPos": 108,
+   "ageGroup": "SW30-34",
+   "ageGrade": 43.6,
+   "seconds": 2046
+  },
+  {
+   "pos": 363,
+   "sex": "F",
+   "sexPos": 109,
+   "ageGroup": "SW25-29",
+   "ageGrade": 43.4,
+   "seconds": 2046
+  },
+  {
+   "pos": 364,
+   "sex": "F",
+   "sexPos": 110,
+   "ageGroup": "VW40-44",
+   "ageGrade": 44.85,
+   "seconds": 2047
+  },
+  {
+   "pos": 365,
+   "sex": "F",
+   "sexPos": 111,
+   "ageGroup": "JW11-14",
+   "ageGrade": 48.61,
+   "seconds": 2053
+  },
+  {
+   "pos": 366,
+   "sex": "M",
+   "sexPos": 186,
+   "ageGroup": "VM65-69",
+   "ageGrade": 49.81,
+   "seconds": 2058
+  },
+  {
+   "pos": 367,
+   "sex": "M",
+   "sexPos": 187,
+   "ageGroup": "VM55-59",
+   "ageGrade": 46.13,
+   "seconds": 2068
+  },
+  {
+   "pos": 369,
+   "sex": "F",
+   "sexPos": 112,
+   "ageGroup": "VW55-59",
+   "ageGrade": 53.06,
+   "seconds": 2075
+  },
+  {
+   "pos": 371,
+   "sex": "M",
+   "sexPos": 188,
+   "ageGroup": "VM40-44",
+   "ageGrade": 40.17,
+   "seconds": 2086
+  },
+  {
+   "pos": 372,
+   "sex": "F",
+   "sexPos": 113,
+   "ageGroup": "SW30-34",
+   "ageGrade": 42.84,
+   "seconds": 2087
+  },
+  {
+   "pos": 373,
+   "sex": "F",
+   "sexPos": 114,
+   "ageGroup": "VW40-44",
+   "ageGrade": 45.1,
+   "seconds": 2093
+  },
+  {
+   "pos": 374,
+   "sex": "M",
+   "sexPos": 189,
+   "ageGroup": "VM75-79",
+   "ageGrade": 54.32,
+   "seconds": 2093
+  },
+  {
+   "pos": 375,
+   "sex": "F",
+   "sexPos": 115,
+   "ageGroup": "VW65-69",
+   "ageGrade": 61.6,
+   "seconds": 2099
+  },
+  {
+   "pos": 377,
+   "sex": "F",
+   "sexPos": 116,
+   "ageGroup": "VW60-64",
+   "ageGrade": 57.69,
+   "seconds": 2108
+  },
+  {
+   "pos": 378,
+   "sex": "F",
+   "sexPos": 117,
+   "ageGroup": "VW55-59",
+   "ageGrade": 51.2,
+   "seconds": 2121
+  },
+  {
+   "pos": 379,
+   "sex": "F",
+   "sexPos": 118,
+   "ageGroup": "VW35-39",
+   "ageGrade": 42.17,
+   "seconds": 2127
+  },
+  {
+   "pos": 381,
+   "sex": "F",
+   "sexPos": 119,
+   "ageGroup": "VW50-54",
+   "ageGrade": 48.27,
+   "seconds": 2136
+  },
+  {
+   "pos": 382,
+   "sex": "M",
+   "sexPos": 190,
+   "ageGroup": "VM55-59",
+   "ageGrade": 44.56,
+   "seconds": 2141
+  },
+  {
+   "pos": 383,
+   "sex": "F",
+   "sexPos": 120,
+   "ageGroup": "VW35-39",
+   "ageGrade": 42.08,
+   "seconds": 2146
+  },
+  {
+   "pos": 384,
+   "sex": "F",
+   "sexPos": 121,
+   "ageGroup": "VW55-59",
+   "ageGrade": 51,
+   "seconds": 2159
+  },
+  {
+   "pos": 385,
+   "sex": "M",
+   "sexPos": 191,
+   "ageGroup": "VM50-54",
+   "ageGrade": 41.66,
+   "seconds": 2177
+  },
+  {
+   "pos": 386,
+   "sex": "F",
+   "sexPos": 122,
+   "ageGroup": "SW30-34",
+   "ageGrade": 40.76,
+   "seconds": 2181
+  },
+  {
+   "pos": 387,
+   "sex": "F",
+   "sexPos": 123,
+   "ageGroup": "SW30-34",
+   "ageGrade": 40.74,
+   "seconds": 2182
+  },
+  {
+   "pos": 388,
+   "sex": "M",
+   "sexPos": 192,
+   "ageGroup": "VM40-44",
+   "ageGrade": 37.23,
+   "seconds": 2200
+  },
+  {
+   "pos": 389,
+   "sex": "F",
+   "sexPos": 124,
+   "ageGroup": "SW30-34",
+   "ageGrade": 40.62,
+   "seconds": 2201
+  },
+  {
+   "pos": 390,
+   "sex": "F",
+   "sexPos": 125,
+   "ageGroup": "VW65-69",
+   "ageGrade": 56.03,
+   "seconds": 2204
+  },
+  {
+   "pos": 391,
+   "sex": "F",
+   "sexPos": 126,
+   "ageGroup": "SW30-34",
+   "ageGrade": 40.25,
+   "seconds": 2216
+  },
+  {
+   "pos": 392,
+   "sex": "F",
+   "sexPos": 127,
+   "ageGroup": "VW40-44",
+   "ageGrade": 42.21,
+   "seconds": 2220
+  },
+  {
+   "pos": 393,
+   "sex": "M",
+   "sexPos": 193,
+   "ageGroup": "VM45-49",
+   "ageGrade": 39.22,
+   "seconds": 2221
+  },
+  {
+   "pos": 394,
+   "sex": "F",
+   "sexPos": 128,
+   "ageGroup": "VW60-64",
+   "ageGrade": 53.63,
+   "seconds": 2234
+  },
+  {
+   "pos": 395,
+   "sex": "M",
+   "sexPos": 194,
+   "ageGroup": "VM55-59",
+   "ageGrade": 41.52,
+   "seconds": 2240
+  },
+  {
+   "pos": 396,
+   "sex": "M",
+   "sexPos": 195,
+   "ageGroup": "VM75-79",
+   "ageGrade": 50.31,
+   "seconds": 2260
+  },
+  {
+   "pos": 397,
+   "sex": "F",
+   "sexPos": 129,
+   "ageGroup": "SW30-34",
+   "ageGrade": 39.38,
+   "seconds": 2260
+  },
+  {
+   "pos": 398,
+   "sex": "F",
+   "sexPos": 130,
+   "ageGroup": "SW30-34",
+   "ageGrade": 39.52,
+   "seconds": 2262
+  },
+  {
+   "pos": 400,
+   "sex": "F",
+   "sexPos": 131,
+   "ageGroup": "VW55-59",
+   "ageGrade": 49.08,
+   "seconds": 2274
+  },
+  {
+   "pos": 404,
+   "sex": "M",
+   "sexPos": 196,
+   "ageGroup": "VM60-64",
+   "ageGrade": 42.2,
+   "seconds": 2341
+  },
+  {
+   "pos": 405,
+   "sex": "F",
+   "sexPos": 132,
+   "ageGroup": "VW45-49",
+   "ageGrade": 41.65,
+   "seconds": 2358
+  },
+  {
+   "pos": 407,
+   "sex": "M",
+   "sexPos": 197,
+   "ageGroup": null,
+   "ageGrade": 39.79,
+   "seconds": 2380
+  },
+  {
+   "pos": 409,
+   "sex": "F",
+   "sexPos": 133,
+   "ageGroup": "JW15-17",
+   "ageGrade": 37.93,
+   "seconds": 2420
+  },
+  {
+   "pos": 410,
+   "sex": "F",
+   "sexPos": 134,
+   "ageGroup": "VW35-39",
+   "ageGrade": 36.36,
+   "seconds": 2467
+  },
+  {
+   "pos": 411,
+   "sex": "F",
+   "sexPos": 135,
+   "ageGroup": "VW55-59",
+   "ageGrade": 45.32,
+   "seconds": 2498
+  },
+  {
+   "pos": 412,
+   "sex": "F",
+   "sexPos": 136,
+   "ageGroup": "VW35-39",
+   "ageGrade": 35.71,
+   "seconds": 2529
+  },
+  {
+   "pos": 413,
+   "sex": "M",
+   "sexPos": 198,
+   "ageGroup": "VM50-54",
+   "ageGrade": 36.14,
+   "seconds": 2529
+  },
+  {
+   "pos": 414,
+   "sex": "F",
+   "sexPos": 137,
+   "ageGroup": "VW75-79",
+   "ageGrade": 61.19,
+   "seconds": 2561
+  },
+  {
+   "pos": 415,
+   "sex": "M",
+   "sexPos": 199,
+   "ageGroup": null,
+   "ageGrade": 38.79,
+   "seconds": 2632
+  },
+  {
+   "pos": 416,
+   "sex": "F",
+   "sexPos": 138,
+   "ageGroup": null,
+   "ageGrade": 39.84,
+   "seconds": 2643
+  },
+  {
+   "pos": 417,
+   "sex": "M",
+   "sexPos": 200,
+   "ageGroup": "VM40-44",
+   "ageGrade": 30.99,
+   "seconds": 2643
+  },
+  {
+   "pos": 418,
+   "sex": "F",
+   "sexPos": 139,
+   "ageGroup": "VW35-39",
+   "ageGrade": 33.93,
+   "seconds": 2644
+  },
+  {
+   "pos": 419,
+   "sex": "F",
+   "sexPos": 140,
+   "ageGroup": "VW40-44",
+   "ageGrade": 35.17,
+   "seconds": 2644
+  },
+  {
+   "pos": 420,
+   "sex": "M",
+   "sexPos": 201,
+   "ageGroup": "VM40-44",
+   "ageGrade": 31.16,
+   "seconds": 2648
+  },
+  {
+   "pos": 421,
+   "sex": "M",
+   "sexPos": 202,
+   "ageGroup": "SM30-34",
+   "ageGrade": 29.18,
+   "seconds": 2697
+  },
+  {
+   "pos": 422,
+   "sex": "M",
+   "sexPos": 203,
+   "ageGroup": "VM50-54",
+   "ageGrade": 33.04,
+   "seconds": 2700
+  },
+  {
+   "pos": 423,
+   "sex": "F",
+   "sexPos": 141,
+   "ageGroup": "VW35-39",
+   "ageGrade": 32.71,
+   "seconds": 2742
+  },
+  {
+   "pos": 424,
+   "sex": "F",
+   "sexPos": 142,
+   "ageGroup": "VW35-39",
+   "ageGrade": 33.25,
+   "seconds": 2743
+  },
+  {
+   "pos": 425,
+   "sex": "F",
+   "sexPos": 143,
+   "ageGroup": "VW50-54",
+   "ageGrade": 36.76,
+   "seconds": 2805
+  },
+  {
+   "pos": 426,
+   "sex": "F",
+   "sexPos": 144,
+   "ageGroup": "SW30-34",
+   "ageGrade": 31.86,
+   "seconds": 2806
+  },
+  {
+   "pos": 427,
+   "sex": "F",
+   "sexPos": 145,
+   "ageGroup": "VW60-64",
+   "ageGrade": 41.64,
+   "seconds": 2836
+  },
+  {
+   "pos": 428,
+   "sex": "F",
+   "sexPos": 146,
+   "ageGroup": "VW60-64",
+   "ageGrade": 41.64,
+   "seconds": 2836
+  },
+  {
+   "pos": 430,
+   "sex": "M",
+   "sexPos": 204,
+   "ageGroup": "VM55-59",
+   "ageGrade": 32.5,
+   "seconds": 2886
+  },
+  {
+   "pos": 431,
+   "sex": "F",
+   "sexPos": 147,
+   "ageGroup": "VW55-59",
+   "ageGrade": 37.62,
+   "seconds": 2887
+  },
+  {
+   "pos": 432,
+   "sex": "F",
+   "sexPos": 148,
+   "ageGroup": "VW55-59",
+   "ageGrade": 39.18,
+   "seconds": 2889
+  },
+  {
+   "pos": 433,
+   "sex": "M",
+   "sexPos": 205,
+   "ageGroup": "VM60-64",
+   "ageGrade": 32.46,
+   "seconds": 2964
+  },
+  {
+   "pos": 434,
+   "sex": "F",
+   "sexPos": 149,
+   "ageGroup": "VW60-64",
+   "ageGrade": 40.71,
+   "seconds": 2987
+  },
+  {
+   "pos": 435,
+   "sex": "F",
+   "sexPos": 150,
+   "ageGroup": "SW25-29",
+   "ageGrade": 29,
+   "seconds": 3062
+  },
+  {
+   "pos": 436,
+   "sex": "F",
+   "sexPos": 151,
+   "ageGroup": "SW30-34",
+   "ageGrade": 28.58,
+   "seconds": 3111
+  },
+  {
+   "pos": 437,
+   "sex": "F",
+   "sexPos": 152,
+   "ageGroup": "SW25-29",
+   "ageGrade": 28.53,
+   "seconds": 3113
+  },
+  {
+   "pos": 438,
+   "sex": "M",
+   "sexPos": 206,
+   "ageGroup": "VM65-69",
+   "ageGrade": 32.86,
+   "seconds": 3119
+  },
+  {
+   "pos": 439,
+   "sex": "F",
+   "sexPos": 153,
+   "ageGroup": "VW50-54",
+   "ageGrade": 31.17,
+   "seconds": 3227
+  },
+  {
+   "pos": 440,
+   "sex": "M",
+   "sexPos": 207,
+   "ageGroup": "VM65-69",
+   "ageGrade": 31.46,
+   "seconds": 3229
+  },
+  {
+   "pos": 441,
+   "sex": "M",
+   "sexPos": 208,
+   "ageGroup": "VM65-69",
+   "ageGrade": 31.69,
+   "seconds": 3234
+  },
+  {
+   "pos": 442,
+   "sex": "F",
+   "sexPos": 154,
+   "ageGroup": null,
+   "ageGrade": 32.5,
+   "seconds": 3240
+  },
+  {
+   "pos": 443,
+   "sex": "F",
+   "sexPos": 155,
+   "ageGroup": "VW35-39",
+   "ageGrade": 28.14,
+   "seconds": 3241
+  },
+  {
+   "pos": 444,
+   "sex": "F",
+   "sexPos": 156,
+   "ageGroup": "VW60-64",
+   "ageGrade": 35.4,
+   "seconds": 3243
+  },
+  {
+   "pos": 445,
+   "sex": "M",
+   "sexPos": 209,
+   "ageGroup": "VM55-59",
+   "ageGrade": 28.36,
+   "seconds": 3336
+  },
+  {
+   "pos": 446,
+   "sex": "F",
+   "sexPos": 157,
+   "ageGroup": "VW50-54",
+   "ageGrade": 30.14,
+   "seconds": 3338
+  },
+  {
+   "pos": 448,
+   "sex": "F",
+   "sexPos": 158,
+   "ageGroup": "SW30-34",
+   "ageGrade": 25.85,
+   "seconds": 3451
+  },
+  {
+   "pos": 451,
+   "sex": "F",
+   "sexPos": 159,
+   "ageGroup": "VW60-64",
+   "ageGrade": 32.97,
+   "seconds": 3531
+  },
+  {
+   "pos": 452,
+   "sex": "F",
+   "sexPos": 160,
+   "ageGroup": "VW65-69",
+   "ageGrade": 37.18,
+   "seconds": 3534
+  },
+  {
+   "pos": 453,
+   "sex": "F",
+   "sexPos": 161,
+   "ageGroup": "VW65-69",
+   "ageGrade": 35.29,
+   "seconds": 3553
+  },
+  {
+   "pos": 454,
+   "sex": "F",
+   "sexPos": 162,
+   "ageGroup": "VW50-54",
+   "ageGrade": 29.4,
+   "seconds": 3554
+  }
+ ],
+ "source": {
+  "originalUrl": "https://www.parkrun.com.au/newfarm/results/latestresults/",
+  "snapshotUrl": "https://web.archive.org/web/20210924024629/https://www.parkrun.com.au/newfarm/results/latestresults/",
+  "captured": "2021-09-24T02:46:29Z",
+  "retrieved": "2026-12-07",
+  "pageRowCount": 454,
+  "method": "Internet Archive capture of the event results page, parsed in a headless browser",
+  "fieldsDropped": [
+   "runner name",
+   "club",
+   "personal best"
+  ]
+ }
+}

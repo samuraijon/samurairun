@@ -1,0 +1,195 @@
+{
+ "generated": "2026-12-08",
+ "year": 2025,
+ "method": "prefix CDX (output=cdx, light) then Wayback availability API on latestresults; exact-timestamp replay; event date from page format-date only; bushy's two CDX season weeks merged from the §18.8 run",
+ "schedule": {
+  "spacing_ms": 500,
+  "batch_requests": 40,
+  "cooldown_ms": 10000,
+  "passes": 5,
+  "seconds_per_pass": 240
+ },
+ "eventsWith2025Data": 13,
+ "weeksCollected": 22,
+ "rowsCollected": 11985,
+ "events": [
+  {
+   "slug": "reading",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 6,
+   "rows": 1558,
+   "dates": [
+    "2025-03-22",
+    "2025-03-29",
+    "2025-07-12",
+    "2025-07-19",
+    "2025-10-04",
+    "2025-12-25"
+   ],
+   "via": [
+    "cdx"
+   ]
+  },
+  {
+   "slug": "bushy",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 3,
+   "rows": 4585,
+   "dates": [
+    "2025-07-12",
+    "2025-08-09",
+    "2025-08-30"
+   ],
+   "via": [
+    "cdx-season",
+    "availability"
+   ]
+  },
+  {
+   "slug": "finsbury",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 3,
+   "rows": 1592,
+   "dates": [
+    "2025-05-24",
+    "2025-06-21",
+    "2025-12-27"
+   ],
+   "via": [
+    "cdx"
+   ]
+  },
+  {
+   "slug": "amager",
+   "domain": "www.parkrun.dk",
+   "weeks": 1,
+   "rows": 131,
+   "dates": [
+    "2025-08-23"
+   ],
+   "via": [
+    "availability"
+   ]
+  },
+  {
+   "slug": "banstead",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 271,
+   "dates": [
+    "2025-09-20"
+   ],
+   "via": [
+    "availability"
+   ]
+  },
+  {
+   "slug": "brockwell",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 297,
+   "dates": [
+    "2025-07-05"
+   ],
+   "via": [
+    "cdx"
+   ]
+  },
+  {
+   "slug": "hackneymarshes",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 319,
+   "dates": [
+    "2025-12-20"
+   ],
+   "via": [
+    "cdx"
+   ]
+  },
+  {
+   "slug": "kingston",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 367,
+   "dates": [
+    "2025-07-12"
+   ],
+   "via": [
+    "cdx"
+   ]
+  },
+  {
+   "slug": "plymvalley",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 199,
+   "dates": [
+    "2025-07-19"
+   ],
+   "via": [
+    "availability"
+   ]
+  },
+  {
+   "slug": "richmond",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 522,
+   "dates": [
+    "2025-03-15"
+   ],
+   "via": [
+    "cdx"
+   ]
+  },
+  {
+   "slug": "southampton",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 961,
+   "dates": [
+    "2025-08-23"
+   ],
+   "via": [
+    "availability"
+   ]
+  },
+  {
+   "slug": "stpeters",
+   "domain": "www.parkrun.com.au",
+   "weeks": 1,
+   "rows": 537,
+   "dates": [
+    "2025-02-08"
+   ],
+   "via": [
+    "cdx"
+   ]
+  },
+  {
+   "slug": "townmoor",
+   "domain": "www.parkrun.org.uk",
+   "weeks": 1,
+   "rows": 646,
+   "dates": [
+    "2025-11-01"
+   ],
+   "via": [
+    "availability"
+   ]
+  }
+ ],
+ "state": {
+  "processed": 76,
+  "statuses": {
+   "ok": 11,
+   "no-captures": 6,
+   "captured-but-not-2025": 2,
+   "no-2025-page": 3,
+   "enumeration-failed": 54
+  }
+ },
+ "status": "yield exhausted; final pass added 0 events. Not a panel. Nothing published.",
+ "resume_schedule": "single request at a time, >=500 ms apart; 10 s cooldown after every 40 requests; 240 s per pass; re-queue only status=enumeration-failed"
+}
