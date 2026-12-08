@@ -1,0 +1,1 @@
+{"slug":"favorita","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107091733","url":"https://www.parkrun.it/favorita/results/391/","path":"/favorita/results/391/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":2278,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

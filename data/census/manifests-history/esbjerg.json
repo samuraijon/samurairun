@@ -1,0 +1,1 @@
+{"slug":"esbjerg","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107195116","url":"https://www.parkrun.dk/esbjerg/results/721/","path":"/esbjerg/results/721/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":114985,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

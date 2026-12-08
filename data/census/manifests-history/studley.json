@@ -1,0 +1,1 @@
+{"slug":"studley","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20250225132544","url":"https://www.parkrun.com.au/studley/results/334/","path":"/studley/results/334/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":17795,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

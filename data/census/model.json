@@ -1,0 +1,19 @@
+{
+ "estimable": true,
+ "rows": 164,
+ "events": 141,
+ "features": [
+  "apparent_temperature_c",
+  "wind_kmh",
+  "humidity_pct",
+  "sun_elevation_deg",
+  "finishers"
+ ],
+ "mae": {
+  "linear": 1.992,
+  "gbm": 2.179,
+  "constant": 2.03
+ },
+ "gbm_vs_linear_pct": -9.39,
+ "folds": 5
+}

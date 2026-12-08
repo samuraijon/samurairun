@@ -289,7 +289,7 @@ Features must be computable **at the time the outcome is determined**. No featur
 
 | ID | Estimand | Population | Outcome | Contrast |
 |---|---|---|---|---|
-| **E1** | Rate ratio of weekly finishers per +1 °C race-window apparent temperature | All events, 2010–2025, excluding COVID | Finisher count | +1 °C vs reference 11 °C, within event |
+| **E1** | Rate ratio of weekly finishers per +1 °C race-window apparent temperature | All captured events, 2004–2026, excluding COVID | Finisher count | +1 °C vs reference 11 °C, within event |
 | **E2** | Rate ratio per +5 mm race-window precipitation | As E1 | Finisher count | +5 mm |
 | **E3** | Difference in mean finish time per 1 SD of CDS | Events with geometry | Mean finish time | +1 SD CDS |
 | **E4** | Odds ratio of returning within 8 weeks per CDS quartile | First-time adult finishers | Return (yes/no) | Q4 vs Q1 |
@@ -965,6 +965,351 @@ cold-start skill approximately zero (−3.9 % to +4.2 %).
 numbers from the artefacts and rejects a simulated figure or causal environmental claim in
 Results. Gate results and the deployment receipt are recorded in the release record; nothing
 in Results is hand-typed.
+
+---
+
+## 17. Proposed plan — the 2025 national census and a clean-slate publication
+
+**Status: approved 2026-12-08 (D-008); execution in progress.** Owner instruction, 2026-12-08: combine
+the paper and the site instead of appending to the old page; remove tables from the paper
+and put them on a separate data page; harvest as many 2025 parkruns as the Internet Archive
+holds; fetch weather, environment, sunrise/sunset and meteorology for every location; plot
+thousands of locations rather than a hundred separate charts; and rebuild the site from a
+clean slate rather than layering on the old content (including the Brisbane/Delftse Hout
+pilot and the simulated sandbox). No crawl, deletion or deployment happens until this
+section is approved; on approval, D-008 is opened first.
+
+### 17.1 The measured constraint, stated before the plan
+
+The archived list holds 3,029 events including juniors; after excluding junior slugs and
+events without a country domain, the census frame is **2,430 senior events in 20 country
+codes** (`data/parkrun/archive/parkrun-events-2026-11-24.json`,
+capture `20261124115621`), or 157,508 possible event-weeks. The archive does not hold a
+weekly series: the executed probes found **0–6 captures per event for 2025**, with the
+current panel achieving 46 weeks from 16 events. A full census therefore targets **every
+capture that exists**, expected to yield roughly **3,000–9,000 usable event-weeks** and
+1–3 million finisher rows — a 100× increase on the current panel, but not 157,000 weeks and
+not a 52-week panel. The paper says this plainly; it does not describe the result as a
+sample, a season or a national series.
+
+### 17.2 Acquisition
+
+**Scope.** All frame events except junior events (slug suffix `-juniors`) and any event
+without a resolvable country/domain. Calendar 2025, determined from the page's own
+`format-date`, never from the capture timestamp.
+
+**Stage 1 — CDX census.** One prefix query per event in `output=cdx` form (the only form
+measured to work), 1.4 s pacing, retry with backoff, resumable state file. One verdict per
+event: `captures`, `no captures`, `out of year`, `unavailable`, `blocked`. About 2,430
+requests; 1.5–2 hours at pace. Stop rule: ten consecutive throttled responses end the
+batch; the next run resumes from the state file.
+
+**Stage 2 — replay.** Newest capture per event-week, exact-timestamp `id_` replay, gzip
+decoding, parser hardened by the D-006 defects (trailing PB badge in the time cell).
+About 9,000–21,000 replays at 1.4 s, in chunks of at most 4,000 requests per run; 4–9 hours
+in total. Per-event JSONL, gzip, git-ignored.
+
+**Stage 3 — reduce.** Event-week aggregates at k ≥ 10 immediately; row-level data stays
+local and compressed. No per-event environment JSON is committed at scale; one event-week
+covariate table is published.
+
+**Never.** No request to any parkrun host, no Save Page Now, no CAPTCHA work, no throttle
+workaround. Hosts contacted are recorded in the run manifest and checked by a gate.
+
+### 17.3 Weather, environment and solar geometry
+
+For every event with at least one captured week, two Open-Meteo archive requests (core and
+extended), then immediate reduction to the race window and antecedent horizons; the hourly
+payload is discarded. About 3,000–6,000 requests, inside the documented 10k/day and
+600/minute limits, paced.
+
+Variables: temperature and apparent temperature at the start window, humidity, dew point,
+wet-bulb, precipitation and rain, wind speed, gusts and direction, cloud, shortwave, DNI,
+VPD, ET0, soil moisture, snow, 7-day and 28-day antecedent rain, sunrise, sunset, daylight,
+sunshine duration, and solar elevation/azimuth at the start computed locally. Timezone and
+daylight-saving handling is unchanged from `pipeline/src/environment.py`.
+
+Every published week either joins a weather row or carries `weather_missing`. No
+imputation. Sunrise/sunset are displayed as exposures, not decoration: the start is at
+09:00 in the UK/Europe and 07:00–08:00 in Australia/New Zealand, so solar elevation at the
+gun is not captured by clock time.
+
+### 17.4 Data model and publication
+
+Published artefacts, all derived and all checked by gates:
+
+- `data/census/events.json` — 2,430 senior frame events with coverage, verdict, coordinates and country.
+- `data/census/event-weeks.json` — the analysis table, one row per usable event-week, roughly
+  5–9k rows and 45 columns (outcomes, quantiles, composition shares, weather, solar). About
+  5 MB uncompressed; loaded lazily by the data page.
+- `data/census/figures/*.json` — plot-ready series: hexbins, ECDFs, partial effects, variance
+  shares, coefficient draws, calibration bins. The browser draws, it does not fit.
+- `data/census/model.json` — benchmark metrics, seeds, splits.
+- `data/census/verdicts.json` — per-event acquisition verdict and request log summary.
+
+No person rows are published; repeat-runner estimates are aggregate coefficients only. The
+raw harvest stays in a git-ignored, compressed local store; the repository carries the
+aggregates and the code that rebuilds them.
+
+### 17.5 Clean-slate site
+
+Version 1 of the site is tagged `site-v1` and removed from the public page, not merged: the
+four-event pilot, the simulated corpus sections and the current appendices all go. The new
+site is one publication with three routes, hash-based so GitHub Pages needs no server
+fallback:
+
+- `#/` — the paper. No tables. Every result is a figure; every caption states n, source and
+  suppression; each figure links to its data.
+- `#/data` — the only tables: event-week and event tables, sortable and virtualised, with
+  CSV download. This is where a reader goes to inspect rather than look.
+- `#/methods` — data dictionary, crawl verdicts, model card, gate log, provenance.
+
+Typography and chart conventions stay from the current design system, but the information
+architecture and section components are rewritten. The paper content is generated from the
+artefacts; no number is typed into JSX.
+
+### 17.6 Analysis plan
+
+**Primary (pre-registered).** Effect of race-window apparent temperature on median finish
+time, **within event**, among events with at least three usable weeks: event and ISO-week
+fixed effects, 4-df natural spline in temperature, event-clustered standard errors, reported
+per 10 °C with a 95 % CI. The subset is stated because one-week events cannot identify a
+within-event exposure.
+
+**Secondary (exploratory, BH-controlled).** Field size (negative binomial with event and
+week FE); p10/p90 quantile models; precipitation and 7-day antecedent rain; wind and gust;
+start solar elevation with temperature held; first-timer and PB shares; seasonality
+harmonics; country/climate interactions.
+
+**Heterogeneity.** Random slope for temperature by event; report the SD of slopes and the
+climate-zone interaction. This replaces the old per-event spaghetti plots.
+
+**Repeat runners.** Appearance-level runner FE + event FE on age grade for runners at two or
+more events; event effects net of who ran, published only as aggregates at k ≥ 10.
+
+**Selection.** Logistic capture model on country, latitude and observed field size;
+inverse-probability weights as a sensitivity analysis, with the unweighted estimate primary.
+No representativeness claim.
+
+**Models.** Quantile MLP, gradient boosting and GLM on the pooled appearance sample,
+grouped CV by event-week and leave-one-country-out, with the same 5 % pinball improvement
+criterion as D-007. A neural additive model with event and week embeddings is the only
+deep-learning candidate; attendance forecasting stays rejected while most events have fewer
+than three weeks.
+
+### 17.7 Figures (no tables in the paper)
+
+1. Map of 2,430 senior events: size = weeks captured, colour = coverage.
+2. Coverage ECDF and row-concentration Lorenz curve.
+3. Finish-time ridgeline, pooled and by country (at most 12 rows).
+4. Hexbin of field size against median time, with within-event slopes for 30 sampled events.
+5. Temperature dose–response with CI ribbon, by season.
+6. Coefficient dot-and-whisker for rain, wind, solar elevation and humidity.
+7. Seasonality ribbon with sunrise/sunset overlaid.
+8. Variance decomposition by event, week and runner.
+9. Distribution of event-level temperature slopes, extremes labelled.
+10. Cross-event repeat-runner contrasts and event-effect caterpillar.
+11. Model calibration and pinball loss by quantile.
+12. Capture probability by country and latitude.
+
+Small multiples cap at 12 series; dense scatters use canvas and 2D binning; colour encodes
+country or climate, never event identity. Tables live only on `#/data`, linked from each
+figure.
+
+### 17.8 Gates
+
+`qa-census` (every frame event has a verdict; no parkrun-host request; timestamp and digest
+per published week); `qa-weather` (every week joined or flagged; solar sanity: sunrise before
+start, elevation within range); `qa-figures` (no `<table>` in the paper; every figure has n,
+source and a data link; series caps; canvas fallback); plus the existing `qa-paper`,
+`qa-provenance`, `qa-site` and `qa-qms`.
+
+### 17.9 Phases and exit criteria
+
+1. Approval of this section; open D-008. Exit: decision record signed.
+2. Census crawler and verdicts. Exit: every event has a verdict, request log reconciles.
+3. Scale parser and event-week table. Exit: completeness rule passes, counts reconcile.
+4. Weather/solar join. Exit: every week joined or flagged; `qa-weather` passes.
+5. Analysis and figure artefacts. Exit: primary estimate with CI, models benchmarked.
+6. Site and data page. Exit: paper has no tables, `/data` serves the tables, all gates pass.
+7. Paper text and deployment. Exit: live URL verified, numbers rebuilt from artefacts.
+
+### 17.10 Risks and stop rules
+
+| Risk | Response |
+|---|---|
+| Archive throttles the census | Recorded stop, resume from state; publish reached coverage with verdicts |
+| Yield is lower than expected | Report measured yield; no target is promised in advance |
+| Page date or timezone defects | Keep the format-date rule; record undated pages as excluded |
+| Event frame lacks country/domain labels | Build and validate a 20-code lookup; list unmapped codes |
+| Weather payload too large | Reduce at fetch time; never retain hourly series |
+| Selection bias | Capture model and IPW sensitivity; no representativeness claim |
+| Site weight | Runtime data fetch, canvas, lazy `/data`; bundle budget 350 KB |
+
+### 17.11 Authorisation and execution record
+
+Approved by the owner on 2026-12-08 ("accept plan and build"), with all five skeleton
+choices accepted: median finish time primary; measurement/census title register; v1 removed
+from the public page and kept only in git; CSV downloads; English country names with ISO
+codes. D-008 is open in `qms/records/decisions/D-008.md`.
+
+**Execution record — first release, 2026-12-08.** Where the archive stopped the crawl, the
+reached coverage is published with per-event verdicts; no target is reported as achieved
+unless the manifests support it.
+
+| Stage | Reached | Measured detail |
+|---|---|---|
+| Frame | 2,430 senior events, 20 countries | 3,029 archived events minus 599 junior/no-domain slugs |
+| CDX | 376 events resolved | 126 with captures, 250 with no captures, 325 unavailable |
+| Replay | 104 events attempted | 58 captured, 29 unusable (page date outside 2025 or < 10 rows) |
+| Event-weeks | 71 weeks, 17,242 finishers | 58 events, all cells k ≥ 10 |
+| Weather | 46 of 71 weeks joined | 64.8%; 2 events with ≥ 3 joined weeks (8 weeks) |
+| Primary model | **not estimable** | too few qualifying weeks; no coefficient published |
+| Model benchmark | **not estimable** | 71 rows, 58 events; grouped CV would test identity |
+| Site | four routes, ten figures, ten credited photographs | no table in the paper; tables on `#/data`; credits on `#/credits` |
+| Gate | `qa-census` 30/30 | build and typecheck pass |
+| Deployment | **not performed** | first release is local until reviewed |
+
+The archive's CDX endpoint returned `503 Temporarily Offline` above roughly four concurrent
+queries, then refused connections entirely after the largest burst. The crawler now treats
+an unavailable query as requeued, not as a verdict; the stopped census resumes from state.
+The measured yield is one usable week per 1.2 captured events, so the full frame would add
+weeks slowly. That measured behaviour, not a target, is what the paper reports.
+
+---
+
+## 18. Executed widening — depth-first replay, secondary analyses and open data
+
+**Status: approved 2026-12-08 (D-009); executed and published locally.** The first release
+is frozen in §17.11 as the first-release record. This section records the widening that
+followed it.
+
+### 18.1 What changed
+
+1. **Depth-first replay.** Every result URL already listed in the 126 capture manifests was
+   replayed, not only the newest three per event. The replay streams pages, writes an event
+   as soon as all of its listed captures have been attempted, and keeps completed events
+   when a run reaches its time limit. 522 result URLs were attempted, including events with
+   104, 82 and 51 listed captures.
+2. **Secondary analyses.** Rank correlations across event-weeks (Spearman, pairwise complete,
+   BH q), within-event repeat appearances from the salted name key, and activity volume in
+   finisher-hours and finisher-kilometres.
+3. **Open-data boundary.** A public `#/open` note and `docs/open-data-whitepaper.md` state
+   the four tiers, the licences, the governance rules and the claims the archive cannot
+   support.
+
+### 18.2 Measured result
+
+| Stage | First release (§17.11) | Widened release |
+|---|---|---|
+| Events with a usable week | 58 | 58 |
+| Result URLs replayed | 104 events, newest 3 each | 522 listed URLs across 126 events |
+| Event-weeks | 71 | 80 |
+| Finishers | 17,242 | 18,927 |
+| Weather-joined weeks | 46 | 56 |
+| Events with >= 3 joined weeks | 2 (8 weeks) | 2 (8 weeks) |
+| Primary temperature model | not estimable | not estimable |
+| Model benchmark | not estimable | not estimable (56 joined rows) |
+| Figures in the paper | 10 | 13 |
+| Repeat appearances | not published | 1,695 in 10 multi-week events (17.0% of their rows) |
+| Captured activity | not published | 9,645.6 finisher-hours, 94,635 finisher-km |
+| Open-data route | none | `#/open` plus whitepaper |
+
+The depth pass added nine usable weeks. Most archived result URLs point at older event
+numbers whose page date is outside 2025, so depth is bounded by what the archive captured,
+not by how many URLs are listed. CDX remains the binding constraint: a single prefix query
+measured about 52–60 s, a whole-domain query returned `504` or the archive's offline page,
+and 2,054 frame events were still unreached at this release. Per-event CDX queries are
+kept resumable; the stopped census is published with verdicts rather than described as
+complete.
+
+### 18.3 What the new figures say
+
+The rank matrix is dominated by two near-mechanical blocks: daylight and solar elevation
+(rho 0.93), and age grade with median finish time (rho -0.87), the latter partly because age
+grade is computed from time, age and sex. Setting those aside, composition is the informative
+pattern: older fields have faster medians and narrower p10–p90 spreads (-0.66), larger fields
+have tighter spreads (-0.48), and a higher male share goes with a faster median (-0.40).
+Apparent temperature is weakly associated with median time (rho 0.14). This is an event-week
+association with event identity uncontrolled; it is not a runner-level effect. Two events reach
+four joined weeks, so Figure 8 draws their separate slopes (0.002 and 0.029 minutes per °C)
+rather than an empty panel; with two events the pooled coefficient remains unestimated.
+
+Where an event repeats, 1,695 of 9,974 rows (17.0%) are repeat name keys, with a median
+paired change of -5 s and 52.6% of pairs faster. The events that repeat are not a random
+set, faster runners are more likely to return, and a name key can collide or break; the
+paper states all three limits. Captured activity is 9,645.6 finisher-hours and 94,635
+finisher-km, a lower bound on the captured fields, not an annual or national estimate.
+
+### 18.4 What remains refused
+
+No postcode or deprivation inference, no unapproved record linkage, no GDP or monetary
+claim, no causal weather coefficient, no individual prediction and no representativeness
+claim. The primary estimand is unchanged; the secondary analyses do not substitute for it.
+
+### 18.5 Next
+
+Complete the CDX census when the archive is responsive; add a genuine repeated-event core
+before attempting the primary model; and keep the open-data tiers under review as coverage
+changes. No deployment is part of this record.
+
+## 19. Breadth pass and interactive explorer
+
+### 19.1 What changed
+
+A spread pass was run after the release in §18. Two acquisition changes made it practical:
+
+1. **Local status filtering.** A server-side CDX `statuscode:200` filter took 45–60 s or
+   timed out; the same query without it returned in 10–20 s. The pipeline now requests the
+   status column and filters `200` locally, preserving the same release rule.
+2. **Country-interleaved ordering.** A resume in alphabetical order spent its budget on
+   one country's A–E events. `--spread` interleaves countries and alternates north/south
+   within each, so every country gets a turn and each country is sampled from both edges.
+
+`#/explore` is a browser-side explorer over the published event-week table. It adds no new
+estimand: country and period filters, a single-week mode, a Southern Hemisphere
+season-alignment display toggle, and a temperature scatter. The filters select captured
+weeks; they do not impute missing Saturdays.
+
+### 19.2 Measured result
+
+| Stage | §18 release | 2025 breadth pass | Completed multi-year frame |
+|---|---:|---:|---:|
+| Frame events with a CDX outcome | 370 | 1,189 | 2,430 |
+| Answered events | 370 | 1,189 | 2,113 |
+| Terminal-unavailable events | 0 | 0 | 317 |
+| Events with a listed capture | 126 | 339 | 625 |
+| Events with a usable week | 58 | 107 | 360 |
+| Event-weeks | 80 | 135 | 419 |
+| Calendar years represented | 1 | 1 | 13 (2012–2026) |
+| Countries represented | 11 | 16 | 18 |
+| Finishers | 18,927 | 27,217 | 92,217 |
+| Weather-joined weeks | 56 | 122 | 164 |
+| Events with ≥ 3 joined weeks | 2 (8 weeks) | 3 (11 weeks) | 3 (11 weeks) |
+| Primary temperature model | not estimable | not estimable | not estimable |
+| Repeat appearances | 1,695 (17.0%) | 2,041 (16.0%) | 2,999 (11.4%) |
+| Captured activity | 9,645.6 finisher-hours | 14,035.2 finisher-hours | 47,687.2 finisher-hours |
+
+The completed pass queried every remaining frame event and wrote a terminal outcome for all
+2,430: **2,113 answered** (625 with a listed capture, 1,488 with no captures) and **317
+terminal archive refusals** after repeated bounded backoff. Replay of the wider capture set
+produced **419 usable event-weeks from 360 events and 92,217 finishers** across **13 captured
+years (2012–2026)** and 18 countries. Every capture-positive event then received a 2004–2026
+history query: 231 returned at least one older numbered result page, 255 returned no captures,
+and 139 remained terminally unavailable. The panel now spans 2026 as well as older pages.
+The temperature model is still refused: only 11 weather-joined weeks across 3 events qualify.
+The repeated-event core is 46 events and 2,999 repeat appearances; it remains selected and
+sparse.
+
+### 19.3 What remains
+
+There is no unqueried frame event. The 317 terminal refusals are archive-side failures, not
+evidence that a page does not exist. Of 625 capture-positive events, 360 yield a usable week;
+the other 265 have listed pages that failed the date, k ≥ 10 or replay checks. History coverage
+is thinner still: 139 of 625 capture-positive events returned a terminal history refusal. The
+release publishes the funnel and per-event verdicts rather than treating the frame as complete.
+`--spread`, `--history`, `--year-from/--year-to`, `--refresh` and persisted state make the next
+pass reproducible and resumable.
 
 ---
 

@@ -1,0 +1,972 @@
+{
+ "generated": "2026-12-08T22:00:47.759Z",
+ "passed": true,
+ "checks": [
+  {
+   "ok": true,
+   "label": "ten credited images are registered",
+   "detail": "10"
+  },
+  {
+   "ok": true,
+   "label": "the hero is the Tapijn start",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "five section plates are registered",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "four seasonal images are registered",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "hero-start: alt text is descriptive",
+   "detail": "118 chars"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "hero-start: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "hero-start: licence is allowed",
+   "detail": "CC BY 4.0"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "hero-start: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "hero-start: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "hero-start: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "hero-start: webp has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: webp 960w exists",
+   "detail": "images/census/hero-start-v2-960.webp"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: webp 1600w exists",
+   "detail": "images/census/hero-start-v2-1600.webp"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: webp 2400w exists",
+   "detail": "images/census/hero-start-v2-2400.webp"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: jpeg has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: jpeg 960w exists",
+   "detail": "images/census/hero-start-v2-960.jpg"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: jpeg 1600w exists",
+   "detail": "images/census/hero-start-v2-1600.jpg"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: jpeg 2400w exists",
+   "detail": "images/census/hero-start-v2-2400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: fallback exists",
+   "detail": "images/census/hero-start-v2-1600.jpg"
+  },
+  {
+   "ok": true,
+   "label": "hero-start: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "hero-start: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: alt text is descriptive",
+   "detail": "48 chars"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: licence is allowed",
+   "detail": "CC0"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: webp has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: webp 640w exists",
+   "detail": "images/census/plate-archive-640.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: webp 1024w exists",
+   "detail": "images/census/plate-archive-1024.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: webp 1600w exists",
+   "detail": "images/census/plate-archive-1600.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: jpeg has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: jpeg 640w exists",
+   "detail": "images/census/plate-archive-640.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: jpeg 1024w exists",
+   "detail": "images/census/plate-archive-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: jpeg 1600w exists",
+   "detail": "images/census/plate-archive-1600.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: fallback exists",
+   "detail": "images/census/plate-archive-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-archive: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: alt text is descriptive",
+   "detail": "87 chars"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: licence is allowed",
+   "detail": "CC BY-SA 4.0"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: webp has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: webp 640w exists",
+   "detail": "images/census/plate-crowd-640.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: webp 1024w exists",
+   "detail": "images/census/plate-crowd-1024.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: webp 1600w exists",
+   "detail": "images/census/plate-crowd-1600.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: jpeg has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: jpeg 640w exists",
+   "detail": "images/census/plate-crowd-640.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: jpeg 1024w exists",
+   "detail": "images/census/plate-crowd-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: jpeg 1600w exists",
+   "detail": "images/census/plate-crowd-1600.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: fallback exists",
+   "detail": "images/census/plate-crowd-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-crowd: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: alt text is descriptive",
+   "detail": "93 chars"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: licence is allowed",
+   "detail": "CC BY-SA 2.0"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: webp has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: webp 640w exists",
+   "detail": "images/census/plate-rain-640.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: webp 1024w exists",
+   "detail": "images/census/plate-rain-1024.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: webp 1600w exists",
+   "detail": "images/census/plate-rain-1600.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: jpeg has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: jpeg 640w exists",
+   "detail": "images/census/plate-rain-640.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: jpeg 1024w exists",
+   "detail": "images/census/plate-rain-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: jpeg 1600w exists",
+   "detail": "images/census/plate-rain-1600.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: fallback exists",
+   "detail": "images/census/plate-rain-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-rain: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: alt text is descriptive",
+   "detail": "58 chars"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: licence is allowed",
+   "detail": "CC0"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: webp has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: webp 640w exists",
+   "detail": "images/census/plate-sunrise-640.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: webp 1024w exists",
+   "detail": "images/census/plate-sunrise-1024.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: webp 1600w exists",
+   "detail": "images/census/plate-sunrise-1600.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: jpeg has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: jpeg 640w exists",
+   "detail": "images/census/plate-sunrise-640.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: jpeg 1024w exists",
+   "detail": "images/census/plate-sunrise-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: jpeg 1600w exists",
+   "detail": "images/census/plate-sunrise-1600.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: fallback exists",
+   "detail": "images/census/plate-sunrise-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-sunrise: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-library: alt text is descriptive",
+   "detail": "70 chars"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-library: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-library: licence is allowed",
+   "detail": "CC0"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-library: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-library: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-library: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-library: webp has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: webp 640w exists",
+   "detail": "images/census/plate-library-640.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: webp 1024w exists",
+   "detail": "images/census/plate-library-1024.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: webp 1600w exists",
+   "detail": "images/census/plate-library-1600.webp"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: jpeg has at least two widths",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: jpeg 640w exists",
+   "detail": "images/census/plate-library-640.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: jpeg 1024w exists",
+   "detail": "images/census/plate-library-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: jpeg 1600w exists",
+   "detail": "images/census/plate-library-1600.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: fallback exists",
+   "detail": "images/census/plate-library-1024.jpg"
+  },
+  {
+   "ok": true,
+   "label": "plate-library: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "plate-library: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-spring: alt text is descriptive",
+   "detail": "40 chars"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-spring: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-spring: licence is allowed",
+   "detail": "CC BY-SA 2.0"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-spring: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-spring: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-spring: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-spring: webp has at least two widths",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: webp 400w exists",
+   "detail": "images/census/season-spring-400.webp"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: webp 800w exists",
+   "detail": "images/census/season-spring-800.webp"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: jpeg has at least two widths",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: jpeg 400w exists",
+   "detail": "images/census/season-spring-400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: jpeg 800w exists",
+   "detail": "images/census/season-spring-800.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: fallback exists",
+   "detail": "images/census/season-spring-400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-spring: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-spring: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-summer: alt text is descriptive",
+   "detail": "55 chars"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-summer: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-summer: licence is allowed",
+   "detail": "CC BY-SA 4.0"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-summer: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-summer: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-summer: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-summer: webp has at least two widths",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: webp 400w exists",
+   "detail": "images/census/season-summer-400.webp"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: webp 800w exists",
+   "detail": "images/census/season-summer-800.webp"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: jpeg has at least two widths",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: jpeg 400w exists",
+   "detail": "images/census/season-summer-400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: jpeg 800w exists",
+   "detail": "images/census/season-summer-800.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: fallback exists",
+   "detail": "images/census/season-summer-400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-summer: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-summer: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: alt text is descriptive",
+   "detail": "53 chars"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: licence is allowed",
+   "detail": "CC0"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: webp has at least two widths",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: webp 400w exists",
+   "detail": "images/census/season-autumn-400.webp"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: webp 800w exists",
+   "detail": "images/census/season-autumn-800.webp"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: jpeg has at least two widths",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: jpeg 400w exists",
+   "detail": "images/census/season-autumn-400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: jpeg 800w exists",
+   "detail": "images/census/season-autumn-800.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: fallback exists",
+   "detail": "images/census/season-autumn-400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-autumn: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-winter: alt text is descriptive",
+   "detail": "58 chars"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: caption is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-winter: photographer is credited",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-winter: licence is allowed",
+   "detail": "CC0"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: licence link is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-winter: Commons source is recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-winter: changes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-winter: fallback is local",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-winter: webp has at least two widths",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: webp 400w exists",
+   "detail": "images/census/season-winter-400.webp"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: webp 800w exists",
+   "detail": "images/census/season-winter-800.webp"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: jpeg has at least two widths",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: jpeg 400w exists",
+   "detail": "images/census/season-winter-400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: jpeg 800w exists",
+   "detail": "images/census/season-winter-800.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: fallback exists",
+   "detail": "images/census/season-winter-400.jpg"
+  },
+  {
+   "ok": true,
+   "label": "season-winter: intrinsic dimensions are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "season-winter: responsive sizes are recorded",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "all published derivatives stay under 8 MB",
+   "detail": "6.90 MB"
+  },
+  {
+   "ok": true,
+   "label": "hero fallback stays under 700 kB",
+   "detail": "306 kB"
+  },
+  {
+   "ok": true,
+   "label": "the paper renders a Plate",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the calendar section renders the seasonal strip",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the credits route is wired",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the hero layout exists",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the seasonal strip layout exists",
+   "detail": ""
+  }
+ ],
+ "bytes": 7230340
+}

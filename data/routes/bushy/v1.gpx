@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>bushy parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20180814202811; map id zj7h2Fr7knm4.kmi-jDrZZSRc. Measured 5021 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. Source: https://web.archive.org/web/20180814202811id_/https://www.parkrun.org.uk/bushy/course/</desc>
+    <time>2026-12-08T22:45:20Z</time>
+  </metadata>
+  <trk>
+    <name>bushy v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="51.4097000" lon="-0.3340315"/>
+      <trkpt lat="51.4092182" lon="-0.3298044"/>
+      <trkpt lat="51.4103828" lon="-0.3224876"/>
+      <trkpt lat="51.4107710" lon="-0.3195050"/>
+      <trkpt lat="51.4109114" lon="-0.3191533"/>
+      <trkpt lat="51.4110920" lon="-0.3190590"/>
+      <trkpt lat="51.4124840" lon="-0.3192900"/>
+      <trkpt lat="51.4126880" lon="-0.3176490"/>
+      <trkpt lat="51.4138760" lon="-0.3176220"/>
+      <trkpt lat="51.4143409" lon="-0.3179009"/>
+      <trkpt lat="51.4144980" lon="-0.3183300"/>
+      <trkpt lat="51.4152675" lon="-0.3209424"/>
+      <trkpt lat="51.4153010" lon="-0.3228092"/>
+      <trkpt lat="51.4153545" lon="-0.3244722"/>
+      <trkpt lat="51.4173922" lon="-0.3212700"/>
+      <trkpt lat="51.4186666" lon="-0.3243542"/>
+      <trkpt lat="51.4202050" lon="-0.3295680"/>
+      <trkpt lat="51.4205670" lon="-0.3331950"/>
+      <trkpt lat="51.4168734" lon="-0.3342676"/>
+      <trkpt lat="51.4166325" lon="-0.3330231"/>
+      <trkpt lat="51.4159366" lon="-0.3297615"/>
+      <trkpt lat="51.4153144" lon="-0.3246438"/>
+      <trkpt lat="51.4146252" lon="-0.3256845"/>
+      <trkpt lat="51.4145382" lon="-0.3264463"/>
+      <trkpt lat="51.4141467" lon="-0.3272509"/>
+      <trkpt lat="51.4137553" lon="-0.3276908"/>
+      <trkpt lat="51.4136214" lon="-0.3274763"/>
+      <trkpt lat="51.4132266" lon="-0.3276855"/>
+      <trkpt lat="51.4130326" lon="-0.3279698"/>
+      <trkpt lat="51.4128720" lon="-0.3282756"/>
+      <trkpt lat="51.4126712" lon="-0.3287208"/>
+      <trkpt lat="51.4122430" lon="-0.3298473"/>
+      <trkpt lat="51.4119753" lon="-0.3316069"/>
+    </trkseg>
+  </trk>
+</gpx>

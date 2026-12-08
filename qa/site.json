@@ -2,76 +2,46 @@
  "url": "http://127.0.0.1:4173/",
  "document": {
   "status": 200,
-  "bytes": 988
+  "bytes": 1017
  },
  "assets": [
   {
-   "url": "http://127.0.0.1:4173/assets/index-Dd0VWLUz.js",
+   "url": "http://127.0.0.1:4173/assets/index-BcZCVpkb.js",
    "status": 200,
    "type": "text/javascript"
   },
   {
-   "url": "http://127.0.0.1:4173/assets/index-BaH0BMA7.css",
+   "url": "http://127.0.0.1:4173/assets/index-CWK6tEX4.css",
    "status": 200,
    "type": "text/css"
   }
  ],
  "sections": [
   {
-   "id": "top",
-   "height": 900,
-   "textLength": 558,
-   "heading": "Samurai\nRun",
-   "headingVisible": true,
-   "opacity": 1,
-   "display": "flex",
-   "visibility": "visible"
-  },
-  {
-   "id": "sample",
-   "height": 2838,
-   "textLength": 4552,
-   "heading": "Four Saturdays,\npulled from the source.",
-   "headingVisible": true,
-   "opacity": 1,
-   "display": "block",
-   "visibility": "visible"
-  },
-  {
    "id": "archive",
-   "height": 3408,
-   "textLength": 5930,
-   "heading": "14 events,\n46 captured Saturdays.",
+   "height": 2432,
+   "textLength": 2509,
+   "heading": "What the archive preserved",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
    "visibility": "visible"
   },
   {
-   "id": "open",
-   "height": 2176,
-   "textLength": 5263,
-   "heading": "The data is public.\nIt is not open.",
+   "id": "saturdays",
+   "height": 2250,
+   "textLength": 1661,
+   "heading": "A Saturday in the record",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
    "visibility": "visible"
   },
   {
-   "id": "variables",
-   "height": 2160,
-   "textLength": 2643,
-   "heading": "Sixty ways to describe\na Saturday morning.",
-   "headingVisible": true,
-   "opacity": 1,
-   "display": "block",
-   "visibility": "visible"
-  },
-  {
-   "id": "terrain",
-   "height": 2859,
-   "textLength": 7120,
-   "heading": "A course is a physical\nargument. Score it.",
+   "id": "variance",
+   "height": 778,
+   "textLength": 1036,
+   "heading": "Where the variation lies",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
@@ -79,59 +49,89 @@
   },
   {
    "id": "weather",
-   "height": 2990,
-   "textLength": 3498,
-   "heading": "The one variable you cannot\nrandomise. Until you can.",
+   "height": 1799,
+   "textLength": 2000,
+   "heading": "What the weather data can and cannot tell us",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
    "visibility": "visible"
   },
   {
-   "id": "people",
-   "height": 2078,
-   "textLength": 3384,
-   "heading": "Who is in the park,\nand who is not.",
+   "id": "together",
+   "height": 1565,
+   "textLength": 1928,
+   "heading": "What moves together",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
    "visibility": "visible"
   },
   {
-   "id": "benchmark",
-   "height": 2481,
-   "textLength": 4229,
-   "heading": "Five kilometres, measured two ways.\nBoth published. Neither modelled.",
+   "id": "runners",
+   "height": 2012,
+   "textLength": 2413,
+   "heading": "The same runners, week after week",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
    "visibility": "visible"
   },
   {
-   "id": "retention",
-   "height": 2968,
-   "textLength": 3501,
-   "heading": "Attendance is a flow.\nPersistence is the stock.",
+   "id": "calendar",
+   "height": 1518,
+   "textLength": 1368,
+   "heading": "The year the archive kept",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
    "visibility": "visible"
   },
   {
-   "id": "model",
-   "height": 2112,
-   "textLength": 3196,
-   "heading": "A model is a claim\nabout what matters.",
+   "id": "selection",
+   "height": 917,
+   "textLength": 1220,
+   "heading": "Which events were preserved",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
    "visibility": "visible"
   },
   {
-   "id": "programme",
-   "height": 6825,
-   "textLength": 25255,
-   "heading": "Eight papers.\nOne dataset. No overclaiming.",
+   "id": "activity",
+   "height": 1505,
+   "textLength": 2425,
+   "heading": "The activity dividend",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "power",
+   "height": 662,
+   "textLength": 1084,
+   "heading": "What it would take to answer the weather question",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "open",
+   "height": 565,
+   "textLength": 893,
+   "heading": "What can be released",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
+   "id": "reproduce",
+   "height": 1191,
+   "textLength": 1262,
+   "heading": "How to check this work",
    "headingVisible": true,
    "opacity": 1,
    "display": "block",
@@ -139,15 +139,47 @@
   }
  ],
  "media": {
-  "images": 0,
-  "svgs": 30,
-  "chartsWithGeometry": 30,
+  "images": 10,
+  "svgs": 12,
+  "chartsWithGeometry": 12,
   "fontsStatus": "loaded"
  },
  "links": {
-  "total": 86,
+  "total": 46,
   "broken": []
  },
+ "routes": [
+  {
+   "route": "#/data",
+   "heading": "Data",
+   "textLength": 145781,
+   "tables": 5
+  },
+  {
+   "route": "#/explore",
+   "heading": "Explore the archive",
+   "textLength": 3012,
+   "tables": 0
+  },
+  {
+   "route": "#/methods",
+   "heading": "Methods",
+   "textLength": 4290,
+   "tables": 0
+  },
+  {
+   "route": "#/open",
+   "heading": "Open data",
+   "textLength": 4003,
+   "tables": 0
+  },
+  {
+   "route": "#/credits",
+   "heading": "Image credits",
+   "textLength": 3097,
+   "tables": 0
+  }
+ ],
  "consoleErrors": [],
  "failedRequests": [],
  "failures": []

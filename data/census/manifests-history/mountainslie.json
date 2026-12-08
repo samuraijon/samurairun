@@ -1,0 +1,1 @@
+{"slug":"mountainslie","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20250223233713","url":"https://www.parkrun.com.au/mountainslie/results/263/","path":"/mountainslie/results/263/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":10008,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

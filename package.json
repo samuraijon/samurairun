@@ -4,9 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "build:pages": "tsc --noEmit && vite build --base=/samurairun/",
+    "dev": "node tools/sync-census.mjs && vite",
+    "build": "node tools/sync-census.mjs && tsc --noEmit && vite build",
+    "build:pages": "node tools/sync-census.mjs && tsc --noEmit && vite build --base=/samurairun/",
+    "census:sync": "node tools/sync-census.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "qa:provenance": "node tools/qa-provenance.mjs",
@@ -14,7 +15,12 @@
     "publish": "node tools/publish.mjs",
     "qa:panel": "node tools/qa-panel.mjs",
     "qa:courses": "node tools/qa-courses.mjs",
-    "qa:paper": "node tools/qa-paper.mjs"
+    "qa:routes-census": "node tools/qa-routes-census.mjs",
+    "places": "PYTHONPATH=pipeline python3 -m src.place",
+    "places:model": "PYTHONPATH=pipeline python3 -m src.place_model",
+    "qa:paper": "node tools/qa-paper.mjs",
+    "qa:census": "node tools/qa-census.mjs",
+    "qa:images": "node tools/qa-images.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

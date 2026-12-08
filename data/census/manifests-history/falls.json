@@ -1,0 +1,1 @@
+{"slug":"falls","status":"no captures","http":200,"endpoint":"https","captures":[],"attempts":[{"endpoint":"timemap","http":0,"bytes":46,"offline":true},{"endpoint":"https","http":200,"bytes":6285,"offline":false}],"detail":"0 distinct result URLs via https","year_from":2010,"year_to":2024}

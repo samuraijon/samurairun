@@ -1,0 +1,1 @@
+{"slug":"mallingrec","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20250123231537","url":"https://www.parkrun.org.uk/mallingrec/results/2/","path":"/mallingrec/results/2/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":3156,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

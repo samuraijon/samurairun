@@ -1,0 +1,1 @@
+{"slug":"leinpfad","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20251111123645","url":"https://www.parkrun.com.de/leinpfad/results/230/","path":"/leinpfad/results/230/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":327,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

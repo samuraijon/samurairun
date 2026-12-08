@@ -129,6 +129,8 @@ two directions.
 | D-005 | Archived results and course geometry, executed | `docs/plan.md` §15.11 |
 | D-006 | Bounded sweep and geometry rung 2 | `docs/plan.md` §15.12 |
 | D-007 | Paper presentation, repeat-runner linkage and model benchmark | `qms/records/decisions/D-007.md` |
+| D-008 | 2025 national archive census and clean-slate publication | `qms/records/decisions/D-008.md` |
+| D-009 | Expanded 2025 archive programme, secondary analyses and tiered open data | `qms/records/decisions/D-009.md` |
 | AUD-2026-01 | Internal audit 1/2026 | `qms/records/audits/AUD-2026-01.md` |
 | NCR-001 | Individual-record guard inspected only five items | `qms/records/ncr/NCR-001.md` |
 | NCR-002 | Provenance chain not implemented | `qms/records/ncr/NCR-002.md` |

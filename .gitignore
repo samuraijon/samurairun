@@ -16,5 +16,13 @@ data/parkrun/archive/harvest/
 data/parkrun/archive/*-progress.json
 data/parkrun/archive/harvest-2025-state.json
 data/parkrun/archive/harvest-2025-run.json
+# Census raw state and replay bodies stay local; aggregates and verdicts publish
+data/census/manifests/
+data/census/harvest/
+data/census/weather.jsonl
+data/census/state.json
+public/census/
+public/routes/
+qa/shots/
 /freebuff-sites-build/
 samurairun.bundle

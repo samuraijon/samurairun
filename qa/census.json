@@ -1,0 +1,373 @@
+{
+ "generated": "2026-12-08T22:00:47.480Z",
+ "passed": true,
+ "checks": [
+  {
+   "ok": true,
+   "label": "weeks equal the headline count",
+   "detail": "419"
+  },
+  {
+   "ok": true,
+   "label": "finishers sum to the headline rows",
+   "detail": "92217"
+  },
+  {
+   "ok": true,
+   "label": "frame events equal the published frame",
+   "detail": "2430"
+  },
+  {
+   "ok": true,
+   "label": "captured events equal the headline",
+   "detail": "360"
+  },
+  {
+   "ok": true,
+   "label": "share of possible event-weeks is recomputed",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "weather-joined weeks equal the headline",
+   "detail": "164"
+  },
+  {
+   "ok": true,
+   "label": "every published week clears k >= 10",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "every published date is inside the census window",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the table spans more than one year",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "every week has a positive median",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "event names only, no person names",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "no person-level field is published",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "every frame event has a terminal CDX outcome",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "answered events reconcile to capture and no-capture verdicts",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "every frame event is either answered or terminally unavailable",
+   "detail": "625 captures + 1488 no captures + 317 unavailable"
+  },
+  {
+   "ok": true,
+   "label": "event counts are non-negative",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "every frame event has coordinates",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "no temperature effect is published when the model is not estimable",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "no coefficient rows are published when the design is not estimable",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "qualifying weather weeks are recomputed from the table",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "correlation matrix has a variable set",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "correlation matrix is square",
+   "detail": "13"
+  },
+  {
+   "ok": true,
+   "label": "correlation diagonal is 1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "published correlation pairs clear the shared-week floor and carry a valid q",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "correlation pairs are sorted by absolute rho",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "every multi-week event has a repeat row",
+   "detail": "46"
+  },
+  {
+   "ok": true,
+   "label": "repeat appearances reconcile to the event rows",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "repeat rows clear k >= 10 and carry valid shares",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "repeat share is recomputed from the aggregate rows",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "paired changes are plausible",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "activity rows equal the headline finishers",
+   "detail": "92217"
+  },
+  {
+   "ok": true,
+   "label": "finisher-kilometres use 5 km per finisher",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "activity by country reconciles to the total",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "activity hours are positive",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "country profiles clear the published floor",
+   "detail": "7 weeks"
+  },
+  {
+   "ok": true,
+   "label": "paper and data routes are separate components",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the paper component contains no table",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the data component contains the tables",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 1 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 2 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 3 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 4 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 5 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 6 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 7 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 8 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 9 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 10 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 11 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 12 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 13 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the open-data route is present and linked",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "public/census/figures.json matches the artefact",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "public/census/events.json matches the artefact",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "public/census/event-weeks.json matches the artefact",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "public/census/coverage.json matches the artefact",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "public/census/model.json matches the artefact",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "D-008 is approved",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "D-009 is approved",
+   "detail": ""
+  }
+ ],
+ "totals": {
+  "events_frame": 2430,
+  "events_with_captures": 360,
+  "cdx_captures": 625,
+  "cdx_no_captures": 1488,
+  "cdx_unavailable": 317,
+  "cdx_answered": 2113,
+  "cdx_not_reached": 0,
+  "event_weeks": 419,
+  "possible_event_weeks": 1642680,
+  "share_of_possible": 0.0003,
+  "rows": 92217,
+  "weeks_by_country": {
+   "United Kingdom": 206,
+   "Australia": 98,
+   "United States": 21,
+   "Netherlands": 17,
+   "Poland": 14,
+   "Ireland": 12,
+   "New Zealand": 10,
+   "Germany": 10,
+   "Denmark": 5,
+   "Canada": 5,
+   "Sweden": 5,
+   "Italy": 5,
+   "South Africa": 3,
+   "Japan": 3,
+   "Singapore": 2,
+   "Austria": 1,
+   "Finland": 1,
+   "Lithuania": 1
+  },
+  "weeks_by_month": {
+   "1": 51,
+   "2": 19,
+   "3": 19,
+   "4": 21,
+   "5": 21,
+   "6": 23,
+   "7": 32,
+   "8": 55,
+   "9": 22,
+   "10": 34,
+   "11": 71,
+   "12": 51
+  },
+  "weeks_by_year": {
+   "2012": 1,
+   "2013": 1,
+   "2016": 5,
+   "2017": 2,
+   "2018": 2,
+   "2019": 3,
+   "2020": 3,
+   "2021": 11,
+   "2022": 26,
+   "2023": 42,
+   "2024": 47,
+   "2025": 250,
+   "2026": 26
+  },
+  "year_min": 2012,
+  "year_max": 2026,
+  "row_hhi": 0.0058,
+  "top_event_share": 0.0305,
+  "top_event": "albertmelbourne",
+  "weather_joined": 164,
+  "median_week_rows": 177,
+  "generated": "2026-12-08"
+ },
+ "temperatureEstimable": false,
+ "modelEstimable": true
+}

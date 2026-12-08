@@ -23,6 +23,7 @@ or a controlled document is entered here before it is executed.
 | CHG-003 | 2026-12-07 | Privacy guard in `pipeline/src/export_web.py` to be replaced with a recursive allowlist | Code | NCR-001: list guard inspected only the first five items | Project owner | Approved | export stage | Unit test + NCR-001 verification |
 | CHG-004 | 2026-12-07 | Provenance identifiers (`dataset_id`, `panel_id`, `release_id`) to be added to run manifest, bundle meta and site data | Code / process | NCR-002: plan §12 hashing claim not implemented | Project owner | Approved | pipeline, site data | `qa-provenance.mjs` when issued |
 | CHG-005 | 2026-12-07 | 100-event, 52-week archival panel plan approved (not executed) | Study design | Owner decision; replaces 12-event sketch | Project owner | Approved | `docs/plan-global-year.md` | Design review AUD-2026-01 |
+| CHG-006 | 2026-12-08 | Depth-first replay, three secondary analyses, open-data note and tiered release boundary | Study design / release | Owner decision D-009; widen coverage without changing the primary estimand | Project owner | Approved | `pipeline/src/census.py`, `pipeline/src/census_analysis.py`, `src/census/CensusApp.tsx`, `docs/open-data-whitepaper.md` | `qa-census`, build and typecheck |
 
 ## Rules
 

@@ -1,6 +1,13 @@
-# Model card — 2025 archive panel benchmark
+# Model card — archive panel benchmark
 
-**Status:** v1.0, executed 2026-12-08 under decision D-007.
+**Status:** v1.0, executed 2026-12-08 under decision D-007; census follow-up under D-009.
+This card records the predecessor benchmark on the 46-week pilot and the current census
+benchmark separately. The current release has **419 event-weeks, 360 usable events, 92,217
+finishers and 164 weather-joined weeks across 13 captured years (2012–2026)**. Its grouped
+finish-time benchmark is estimable on 164 rows from 141 events, but the gradient-boosting
+model is **9.39 % worse** than the linear benchmark (MAE 2.179 vs 1.992 s); the constant
+baseline is 2.030 s. The pre-registered primary temperature model remains **not estimable**
+(11 weather-joined weeks across 3 events; see `data/census/model.json`, D-009).
 **Artefacts:** `data/real/model-benchmark.json`, produced by
 `pipeline/src/model_benchmark.py`.
 **Pre-registration:** the two tasks, the validation scheme and the 5 % improvement
@@ -32,7 +39,9 @@ prediction product:
 | Features | age band, sex, runs-to-date band, first-timer, PB, field size, week harmonics, event |
 | Feature count | 52 (after one-hot encoding) |
 
-No weather covariate is used: only three captured weeks join the ERA5 panel.
+No weather covariate is used: only three captured weeks join the ERA5 panel. (The current
+census has 56 joined weeks; that benchmark still refuses to fit because 46 events contribute
+too few repeated weeks for grouped validation.)
 
 ## 3. Task A — finish-time distribution
 

@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Amager Fælled parkrun</name>
+    <description>Amager Fælled parkrun</description>
+    <Style id="icon-123-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/123-red-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-123-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/123-red-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-123-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-123-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-123-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-61-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/61-green-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-61-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/61-green-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-61-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-61-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-61-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="line-0000FF-5000-nodesc-normal">
+      <LineStyle>
+        <color>ffff0000</color>
+        <width>5</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-0000FF-5000-nodesc-highlight">
+      <LineStyle>
+        <color>ffff0000</color>
+        <width>7.5</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-0000FF-5000-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-0000FF-5000-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-0000FF-5000-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Amager Fælled parkrun Start</name>
+        <styleUrl>#icon-61-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            12.575108,55.653058,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Amager Fælled parkrun mål</name>
+        <styleUrl>#icon-123-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            12.573498,55.652974,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Amager Fælled parkrun ruten</name>
+        <styleUrl>#line-0000FF-5000-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            12.573509,55.652992,0
+            12.571492,55.652907,0
+            12.571503,55.652598,0
+            12.571363,55.652501,0
+            12.571192,55.652441,0
+            12.570773,55.652253,0
+            12.570634,55.65212,0
+            12.570537,55.651993,0
+            12.570398,55.651721,0
+            12.570484,55.651382,0
+            12.570666,55.651079,0
+            12.570709,55.650794,0
+            12.571299,55.650619,0
+            12.571921,55.650516,0
+            12.572093,55.650449,0
+            12.572125,55.650395,0
+            12.572018,55.650225,0
+            12.571836,55.650044,0
+            12.571417,55.649868,0
+            12.570827,55.649711,0
+            12.57028,55.649469,0
+            12.570033,55.649093,0
+            12.569904,55.648942,0
+            12.569733,55.648766,0
+            12.569722,55.648585,0
+            12.569786,55.648409,0
+            12.57013,55.647991,0
+            12.570001,55.647755,0
+            12.569797,55.647519,0
+            12.57117,55.646635,0
+            12.572544,55.647713,0
+            12.573917,55.648724,0
+            12.574368,55.64893,0
+            12.575011,55.649087,0
+            12.575526,55.649257,0
+            12.576159,55.649614,0
+            12.576728,55.649995,0
+            12.577178,55.650516,0
+            12.577511,55.651061,0
+            12.578144,55.651539,0
+            12.578638,55.65206,0
+            12.580183,55.652919,0
+            12.580537,55.653113,0
+            12.580655,55.65324,0
+            12.580655,55.653349,0
+            12.58015,55.653361,0
+            12.578938,55.65327,0
+            12.578187,55.653258,0
+            12.577211,55.653185,0
+            12.575365,55.65307,0
+            12.573509,55.652992,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

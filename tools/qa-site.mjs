@@ -108,61 +108,39 @@ note(response?.status() === 200, `page status ${response?.status()}`);
 
 /* reveal-on-scroll sections must be visible once scrolled through */
 const ids = await page.evaluate(() => Array.from(document.querySelectorAll("[id]")).map((e) => e.id));
-const sectionIds = ids.filter((id) =>
-  [
-    "top",
-    "abstract",
-    "background",
-    "methods",
-    "results",
-    "papermodel",
-    "limitations",
-    "reproduce",
-    "appendix-data",
-    "appendix-sandbox",
-    "appendix-programme",
-    "sample",
-    "archive",
-    "open",
-    "variables",
-    "terrain",
-    "weather",
-    "people",
-    "benchmark",
-    "retention",
-    "model",
-    "programme",
-  ].includes(id),
-);
-const expectedCount = 22;
+const SECTION_ORDER = [
+  "archive",
+  "saturdays",
+  "variance",
+  "weather",
+  "together",
+  "runners",
+  "calendar",
+  "selection",
+  "activity",
+  "power",
+  "open",
+  "reproduce",
+];
+const sectionIds = SECTION_ORDER.filter((id) => ids.includes(id));
 note(
-  sectionIds.length === expectedCount,
-  `expected ${expectedCount} sections, found ${sectionIds.length}: ${sectionIds.join(", ")}`,
+  sectionIds.length === SECTION_ORDER.length,
+  `expected ${SECTION_ORDER.length} paper sections, found ${sectionIds.length}: ${sectionIds.join(", ")}`,
 );
 
 const EXPECTED = {
-  top: [/archive captures/i, /parkrun/i, /measurement study/i],
-  abstract: [/24,363/i, /46 usable event-weeks/i, /5\.5%/],
-  background: [/composition|identification/i, /weather/i],
-  methods: [/pre-registered|analysis plan/i, /at least 10|k ≥ 10/],
-  results: [/28:08/i, /event-week/i],
-  papermodel: [/pinball/i, /MLP|neural/i],
-  limitations: [/not estimable|coverage|sampling/i, /geometry|course/i],
-  reproduce: [/analysis-2025\.json/i, /D-007|analysis plan/i],
-  "appendix-data": [/Appendix A/i, /evidence base/i],
-  "appendix-sandbox": [/simulated/i, /not evidence/i],
-  "appendix-programme": [/Appendix C/i, /references/i],
-  sample: [/12,688|archived/i, /2025/i],
-  archive: [/24,363/i, /event-week|Saturdays/i],
-  open: [/licen[cs]e|scrap|archive/i],
-  variables: [/variable|CDS|feature/i],
-  terrain: [/CDS|gradient|geometry/i],
-  weather: [/temperature|°C|rain/i],
-  people: [/deprivation|IMD|catchment/i],
-  benchmark: [/median|benchmark/i],
-  retention: [/Kaplan|survival|retention/i],
-  model: [/coefficient|counterfactual|specification/i],
-  programme: [/analysis plan|ISO 9001/i],
+  archive: [/2,430|captured events/i, /event-week|Saturdays/i],
+  saturdays: [/field size|weekly median/i, /finishers/i],
+  variance: [/variance|between events/i, /event-weeks/i],
+  weather: [/temperature|weather/i, /not estimable|joined/i],
+  together: [/Spearman|rank correlation/i, /event-weeks/i],
+  runners: [/repeat|name key/i, /events/i],
+  calendar: [/daylight|month/i, /captured weeks/i],
+  selection: [/capture rate|which events/i, /country|countries/i],
+  activity: [/finisher-hours|kilometres/i, /public-health|economic/i],
+  power: [/not estimable|model/i, /weather/i],
+  open: [/tier|licen[cs]e/i, /postcode|re-identification/i],
+  reproduce: [/rebuilt|code|artefacts/i, /k ≥ 10|gate/i],
 };
 
 const sectionReports = [];
@@ -208,6 +186,20 @@ for (const id of sectionIds) {
 
 /* --- 3. images, fonts, placeholder language ------------------------------- */
 
+// Lazy images and the figures below the fold only decode once the page has
+// been scrolled through. Walk the document, then ask each image to decode.
+await page.evaluate(async () => {
+  for (let y = 0; y < document.body.scrollHeight; y += 600) {
+    window.scrollTo(0, y);
+    await new Promise((resolve) => setTimeout(resolve, 60));
+  }
+  window.scrollTo(0, 0);
+});
+await new Promise((resolve) => setTimeout(resolve, 900));
+await page.evaluate(() =>
+  Promise.all(Array.from(document.images).map((image) => image.decode?.().catch(() => null))),
+);
+
 const media = await page.evaluate(() => {
   const images = Array.from(document.images).map((img) => ({
     src: img.currentSrc || img.src,
@@ -228,8 +220,8 @@ for (const img of media.images) {
   note(img.complete && img.width > 0 && img.height > 0, `image failed to decode: ${img.src}`);
 }
 note(media.fontsStatus === "loaded", `webfonts status ${media.fontsStatus}`);
-note(media.svgs >= 20, `only ${media.svgs} inline SVGs`);
-note(media.charts >= 15, `only ${media.charts} SVGs with geometry`);
+note(media.svgs >= 10, `only ${media.svgs} inline SVGs`);
+note(media.charts >= 8, `only ${media.charts} SVGs with geometry`);
 
 const placeholder = media.bodyText.match(/\b(lorem ipsum|coming soon|placeholder|TODO|TBD|FIXME)\b/i);
 note(!placeholder, `placeholder language on page: "${placeholder?.[0]}"`);
@@ -249,6 +241,15 @@ for (const link of links) {
   if (!link.href) continue;
   if (link.href.startsWith("#")) {
     const target = link.href.slice(1);
+    // Hash-based application routes (#/, #/data, #/methods, #/open, #/credits)
+    // are not DOM ids; only same-page anchors are checked against the ids.
+    if (target.startsWith("/")) {
+      const route = `#${target}`;
+      if (!["#/", "#/data", "#/explore", "#/methods", "#/open", "#/credits"].includes(route)) {
+        brokenLinks.push(`${link.href} (unknown route)`);
+      }
+      continue;
+    }
     if (target && !ids.includes(target)) brokenLinks.push(`${link.href} (no such id)`);
     continue;
   }
@@ -258,6 +259,32 @@ for (const link of links) {
   if (res.status !== 200) brokenLinks.push(`${link.href} -> ${res.status}`);
 }
 note(brokenLinks.length === 0, `broken links: ${brokenLinks.slice(0, 5).join(", ")}`);
+
+/* --- 5. every application route renders ---------------------------------- */
+
+const routeReports = [];
+for (const route of ["#/data", "#/explore", "#/methods", "#/open", "#/credits"]) {
+  await page.goto(`${BASE}${route}`, { waitUntil: "networkidle2", timeout: 45_000 });
+  await new Promise((resolve) => setTimeout(resolve, 500));
+  const info = await page.evaluate(() => ({
+    heading: (document.querySelector("h1")?.innerText ?? "").trim(),
+    textLength: (document.body.innerText ?? "").trim().length,
+    tables: document.querySelectorAll("table").length,
+  }));
+  note(info.heading.length > 0, `route ${route} has no h1`);
+  note(info.textLength >= 400, `route ${route} text length ${info.textLength}`);
+  if (route === "#/data") note(info.tables >= 5, `route #/data has ${info.tables} tables`);
+  if (route === "#/explore") {
+    const text = await page.evaluate(() => document.body.innerText);
+    note(/Weekly median finish time/i.test(text), "route #/explore lacks the weekly chart");
+    note(/By country/i.test(text), "route #/explore lacks the country view");
+  }
+  if (route === "#/open") {
+    const text = await page.evaluate(() => document.body.innerText);
+    note(/T0|T1|tier/i.test(text), "route #/open lacks the release tiers");
+  }
+  routeReports.push({ route, ...info });
+}
 
 note(consoleErrors.length === 0, `console errors: ${consoleErrors.slice(0, 3).join(" | ")}`);
 note(failedRequests.length === 0, `failed requests: ${failedRequests.slice(0, 3).join(" | ")}`);
@@ -274,6 +301,7 @@ const report = {
     fontsStatus: media.fontsStatus,
   },
   links: { total: links.length, broken: brokenLinks },
+  routes: routeReports,
   consoleErrors,
   failedRequests,
   failures,
@@ -290,6 +318,7 @@ console.log(
       document: report.document,
       assets: assetResults.length,
       sections: sectionReports.length,
+      routes: routeReports.map((route) => route.route),
       images: media.images.length,
       svgs: media.svgs,
       links: report.links,

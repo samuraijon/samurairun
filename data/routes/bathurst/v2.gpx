@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>bathurst parkrun course v2 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20181007223054; map id 1c5ecUKhvKu2m1nF_fm5CDTcVLk4. Measured 4831 m over 2 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. Source: https://web.archive.org/web/20181007223054id_/https://www.parkrun.com.au/bathurst/course/</desc>
+    <time>2026-12-08T22:43:59Z</time>
+  </metadata>
+  <trk>
+    <name>bathurst v2</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="-33.4134430" lon="149.5869790"/>
+      <trkpt lat="-33.4133440" lon="149.5864320"/>
+      <trkpt lat="-33.4132990" lon="149.5863570"/>
+      <trkpt lat="-33.4132360" lon="149.5864210"/>
+      <trkpt lat="-33.4133170" lon="149.5864960"/>
+      <trkpt lat="-33.4133530" lon="149.5868930"/>
+      <trkpt lat="-33.4133260" lon="149.5872470"/>
+      <trkpt lat="-33.4133080" lon="149.5876660"/>
+      <trkpt lat="-33.4134600" lon="149.5880840"/>
+      <trkpt lat="-33.4138540" lon="149.5887390"/>
+      <trkpt lat="-33.4140780" lon="149.5890180"/>
+      <trkpt lat="-33.4151440" lon="149.5899940"/>
+      <trkpt lat="-33.4163170" lon="149.5907130"/>
+      <trkpt lat="-33.4172840" lon="149.5915820"/>
+      <trkpt lat="-33.4176510" lon="149.5918390"/>
+      <trkpt lat="-33.4178400" lon="149.5917430"/>
+      <trkpt lat="-33.4179830" lon="149.5915600"/>
+      <trkpt lat="-33.4179560" lon="149.5913670"/>
+      <trkpt lat="-33.4179380" lon="149.5912170"/>
+      <trkpt lat="-33.4178670" lon="149.5910560"/>
+      <trkpt lat="-33.4177410" lon="149.5909170"/>
+      <trkpt lat="-33.4167200" lon="149.5924940"/>
+      <trkpt lat="-33.4166490" lon="149.5927620"/>
+      <trkpt lat="-33.4166750" lon="149.5928800"/>
+      <trkpt lat="-33.4167380" lon="149.5928590"/>
+      <trkpt lat="-33.4168370" lon="149.5926870"/>
+      <trkpt lat="-33.4168190" lon="149.5925470"/>
+      <trkpt lat="-33.4167020" lon="149.5924080"/>
+      <trkpt lat="-33.4166580" lon="149.5921610"/>
+      <trkpt lat="-33.4164960" lon="149.5919040"/>
+      <trkpt lat="-33.4160310" lon="149.5915070"/>
+      <trkpt lat="-33.4144990" lon="149.5904230"/>
+      <trkpt lat="-33.4132810" lon="149.5895540"/>
+      <trkpt lat="-33.4132190" lon="149.5895330"/>
+      <trkpt lat="-33.4130220" lon="149.5886960"/>
+      <trkpt lat="-33.4119920" lon="149.5865280"/>
+      <trkpt lat="-33.4119200" lon="149.5863890"/>
+      <trkpt lat="-33.4115440" lon="149.5860140"/>
+      <trkpt lat="-33.4115170" lon="149.5854240"/>
+      <trkpt lat="-33.4121080" lon="149.5851550"/>
+      <trkpt lat="-33.4122250" lon="149.5850590"/>
+      <trkpt lat="-33.4127800" lon="149.5858630"/>
+      <trkpt lat="-33.4129860" lon="149.5861640"/>
+      <trkpt lat="-33.4132360" lon="149.5863570"/>
+      <trkpt lat="-33.4133170" lon="149.5867860"/>
+      <trkpt lat="-33.4133440" lon="149.5864320"/>
+      <trkpt lat="-33.4132990" lon="149.5863570"/>
+      <trkpt lat="-33.4132360" lon="149.5864210"/>
+      <trkpt lat="-33.4133170" lon="149.5864960"/>
+      <trkpt lat="-33.4133530" lon="149.5868930"/>
+      <trkpt lat="-33.4133260" lon="149.5872470"/>
+      <trkpt lat="-33.4133080" lon="149.5876660"/>
+      <trkpt lat="-33.4134600" lon="149.5880840"/>
+      <trkpt lat="-33.4138540" lon="149.5887390"/>
+      <trkpt lat="-33.4140780" lon="149.5890180"/>
+      <trkpt lat="-33.4151440" lon="149.5899940"/>
+      <trkpt lat="-33.4163170" lon="149.5907130"/>
+      <trkpt lat="-33.4172840" lon="149.5915820"/>
+      <trkpt lat="-33.4176510" lon="149.5918390"/>
+      <trkpt lat="-33.4178400" lon="149.5917430"/>
+      <trkpt lat="-33.4179830" lon="149.5915600"/>
+      <trkpt lat="-33.4179560" lon="149.5913670"/>
+      <trkpt lat="-33.4179380" lon="149.5912170"/>
+      <trkpt lat="-33.4178670" lon="149.5910560"/>
+      <trkpt lat="-33.4177410" lon="149.5909170"/>
+      <trkpt lat="-33.4167200" lon="149.5924940"/>
+      <trkpt lat="-33.4166490" lon="149.5927620"/>
+      <trkpt lat="-33.4166750" lon="149.5928800"/>
+      <trkpt lat="-33.4167380" lon="149.5928590"/>
+      <trkpt lat="-33.4168370" lon="149.5926870"/>
+      <trkpt lat="-33.4168190" lon="149.5925470"/>
+      <trkpt lat="-33.4167020" lon="149.5924080"/>
+      <trkpt lat="-33.4166580" lon="149.5921610"/>
+      <trkpt lat="-33.4164960" lon="149.5919040"/>
+      <trkpt lat="-33.4160310" lon="149.5915070"/>
+      <trkpt lat="-33.4144990" lon="149.5904230"/>
+      <trkpt lat="-33.4132810" lon="149.5895540"/>
+      <trkpt lat="-33.4132190" lon="149.5895330"/>
+      <trkpt lat="-33.4130220" lon="149.5886960"/>
+      <trkpt lat="-33.4119920" lon="149.5865280"/>
+      <trkpt lat="-33.4119200" lon="149.5863890"/>
+      <trkpt lat="-33.4115440" lon="149.5860140"/>
+      <trkpt lat="-33.4115170" lon="149.5854240"/>
+      <trkpt lat="-33.4121080" lon="149.5851550"/>
+      <trkpt lat="-33.4122250" lon="149.5850590"/>
+      <trkpt lat="-33.4127800" lon="149.5858630"/>
+      <trkpt lat="-33.4129860" lon="149.5861640"/>
+      <trkpt lat="-33.4132360" lon="149.5863570"/>
+      <trkpt lat="-33.4133170" lon="149.5867860"/>
+    </trkseg>
+  </trk>
+</gpx>

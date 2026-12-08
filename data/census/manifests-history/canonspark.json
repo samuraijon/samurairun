@@ -1,0 +1,1 @@
+{"slug":"canonspark","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20250927192040","url":"https://www.parkrun.org.uk/canonspark/results/358/","path":"/canonspark/results/358/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":3032,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}
