@@ -29,6 +29,7 @@ from .census import CENSUS, HARVEST, HISTORY_MANIFESTS, MANIFESTS, WEATHER, coun
 MIN_CELL = 10
 TOLERANCE = 0.02
 SATURDAYS = 52
+VOLUNTEERS = CENSUS / "volunteers.json"
 
 
 def _round(value: Any, digits: int = 3) -> float | None:
@@ -72,10 +73,24 @@ def load_weather() -> dict[tuple[str, str], dict[str, Any]]:
     return rows
 
 
+def load_volunteers() -> tuple[
+    dict[tuple[str, str], dict[str, Any]], dict[str, dict[str, Any]]
+]:
+    if not VOLUNTEERS.exists():
+        return {}, {}
+    payload = json.loads(VOLUNTEERS.read_text())
+    weeks: dict[tuple[str, str], dict[str, Any]] = {}
+    for key, row in (payload.get("weeks") or {}).items():
+        event, day = key.split("|", 1)
+        weeks[(event, day)] = row
+    return weeks, payload.get("events") or {}
+
+
 def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
     frame = sites()
     names = country_names()
     weather = load_weather()
+    volunteers, volunteer_events = load_volunteers()
     manifest_status: dict[str, dict[str, Any]] = {}
     for directory in (MANIFESTS, HISTORY_MANIFESTS):
         if not directory.exists():
@@ -104,6 +119,9 @@ def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]
             "median_secs": None,
             "verdict": (manifest_status.get(site["slug"]) or {}).get("status", "not reached"),
             "captures": len((manifest_status.get(site["slug"]) or {}).get("captures") or []),
+            "history_volunteer_roles": (volunteer_events.get(site["slug"]) or {}).get("history_volunteer_roles", 0),
+            "history_first_date": (volunteer_events.get(site["slug"]) or {}).get("history_first_date"),
+            "history_last_date": (volunteer_events.get(site["slug"]) or {}).get("history_last_date"),
         }
         for site in frame
     }
@@ -142,6 +160,7 @@ def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]
             bands = ages.value_counts()
             bands = {band: round(int(count) / n, 4) for band, count in bands.items() if count >= MIN_CELL}
             env = weather.get((slug, str(day)), {})
+            volunteer = volunteers.get((slug, str(day)), {})
             date = pd.Timestamp(str(day))
             week_rows.append(
                 {
@@ -156,6 +175,8 @@ def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]
                     "iso_week": int(date.isocalendar().week),
                     "month": int(date.month),
                     "finishers": n,
+                    "volunteers": volunteer.get("volunteers"),
+                    "volunteer_ratio": round(float(volunteer["volunteers"]) / n, 4) if volunteer.get("volunteers") else None,
                     "complete": bool(complete),
                     "capture": capture.get(day),
                     "p10": _quantile(seconds, 0.1),
@@ -216,6 +237,14 @@ def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]
         site["median_secs"] = (
             round(float(np.median([w["median"] for w in rows])), 1) if rows else None
         )
+        site["volunteer_weeks"] = sum(1 for w in rows if w["volunteers"] is not None)
+        site["volunteers_total"] = sum(w["volunteers"] or 0 for w in rows)
+        finishers_in_rows = sum(w["finishers"] for w in rows)
+        site["volunteer_ratio"] = (
+            round(site["volunteers_total"] / finishers_in_rows, 4)
+            if site["volunteers_total"] and finishers_in_rows
+            else None
+        )
         site["coverage"] = round(len(rows) / SATURDAYS, 3)
 
     event_list = sorted(events.values(), key=lambda e: (-e["weeks"], e["slug"]))
@@ -251,6 +280,11 @@ def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]
         "top_event_share": round(float(shares.max()), 4) if shares.size else None,
         "top_event": captured[0]["slug"] if captured else None,
         "weather_joined": int(sum(1 for w in week_rows if not w["weather_missing"])),
+        "volunteers_joined": int(sum(1 for w in week_rows if w["volunteers"] is not None)),
+        "volunteer_roles": int(sum(w["volunteers"] or 0 for w in week_rows)),
+        "volunteer_coverage": round(
+            sum(1 for w in week_rows if w["volunteers"] is not None) / len(week_rows), 4
+        ) if week_rows else 0,
         "median_week_rows": int(np.median([w["finishers"] for w in week_rows])) if week_rows else 0,
         "generated": "2026-12-08",
     }

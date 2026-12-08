@@ -4,7 +4,8 @@
 **Scope:** 2,430 senior events in the archived frame, all with a terminal CDX outcome:
 2,113 answered (625 with at least one listed capture, 1,488 with no captures) and 317
 terminal-unavailable. 360 events yield a usable week; 419 event-weeks across 13 captured
-years (2012–2026) and 18 countries; 92,217 finishers; 164 weather-joined weeks.  
+years (2012–2026) and 18 countries; 92,217 finishers; 164 weather-joined weeks; 7 weeks
+with an archived volunteer-role count (104 roles).
 **Companion:** the paper at `#/`, the tables at `#/data`, the methods at `#/methods`.
 
 ## 1. Purpose
@@ -25,7 +26,8 @@ content.
 
 - The paper, figure series and methods.
 - `data/census/event-weeks.json`: one row per usable event-week at k >= 10, with outcomes,
-  quantiles, composition shares, weather and solar covariates. No person-level field.
+  quantiles, composition shares, weather and solar covariates, and a volunteer-role count
+  where an archived event-history page matches the event and date. No person-level field.
 - `data/census/events.json`: every frame event with coordinates, country, verdict, capture
   count and coverage.
 - `data/census/coverage.json` and `data/census/figures.json`: totals, concentration,

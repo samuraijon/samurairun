@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:00:47.480Z",
+ "generated": "2026-12-08T23:58:21.061Z",
  "passed": true,
  "checks": [
   {
@@ -365,6 +365,9 @@
   "top_event_share": 0.0305,
   "top_event": "albertmelbourne",
   "weather_joined": 164,
+  "volunteers_joined": 7,
+  "volunteer_roles": 104,
+  "volunteer_coverage": 0.0167,
   "median_week_rows": 177,
   "generated": "2026-12-08"
  },

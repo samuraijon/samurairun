@@ -1,0 +1,13 @@
+{
+ "generated": "2026-12-08",
+ "source": "Internet Archive captures of parkrun event-history pages",
+ "events_with_published_weeks": 360,
+ "events_with_history_capture": 75,
+ "published_weeks": 419,
+ "weeks_with_volunteers": 7,
+ "coverage": 0.0167,
+ "volunteer_roles_in_matched_weeks": 104,
+ "history_volunteer_roles_all_events": 333396,
+ "median_volunteers": 12,
+ "note": "Weekly volunteer counts come from the archived event-history table. Weeks without an archived history page stay missing; they are not estimated."
+}

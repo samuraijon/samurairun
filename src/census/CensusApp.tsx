@@ -17,6 +17,8 @@ type Week = {
   iso_week: number;
   month: number;
   finishers: number;
+  volunteers: number | null;
+  volunteer_ratio: number | null;
   median_min: number | null;
   p10_min: number | null;
   p90_min: number | null;
@@ -69,8 +71,26 @@ type EventRow = {
   weeks: number;
   rows: number;
   median_secs: number | null;
+  volunteer_weeks: number;
+  volunteers_total: number;
+  volunteer_ratio: number | null;
+  history_volunteer_roles: number;
+  history_first_date: string | null;
+  history_last_date: string | null;
   verdict: string;
   captures: number;
+};
+
+type VolunteerSummary = {
+  published_weeks: number;
+  weeks_with_volunteers: number;
+  coverage: number;
+  volunteer_roles_in_matched_weeks: number;
+  median_volunteers: number | null;
+  events_with_history_capture: number;
+  events_with_published_weeks: number;
+  history_volunteer_roles_all_events: number;
+  note: string;
 };
 
 type Figures = {
@@ -1602,9 +1622,10 @@ export function DataPage({
   const routes = useJson<Routes>("routes.json");
   const otherArchives = useJson<OtherArchiveSummary>("other-archives-summary.json");
   const recoveries = useJson<RecoveryWeek[]>("other-archive-weeks.json");
+  const volunteerInfo = useJson<VolunteerSummary>("volunteers-summary.json");
   const countries = useMemo(() => ["all", ...Array.from(new Set(weeks.map((w) => w.country))).sort()], [weeks]);
   const filtered = country === "all" ? weeks : weeks.filter((w) => w.country === country);
-  const columns = ["event", "country", "year", "date", "route_version", "finishers", "median_min", "p10_min", "p90_min", "apparent_temperature_c", "wind_kmh", "sunrise", "daylight_hours"];
+  const columns = ["event", "country", "year", "date", "route_version", "finishers", "volunteers", "volunteer_ratio", "median_min", "p10_min", "p90_min", "apparent_temperature_c", "wind_kmh", "sunrise", "daylight_hours"];
   const routeRows = (routes.data?.events ?? []).flatMap((event) =>
     event.versions.map((version) => ({ ...version, event: event.slug, name: event.name, country: event.country })),
   );
@@ -1630,7 +1651,7 @@ export function DataPage({
           <button onClick={() => download("event-weeks.csv", toCsv(weeks as unknown as Record<string, unknown>[], columns))}>
             Download event-weeks CSV · {int(weeks.length)}
           </button>
-          <button onClick={() => download("events.csv", toCsv(events as unknown as Record<string, unknown>[], ["slug", "name", "country", "lat", "lon", "weeks", "rows", "median_secs", "verdict", "captures"]))}>
+          <button onClick={() => download("events.csv", toCsv(events as unknown as Record<string, unknown>[], ["slug", "name", "country", "lat", "lon", "weeks", "rows", "volunteer_weeks", "volunteers_total", "volunteer_ratio", "history_volunteer_roles", "history_first_date", "history_last_date", "median_secs", "verdict", "captures"]))}>
             Download all park runs CSV · {int(events.length)}
           </button>
           <label>
@@ -1646,6 +1667,25 @@ export function DataPage({
 
       <section>
         <h2>Event-weeks</h2>
+        <p>
+          The archived results page does not list volunteers, so the count comes from the archived
+          event-history page for the same event and date. It is shown only when the finisher total
+          also agrees within 2%.{" "}
+          {volunteerInfo.data ? (
+            <>
+              {int(volunteerInfo.data.weeks_with_volunteers)} of{" "}
+              {int(volunteerInfo.data.published_weeks)} weeks ({
+                (volunteerInfo.data.coverage * 100).toFixed(1)
+              }%) have a volunteer count. The other weeks stay missing, not estimated. The same
+              archived history pages give{" "}
+              {int(volunteerInfo.data.history_volunteer_roles_all_events)} volunteer roles across{" "}
+              {int(volunteerInfo.data.events_with_history_capture)} events, but most captures
+              predate the 2025 census weeks.
+            </>
+          ) : (
+            "Volunteer coverage has not been built in this release."
+          )}
+        </p>
         <div className="census-table-wrap">
           <table>
             <thead>
@@ -1668,6 +1708,8 @@ export function DataPage({
                     )}
                   </td>
                   <td className="num">{int(week.finishers)}</td>
+                  <td className="num">{week.volunteers === null ? "—" : int(week.volunteers)}</td>
+                  <td className="num">{week.volunteer_ratio === null ? "—" : week.volunteer_ratio.toFixed(3)}</td>
                   <td className="num">{one(week.median_min, 2)}</td>
                   <td className="num">{one(week.p10_min, 2)}</td>
                   <td className="num">{one(week.p90_min, 2)}</td>
@@ -1680,6 +1722,36 @@ export function DataPage({
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section>
+        <h2>Volunteers</h2>
+        <p>
+          Volunteer roles are published only where an archived event-history page gives the same
+          event and date. The count is roles filled, not unique people. Weeks without a matched
+          history page stay blank; the census does not estimate them.
+        </p>
+        <div className="census-table-wrap">
+          <table>
+            <thead><tr><th>event</th><th>date</th><th>finishers</th><th>volunteers</th><th>volunteers per 100 finishers</th></tr></thead>
+            <tbody>
+              {weeks.filter((week) => week.volunteers !== null).map((week) => (
+                <tr key={`volunteer-${week.event}-${week.date}`}>
+                  <td>{week.name}</td>
+                  <td>{week.date}</td>
+                  <td className="num">{int(week.finishers)}</td>
+                  <td className="num">{int(week.volunteers ?? 0)}</td>
+                  <td className="num">{week.volunteer_ratio === null ? "—" : (week.volunteer_ratio * 100).toFixed(1)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="census-note">
+          {volunteerInfo.data
+            ? `${int(volunteerInfo.data.weeks_with_volunteers)} of ${int(volunteerInfo.data.published_weeks)} published weeks; ${int(volunteerInfo.data.history_volunteer_roles_all_events)} roles across ${int(volunteerInfo.data.events_with_history_capture)} archived event histories.`
+            : "Volunteer summary is not in this build."}
+        </p>
       </section>
 
       <section>
@@ -1766,7 +1838,7 @@ export function DataPage({
         <div className="census-table-wrap">
           <table>
             <thead>
-              <tr><th>event</th><th>country</th><th>verdict</th><th>captures</th><th>weeks</th><th>rows</th><th>median (min)</th></tr>
+              <tr><th>event</th><th>country</th><th>verdict</th><th>captures</th><th>weeks</th><th>volunteer weeks</th><th>rows</th><th>median (min)</th><th>history volunteer roles</th></tr>
             </thead>
             <tbody>
               {events.map((event) => (
@@ -1776,8 +1848,10 @@ export function DataPage({
                   <td>{event.verdict}</td>
                   <td className="num">{int(event.captures)}</td>
                   <td className="num">{int(event.weeks)}</td>
+                  <td className="num">{int(event.volunteer_weeks)}</td>
                   <td className="num">{int(event.rows)}</td>
                   <td className="num">{one(event.median_secs === null ? null : event.median_secs / 60, 2)}</td>
+                  <td className="num">{event.history_volunteer_roles ? int(event.history_volunteer_roles) : "—"}</td>
                 </tr>
               ))}
             </tbody>

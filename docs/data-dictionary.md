@@ -55,7 +55,7 @@ The analysis unit. One row per event per held Saturday.
 | `event_id`, `date` | key | — | Composite primary key. |
 | `event_number` | integer | — | Sequential count of held events. Handles cancellations without imputing weeks. |
 | `finishers` | integer | persons | Primary attendance outcome. |
-| `volunteers` | integer | occasions | Volunteer roles filled. |
+| `volunteers` | integer | occasions | Volunteer roles filled, from the archived event-history page for that date. Blank when no archived history page exists or its finisher total does not agree within 2%. Roles, not unique people. |
 | `first_timers` | integer | persons | First appearances at that event. |
 | `mean_time_s` | float | s | Mean finish time. |
 | `p10_time_s`, `p90_time_s` | float | s | Deciles of the finish-time distribution. |

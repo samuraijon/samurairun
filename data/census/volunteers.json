@@ -1,0 +1,3689 @@
+{
+ "summary": {
+  "generated": "2026-12-08",
+  "source": "Internet Archive captures of parkrun event-history pages",
+  "events_with_published_weeks": 360,
+  "events_with_history_capture": 75,
+  "published_weeks": 419,
+  "weeks_with_volunteers": 7,
+  "coverage": 0.0167,
+  "volunteer_roles_in_matched_weeks": 104,
+  "history_volunteer_roles_all_events": 333396,
+  "median_volunteers": 12,
+  "note": "Weekly volunteer counts come from the archived event-history table. Weeks without an archived history page stay missing; they are not estimated."
+ },
+ "events": {
+  "abbeypark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "aberbeeg": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "aberystwyth": {
+   "status": "parsed",
+   "capture": "20241113131625",
+   "url": "https://www.parkrun.org.uk/aberystwyth/results/eventhistory/",
+   "history_rows": 567,
+   "history_first_date": "2012-09-01",
+   "history_last_date": "2024-11-09",
+   "history_volunteer_roles": 7626,
+   "weeks_matched": 0
+  },
+  "abingdon": {
+   "status": "parsed",
+   "capture": "20160624192455",
+   "url": "http://www.parkrun.org.uk/abingdon/results/eventhistory/",
+   "history_rows": 250,
+   "history_first_date": "2011-05-07",
+   "history_last_date": "2016-06-18",
+   "history_volunteer_roles": 3768,
+   "weeks_matched": 0
+  },
+  "agnew": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "aintreereserve": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "albertmelbourne": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "alderleypark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "alexandra": {
+   "status": "parsed",
+   "capture": "20240629183934",
+   "url": "https://www.parkrun.org.uk/alexandra/results/eventhistory/",
+   "history_rows": 151,
+   "history_first_date": "2019-11-16",
+   "history_last_date": "2024-06-29",
+   "history_volunteer_roles": 3343,
+   "weeks_matched": 1
+  },
+  "aliceholt": {
+   "status": "parsed",
+   "capture": "20160906164626",
+   "url": "http://www.parkrun.org.uk/aliceholt/results/eventhistory/",
+   "history_rows": 190,
+   "history_first_date": "2012-11-17",
+   "history_last_date": "2016-09-03",
+   "history_volunteer_roles": 3461,
+   "weeks_matched": 0
+  },
+  "altonabeach": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "amager": {
+   "status": "fetch failed",
+   "capture": "20170605225218",
+   "url": "http://www.parkrun.dk/amager/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "amsterdamsebos": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "anacostia": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "araharakeke": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "armley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "arrowvalley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "ashbournerecreationground": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "ashford": {
+   "status": "parsed",
+   "capture": "20151209182141",
+   "url": "http://www.parkrun.org.uk/ashford/results/eventhistory/",
+   "history_rows": 109,
+   "history_first_date": "2013-10-26",
+   "history_last_date": "2015-12-05",
+   "history_volunteer_roles": 1629,
+   "weeks_matched": 0
+  },
+  "atherton": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "aubotanicgardenmountannan": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "auburnbotanicgardens": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "augustow": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "auldcathiedistrict": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "australianstandingstones": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "aviemore": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "avondaleforest": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "avondaleuniversitycollege": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "barclay": {
+   "status": "fetch failed",
+   "capture": "20150906113542",
+   "url": "http://www.parkrun.org.uk/barclay/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "batemansbay": {
+   "status": "fetch failed",
+   "capture": "20180403195804",
+   "url": "http://www.parkrun.com.au/batemansbay/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bathskyline": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bathurst": {
+   "status": "parsed",
+   "capture": "20180403201133",
+   "url": "http://www.parkrun.com.au/bathurst/results/eventhistory/",
+   "history_rows": 87,
+   "history_first_date": "2016-07-30",
+   "history_last_date": "2018-03-31",
+   "history_volunteer_roles": 1310,
+   "weeks_matched": 0
+  },
+  "battersea": {
+   "status": "parsed",
+   "capture": "20250708085701",
+   "url": "https://www.parkrun.org.uk/battersea/results/eventhistory/",
+   "history_rows": 33,
+   "history_first_date": "2024-10-12",
+   "history_last_date": "2025-07-05",
+   "history_volunteer_roles": 1668,
+   "weeks_matched": 0
+  },
+  "bayeastgarden": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "beachstrip": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "beatrixpark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bedfont": {
+   "status": "parsed",
+   "capture": "20151023185718",
+   "url": "http://www.parkrun.org.uk/bedfont/results/eventhistory/",
+   "history_rows": 329,
+   "history_first_date": "2009-05-09",
+   "history_last_date": "2015-10-17",
+   "history_volunteer_roles": 5162,
+   "weeks_matched": 0
+  },
+  "bedford": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bedgeburypinetum": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bedokreservoir": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "belfastvictoria": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "belvedere": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bendigobotanicgardens": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bensyardely": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "berrinba": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bexley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bigbay": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "billdalsparken": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "billrosesportscomplex": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "birchallplayingfields": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "birkenhead": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "birtinyaisland": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "blackrocks": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "blandford": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "blythlinks": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bonessforeshore": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "borrisokanetown": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bournemouth": {
+   "status": "parsed",
+   "capture": "20160404080619",
+   "url": "http://www.parkrun.org.uk/bournemouth/results/eventhistory/",
+   "history_rows": 139,
+   "history_first_date": "2013-08-24",
+   "history_last_date": "2016-04-02",
+   "history_volunteer_roles": 3571,
+   "weeks_matched": 0
+  },
+  "brabrand": {
+   "status": "parsed",
+   "capture": "20170607064836",
+   "url": "http://www.parkrun.dk/brabrand/results/eventhistory/",
+   "history_rows": 349,
+   "history_first_date": "2010-05-08",
+   "history_last_date": "2017-06-03",
+   "history_volunteer_roles": 1822,
+   "weeks_matched": 0
+  },
+  "bracknell": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bramley": {
+   "status": "parsed",
+   "capture": "20231225003923",
+   "url": "https://www.parkrun.org.uk/bramley/results/eventhistory/",
+   "history_rows": 344,
+   "history_first_date": "2015-06-13",
+   "history_last_date": "2023-12-23",
+   "history_volunteer_roles": 9176,
+   "weeks_matched": 0
+  },
+  "brandoncountrypark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "braunstone": {
+   "status": "parsed",
+   "capture": "20160401063802",
+   "url": "http://www.parkrun.org.uk/braunstone/results/eventhistory/",
+   "history_rows": 279,
+   "history_first_date": "2010-09-25",
+   "history_last_date": "2016-03-26",
+   "history_volunteer_roles": 4264,
+   "weeks_matched": 0
+  },
+  "brierleyforest": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "brockenhurst": {
+   "status": "fetch failed",
+   "capture": "20250824215520",
+   "url": "https://www.parkrun.org.uk/brockenhurst/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "brueton": {
+   "status": "parsed",
+   "capture": "20180529203232",
+   "url": "http://www.parkrun.org.uk/brueton/results/eventhistory/",
+   "history_rows": 408,
+   "history_first_date": "2010-07-24",
+   "history_last_date": "2018-05-26",
+   "history_volunteer_roles": 9806,
+   "weeks_matched": 1
+  },
+  "budapestpark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bunyaville": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "burleygriffin": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "burnhamandhighbridge": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "buryfield": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bushy": {
+   "status": "fetch failed",
+   "capture": "20220519191128",
+   "url": "https://www.parkrun.org.uk/bushy/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "bydgoszcz": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "campbelltown": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "capepembrokelighthouse": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "cardiff": {
+   "status": "parsed",
+   "capture": "20240210154231",
+   "url": "https://www.parkrun.org.uk/cardiff/results/eventhistory/",
+   "history_rows": 760,
+   "history_first_date": "2008-02-16",
+   "history_last_date": "2024-02-03",
+   "history_volunteer_roles": 23754,
+   "weeks_matched": 0
+  },
+  "carlislepark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "castlehaven": {
+   "status": "fetch failed",
+   "capture": "20170719060222",
+   "url": "http://www.parkrun.ie/castlehaven/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "chevinforest": {
+   "status": "parsed",
+   "capture": "20231225023036",
+   "url": "https://www.parkrun.org.uk/chevinforest/results/eventhistory/",
+   "history_rows": 118,
+   "history_first_date": "2021-08-28",
+   "history_last_date": "2023-12-23",
+   "history_volunteer_roles": 2592,
+   "weeks_matched": 0
+  },
+  "christie": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "cieszyn": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "clermontwaterfront": {
+   "status": "parsed",
+   "capture": "20250715193526",
+   "url": "https://www.parkrun.us/clermontwaterfront/results/eventhistory/",
+   "history_rows": 538,
+   "history_first_date": "2013-04-27",
+   "history_last_date": "2025-07-12",
+   "history_volunteer_roles": 5846,
+   "weeks_matched": 0
+  },
+  "clumberpark": {
+   "status": "fetch failed",
+   "capture": "20160826071804",
+   "url": "http://www.parkrun.org.uk/clumberpark/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "coburg": {
+   "status": "fetch failed",
+   "capture": "20180516083536",
+   "url": "http://www.parkrun.com.au/coburg/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "colchestercastle": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "coldhamscommon": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "collegepark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "cooksriver": {
+   "status": "parsed",
+   "capture": "20160331154746",
+   "url": "http://www.parkrun.com.au/cooksriver/results/eventhistory/",
+   "history_rows": 61,
+   "history_first_date": "2015-01-31",
+   "history_last_date": "2016-03-26",
+   "history_volunteer_roles": 571,
+   "weeks_matched": 0
+  },
+  "coombs": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "corkagh": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "cosmestonlakes": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "cotsfordfields": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "crystalpalace": {
+   "status": "parsed",
+   "capture": "20160729192022",
+   "url": "http://www.parkrun.org.uk/crystalpalace/results/eventhistory/",
+   "history_rows": 292,
+   "history_first_date": "2010-05-29",
+   "history_last_date": "2016-07-23",
+   "history_volunteer_roles": 2287,
+   "weeks_matched": 0
+  },
+  "curlcurl": {
+   "status": "parsed",
+   "capture": "20180330060107",
+   "url": "http://www.parkrun.com.au/curlcurl/results/eventhistory/",
+   "history_rows": 256,
+   "history_first_date": "2013-05-11",
+   "history_last_date": "2018-03-24",
+   "history_volunteer_roles": 2067,
+   "weeks_matched": 0
+  },
+  "cyclopark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "dalby": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "darebin": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "dartford": {
+   "status": "fetch failed",
+   "capture": "20150905211927",
+   "url": "http://www.parkrun.org.uk/dartford/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "delamere": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "delftsehout": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "desmoinescreek": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "devonport": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "dintonpastures": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "donauradweg": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "dreilaendergarten": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "dudley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "durlstoncountrypark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "eastbrighton": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "eastend": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "eastleigh": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "esbjerg": {
+   "status": "parsed",
+   "capture": "20170608180722",
+   "url": "http://www.parkrun.dk/esbjerg/results/eventhistory/",
+   "history_rows": 335,
+   "history_first_date": "2011-01-08",
+   "history_last_date": "2017-06-03",
+   "history_volunteer_roles": 1778,
+   "weeks_matched": 0
+  },
+  "evesham": {
+   "status": "parsed",
+   "capture": "20151204150251",
+   "url": "http://www.parkrun.org.uk/evesham/results/eventhistory/",
+   "history_rows": 35,
+   "history_first_date": "2015-03-21",
+   "history_last_date": "2015-11-28",
+   "history_volunteer_roles": 515,
+   "weeks_matched": 0
+  },
+  "faelledparken": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "falls": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "fareham": {
+   "status": "fetch failed",
+   "capture": "20231002093602",
+   "url": "https://www.parkrun.org.uk/fareham/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "faskallyforest": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "favorita": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "ferrymeadows": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "figtree": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "fireservicecollege": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "fodderforest": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "folkestone": {
+   "status": "parsed",
+   "capture": "20150909154527",
+   "url": "http://www.parkrun.org.uk/folkestone/results/eventhistory/",
+   "history_rows": 55,
+   "history_first_date": "2014-08-16",
+   "history_last_date": "2015-09-05",
+   "history_volunteer_roles": 751,
+   "weeks_matched": 0
+  },
+  "footscraymeadows": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "ford": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "forestofdean": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "fountainsabbey": {
+   "status": "fetch failed",
+   "capture": "20230727150931",
+   "url": "https://www.parkrun.org.uk/fountainsabbey/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "frimleylodge": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "futakotamagawa": {
+   "status": "parsed",
+   "capture": "20221031193613",
+   "url": "https://www.parkrun.jp/futakotamagawa/results/eventhistory/",
+   "history_rows": 126,
+   "history_first_date": "2019-04-06",
+   "history_last_date": "2022-10-29",
+   "history_volunteer_roles": 2463,
+   "weeks_matched": 0
+  },
+  "gardinerscreek": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "gateshead": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "gdanskpoludnie": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "georgengarten": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "gladstone": {
+   "status": "parsed",
+   "capture": "20151212233400",
+   "url": "http://www.parkrun.org.uk/gladstone/results/eventhistory/",
+   "history_rows": 184,
+   "history_first_date": "2012-06-30",
+   "history_last_date": "2015-12-12",
+   "history_volunteer_roles": 2030,
+   "weeks_matched": 0
+  },
+  "glengarriff": {
+   "status": "parsed",
+   "capture": "20170718004901",
+   "url": "http://www.parkrun.ie/glengarriff/results/eventhistory/",
+   "history_rows": 76,
+   "history_first_date": "2016-01-02",
+   "history_last_date": "2017-07-15",
+   "history_volunteer_roles": 851,
+   "weeks_matched": 0
+  },
+  "gloucesterdistrict": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "goffert": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "greatdenham": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "greatsalterns": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "greendalefarmshop": {
+   "status": "parsed",
+   "capture": "20260106135724",
+   "url": "https://www.parkrun.org.uk/greendalefarmshop/results/eventhistory/",
+   "history_rows": 50,
+   "history_first_date": "2025-01-11",
+   "history_last_date": "2026-01-01",
+   "history_volunteer_roles": 927,
+   "weeks_matched": 0
+  },
+  "greenock": {
+   "status": "fetch failed",
+   "capture": "20251127004504",
+   "url": "https://www.parkrun.org.uk/greenock/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "greenpoint": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "griffeen": {
+   "status": "fetch failed",
+   "capture": "20170719045042",
+   "url": "http://www.parkrun.ie/griffeen/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "guildford": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "gunpowder": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "hagley": {
+   "status": "parsed",
+   "capture": "20220203171815",
+   "url": "https://www.parkrun.co.nz/hagley/results/eventhistory/",
+   "history_rows": 348,
+   "history_first_date": "2014-10-04",
+   "history_last_date": "2022-01-22",
+   "history_volunteer_roles": 3846,
+   "weeks_matched": 0
+  },
+  "haighwoodland": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "haldonforest": {
+   "status": "parsed",
+   "capture": "20260106162146",
+   "url": "https://www.parkrun.org.uk/haldonforest/results/eventhistory/",
+   "history_rows": 272,
+   "history_first_date": "2019-02-23",
+   "history_last_date": "2025-12-27",
+   "history_volunteer_roles": 6991,
+   "weeks_matched": 1
+  },
+  "hampsteadheath": {
+   "status": "parsed",
+   "capture": "20160401235944",
+   "url": "http://www.parkrun.org.uk/hampsteadheath/results/eventhistory/",
+   "history_rows": 256,
+   "history_first_date": "2011-05-14",
+   "history_last_date": "2016-03-26",
+   "history_volunteer_roles": 3048,
+   "weeks_matched": 0
+  },
+  "harmonyboulevard": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "hasenheide": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "hattoriryokuchi": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "hazelwood": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "heartlands": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "heaton": {
+   "status": "parsed",
+   "capture": "20150916181205",
+   "url": "http://www.parkrun.org.uk/heaton/results/eventhistory/",
+   "history_rows": 287,
+   "history_first_date": "2009-06-20",
+   "history_last_date": "2015-09-12",
+   "history_volunteer_roles": 4897,
+   "weeks_matched": 0
+  },
+  "heritagecoastalpatheasington": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "herringtoncountry": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "herveybay": {
+   "status": "fetch failed",
+   "capture": "20160327020621",
+   "url": "http://www.parkrun.com.au/herveybay/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "hillsborough": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "holyrood": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "horsham": {
+   "status": "fetch failed",
+   "capture": "20250820204925",
+   "url": "https://www.parkrun.org.uk/horsham/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "huddinge": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "huskisson": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "ifieldmillpond": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "inverloch": {
+   "status": "fetch failed",
+   "capture": "20180424231158",
+   "url": "http://www.parkrun.com.au/inverloch/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "jeziorogorne": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kagerzoom": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "karkarook": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kastanienallee": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "katowice": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kawana": {
+   "status": "parsed",
+   "capture": "20180424233444",
+   "url": "http://www.parkrun.com.au/kawana/results/eventhistory/",
+   "history_rows": 285,
+   "history_first_date": "2012-10-27",
+   "history_last_date": "2018-04-21",
+   "history_volunteer_roles": 2866,
+   "weeks_matched": 0
+  },
+  "kedron": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "keswick": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kewarrabeach": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "killerton": {
+   "status": "parsed",
+   "capture": "20260106092302",
+   "url": "https://www.parkrun.org.uk/killerton/results/eventhistory/",
+   "history_rows": 678,
+   "history_first_date": "2011-04-30",
+   "history_last_date": "2026-01-03",
+   "history_volunteer_roles": 15495,
+   "weeks_matched": 0
+  },
+  "kingdom": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kingston": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kingstonpark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kirkdalereserve": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kirkwall": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "kolobrzeg": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "koszalin": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "krakow": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lahdensatama": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lancingbeachgreen": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "largsprom": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lasekmarcelinski": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "leamington": {
+   "status": "parsed",
+   "capture": "20160328070040",
+   "url": "http://www.parkrun.org.uk/leamington/results/eventhistory/",
+   "history_rows": 254,
+   "history_first_date": "2011-04-23",
+   "history_last_date": "2016-03-26",
+   "history_volunteer_roles": 4424,
+   "weeks_matched": 0
+  },
+  "leazes": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "leeonthesolent": {
+   "status": "parsed",
+   "capture": "20231002093418",
+   "url": "https://www.parkrun.org.uk/leeonthesolent/results/eventhistory/",
+   "history_rows": 369,
+   "history_first_date": "2015-07-04",
+   "history_last_date": "2023-09-30",
+   "history_volunteer_roles": 12942,
+   "weeks_matched": 0
+  },
+  "leinpfad": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lewisparkreserve": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lewscastle": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lillydalelake": {
+   "status": "parsed",
+   "capture": "20180507213012",
+   "url": "http://www.parkrun.com.au/lillydalelake/results/eventhistory/",
+   "history_rows": 211,
+   "history_first_date": "2014-04-26",
+   "history_last_date": "2018-05-05",
+   "history_volunteer_roles": 2274,
+   "weeks_matched": 0
+  },
+  "littlehamptonprom": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "livingston": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lochendwoods": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lordshiprecreationground": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lullingstone": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "lymingtonwoodside": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "macclesfield": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mackay": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "macquarieuniversity": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mallingrec": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "marecchia": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "marineparade": {
+   "status": "parsed",
+   "capture": "20221222141816",
+   "url": "https://www.parkrun.org.uk/marineparade/results/eventhistory/",
+   "history_rows": 39,
+   "history_first_date": "2022-01-15",
+   "history_last_date": "2022-12-17",
+   "history_volunteer_roles": 892,
+   "weeks_matched": 0
+  },
+  "marysyoung": {
+   "status": "fetch failed",
+   "capture": "20261107234258",
+   "url": "https://www.parkrun.us/marysyoung/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mauerweg": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mawsonlakes": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "maxima": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "medina": {
+   "status": "fetch failed",
+   "capture": "20160814214804",
+   "url": "http://www.parkrun.org.uk/medina/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mensola": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "meonvalleytrailwickham": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mernda": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "milanonord": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "minnippi": {
+   "status": "parsed",
+   "capture": "20180508233828",
+   "url": "http://www.parkrun.com.au/minnippi/results/eventhistory/",
+   "history_rows": 230,
+   "history_first_date": "2013-11-30",
+   "history_last_date": "2018-05-05",
+   "history_volunteer_roles": 2328,
+   "weeks_matched": 0
+  },
+  "mitchelton": {
+   "status": "parsed",
+   "capture": "20160331041944",
+   "url": "http://www.parkrun.com.au/mitchelton/results/eventhistory/",
+   "history_rows": 141,
+   "history_first_date": "2013-06-08",
+   "history_last_date": "2016-03-26",
+   "history_volunteer_roles": 1270,
+   "weeks_matched": 0
+  },
+  "molevalley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "moorsvalley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mosman": {
+   "status": "parsed",
+   "capture": "20180508232604",
+   "url": "http://www.parkrun.com.au/mosman/results/eventhistory/",
+   "history_rows": 216,
+   "history_first_date": "2013-10-19",
+   "history_last_date": "2018-05-05",
+   "history_volunteer_roles": 1295,
+   "weeks_matched": 0
+  },
+  "mountainslie": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mountbarker": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "mtpenang": {
+   "status": "parsed",
+   "capture": "20180407214005",
+   "url": "http://www.parkrun.com.au/mtpenang/results/eventhistory/",
+   "history_rows": 175,
+   "history_first_date": "2014-05-31",
+   "history_last_date": "2018-04-07",
+   "history_volunteer_roles": 1399,
+   "weeks_matched": 0
+  },
+  "nepeanriver": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "newbigginbythesea": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "newfarm": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "newy": {
+   "status": "fetch failed",
+   "capture": "20180330063204",
+   "url": "http://www.parkrun.com.au/newy/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "nightcliff": {
+   "status": "parsed",
+   "capture": "20180411155743",
+   "url": "http://www.parkrun.com.au/nightcliff/results/eventhistory/",
+   "history_rows": 6,
+   "history_first_date": "2018-02-24",
+   "history_last_date": "2018-04-07",
+   "history_volunteer_roles": 47,
+   "weeks_matched": 0
+  },
+  "nonsuch": {
+   "status": "parsed",
+   "capture": "20180716025034",
+   "url": "http://www.parkrun.org.uk/nonsuch/results/eventhistory/",
+   "history_rows": 357,
+   "history_first_date": "2011-09-17",
+   "history_last_date": "2018-07-14",
+   "history_volunteer_roles": 11474,
+   "weeks_matched": 0
+  },
+  "northlakes": {
+   "status": "parsed",
+   "capture": "20180516082836",
+   "url": "http://www.parkrun.com.au/northlakes/results/eventhistory/",
+   "history_rows": 285,
+   "history_first_date": "2012-10-20",
+   "history_last_date": "2018-05-12",
+   "history_volunteer_roles": 1984,
+   "weeks_matched": 0
+  },
+  "northsidebeltline": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "northsydney": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "nosehill": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "ogrodsaski": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "oldtownhousepark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "orebro": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "ormeau": {
+   "status": "parsed",
+   "capture": "20170620142344",
+   "url": "http://www.parkrun.org.uk/ormeau/results/eventhistory/",
+   "history_rows": 204,
+   "history_first_date": "2013-06-22",
+   "history_last_date": "2017-06-17",
+   "history_volunteer_roles": 2629,
+   "weeks_matched": 0
+  },
+  "orpington": {
+   "status": "fetch failed",
+   "capture": "20151215134354",
+   "url": "http://www.parkrun.org.uk/orpington/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "osterley": {
+   "status": "fetch failed",
+   "capture": "20160402052846",
+   "url": "http://www.parkrun.org.uk/osterley/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "oudewarande": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "panania": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "panboolawetlands": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "panshanger": {
+   "status": "parsed",
+   "capture": "20160608233537",
+   "url": "http://www.parkrun.org.uk/panshanger/results/eventhistory/",
+   "history_rows": 91,
+   "history_first_date": "2014-10-11",
+   "history_last_date": "2016-06-04",
+   "history_volunteer_roles": 1965,
+   "weeks_matched": 0
+  },
+  "parkville": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "parkzdrojowykudowazdroj": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "parramatta": {
+   "status": "parsed",
+   "capture": "20170910162130",
+   "url": "http://www.parkrun.com.au/parramatta/results/eventhistory/",
+   "history_rows": 240,
+   "history_first_date": "2013-03-09",
+   "history_last_date": "2017-09-09",
+   "history_volunteer_roles": 2355,
+   "weeks_matched": 0
+  },
+  "peacehaven": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "peel": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "penrith": {
+   "status": "fetch failed",
+   "capture": "20151105054818",
+   "url": "http://www.parkrun.org.uk/penrith/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "penrose": {
+   "status": "parsed",
+   "capture": "20151205053635",
+   "url": "http://www.parkrun.org.uk/penrose/results/eventhistory/",
+   "history_rows": 36,
+   "history_first_date": "2015-03-28",
+   "history_last_date": "2015-11-28",
+   "history_volunteer_roles": 391,
+   "weeks_matched": 0
+  },
+  "perrigo": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "perth": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "peterpan": {
+   "status": "parsed",
+   "capture": "20151203113126",
+   "url": "http://www.parkrun.org.uk/peterpan/results/eventhistory/",
+   "history_rows": 139,
+   "history_first_date": "2013-04-13",
+   "history_last_date": "2015-11-28",
+   "history_volunteer_roles": 1343,
+   "weeks_matched": 0
+  },
+  "pioneerdairy": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "plymvalley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "pointhutpond": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "pontefract": {
+   "status": "fetch failed",
+   "capture": "20160820203355",
+   "url": "http://www.parkrun.org.uk/pontefract/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "portobello": {
+   "status": "fetch failed",
+   "capture": "20151204103030",
+   "url": "http://www.parkrun.org.uk/portobello/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "portsmouthlakeside": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "potternewton": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "prestonpark": {
+   "status": "parsed",
+   "capture": "20160404080542",
+   "url": "http://www.parkrun.org.uk/prestonpark/results/eventhistory/",
+   "history_rows": 152,
+   "history_first_date": "2013-04-20",
+   "history_last_date": "2016-04-02",
+   "history_volunteer_roles": 2859,
+   "weeks_matched": 0
+  },
+  "puarenga": {
+   "status": "parsed",
+   "capture": "20200122045341",
+   "url": "https://www.parkrun.co.nz/puarenga/results/eventhistory/",
+   "history_rows": 183,
+   "history_first_date": "2016-06-25",
+   "history_last_date": "2020-01-18",
+   "history_volunteer_roles": 1517,
+   "weeks_matched": 0
+  },
+  "pyramidhillgolftrail": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "queenelizabeth": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "raphael": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "reading": {
+   "status": "parsed",
+   "capture": "20240814235057",
+   "url": "https://www.parkrun.org.uk/reading/results/eventhistory/",
+   "history_rows": 639,
+   "history_first_date": "2009-09-12",
+   "history_last_date": "2024-08-10",
+   "history_volunteer_roles": 10506,
+   "weeks_matched": 0
+  },
+  "renton": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "rexjacksonoval": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "richmond": {
+   "status": "parsed",
+   "capture": "20160401143144",
+   "url": "http://www.parkrun.org.uk/richmond/results/eventhistory/",
+   "history_rows": 436,
+   "history_first_date": "2007-10-20",
+   "history_last_date": "2016-03-26",
+   "history_volunteer_roles": 6055,
+   "weeks_matched": 0
+  },
+  "riddlesdown": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "riemer": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "riversideparkglenrothes": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "riverway": {
+   "status": "parsed",
+   "capture": "20180101142704",
+   "url": "http://www.parkrun.com.au/riverway/results/eventhistory/",
+   "history_rows": 248,
+   "history_first_date": "2013-03-30",
+   "history_last_date": "2018-01-01",
+   "history_volunteer_roles": 2006,
+   "weeks_matched": 0
+  },
+  "rockcreektrail": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "romapineto": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "rooseveltislanddc": {
+   "status": "fetch failed",
+   "capture": "20170218231253",
+   "url": "http://www.parkrun.us/rooseveltislanddc/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "rosebud": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "rothaypark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "rothervalley": {
+   "status": "parsed",
+   "capture": "20160327071416",
+   "url": "http://www.parkrun.org.uk/rothervalley/results/eventhistory/",
+   "history_rows": 128,
+   "history_first_date": "2013-05-11",
+   "history_last_date": "2016-03-26",
+   "history_volunteer_roles": 1584,
+   "weeks_matched": 0
+  },
+  "rothwell": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "royaltunbridgewells": {
+   "status": "parsed",
+   "capture": "20151111183823",
+   "url": "http://www.parkrun.org.uk/royaltunbridgewells/results/eventhistory/",
+   "history_rows": 78,
+   "history_first_date": "2014-04-26",
+   "history_last_date": "2015-11-07",
+   "history_volunteer_roles": 987,
+   "weeks_matched": 0
+  },
+  "rumia": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "rushmoor": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "ryanbonaminio": {
+   "status": "parsed",
+   "capture": "20250715202227",
+   "url": "https://www.parkrun.us/ryanbonaminio/results/eventhistory/",
+   "history_rows": 34,
+   "history_first_date": "2024-11-09",
+   "history_last_date": "2025-07-12",
+   "history_volunteer_roles": 157,
+   "weeks_matched": 1
+  },
+  "salceyforest": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "salmoncreektrail": {
+   "status": "parsed",
+   "capture": "20250818065909",
+   "url": "https://www.parkrun.us/salmoncreektrail/results/eventhistory/",
+   "history_rows": 48,
+   "history_first_date": "2024-09-14",
+   "history_last_date": "2025-08-16",
+   "history_volunteer_roles": 217,
+   "weeks_matched": 1
+  },
+  "samfordparklands": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "sandonpoint": {
+   "status": "fetch failed",
+   "capture": "20180508185805",
+   "url": "http://www.parkrun.com.au/sandonpoint/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "schoterbos": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "seafordbeach": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "seaton": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "shelley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "shellharbour": {
+   "status": "parsed",
+   "capture": "20160401112216",
+   "url": "http://www.parkrun.com.au/shellharbour/results/eventhistory/",
+   "history_rows": 92,
+   "history_first_date": "2014-06-14",
+   "history_last_date": "2016-03-26",
+   "history_volunteer_roles": 1272,
+   "weeks_matched": 0
+  },
+  "silksworth": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "simmonspark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "skatas": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "sonsbeek": {
+   "status": "parsed",
+   "capture": "20220328221207",
+   "url": "https://www.parkrun.co.nl/sonsbeek/results/eventhistory/",
+   "history_rows": 27,
+   "history_first_date": "2021-08-21",
+   "history_last_date": "2022-03-26",
+   "history_volunteer_roles": 263,
+   "weeks_matched": 0
+  },
+  "southampton": {
+   "status": "parsed",
+   "capture": "20170620200658",
+   "url": "http://www.parkrun.org.uk/southampton/results/eventhistory/",
+   "history_rows": 261,
+   "history_first_date": "2012-07-07",
+   "history_last_date": "2017-06-10",
+   "history_volunteer_roles": 9171,
+   "weeks_matched": 0
+  },
+  "southbank": {
+   "status": "parsed",
+   "capture": "20160325092043",
+   "url": "http://www.parkrun.com.au/southbank/results/eventhistory/",
+   "history_rows": 174,
+   "history_first_date": "2012-11-03",
+   "history_last_date": "2016-03-19",
+   "history_volunteer_roles": 2534,
+   "weeks_matched": 0
+  },
+  "southmanchester": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "southnorwood": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "southsea": {
+   "status": "fetch failed",
+   "capture": "20170620175248",
+   "url": "http://www.parkrun.org.uk/southsea/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "southtoowoomba": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "southwark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "southwoodhamferrers": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "squerryeswinery": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "stadsparksittard": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "standrews": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "stlucia": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "stockleycountry": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "stockton": {
+   "status": "parsed",
+   "capture": "20160801153716",
+   "url": "http://www.parkrun.com.au/stockton/results/eventhistory/",
+   "history_rows": 85,
+   "history_first_date": "2014-12-13",
+   "history_last_date": "2016-07-30",
+   "history_volunteer_roles": 1024,
+   "weeks_matched": 0
+  },
+  "street": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "stretford": {
+   "status": "parsed",
+   "capture": "20240406174158",
+   "url": "https://www.parkrun.org.uk/stretford/results/eventhistory/",
+   "history_rows": 349,
+   "history_first_date": "2015-11-14",
+   "history_last_date": "2024-04-06",
+   "history_volunteer_roles": 11537,
+   "weeks_matched": 0
+  },
+  "studley": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "surfersparadise": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "teignmouthpromenade": {
+   "status": "parsed",
+   "capture": "20260106171255",
+   "url": "https://www.parkrun.org.uk/teignmouthpromenade/results/eventhistory/",
+   "history_rows": 294,
+   "history_first_date": "2018-09-29",
+   "history_last_date": "2026-01-03",
+   "history_volunteer_roles": 8431,
+   "weeks_matched": 0
+  },
+  "thebeaches": {
+   "status": "fetch failed",
+   "capture": "20160405100554",
+   "url": "http://www.parkrun.com.au/thebeaches/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "theleas": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "thepharlaptrack": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "threeriversheritagetrail": {
+   "status": "parsed",
+   "capture": "20250927024036",
+   "url": "https://www.parkrun.us/threeriversheritagetrail/results/eventhistory/",
+   "history_rows": 20,
+   "history_first_date": "2025-05-10",
+   "history_last_date": "2025-09-20",
+   "history_volunteer_roles": 83,
+   "weeks_matched": 1
+  },
+  "tilgate": {
+   "status": "parsed",
+   "capture": "20160304051921",
+   "url": "http://www.parkrun.org.uk/tilgate/results/eventhistory/",
+   "history_rows": 197,
+   "history_first_date": "2012-06-09",
+   "history_last_date": "2016-02-27",
+   "history_volunteer_roles": 6225,
+   "weeks_matched": 0
+  },
+  "tonbridge": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "tootingcommon": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "toowoomba": {
+   "status": "parsed",
+   "capture": "20241208214833",
+   "url": "https://www.parkrun.com.au/toowoomba/results/eventhistory/",
+   "history_rows": 547,
+   "history_first_date": "2013-09-28",
+   "history_last_date": "2024-12-07",
+   "history_volunteer_roles": 10336,
+   "weeks_matched": 0
+  },
+  "tramorevalley": {
+   "status": "fetch failed",
+   "capture": "20170603084314",
+   "url": "http://www.parkrun.ie/tramorevalley/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "tuffcraterreserve": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "tworiverswines": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "universityofstirling": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "uptoncourt": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "urayasushisogokoen": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "vicarstown": {
+   "status": "parsed",
+   "capture": "20170718061854",
+   "url": "http://www.parkrun.ie/vicarstown/results/eventhistory/",
+   "history_rows": 143,
+   "history_first_date": "2014-10-18",
+   "history_last_date": "2017-07-08",
+   "history_volunteer_roles": 803,
+   "weeks_matched": 0
+  },
+  "vingis": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "vogrie": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "volksgarten": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "wagibridge": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "waitangi": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "wanaka": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "wantijpark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "waterakkers": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "watergrove": {
+   "status": "parsed",
+   "capture": "20250428151122",
+   "url": "https://www.parkrun.org.uk/watergrove/results/eventhistory/",
+   "history_rows": 471,
+   "history_first_date": "2014-06-07",
+   "history_last_date": "2025-04-26",
+   "history_volunteer_roles": 6365,
+   "weeks_matched": 1
+  },
+  "wendoverwoods": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "wentworthcommon": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "westerfolds": {
+   "status": "fetch failed",
+   "capture": "20181009032606",
+   "url": "http://www.parkrun.com.au/westerfolds/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "westernsprings": {
+   "status": "parsed",
+   "capture": "20210228192917",
+   "url": "https://www.parkrun.co.nz/westernsprings/results/eventhistory/",
+   "history_rows": 246,
+   "history_first_date": "2015-11-21",
+   "history_last_date": "2021-02-27",
+   "history_volunteer_roles": 2366,
+   "weeks_matched": 0
+  },
+  "westpark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "whitby": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "whitekirkhill": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "whitelickcreek": {
+   "status": "fetch failed",
+   "capture": "20250714023320",
+   "url": "https://www.parkrun.us/whitelickcreek/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "whitleybay": {
+   "status": "fetch failed",
+   "capture": "20151208232234",
+   "url": "http://www.parkrun.org.uk/whitleybay/results/eventhistory/",
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "wimbledon": {
+   "status": "parsed",
+   "capture": "20181019185257",
+   "url": "http://www.parkrun.org.uk/wimbledon/results/eventhistory/",
+   "history_rows": 620,
+   "history_first_date": "2007-01-06",
+   "history_last_date": "2018-10-13",
+   "history_volunteer_roles": 9351,
+   "weeks_matched": 0
+  },
+  "winchester": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "woodhousemoor": {
+   "status": "parsed",
+   "capture": "20231224103337",
+   "url": "https://www.parkrun.org.uk/woodhousemoor/results/eventhistory/",
+   "history_rows": 765,
+   "history_first_date": "2007-10-06",
+   "history_last_date": "2023-12-23",
+   "history_volunteer_roles": 16351,
+   "weeks_matched": 0
+  },
+  "woodlandshistoricpark": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "woolacombedunes": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "worcester": {
+   "status": "parsed",
+   "capture": "20251225074201",
+   "url": "https://www.parkrun.org.uk/worcester/results/eventhistory/",
+   "history_rows": 688,
+   "history_first_date": "2011-06-18",
+   "history_last_date": "2025-12-20",
+   "history_volunteer_roles": 27922,
+   "weeks_matched": 0
+  },
+  "worthing": {
+   "status": "parsed",
+   "capture": "20170301101907",
+   "url": "http://www.parkrun.org.uk/worthing/results/eventhistory/",
+   "history_rows": 36,
+   "history_first_date": "2016-06-11",
+   "history_last_date": "2017-02-25",
+   "history_volunteer_roles": 702,
+   "weeks_matched": 0
+  },
+  "wroclaw": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "wycomberye": {
+   "status": "parsed",
+   "capture": "20161231000231",
+   "url": "http://www.parkrun.org.uk/wycomberye/results/eventhistory/",
+   "history_rows": 223,
+   "history_first_date": "2012-08-04",
+   "history_last_date": "2016-12-24",
+   "history_volunteer_roles": 3579,
+   "weeks_matched": 0
+  },
+  "ypromenad": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "zeehangolfclub": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  },
+  "zegerplas": {
+   "status": "no captures",
+   "capture": null,
+   "url": null,
+   "history_rows": 0,
+   "history_first_date": null,
+   "history_last_date": null,
+   "history_volunteer_roles": 0,
+   "weeks_matched": 0
+  }
+ },
+ "weeks": {
+  "alexandra|2019-11-16": {
+   "event": "alexandra",
+   "date": "2019-11-16",
+   "volunteers": 19,
+   "finishers": 46,
+   "number": 1,
+   "capture": "20240629183934",
+   "source": "https://web.archive.org/web/20240629183934id_/https://www.parkrun.org.uk/alexandra/results/eventhistory/",
+   "original": "https://www.parkrun.org.uk/alexandra/results/eventhistory/"
+  },
+  "brueton|2013-12-14": {
+   "event": "brueton",
+   "date": "2013-12-14",
+   "volunteers": 29,
+   "finishers": 177,
+   "number": 176,
+   "capture": "20180529203232",
+   "source": "https://web.archive.org/web/20180529203232id_/http://www.parkrun.org.uk/brueton/results/eventhistory/",
+   "original": "http://www.parkrun.org.uk/brueton/results/eventhistory/"
+  },
+  "haldonforest|2025-06-14": {
+   "event": "haldonforest",
+   "date": "2025-06-14",
+   "volunteers": 30,
+   "finishers": 145,
+   "number": 244,
+   "capture": "20260106162146",
+   "source": "https://web.archive.org/web/20260106162146id_/https://www.parkrun.org.uk/haldonforest/results/eventhistory/",
+   "original": "https://www.parkrun.org.uk/haldonforest/results/eventhistory/"
+  },
+  "ryanbonaminio|2025-01-18": {
+   "event": "ryanbonaminio",
+   "date": "2025-01-18",
+   "volunteers": 4,
+   "finishers": 23,
+   "number": 9,
+   "capture": "20250715202227",
+   "source": "https://web.archive.org/web/20250715202227id_/https://www.parkrun.us/ryanbonaminio/results/eventhistory/",
+   "original": "https://www.parkrun.us/ryanbonaminio/results/eventhistory/"
+  },
+  "salmoncreektrail|2024-09-28": {
+   "event": "salmoncreektrail",
+   "date": "2024-09-28",
+   "volunteers": 6,
+   "finishers": 29,
+   "number": 3,
+   "capture": "20250818065909",
+   "source": "https://web.archive.org/web/20250818065909id_/https://www.parkrun.us/salmoncreektrail/results/eventhistory/",
+   "original": "https://www.parkrun.us/salmoncreektrail/results/eventhistory/"
+  },
+  "threeriversheritagetrail|2025-06-28": {
+   "event": "threeriversheritagetrail",
+   "date": "2025-06-28",
+   "volunteers": 4,
+   "finishers": 10,
+   "number": 8,
+   "capture": "20250927024036",
+   "source": "https://web.archive.org/web/20250927024036id_/https://www.parkrun.us/threeriversheritagetrail/results/eventhistory/",
+   "original": "https://www.parkrun.us/threeriversheritagetrail/results/eventhistory/"
+  },
+  "watergrove|2016-11-26": {
+   "event": "watergrove",
+   "date": "2016-11-26",
+   "volunteers": 12,
+   "finishers": 59,
+   "number": 121,
+   "capture": "20250428151122",
+   "source": "https://web.archive.org/web/20250428151122id_/https://www.parkrun.org.uk/watergrove/results/eventhistory/",
+   "original": "https://www.parkrun.org.uk/watergrove/results/eventhistory/"
+  }
+ }
+}
