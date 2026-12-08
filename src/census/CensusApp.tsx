@@ -1567,6 +1567,28 @@ function download(name: string, text: string) {
   }, 4000);
 }
 
+type OtherArchiveSummary = {
+  queried: number;
+  with_any_capture: number;
+  with_other_archive_capture: number;
+  captures_by_source: Record<string, number>;
+  replay_usable: number;
+  replay_blocked: number;
+  recovered_weeks: number;
+  recovered_finishers: number;
+  note: string;
+};
+
+type RecoveryWeek = {
+  event: string;
+  name: string;
+  date: string;
+  finishers: number;
+  source: string;
+  source_url: string;
+  median_min: number;
+};
+
 export function DataPage({
   weeks,
   events,
@@ -1578,6 +1600,8 @@ export function DataPage({
 }) {
   const [country, setCountry] = useState("all");
   const routes = useJson<Routes>("routes.json");
+  const otherArchives = useJson<OtherArchiveSummary>("other-archives-summary.json");
+  const recoveries = useJson<RecoveryWeek[]>("other-archive-weeks.json");
   const countries = useMemo(() => ["all", ...Array.from(new Set(weeks.map((w) => w.country))).sort()], [weeks]);
   const filtered = country === "all" ? weeks : weeks.filter((w) => w.country === country);
   const columns = ["event", "country", "year", "date", "route_version", "finishers", "median_min", "p10_min", "p90_min", "apparent_temperature_c", "wind_kmh", "sunrise", "daylight_hours"];
@@ -1759,6 +1783,55 @@ export function DataPage({
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section>
+        <h2>Other web archives</h2>
+        <p>
+          The {int(otherArchives.data?.queried ?? 0)} events with a terminal Internet Archive
+          refusal were also asked of the other public Memento archives.{" "}
+          {int(otherArchives.data?.with_other_archive_capture ?? 0)} have a copy outside the
+          Internet Archive. Most are UK Web Archive captures that answer with HTTP 451, so they
+          are counted but cannot be read. Only {int(otherArchives.data?.replay_usable ?? 0)} pages
+          replayed with content; they are listed below and kept separate from the published{" "}
+          {int(figures.coverage.totals.event_weeks)}-week census.
+        </p>
+        {otherArchives.data ? (
+          <div className="census-table-wrap">
+            <table>
+              <thead><tr><th>source</th><th>captures</th></tr></thead>
+              <tbody>
+                {Object.entries(otherArchives.data.captures_by_source).map(([source, count]) => (
+                  <tr key={source}><td>{source}</td><td className="num">{int(count)}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : null}
+        {recoveries.data?.length ? (
+          <details open>
+            <summary>Readable recovered weeks ({int(recoveries.data.length)}), not pooled</summary>
+            <div className="census-table-wrap">
+              <table>
+                <thead><tr><th>event</th><th>date</th><th>finishers</th><th>median (min)</th><th>source</th></tr></thead>
+                <tbody>
+                  {recoveries.data.map((week) => (
+                    <tr key={`${week.event}-${week.date}`}>
+                      <td>{week.name}</td>
+                      <td>{week.date}</td>
+                      <td className="num">{int(week.finishers)}</td>
+                      <td className="num">{one(week.median_min, 2)}</td>
+                      <td><a href={week.source_url}>{week.source}</a></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        ) : null}
+        <p className="census-note">
+          {otherArchives.data?.note ?? "Other-archive scan has not run in this build."}
+        </p>
       </section>
 
       <section>

@@ -2,7 +2,15 @@
 // The site never reads data/census directly; this is the release boundary.
 import { copyFile, mkdir, readFile, writeFile, stat } from "node:fs/promises";
 
-const files = ["figures.json", "events.json", "event-weeks.json", "coverage.json", "model.json"];
+const files = [
+  "figures.json",
+  "events.json",
+  "event-weeks.json",
+  "coverage.json",
+  "model.json",
+  "other-archives-summary.json",
+  "other-archive-weeks.json",
+];
 await mkdir("public/census", { recursive: true });
 for (const file of files) {
   try {

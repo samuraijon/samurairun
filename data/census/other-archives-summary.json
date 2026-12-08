@@ -1,0 +1,43 @@
+{
+ "with_any_capture": 177,
+ "with_other_archive_capture": 176,
+ "captures_by_source": {
+  "UK Web Archive": 1704,
+  "Internet Archive": 35,
+  "Arquivo.pt": 2
+ },
+ "replay_usable": 2,
+ "replay_blocked": 176,
+ "ingested": 0,
+ "scope": "317 events with an Internet Archive terminal-unavailable verdict",
+ "queried": 317,
+ "tool": "MemGator 1.0-rc9",
+ "generated": "2026-12-08",
+ "sources_contacted": [
+  "Archive-It",
+  "Arquivo.pt",
+  "Australian Web Archive",
+  "BAnQ",
+  "Bibliotheca Alexandrina",
+  "Icelandic Web Archive",
+  "Internet Archive",
+  "Library and Archives Canada",
+  "Library of Congress",
+  "National Diet Library, Japan",
+  "National Library of Israel",
+  "National Records of Scotland",
+  "New Zealand Web Archive",
+  "Perma.cc",
+  "Stanford Web Archive",
+  "UK National Archives",
+  "UK Web Archive",
+  "archive.today"
+ ],
+ "recovered_weeks": 2,
+ "recovered_finishers": 703,
+ "recovered_events": [
+  "fulhampalace",
+  "hackneymarshes"
+ ],
+ "note": "UK Web Archive captures are real but reply 451; they are not ingested. The two Arquivo.pt pages are readable and are published as a separate recovery table, not pooled in the 419-week release."
+}
