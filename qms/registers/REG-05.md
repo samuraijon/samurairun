@@ -135,6 +135,7 @@ two directions.
 | CAPA-003 | Route collection through approved archive bulk access | `qms/records/ncr/CAPA-003.md` |
 | MR-2026-Q4 | Management review, Q4 2026 | `qms/records/reviews/MR-2026-Q4.md` |
 | REL-2026-12-07 | Release record and gate hashes | `qms/records/releases/REL-2026-12-07.md` |
+| REL-2026-12-08 | Site v1.0 release, market view completed | `qms/records/releases/REL-2026-12-08.md` |
 
 ## Revision history
 

@@ -498,6 +498,30 @@ The site must never present a simulated number as a parkrun measurement. The syn
 - The synthetic corpus is generated client-side from a seeded PRNG so the bundle stays small and every figure is reproducible from the published generator.
 - Explicit "not affiliated with parkrun" statement in the footer, with attribution to Open-Meteo, OpenStreetMap, Copernicus and ONS where their data underlie a derived figure.
 
+### 11.5 Delivery — site v1.0 (2026-12-08)
+
+Every §11.3 item is on the built page. Two are delivered inside another section
+rather than as their own heading, because they read as part of that argument:
+
+| §11.3 | Delivered as | Anchor |
+|---|---|---|
+| 1 Hero | Programme statement and network scale | `#top` |
+| 2 Data access | Openness: licence verdict, archive route, source ledger | `#open` |
+| 3 Literature | Programme: gap analysis and the scraper ecosystem, counted | `#programme` |
+| 4 Variables | Variable dictionary and provenance chips | `#variables` |
+| 5 Course lab | Terrain: CDS, profiles, geometry–pace relationship | `#terrain` |
+| 6 Weather | Temperature, rain, lags, marginal effects | `#weather` |
+| 7 Model | Specification, weather coefficients, out-of-sample test, counterfactual machine | `#model` |
+| 8 Retention | Kaplan–Meier, hazards, first-impression effects | `#retention` |
+| 9 Catchment | People: deprivation gradient, composition, field size | `#people` |
+| 10 Market view | Retention: index, 12-month mean, drawdown, volatility, six-month fan | `#retention` |
+| 11 Papers | Programme: publication plan, estimands, status | `#programme` |
+| 12 Methods | Programme: SAP summary, assumptions, limitations, reproducibility | `#programme` |
+
+Gate evidence for this delivery is in `qms/records/releases/REL-2026-12-08.md`:
+eight gates at exit 0, including a route crawl of every anchor and a render pass
+at 390 and 1440 px with no clipped, low-contrast or console-error findings.
+
 ---
 
 ## 12. Reproducibility checklist

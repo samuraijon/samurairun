@@ -20,7 +20,15 @@ export function Retention() {
       map.set(key, arr);
     }
     const months = Array.from(map.entries()).sort((a, b) => a[0].localeCompare(b[0]));
-    if (!months.length) return { candles: [], index: [], ma: [], drawdown: [] };
+    if (!months.length)
+      return {
+        candles: [],
+        index: [],
+        ma: [],
+        drawdown: [],
+        vol: [],
+        fan: { central: [], upper: [], lower: [], horizon: 0 },
+      };
     const base = months[0][1].reduce((a, b) => a + b, 0);
     const candles = months.map(([key, vals]) => {
       const idx = vals.map((v) => (v / base) * 100);
@@ -43,7 +51,40 @@ export function Retention() {
       peak = Math.max(peak, c.close);
       return [i, (c.close / peak - 1) * 100] as [number, number];
     });
-    return { candles, index, ma, drawdown };
+
+    // Volatility: 12-month rolling spread of monthly index returns, in percent.
+    const returns = candles.map((c, i) =>
+      i === 0 ? 0 : (c.close / candles[i - 1].close - 1) * 100,
+    );
+    const vol = candles.map((_c, i) => {
+      const from = Math.max(0, i - 11);
+      const slice = returns.slice(from, i + 1);
+      const mean = slice.reduce((a, b) => a + b, 0) / slice.length;
+      const sd = Math.sqrt(slice.reduce((a, b) => a + (b - mean) ** 2, 0) / slice.length);
+      return [i, sd] as [number, number];
+    });
+
+    // Six-month fan: drift from the last twelve months, band from the current
+    // volatility. A mechanical extrapolation of the simulated corpus, not a
+    // forecast for parkrun.
+    const lastIdx = candles.length - 1;
+    const last = candles[lastIdx].close;
+    const lookback = Math.min(11, lastIdx);
+    const drift = lookback > 0 ? (last / candles[lastIdx - lookback].close) ** (1 / lookback) - 1 : 0;
+    const sigma = vol[lastIdx]?.[1] ?? 0;
+    const horizon = 6;
+    const central: [number, number][] = [];
+    const upper: [number, number][] = [];
+    const lower: [number, number][] = [];
+    for (let t = 1; t <= horizon; t += 1) {
+      const mid = last * (1 + drift) ** t;
+      const band = (1.28 * sigma * Math.sqrt(t) * last) / 100;
+      central.push([lastIdx + t, mid]);
+      upper.push([lastIdx + t, mid + band]);
+      lower.push([lastIdx + t, mid - band]);
+    }
+
+    return { candles, index, ma, drawdown, vol, fan: { central, upper, lower, horizon } };
   }, [weekly]);
 
   const weeks = [13, 26, 52, 104];
@@ -185,6 +226,45 @@ export function Retention() {
           </Panel>
         </div>
       </div>
+
+      <Panel tone="dark" style={{ marginTop: 18 }}>
+        <PanelHead
+          title="Volatility and a six-month fan"
+          sub="Twelve-month rolling spread of monthly index returns, then a mechanical six-month extrapolation using the last year's drift and today's volatility. It describes the simulated corpus; it is not a forecast for parkrun."
+          right={<Chip kind="simulated" />}
+        />
+        <LineChart
+          series={[
+            { name: "Central path", color: ACCENT, points: monthly.fan.central },
+            { name: "Upper band", color: SAND, points: monthly.fan.upper, dash: true },
+            { name: "Lower band", color: SAND, points: monthly.fan.lower, dash: true },
+          ]}
+          height={220}
+          yLabel="Index"
+          formatY={(v) => v.toFixed(0)}
+          formatX={(v) => {
+            const i = Math.round(v);
+            const label = monthly.candles[i]?.label;
+            return label ?? `+${i - monthly.candles.length + 1}m`;
+          }}
+          dark
+        />
+        <div className="grid grid--3 grid--stats" style={{ marginTop: 14 }}>
+          <Stat
+            value={`${(monthly.vol.at(-1)?.[1] ?? 0).toFixed(2)}%`}
+            label="monthly volatility"
+            note="12-month rolling"
+            provenance="derived"
+          />
+          <Stat
+            value={`${monthly.fan.horizon} months`}
+            label="fan horizon"
+            note="80% band"
+            provenance="derived"
+          />
+          <Stat value="6" label="market panels" note="index · mean · drawdown · vol · fan" provenance="derived" />
+        </div>
+      </Panel>
 
       <div className="grid grid--4 grid--stats" style={{ marginTop: 20 }}>
         <Stat value={`${Math.max(...weekly.map((w) => w.fin)).toLocaleString("en-GB")}`} label="peak weekly field" note="long panel" provenance="simulated" />

@@ -56,7 +56,7 @@
       "metrics": {
         "innerWidth": 390,
         "clientWidth": 390,
-        "bodyHeight": 54331,
+        "bodyHeight": 56179,
         "overflow": 0,
         "sections": [
           {
@@ -69,7 +69,7 @@
           },
           {
             "id": "open",
-            "h": 3877
+            "h": 4032
           },
           {
             "id": "variables",
@@ -93,7 +93,7 @@
           },
           {
             "id": "retention",
-            "h": 3620
+            "h": 4516
           },
           {
             "id": "model",
@@ -101,12 +101,12 @@
           },
           {
             "id": "programme",
-            "h": 15722
+            "h": 16519
           }
         ],
-        "svgCount": 26,
+        "svgCount": 27,
         "emptySvg": [],
-        "charts": 21,
+        "charts": 22,
         "wide": [],
         "clipped": [],
         "contrast": {
@@ -131,7 +131,7 @@
         "width": 1440,
         "height": 900
       },
-      "anchorGap": 134,
+      "anchorGap": 119,
       "seal": {
         "fontLoaded": true,
         "whitePixels": 51
@@ -178,7 +178,7 @@
       "metrics": {
         "innerWidth": 1440,
         "clientWidth": 1440,
-        "bodyHeight": 29775,
+        "bodyHeight": 30755,
         "overflow": 0,
         "sections": [
           {
@@ -215,7 +215,7 @@
           },
           {
             "id": "retention",
-            "h": 2369
+            "h": 2968
           },
           {
             "id": "model",
@@ -223,12 +223,12 @@
           },
           {
             "id": "programme",
-            "h": 6445
+            "h": 6825
           }
         ],
-        "svgCount": 26,
+        "svgCount": 27,
         "emptySvg": [],
-        "charts": 21,
+        "charts": 22,
         "wide": [],
         "clipped": [],
         "contrast": {

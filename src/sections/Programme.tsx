@@ -337,6 +337,7 @@ export function Programme() {
               <li>Individual-level data is de-identified at ingestion: names, clubs and barcodes are never stored, and linked appearances use a salted key that stays in the analysis environment.</li>
               <li>The site publishes aggregates and banded distributions only; cells below k = 10 are suppressed at export, so no published table can re-identify anyone.</li>
               <li>The Research Board route is recorded as not pursued for this phase. Papers state that, and the archive-derived method is disclosed wherever these data are used.</li>
+              <li>The programme runs a documented quality system aligned to ISO 9001:2015 — manual, procedures, work instructions, registers, records and automated gates that refuse a release. It is <strong>aligned, not certified</strong>, and the site claims no certification.</li>
               <li>parkrun written as one word, lower-case, per its brand rules; pre-registration on OSF, with the analysis code frozen alongside the plan.</li>
             </ul>
           </Panel>
