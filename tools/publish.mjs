@@ -62,5 +62,13 @@ if (!remote) {
   process.exit(0);
 }
 
-run("git", ["push", "-u", "origin", "HEAD"]);
-console.log(`pushed to ${remote}`);
+try {
+  run("git", ["push", "-u", "origin", "HEAD"]);
+  console.log(`pushed to ${remote}`);
+} catch {
+  console.log(
+    `committed locally, but the push to ${remote} failed: this workspace has no git credential. ` +
+      "Add GITHUB_TOKEN to the project secrets, or push from a machine that is signed in.",
+  );
+  process.exit(0);
+}

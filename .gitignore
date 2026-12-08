@@ -16,3 +16,4 @@ data/parkrun/archive/harvest/
 data/parkrun/archive/*-progress.json
 data/parkrun/archive/harvest-2025-state.json
 data/parkrun/archive/harvest-2025-run.json
+/freebuff-sites-build/

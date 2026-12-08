@@ -749,9 +749,11 @@ passes or archive bulk access (CAPA-003).
 - Nothing is pushed without the account owner's credentials. The token lives in
   the project's secret store, never in a file, a commit or this document.
 
-**Status, 2026-12-08.** No GitHub credentials exist in this environment: there is
-no `gh`, no token, no credential helper and no remote. The repository has **not**
-been created and nothing has been pushed. The policy and the publish step are in
-place, and local commits continue with the existing author identity. The first
-push waits on an authenticated remote; until then `npm run publish` commits
-locally and reports the missing remote rather than failing silently.
+**Status, 2026-12-08.** The repository exists at `github.com/samuraijon/samurairun`
+(private, empty) and `origin` points at it. Local commits continue with the
+existing author identity. The push is still blocked: the GitHub connection can
+create repositories and write files through its API, but this workspace holds no
+git credential, so `git push` returns authentication failed. The next step is a
+`GITHUB_TOKEN` in the project's secret store; `npm run publish` then pushes.
+Uploading the tree through the API instead would produce one synthetic commit and
+discard the commit history, so it is deliberately not done.
