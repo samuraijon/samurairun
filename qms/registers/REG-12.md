@@ -28,6 +28,8 @@ list `tools/qa-qms.mjs` validates.
 | T6 | Published cells at k ≥ 10 | `docs/data-dictionary.md` §7 | QP-10, QP-13 | Suppression counts in bundle | `qa-qms`, `qa-parkrun` |
 | T7 | Missing archive week is unknown, never absence | `plan-global-year` §6 | WI-06, QP-10 | Coverage grid (F-08) | planned gate qa-parkrun-year |
 | T8 | Return hazard conditions on fully observed windows | E1 | QP-08, WI-08 | Estimand table; sensitivity outputs | Design review (F-13) |
+| T9 | Every dataset carries source, licence, attribution and an openness tag | D-004 #4, `plan` §15.6 | QP-13, provenance policy | `data/provenance.json`; `qa/provenance.json` | `qa-provenance` |
+| T10 | No unregistered or restricted data reaches `src/` or a published figure | D-003, D-004 | QP-13, export guard | Coverage and leak report | `qa-provenance` |
 | T9 | Off-panel attendance separated from stopping | E2 | WI-08 | `off_panel_runs` derivation and validation | Design review |
 | T10 | Weather clustered at country level, effective count reported | E3 | QP-08, WI-09 | Model output with effective clusters | Design review |
 | T11 | Within-person change uses age grade as primary | E4, E5 | QP-08, WI-09 | Specification and diagnostics | Design review |

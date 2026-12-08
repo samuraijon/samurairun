@@ -1,0 +1,71 @@
+{
+ "generated": "2026-12-08",
+ "files": [
+  {
+   "path": "data/environment/bushy-2025.json",
+   "slug": "bushy",
+   "year": 2025,
+   "weeks": 52,
+   "timezone": "Europe/London",
+   "unavailable": [
+    "uv_index_max"
+   ],
+   "retrieved": "2026-12-08"
+  },
+  {
+   "path": "data/environment/wimbledon-2025.json",
+   "slug": "wimbledon",
+   "year": 2025,
+   "weeks": 52,
+   "timezone": "Europe/London",
+   "unavailable": [
+    "uv_index_max"
+   ],
+   "retrieved": "2026-12-08"
+  },
+  {
+   "path": "data/environment/newfarm-2025.json",
+   "slug": "newfarm",
+   "year": 2025,
+   "weeks": 52,
+   "timezone": "Australia/Brisbane",
+   "unavailable": [
+    "uv_index_max"
+   ],
+   "retrieved": "2026-12-08"
+  },
+  {
+   "path": "data/environment/southbank-2025.json",
+   "slug": "southbank",
+   "year": 2025,
+   "weeks": 52,
+   "timezone": "Australia/Brisbane",
+   "unavailable": [
+    "uv_index_max"
+   ],
+   "retrieved": "2026-12-08"
+  },
+  {
+   "path": "data/environment/chermside-2025.json",
+   "slug": "chermside",
+   "year": 2025,
+   "weeks": 52,
+   "timezone": "Australia/Brisbane",
+   "unavailable": [
+    "uv_index_max"
+   ],
+   "retrieved": "2026-12-08"
+  },
+  {
+   "path": "data/environment/delftsehout-2025.json",
+   "slug": "delftsehout",
+   "year": 2025,
+   "weeks": 52,
+   "timezone": "Europe/Amsterdam",
+   "unavailable": [
+    "uv_index_max"
+   ],
+   "retrieved": "2026-12-08"
+  }
+ ]
+}

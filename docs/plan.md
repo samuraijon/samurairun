@@ -240,6 +240,35 @@ Tw = T·atan(0.151977·(RH + 8.313659)^0.5) + atan(T + RH)
 
 **Forecast features** (WP3): archived forecast temperature/precipitation with lead time 1–7 days; `forecast_error = realised − forecast`. Available from 2021 through the historical-forecast archive; earlier years use a reanalysis-as-proxy with an explicit limitation.
 
+#### 5.2.1 Environmental covariates (v2 extension, live 2026-12-08)
+
+The weather set above describes the air. These variables describe the *light* and
+the *ground*, which decide whether an otherwise identical 09:00 start is cool or
+already warming: at UK latitudes sunrise moves by more than four hours across a
+year, so 09:00 in December is before dawn and 09:00 in June is three hours into
+the day's heating.
+
+| Feature | Definition | Unit |
+|---|---|---|
+| `sun_elevation_deg` | Solar elevation at the event start, NOAA solar position algorithm, local clock time | ° |
+| `sun_azimuth_deg` | Solar azimuth at the event start, clockwise from north | ° |
+| `sunrise_local`, `sunset_local`, `solar_noon_local` | Daily sun times for the event date, from the archive's own ephemeris | local time |
+| `daylight_hours`, `sunshine_hours` | Day length and bright-sunshine duration | h |
+| `uv_index_max` | Daily maximum UV index (recorded unavailable where the reanalysis grid does not serve it) | index |
+| `shortwave_wm2`, `direct_normal_irradiance_wm2` | Mean global and direct-beam radiation over the race window | W/m² |
+| `vapour_pressure_deficit_kpa` | Mean VPD over the race window — evaporative demand, the heat-stress term | kPa |
+| `wet_bulb_c`, `saturation_vapour_pressure_kpa` | Stull wet-bulb and Tetens saturation pressure, computed locally | °C / kPa |
+| `dew_point_c` | Mean dew point over the race window | °C |
+| `et0_mm` | FAO-56 reference evapotranspiration over the window | mm |
+| `soil_moisture_0_7cm` | Volumetric soil moisture, 0–7 cm — the "muddy course" variable | m³/m³ |
+| `wind_direction_deg`, `gust_kmh` | Mean wind direction and maximum gust (an out-and-back is penalised asymmetrically by a crosswind) | °, km/h |
+| `precipitation_24h_mm`, `precipitation_72h_mm`, `precipitation_168h_mm` | Antecedent precipitation ending the hour before the start | mm |
+| `temperature_max_c`, `temperature_min_c` | Daily envelope for the event date | °C |
+
+The race window is fixed at 90 minutes from the local start hour (07:00 in
+Brisbane, 09:00 in London and Amsterdam), which covers the tail of a parkrun
+field. Start hour is chosen by timezone, not by event, and is recorded per file.
+
 ### 5.3 Demographic and spatial features
 
 Population within 1/3/5 km; median age; share under 18 and over 65; share female; population-weighted IMD decile; urban share; car ownership; **distance to the next-nearest event** (a supply/competition term that is almost always omitted).
@@ -567,6 +596,131 @@ Dependencies are hard: Paper 2 cannot be submitted before the geometry table is 
 4. **Catchment radius:** 3 km primary, 1 and 5 km sensitivity (proposed).
 5. **Legal position on publishing OSM-derived course features.**
 6. **Whether the site launches before data access** with the synthetic corpus only, or after Phase 1.
+
+---
+
+## 15. Phase 1b — Open acquisition, provenance and geometry (v2, executed 2026-12-08)
+
+### 15.1 Why this section exists
+
+Phase 0 assumed the Research Board would supply participation data. That route is
+closed at the time of writing (the Board states it is not accepting new research
+support requests), and parkrun states plainly that it does not condone scraping.
+The programme therefore splits acquisition in two: an **open half** that can run
+today and a **gated half** that cannot run without a decision by the owner. Both
+halves are specified here so this document remains the single source of truth.
+
+### 15.2 Access posture
+
+| Posture | Content | Status |
+|---|---|---|
+| **A — open only** | OSM (ODbL), Copernicus DEM, Open-Meteo (CC-BY), ONS/ABS/ACS/IMD (OGL and equivalents) | **in force** |
+| B — archive-only expansion | Wayback captures of parkrun pages, aggregates only, every dataset tagged `needs-review` | requires owner sign-off |
+| C — Research Board | Anonymised registration/participation extract under a data-use agreement | submit when the Board reopens |
+
+No posture authorises a request to a parkrun host, CAPTCHA solving, Save Page Now,
+or redistribution of person-level rows. D-002 stands unchanged.
+
+### 15.3 Environmental covariates — executed
+
+`pipeline/src/environment.py` retrieves, per event, the full ERA5/ERA5-Land
+environmental record and reduces it to one row per Saturday: heat and humidity,
+radiation and evaporative demand, ground state, wind vector and gusts, and solar
+geometry. It is field-compatible with `weather.py` on the overlapping names, so
+existing feature code consumes the new rows unchanged. The variable list is
+specified in §5.2.1; the solar ephemeris is cross-checked against the archive's
+own sunrise/sunset, and sun elevation is computed locally from NOAA's algorithm
+so it is available even where the archive omits an ephemeris.
+
+Two requests per event (core, then extended). A variable the grid does not serve
+is recorded in `variables.unavailable` — `uv_index_max` is one, since the ERA5
+archive returns it as null even when accepted. A silent null would be an
+inferred gap; a recorded one is a gap.
+
+### 15.4 Execution record — 2026-12-08
+
+| Event | Saturdays | Timezone | Start | Unavailable |
+|---|---|---|---|---|
+| bushy | 52 | Europe/London | 09:00 | uv_index_max |
+| wimbledon | 52 | Europe/London | 09:00 | uv_index_max |
+| newfarm | 52 | Australia/Brisbane | 07:00 | uv_index_max |
+| southbank | 52 | Australia/Brisbane | 07:00 | uv_index_max |
+| chermside | 52 | Australia/Brisbane | 07:00 | uv_index_max |
+| delftsehout | 52 | Europe/Amsterdam | 09:00 | uv_index_max |
+
+312 event-weeks, 0 fetch failures, written to `data/environment/<slug>-2025.json`
+with an index at `data/environment/index.json`. Retrieved by
+`PYTHONPATH=pipeline python3 -m src.environment --events ... --year 2025`.
+
+### 15.5 Course geometry ladder
+
+The site currently draws synthetic outlines. Replacing them requires geometry,
+and the measured position is not encouraging: of six events checked, exactly one
+(Delftse Hout) has an OSM `network=parkrun` route relation, and its mapped ways
+total **2.66 km** — a partial or lap loop, not a 5 km course. Archived parkrun
+course pages embed Google *My Maps* iframes whose documents have no Wayback
+captures at all, and none linked a GPX.
+
+| Rung | Source | Output | Status |
+|---|---|---|---|
+| 1 | OSM `network=parkrun` route relation | exact mapped geometry | available for few events; must pass QA |
+| 2 | OSM foot graph, map-matched to the published course description | derived approximate loop | planned, manual QA per course |
+| 3 | Manual trace over OSM/orthophoto, recorded as such | approximate loop | fallback |
+| 4 | none | no GPX; event excluded from geometry models with a missing indicator | — |
+
+Acceptance rules (any failure ⇒ `rejected` or `needs-review`, never shipped):
+length 5,000 m ±2% (or laps × loop length explaining the difference); start
+within 500 m of the published coordinate; loop closure <50 m; no segment jumping
+across water or buildings; no 30 m elevation step between adjacent 10 m samples;
+and a round-trip through `course.py` reproducing the emitted metrics.
+
+### 15.6 Provenance registry
+
+`data/provenance.json` registers every dataset with source, method, licence,
+attribution, retrieval date, `openness` (`open` / `needs-review` / `restricted`),
+whether redistribution is permitted, whether it is person-level, its k-threshold
+and the code path that reads it. `tools/qa-provenance.mjs` (npm `qa:provenance`)
+fails the build when a data file is unregistered, an entry is incomplete, a glob
+matches nothing, a file matches two datasets, or `src/` reads restricted data.
+
+Current coverage: **10 datasets, 48 files** — 3 open, 7 `needs-review`, 0
+restricted. The pseudonym salt is listed under `excluded` with a written reason
+(local-only key, git-ignored, never committed) rather than silently skipped.
+
+### 15.7 Visual and predictive scope
+
+The chart programme is grouped by the grammar each family implies: clinical /
+biological (4PL dose–response, Michaelis–Menten saturation, allometric scaling,
+Kaplan–Meier with risk tables, population pyramids, Bland–Altman), financial
+(GARCH volatility, drawdowns, Lorenz/Gini, OHLC pace candles, rolling beta,
+co-movement network, waterfall), and engineering / SPC (XmR control charts,
+CUSUM/EWMA, response-surface contours, phase portraits, Weibull reliability,
+tornado, funnel and caterpillar plots) — plus the narrower set the parkrun
+literature itself uses, so published comparisons are like-for-like.
+
+Prediction targets, in order of how well the data supports them: weekly
+attendance; finish-time quantiles; return probability; course-to-pace residual;
+next-week nowcast. Baselines are specified first (negative-binomial GLMM,
+quantile regression, Cox); gradient boosting must beat them on rolling-origin
+CRPS to be kept. Deep sequence models are **not** justified at current volume
+and are deferred until the real panel exists.
+
+### 15.8 Gates added
+
+| Gate | Assertion |
+|---|---|
+| `qa-provenance` | registry completeness, openness discipline, no restricted reads from `src/` |
+| `qa-courses` (planned) | every GPX parses, length within tolerance or flagged, attribution present |
+
+The existing gates are unchanged: `qa-qms`, `qa-claims`, `qa-coverage`,
+`qa-prior-art`, `qa-github-scan`, `qa-parkrun`, `qa-routes`, `qa-site`,
+`qa-render`.
+
+### 15.9 What remains gated
+
+Results data (posture B or C), publication of OSM-derived geometry under ODbL
+(`REG-02` L7 currently states none is published), the repository licence, and any
+claim on the site that asserts a figure is real rather than simulated.
 
 ---
 

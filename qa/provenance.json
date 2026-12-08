@@ -1,0 +1,124 @@
+{
+ "registry": "data/provenance.json",
+ "datasets": 10,
+ "files": 48,
+ "byOpenness": {
+  "open": 3,
+  "needs-review": 7
+ },
+ "coverage": [
+  {
+   "id": "environment-openmeteo",
+   "glob": "data/environment/*.json",
+   "files": 7
+  },
+  {
+   "id": "parkrun-frame",
+   "glob": "data/parkrun/archive/frame.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-rows",
+   "glob": "data/parkrun/archive/*-rows*.jsonl",
+   "files": 3
+  },
+  {
+   "id": "parkrun-archive-rows",
+   "glob": "data/parkrun/archive/harvest/**",
+   "files": 16
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/bushy-2025-manifest.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/bushy-2025-progress.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/bushy-2025-season.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/bushy-2025-weeks.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/harvest-2025-run.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/harvest-2025-state.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/harvest-2025-summary.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "glob": "data/parkrun/archive/parkrun-events-2026-11-24.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-raw-results",
+   "glob": "data/parkrun/raw/*.csv",
+   "files": 4
+  },
+  {
+   "id": "parkrun-published-samples",
+   "glob": "data/parkrun/chermside-2021-09-18.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-published-samples",
+   "glob": "data/parkrun/delftsehout-2025-08-23.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-published-samples",
+   "glob": "data/parkrun/newfarm-2021-09-18.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-published-samples",
+   "glob": "data/parkrun/southbank-2021-10-16.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-published-samples",
+   "glob": "data/parkrun/sample-index.json",
+   "files": 1
+  },
+  {
+   "id": "parkrun-sample-weather",
+   "glob": "data/parkrun/weather.json",
+   "files": 1
+  },
+  {
+   "id": "benchmark-pedlar-2021",
+   "glob": "data/benchmarks/pedlar-2021-uk-parkrun-medians.json",
+   "files": 1
+  },
+  {
+   "id": "benchmark-runrepeat-2018",
+   "glob": "data/benchmarks/runrepeat-us-5k-age-sex-2018.json",
+   "files": 1
+  },
+  {
+   "id": "course-geometry-osm",
+   "glob": "data/courses/**",
+   "files": 1
+  }
+ ],
+ "unmatched": [],
+ "leaks": [],
+ "failures": []
+}

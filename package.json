@@ -9,6 +9,7 @@
     "build:pages": "tsc --noEmit && vite build --base=/samurairun/",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
+    "qa:provenance": "node tools/qa-provenance.mjs",
     "publish": "node tools/publish.mjs"
   },
   "dependencies": {
