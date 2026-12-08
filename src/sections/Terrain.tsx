@@ -74,7 +74,7 @@ export function Terrain() {
   return (
     <Section
       id="terrain"
-      index="04"
+      index="05"
       eyebrow="Terrain"
       title={
         <>

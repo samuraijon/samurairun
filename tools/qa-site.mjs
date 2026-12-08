@@ -109,11 +109,11 @@ note(response?.status() === 200, `page status ${response?.status()}`);
 /* reveal-on-scroll sections must be visible once scrolled through */
 const ids = await page.evaluate(() => Array.from(document.querySelectorAll("[id]")).map((e) => e.id));
 const sectionIds = ids.filter((id) =>
-  ["top", "sample", "open", "variables", "terrain", "weather", "people", "benchmark", "retention", "model", "programme"].includes(
+  ["top", "sample", "archive", "open", "variables", "terrain", "weather", "people", "benchmark", "retention", "model", "programme"].includes(
     id,
   ),
 );
-const expectedCount = 11;
+const expectedCount = 12;
 note(
   sectionIds.length === expectedCount,
   `expected ${expectedCount} sections, found ${sectionIds.length}: ${sectionIds.join(", ")}`,
@@ -122,6 +122,7 @@ note(
 const EXPECTED = {
   top: [/Samurai[\s\S]{0,4}Run/i, /parkrun/i, /five-kilometre/i],
   sample: [/12,688|archived/i, /2025/i],
+  archive: [/12,688/i, /event-week|Saturdays/i],
   open: [/licen[cs]e|scrap|archive/i],
   variables: [/variable|CDS|feature/i],
   terrain: [/CDS|gradient|geometry/i],

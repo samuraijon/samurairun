@@ -19,7 +19,7 @@ export function Benchmark() {
   return (
     <Section
       id="benchmark"
-      index="07"
+      index="08"
       eyebrow="External benchmarks · transcribed"
       title={
         <>

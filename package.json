@@ -11,7 +11,9 @@
     "typecheck": "tsc --noEmit",
     "qa:provenance": "node tools/qa-provenance.mjs",
     "qa:environment": "PYTHONPATH=pipeline python3 -m unittest discover -s pipeline/tests -p test_environment.py",
-    "publish": "node tools/publish.mjs"
+    "publish": "node tools/publish.mjs",
+    "qa:panel": "node tools/qa-panel.mjs",
+    "qa:courses": "node tools/qa-courses.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

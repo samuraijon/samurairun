@@ -6,12 +6,12 @@
  },
  "assets": [
   {
-   "url": "http://127.0.0.1:4173/assets/index-Bezpas5W.js",
+   "url": "http://127.0.0.1:4173/assets/index-vELsEZEL.js",
    "status": 200,
    "type": "text/javascript"
   },
   {
-   "url": "http://127.0.0.1:4173/assets/index-pmPkpPZc.css",
+   "url": "http://127.0.0.1:4173/assets/index-BaH0BMA7.css",
    "status": 200,
    "type": "text/css"
   }
@@ -38,9 +38,19 @@
    "visibility": "visible"
   },
   {
+   "id": "archive",
+   "height": 2880,
+   "textLength": 5168,
+   "heading": "Sixteen events,\ntwenty-four Saturdays.",
+   "headingVisible": true,
+   "opacity": 1,
+   "display": "block",
+   "visibility": "visible"
+  },
+  {
    "id": "open",
-   "height": 2159,
-   "textLength": 5152,
+   "height": 2176,
+   "textLength": 5258,
    "heading": "The data is public.\nIt is not open.",
    "headingVisible": true,
    "opacity": 1,
@@ -130,12 +140,12 @@
  ],
  "media": {
   "images": 0,
-  "svgs": 27,
-  "chartsWithGeometry": 27,
+  "svgs": 30,
+  "chartsWithGeometry": 30,
   "fontsStatus": "loaded"
  },
  "links": {
-  "total": 85,
+  "total": 86,
   "broken": []
  },
  "consoleErrors": [],

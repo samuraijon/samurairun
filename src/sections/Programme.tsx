@@ -186,7 +186,7 @@ export function Programme() {
   return (
     <Section
       id="programme"
-      index="10"
+      index="11"
       eyebrow="The programme"
       title={
         <>

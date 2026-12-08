@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 
 const LINKS = [
-  { id: "sample", label: "Real data" },
+  { id: "sample", label: "Sample" },
+  { id: "archive", label: "Archive 2025" },
   { id: "open", label: "Openness" },
   { id: "variables", label: "Variables" },
   { id: "terrain", label: "Terrain" },

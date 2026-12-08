@@ -955,3 +955,36 @@
     gap: 3px;
   }
 }
+
+/* ------------------------------------------------------------------ *
+ * Archive panel · finish-time ranges
+ * ------------------------------------------------------------------ */
+
+.rangeChart { display: grid; gap: 6px; margin: 4px 0 10px; }
+.rangeChart__axis {
+  display: flex; justify-content: space-between;
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 10px; color: rgba(26, 24, 21, 0.5);
+  padding-left: 96px; padding-right: 56px;
+}
+.rangeChart__row { display: grid; grid-template-columns: 88px 1fr 52px; align-items: center; gap: 8px; }
+.rangeChart__label {
+  font-size: 11px; color: rgba(26, 24, 21, 0.75);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.rangeChart__track {
+  position: relative; height: 10px;
+  background: rgba(26, 24, 21, 0.05); border-radius: 2px;
+}
+.rangeChart__band {
+  position: absolute; top: 2px; height: 6px;
+  background: rgba(42, 106, 99, 0.35); border-radius: 2px;
+}
+.rangeChart__median {
+  position: absolute; top: 0; width: 2px; height: 10px;
+  background: #d92b1f; border-radius: 1px; transform: translateX(-1px);
+}
+.rangeChart__value {
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 10.5px; color: rgba(26, 24, 21, 0.6); text-align: right;
+}

@@ -1,10 +1,10 @@
 {
  "registry": "data/provenance.json",
- "datasets": 10,
- "files": 48,
+ "datasets": 11,
+ "files": 50,
  "byOpenness": {
   "open": 3,
-  "needs-review": 7
+  "needs-review": 8
  },
  "coverage": [
   {
@@ -115,6 +115,11 @@
   {
    "id": "course-geometry-osm",
    "glob": "data/courses/**",
+   "files": 2
+  },
+  {
+   "id": "parkrun-archive-panel",
+   "glob": "data/real/*.json",
    "files": 1
   }
  ],

@@ -71,7 +71,7 @@ export function Open() {
   return (
     <Section
       id="open"
-      index="02"
+      index="03"
       eyebrow="Data access"
       title={
         <>
@@ -108,9 +108,11 @@ export function Open() {
             (section 01) is four archived results pages — three Brisbane events and one in Delft —
             reduced to aggregates and anonymised rows, with names, clubs and personal bests discarded
             at ingestion. Any wider set is read the same way: Internet Archive captures only, one
-            Saturday at a time, de-identified at ingestion (decision D-002). The 2025 harvest so far
-            stands at 14 events and 24 weeks — 12,688 de-identified rows — and that is a
-            cross-section, not a panel. None of it is published, and none of it appears on this site.
+            Saturday at a time, de-identified at ingestion (decision D-002). The 2025 harvest stands
+            at 16 events and 24 weeks — 12,688 de-identified rows — and that is a cross-section, not a
+            panel. Its <strong>aggregates</strong> are published in section 02, at k ≥ 10, with
+            coverage stated on every chart (decision D-005); its rows stay in the analysis
+            environment.
           </p>
           <div className="hr" />
           <div className="grid grid--2">
@@ -126,10 +128,10 @@ export function Open() {
               <div className="stat__label">What this phase uses</div>
               <p className="note" style={{ marginTop: 6 }}>
                 A de-identified harvest of archived pages: event, date, position, sex, age band, age
-                grade, time and cumulative run count, for 14 events and 24 weeks so far. With one to
+                grade, time and cumulative run count, for 16 events and 24 weeks so far. With one to
                 six weeks per event it is a cross-section, not a panel, and cannot carry the
-                within-panel return hazard. Individual rows never leave the analysis environment and
-                nothing from the harvest is published.
+                within-panel return hazard. Individual rows never leave the analysis environment;
+                only event-week aggregates, suppressed below ten, are published.
               </p>
             </div>
           </div>

@@ -97,7 +97,7 @@ export function Weather() {
   return (
     <Section
       id="weather"
-      index="05"
+      index="06"
       eyebrow="Weather"
       title={
         <>

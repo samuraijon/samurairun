@@ -30,9 +30,13 @@ list `tools/qa-qms.mjs` validates.
 | T8 | Return hazard conditions on fully observed windows | E1 | QP-08, WI-08 | Estimand table; sensitivity outputs | Design review (F-13) |
 | T9 | Every dataset carries source, licence, attribution and an openness tag | D-004 #4, `plan` §15.6 | QP-13, provenance policy | `data/provenance.json`; `qa/provenance.json` | `qa-provenance` |
 | T10 | No unregistered or restricted data reaches `src/` or a published figure | D-003, D-004 | QP-13, export guard | Coverage and leak report | `qa-provenance` |
+| T12 | Published real results are aggregates at k >= 10 with coverage stated | D-003, D-005, plan §15.11 | QP-11 | `data/real/panel-2025.json` `release_rules`; section 02 copy | `qa:panel` |
+| T13 | No course geometry is published unless it passes the 5 km band | plan §15.5 | QP-12 | `data/courses/index.json` verdicts | `qa:courses` |
 | T11 | Environmental covariates are computed by tested code, not merely inspected data | D-004 #4, `plan` §15.10 | QP-11, QP-13 | `pipeline/tests/test_environment.py` (22 offline tests) | `qa:environment` |
 | T9 | Off-panel attendance separated from stopping | E2 | WI-08 | `off_panel_runs` derivation and validation | Design review |
 | T10 | Weather clustered at country level, effective count reported | E3 | QP-08, WI-09 | Model output with effective clusters | Design review |
+| T12 | Published real results are aggregates at k >= 10 with coverage stated | D-003, D-005, plan §15.11 | QP-11 | `data/real/panel-2025.json` `release_rules`; section 02 copy | `qa:panel` |
+| T13 | No course geometry is published unless it passes the 5 km band | plan §15.5 | QP-12 | `data/courses/index.json` verdicts | `qa:courses` |
 | T11 | Within-person change uses age grade as primary | E4, E5 | QP-08, WI-09 | Specification and diagnostics | Design review |
 | T12 | Every published number rebuilt by a gate | D-004 #2 | QP-10, QP-13, WI-12 | Gate log with exit status | `qa-parkrun`, `qa-claims`, `qa-coverage` |
 | T13 | dataset_id → panel_id → release_id chain | QP-11 | WI-05, WI-13, QP-11 | `run_manifest.json`, bundle meta, site module | design review (F-13); planned gate qa-provenance |

@@ -74,7 +74,7 @@ export function People() {
   return (
     <Section
       id="people"
-      index="06"
+      index="07"
       eyebrow="People & place"
       title={
         <>

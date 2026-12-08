@@ -92,7 +92,7 @@ export function Retention() {
   return (
     <Section
       id="retention"
-      index="08"
+      index="09"
       eyebrow="Persistence"
       tone="dark"
       title={

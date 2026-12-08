@@ -21,7 +21,7 @@ import zlib from "node:zlib";
 import { execFileSync } from "node:child_process";
 
 const BASE = process.argv[2] ?? "http://127.0.0.1:4173/";
-const SECTIONS = ["top", "sample", "open", "variables", "terrain", "weather", "people", "benchmark", "retention", "model", "programme"];
+const SECTIONS = ["top", "sample", "archive", "open", "variables", "terrain", "weather", "people", "benchmark", "retention", "model", "programme"];
 
 const libDir = path.join(os.tmpdir(), "al2023", "lib");
 if (!fs.existsSync(libDir)) {

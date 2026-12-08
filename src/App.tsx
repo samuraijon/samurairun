@@ -2,6 +2,7 @@ import { Nav } from "./components/Nav";
 import { Hero } from "./sections/Hero";
 import { Open } from "./sections/Open";
 import { Sample } from "./sections/Sample";
+import { Archive } from "./sections/Archive";
 import { Variables } from "./sections/Variables";
 import { Terrain } from "./sections/Terrain";
 import { Weather } from "./sections/Weather";
@@ -21,8 +22,8 @@ function Footer() {
             <div className="footer__title">Samurai Run</div>
             <p>
               An independent research platform for the study of free, weekly, mass-participation
-              running. Not affiliated with parkrun. No parkrun data is stored, scraped or
-              redistributed here.
+              running. Not affiliated with parkrun. The live parkrun site is never requested;
+              real figures come from Internet Archive captures, reduced to aggregates only.
             </p>
             <p style={{ marginTop: 10 }}>
               Most charts are computed in the browser from a seeded simulation of{" "}
@@ -78,6 +79,7 @@ export default function App() {
       <main>
         <Hero />
       <Sample />
+        <Archive />
         <Open />
         <Variables />
         <Terrain />

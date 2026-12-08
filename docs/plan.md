@@ -615,7 +615,7 @@ halves are specified here so this document remains the single source of truth.
 | Posture | Content | Status |
 |---|---|---|
 | **A — open only** | OSM (ODbL), Copernicus DEM, Open-Meteo (CC-BY), ONS/ABS/ACS/IMD (OGL and equivalents) | **in force** |
-| B — archive-only expansion | Wayback captures of parkrun pages, aggregates only, every dataset tagged `needs-review` | requires owner sign-off |
+| B — archive-only expansion | Wayback captures of parkrun pages, aggregates only, every dataset tagged `needs-review` | **authorised by owner 2026-12-08 (D-005), executed** |
 | C — Research Board | Anonymised registration/participation extract under a data-use agreement | submit when the Board reopens |
 
 No posture authorises a request to a parkrun host, CAPTCHA solving, Save Page Now,
@@ -731,9 +731,12 @@ The existing gates are unchanged: `qa-qms`, `qa-claims`, `qa-coverage`,
 
 ### 15.9 What remains gated
 
-Results data (posture B or C), publication of OSM-derived geometry under ODbL
-(`REG-02` L7 currently states none is published), the repository licence, and any
-claim on the site that asserts a figure is real rather than simulated.
+Publication of OSM-derived geometry under ODbL (`REG-02` L7 currently states none is
+published — no candidate has passed §15.5 yet, so nothing changed), the repository
+licence, and any claim on the site that asserts a figure is real when it is simulated.
+Results acquisition itself is no longer gated: posture B was authorised on
+2026-12-08 and executed (§15.11). Person-level rows remain unpublished, and no
+request is ever made to a parkrun host.
 
 ### 15.10 Defects found by the tests, and what changed
 
@@ -755,6 +758,47 @@ sign flip across sunrise; the fixed-offset and DST conversions on specific
 Saturdays; `mark_unavailable` firing and not firing; sunrise < solar noon <
 sunset, daylight duration versus the interval, and start-hour elevation sign in
 the committed files; and exactly 52 Saturday rows per year.
+
+### 15.11 Decision D-005 — archived results and course geometry, executed
+
+Owner instruction, 2026-12-08: *"the results scraping you need to do on internet archive
+like previously … course geometry … include them … update the site so the page shows
+populated real data and new analyses."* That authorises posture B for the archive route
+and asks for geometry. Both were executed the same day.
+
+**Publication rule.** Event-week aggregates only, suppressed below k = 10, with captured
+weeks stated on every figure; rows never leave the analysis environment; every published
+dataset carries `needs-review` until the redistribution question is settled. The rule is
+enforced in code (`data/real/panel-2025.json`'s `release_rules`, checked by `qa:panel`),
+not in prose.
+
+**Results harvest, executed.** 16 events, 24 event-weeks, 12,688 de-identified rows from
+Internet Archive captures, retrieved 2026-12-07/08. `pipeline/src/panel.py` reduces them to
+`data/real/panel-2025.json`; completeness is checked against each page's own finisher count
+(> 2 % disagreement marks the capture unusable). One harvest defect was found and handled:
+St Peters filed two weeks' rows under a single event number, so rows are grouped by date.
+
+**What the panel can support.** 24 of 832 possible event-weeks (2.9 %), three events with
+three or more weeks. Field sizes, finish-time quantiles, first-timer/PB/sex shares, and a
+descriptive field-size vs median-time correlation are publishable. Within-panel return
+hazards, season trends, and anything about the 808 unarchived event-weeks are not.
+
+**Course geometry, executed.** `pipeline/src/geometry.py` runs rung 1 (OSM route relations)
+for all 16 events. Five relations were found and measured: Kingston 6,713 m (open path,
+239 m gap), Brockwell 3,296 m (open path, 460 m gap), Hackney Marshes 6,080 m (member ways
+disjoint by 919 m), Finsbury matched *Highbury Fields* parkrun rather than the event, and
+the Delftse Hout loop (2.66 km) fails the 2-lap check at 5.32 km. Eleven events have no
+parkrun relation within 2.5 km. Nothing passes the 5 km ± 2 % band, so **no GPX is
+published** and `REG-02` L7 is unchanged; every verdict is recorded in
+`data/courses/index.json`. Rung 2 (map-matching to a validated trace) is not implemented,
+which is the honest reason geometry is still absent rather than a claim that no mapping
+exists.
+
+**Site change.** New section 02 ("Archive 2025") renders six real panels — field size per
+captured Saturday, finish-time p10–median–p90 by event, first-timer/PB/sex shares, coverage
+and exclusions, and the ERA5 temperature and start-hour solar-elevation joins for London
+and Brisbane. The Openness section's previous sentence that "none of it appears on this
+site" was false the moment this shipped and was corrected in the same commit.
 
 ---
 

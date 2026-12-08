@@ -105,7 +105,7 @@ export function Variables() {
   return (
     <Section
       id="variables"
-      index="03"
+      index="04"
       eyebrow="The parameter space"
       title={
         <>

@@ -170,7 +170,7 @@ export function Model() {
   return (
     <Section
       id="model"
-      index="09"
+      index="10"
       eyebrow="Prediction"
       title={
         <>

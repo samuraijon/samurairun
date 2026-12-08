@@ -35,6 +35,8 @@ if (!capture("git", ["check-ignore", salt])) {
 if (!skipChecks) {
   run("node", ["tools/qa-qms.mjs"]);
   run("node", ["tools/qa-claims.mjs"]);
+  run("node", ["tools/qa-panel.mjs"]);
+  run("node", ["tools/qa-courses.mjs"]);
 }
 
 /* 3 — commit */
