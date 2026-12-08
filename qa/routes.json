@@ -1,0 +1,99 @@
+{
+ "url": "http://127.0.0.1:4173/",
+ "status": 200,
+ "routes": [
+  "top",
+  "sample",
+  "open",
+  "variables",
+  "terrain",
+  "weather",
+  "people",
+  "benchmark",
+  "retention",
+  "model",
+  "programme"
+ ],
+ "routeResults": [
+  {
+   "route": "#top",
+   "found": true,
+   "height": 900,
+   "textLength": 558
+  },
+  {
+   "route": "#sample",
+   "found": true,
+   "height": 2791,
+   "textLength": 4552
+  },
+  {
+   "route": "#open",
+   "found": true,
+   "height": 2117,
+   "textLength": 5152
+  },
+  {
+   "route": "#variables",
+   "found": true,
+   "height": 2121,
+   "textLength": 2643
+  },
+  {
+   "route": "#terrain",
+   "found": true,
+   "height": 2820,
+   "textLength": 7120
+  },
+  {
+   "route": "#weather",
+   "found": true,
+   "height": 2951,
+   "textLength": 3498
+  },
+  {
+   "route": "#people",
+   "found": true,
+   "height": 2008,
+   "textLength": 3384
+  },
+  {
+   "route": "#benchmark",
+   "found": true,
+   "height": 2434,
+   "textLength": 4229
+  },
+  {
+   "route": "#retention",
+   "found": true,
+   "height": 2327,
+   "textLength": 3025
+  },
+  {
+   "route": "#model",
+   "found": true,
+   "height": 2043,
+   "textLength": 3196
+  },
+  {
+   "route": "#programme",
+   "found": true,
+   "height": 6713,
+   "textLength": 25012
+  }
+ ],
+ "missingTargets": [],
+ "emptySections": [],
+ "content": {
+  "harvest count 14 events": true,
+  "harvest weeks 24": true,
+  "harvest rows 12,688": true,
+  "cross-section not a panel": true,
+  "nothing published": true,
+  "stpeters loss disclosed": true,
+  "no published-panel claim": true
+ },
+ "consoleErrors": [],
+ "failedRequests": [],
+ "failures": []
+}
