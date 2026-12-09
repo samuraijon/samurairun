@@ -40,8 +40,8 @@ prediction product:
 | Feature count | 52 (after one-hot encoding) |
 
 No weather covariate is used: only three captured weeks join the ERA5 panel. (The current
-census has 56 joined weeks; that benchmark still refuses to fit because 46 events contribute
-too few repeated weeks for grouped validation.)
+census has 164 joined weeks; that benchmark still refuses to fit because most of the 46
+multi-week events contribute too few repeated weeks for grouped validation.)
 
 ## 3. Task A — finish-time distribution
 

@@ -7,6 +7,7 @@ terminal-unavailable. 360 events yield a usable week; 419 event-weeks across 13 
 years (2012–2026) and 18 countries; 92,217 finishers; 164 weather-joined weeks; 7 weeks
 with an archived volunteer-role count (104 roles). A separate not-held layer covers 864 Saturdays
 without a held event in 75 archived event histories; it is not a count of confirmed cancellations.
+An aggregate name-key table counts 5,989 keys at two or more events; it is not a count of people.
 **Companion:** the paper at `#/`, the tables at `#/data`, the methods at `#/methods`.
 
 ## 1. Purpose
@@ -35,11 +36,13 @@ content.
   coverage, rank correlations, repeat aggregates and activity volume.
 - `data/census/not-held.json`: Saturdays with no held event in an archived event history,
   with daily weather context. The state is not-held, not a confirmed cancellation.
+- `data/census/linkage.json`: aggregate cross-event name-key counts and event pairs. No key
+  or person trajectory.
 - The acquisition and analysis code that rebuilds the artefacts.
 
 T0 is public. Derived aggregates and the paper text are released under CC BY 4.0. Code
-carries the repository's licence. Weather is ERA5 via Open-Meteo, CC BY 4.0, and is cited
-where used.
+carries the repository's licence. Event-week weather is ERA5 via Open-Meteo, CC BY 4.0.
+The not-held audit uses daily NASA POWER / MERRA-2. Both are cited where used.
 
 ### T1 — controlled de-identified rows
 
@@ -102,14 +105,14 @@ silently converted into an empty event.
 - **Postcode and deprivation.** Results pages carry no postcode and no residence. An event
   location is not a runner's neighbourhood. Area-level inference would require a separate,
   approved linkage, not a guess.
-- **Causal weather effects.** Only two events have three or more weather-joined weeks
-  (seven weeks in total). The pre-registered within-event model is not estimable, so no
-  environmental coefficient is published.
+- **Causal weather effects.** Only 11 weather-joined weeks across 3 events qualify for
+  the pre-registered within-event model. It is not estimable, so no environmental
+  coefficient is published. The not-held comparison is descriptive, not causal.
 - **GDP or monetary value.** Finisher-hours are physical activity, not additional output. A
   valuation needs local participation denominators, travel and substitution behaviour, and
   an agreed protocol; the archive contains none of these.
-- **Individual prediction.** The repeat analysis uses a pseudonymous name key within an
-  event. It supports aggregate descriptions, not forecasts about a person.
+- **Individual prediction.** The repeat and cross-event analyses use a pseudonymous name
+  key. They support aggregate descriptions, not forecasts about a person or verified travel.
 - **National representativeness.** The census is a measurement of what the archive kept. It
   is not a random sample of parkrun, and capture is concentrated in the United Kingdom.
 - **A full annual panel.** Most frame events have no usable capture, and repeated events

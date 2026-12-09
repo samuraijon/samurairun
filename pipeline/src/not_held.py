@@ -174,6 +174,7 @@ def main() -> int:
                         "event": slug,
                         "name": frame[slug]["name"],
                         "date": day.isoformat(),
+                        "state": "not-held",
                         **{k: row.get(k) for k in ("temperature_c", "precipitation_mm", "wind_kmh")},
                     }
                 )

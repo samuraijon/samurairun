@@ -22,6 +22,7 @@ if (s.not_held_share < 0 || s.not_held_share > 1) fail("share out of range");
 
 for (const row of weeks) {
   if (!row.event || !/^\d{4}-\d{2}-\d{2}$/.test(row.date)) fail("missing event or date");
+  if (row.state !== "not-held") fail(`${row.event} ${row.date}: wrong state`);
   if (new Date(row.date + "T00:00:00Z").getUTCDay() !== 6) fail(`${row.event} ${row.date}: not a Saturday`);
   for (const key of ["club", "runner", "barcode", "k"]) {
     if (key in row) fail(`${row.event} ${row.date}: individual field ${key} leaked`);

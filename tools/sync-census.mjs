@@ -12,6 +12,7 @@ const files = [
   "other-archive-weeks.json",
   "volunteers-summary.json",
   "not-held.json",
+  "linkage.json",
 ];
 await mkdir("public/census", { recursive: true });
 for (const file of files) {

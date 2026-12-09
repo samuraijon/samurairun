@@ -61,10 +61,28 @@ The analysis unit. One row per event per held Saturday.
 | `p10_time_s`, `p90_time_s` | float | s | Deciles of the finish-time distribution. |
 | `mean_age_grade` | float | % | Mean age-graded score, where available. |
 
-## 4. `weather`
+## 4. `not_held_week`
+
+A Saturday inside an event's archived history with no held-event row. It is a
+state, not an outcome, and not automatically a cancellation.
+
+| Column | Type | Unit | Definition |
+|---|---|---|---|
+| `event`, `name` | key / string | — | Event slug and display name. |
+| `date` | date | — | Saturday with no held event on the archived history page. |
+| `state` | category | — | `not-held`. The page gives no reason, so no cancellation or weather label is assigned. |
+| `temperature_c` | float | °C | Daily mean from NASA POWER / MERRA-2 at the event coordinate; blank if no join. |
+| `precipitation_mm` | float | mm | Daily total from the same source; blank if no join. |
+| `wind_kmh` | float | km/h | Daily 10 m wind speed from the same source; blank if no join. |
+
+The COVID-19 suspension, 21 March 2020 to 24 July 2021, is stored as
+`suspension`, not `not-held`, and is excluded from the weather comparison.
+
+## 5. `weather`
 
 Joined from ERA5/ERA5-Land at the event coordinate, sampled to the start window
-(08:30–10:30 local by default).
+(08:30–10:30 local by default). This table does not hold the not-held audit
+weather; that uses daily NASA POWER / MERRA-2.
 
 | Column | Type | Unit | Definition |
 |---|---|---|---|
@@ -77,7 +95,7 @@ Joined from ERA5/ERA5-Land at the event coordinate, sampled to the start window
 | `temp_anom_7d` | float | °C | Departure from the 1991–2020 weekly normal. |
 | `snow_depth_m` | float | m | Snow depth at the grid cell. |
 
-## 5. `catchment`
+## 6. `catchment`
 
 Small-area joins (ONS LSOA/Output Area, ABS SA2, US tract), area-weighted to a
 3 km buffer around the start.
@@ -92,7 +110,7 @@ Small-area joins (ONS LSOA/Output Area, ABS SA2, US tract), area-weighted to a
 | `woodland_share`, `water_share` | float | 0–1 | Land-cover shares; replication targets for the green/blue-space finding. |
 | `travel_time_min` | float | min | Modelled travel time from catchment centroid to the start. |
 
-## 6. `runner_appearance` (restricted)
+## 7. `runner_appearance` (restricted)
 
 Available only under an approved data-use agreement. Never exported to the site.
 
@@ -110,7 +128,25 @@ Available only under an approved data-use agreement. Never exported to the site.
 
 ---
 
-## 7. Suppression and release rules
+## 8. `linkage_aggregate`
+
+Public counts from the salted name key. No key, row pair or trajectory is
+published.
+
+| Column | Type | Unit | Definition |
+|---|---|---|---|
+| `rows` | integer | count | De-identified finisher rows in the harvest. |
+| `keys` | integer | count | Distinct salted name keys. |
+| `keys_multi_event` | integer | count | Keys recorded at two or more events. |
+| `share_multi_event` | float | 0–1 | `keys_multi_event / keys`. |
+| `max_events_for_one_key` | integer | count | Largest event count for one key. |
+| `pairs` | integer | count | Distinct event pairs joined by at least one key. |
+| `top_pairs` | list | — | Event pairs and key counts only; no person field. |
+
+A repeated key is a repeated recorded name, not a verified person. Common names
+collide and a name change breaks the link.
+
+## 9. Suppression and release rules
 
 - Minimum cell count **k = 10**. Any published cross-tab containing a cell below
   k is suppressed, not rounded.

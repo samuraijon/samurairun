@@ -298,7 +298,7 @@ function Footer({ coverage }: { coverage: Figures["coverage"] }) {
         {int(coverage.totals.events_with_captures)}/{int(coverage.totals.events_frame)} events
       </div>
       <div>
-        Weather: ERA5 via Open-Meteo (CC-BY 4.0). Photographs are illustrative and individually
+        Weather: ERA5 via Open-Meteo; not-held audit: NASA POWER. Photographs are illustrative and individually
         credited. <a href="#/credits">Image credits</a> · <a href="#/data">Data</a> ·{" "}
         <a href="#/explore">Explore</a> · <a href="#/methods">Methods</a> ·{" "}
         <a href="#/open">Open data</a>.
@@ -1617,7 +1617,17 @@ type NotHeld = {
   };
   conditions: { condition: string; held_n: number; held_rate: number | null; not_held_n: number; not_held_rate: number | null }[];
   by_month: Record<string, { held: number; not_held: number }>;
-  weeks: { event: string; name: string; date: string; temperature_c: number | null; precipitation_mm: number | null; wind_kmh: number | null }[];
+  weeks: { event: string; name: string; date: string; state: string; temperature_c: number | null; precipitation_mm: number | null; wind_kmh: number | null }[];
+};
+
+type Linkage = {
+  rows: number;
+  keys: number;
+  keys_multi_event: number;
+  share_multi_event: number;
+  max_events_for_one_key: number;
+  pairs: number;
+  note: string;
 };
 
 type RecoveryWeek = {
@@ -1645,6 +1655,7 @@ export function DataPage({
   const recoveries = useJson<RecoveryWeek[]>("other-archive-weeks.json");
   const volunteerInfo = useJson<VolunteerSummary>("volunteers-summary.json");
   const notHeld = useJson<NotHeld>("not-held.json");
+  const linkage = useJson<Linkage>("linkage.json");
   const countries = useMemo(() => ["all", ...Array.from(new Set(weeks.map((w) => w.country))).sort()], [weeks]);
   const filtered = country === "all" ? weeks : weeks.filter((w) => w.country === country);
   const columns = ["event", "country", "year", "date", "route_version", "finishers", "volunteers", "volunteer_ratio", "median_min", "p10_min", "p90_min", "apparent_temperature_c", "wind_kmh", "sunrise", "daylight_hours"];
@@ -1817,7 +1828,7 @@ export function DataPage({
                 </tbody>
               </table>
             </div>
-            <button onClick={() => download("not-held-weeks.csv", toCsv(notHeld.data!.weeks as unknown as Record<string, unknown>[], ["event", "name", "date", "temperature_c", "precipitation_mm", "wind_kmh"]))}>
+            <button onClick={() => download("not-held-weeks.csv", toCsv(notHeld.data!.weeks as unknown as Record<string, unknown>[], ["event", "name", "date", "state", "temperature_c", "precipitation_mm", "wind_kmh"]))}>
               Download not-held weeks CSV · {int(notHeld.data.summary.not_held_weeks)}
             </button>
             <p className="census-note">
@@ -1826,8 +1837,38 @@ export function DataPage({
               not-held, and winter has more not-held weeks. The archive page gives no reason.
             </p>
           </>
+        ) : notHeld.error ? (
+          <p className="census-note">Not-held weeks are unavailable: {notHeld.error}</p>
         ) : (
-          <p className="census-note">Not-held weeks have not been built in this release.</p>
+          <p className="census-note">Loading not-held weeks…</p>
+        )}
+      </section>
+
+      <section>
+        <h2>Repeated names across events</h2>
+        <p>
+          The census keeps a salted hash of each recorded name, so it can count a name that
+          appears again without publishing the name. That key is not a person identifier.
+        </p>
+        {linkage.data ? (
+          <>
+            <p>
+              {int(linkage.data.keys_multi_event)} of {int(linkage.data.keys)} name keys ({" "}
+              {(linkage.data.share_multi_event * 100).toFixed(1)}%) appear at two or more events,
+              with a maximum of {int(linkage.data.max_events_for_one_key)} events for one key.{" "}
+              These are {int(linkage.data.pairs)} event pairs. The same key can join a return or a
+              visit, but a common name collides and a name change breaks the link. Treat the count
+              as repeated recorded names, not as verified people or travel.
+            </p>
+            <p className="census-note">
+              Source: {int(linkage.data.rows)} de-identified finisher rows. No key, pair or person
+              trajectory is published.
+            </p>
+          </>
+        ) : linkage.error ? (
+          <p className="census-note">The linkage aggregate is unavailable: {linkage.error}</p>
+        ) : (
+          <p className="census-note">Loading the linkage aggregate…</p>
         )}
       </section>
 
@@ -2172,6 +2213,12 @@ export function MethodsPage({ coverage }: { coverage: Figures["coverage"] }) {
         solar elevation are computed locally from coordinates and time zone. No hourly series is
         retained or published.
       </p>
+      <p>
+        A separate held/not-held audit reads archived event-history pages. A Saturday inside an
+        event's archived history with no row is marked not-held, not cancellation: the page gives
+        no reason. Its daily weather uses NASA POWER reanalysis at the event coordinate, not the
+        race-window ERA5 panel. Held and not-held weeks are compared descriptively.
+      </p>
       <h2>5. Analysis</h2>
       <p>
         The pre-registered primary estimand is the within-event association between apparent
@@ -2183,14 +2230,21 @@ export function MethodsPage({ coverage }: { coverage: Figures["coverage"] }) {
       </p>
       <h2>6. Secondary analyses</h2>
       <p>
-        Three descriptive analyses are added without changing the primary estimand. Rank
+        Four descriptive analyses are added without changing the primary estimand. Rank
         correlations are Spearman coefficients over pairwise complete event-weeks, with
         Benjamini-Hochberg control across every pair that clears 30 shared weeks. Repeat
         appearances use the salted name key within an event, publish only aggregate counts and
         paired changes, and are reported for events with at least two captured weeks. Activity
         volume sums published finisher times within the captured weeks and converts them to hours
-        and 5 km finisher-kilometres. None of the three is a causal estimate, and none is used to
-        replace the refused primary model.
+        and 5 km finisher-kilometres. A cross-event count uses the same salted name key, but only
+        as an aggregate of repeated recorded names: common names collide and a name change breaks
+        the link. None of these is a causal estimate, and none replaces the refused primary model.
+      </p>
+      <p>
+        A prediction benchmark was run and rejected. On the grouped finish-time task, gradient
+        boosting was worse than a linear baseline, and the temperature model was not estimable.
+        The release publishes no per-runner prediction, attendance forecast or extrapolated map.
+        The negative result is kept in the model card and prediction note.
       </p>
       <h2>7. Gates</h2>
       <p>
@@ -2231,14 +2285,18 @@ export function OpenDataPage({ coverage }: { coverage: Figures["coverage"] }) {
         table at k ≥ 10: {int(c.event_weeks)} rows, {int(c.events_with_captures)} captured events
         and {int(c.rows)} finishers, with no person-level field. The frame, the per-event verdicts
         and the coverage audit are published so a reader can see what was reached, what was
-        refused and what simply had no capture.
+        refused and what simply had no capture. A separate not-held table records Saturdays with
+        no held event in an archived event history. It is not a count of confirmed cancellations.
+        An aggregate cross-event table counts repeated name keys; it contains no key or person
+        trajectory.
       </p>
 
       <h2>2. The release tiers</h2>
       <ul className="census-tier-list">
         <li>
           <strong>T0 · open aggregates.</strong> Event-week and event tables at k ≥ 10, plot-ready
-          series, coverage and verdicts, paper text and code. This is the public release.
+          series, coverage and verdicts, not-held weeks and aggregate name-key counts, paper text
+          and code. This is the public release.
         </li>
         <li>
           <strong>T1 · controlled de-identified rows.</strong> The finisher-level table without
@@ -2260,8 +2318,9 @@ export function OpenDataPage({ coverage }: { coverage: Figures["coverage"] }) {
       <h2>3. Licence and provenance</h2>
       <p>
         Derived aggregates and the paper text are released under CC BY 4.0; code carries the
-        repository's licence. Weather is ERA5 via Open-Meteo, CC BY 4.0, and is cited in every
-        figure that uses it. Photographs are individually credited with their licence on the{" "}
+        repository's licence. Weather for the event-week panel is ERA5 via Open-Meteo, CC BY 4.0;
+        the not-held audit uses daily NASA POWER / MERRA-2. Both are cited where used.
+        Photographs are individually credited with their licence on the{" "}
         <a href="#/credits">credits page</a>. parkrun names and marks remain parkrun's; nothing
         here grants a right to reproduce parkrun content.
       </p>
@@ -2299,7 +2358,8 @@ export function OpenDataPage({ coverage }: { coverage: Figures["coverage"] }) {
         </li>
         <li>
           <strong>No individual prediction or representativeness claim.</strong> The census is a
-          measurement of what the archive kept, not a national sample of parkrun.
+          measurement of what the archive kept, not a national sample of parkrun. Repeated name
+          keys are aggregate evidence, not verified people.
         </li>
       </ul>
 
