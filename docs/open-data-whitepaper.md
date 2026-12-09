@@ -5,7 +5,8 @@
 2,113 answered (625 with at least one listed capture, 1,488 with no captures) and 317
 terminal-unavailable. 360 events yield a usable week; 419 event-weeks across 13 captured
 years (2012–2026) and 18 countries; 92,217 finishers; 164 weather-joined weeks; 7 weeks
-with an archived volunteer-role count (104 roles).
+with an archived volunteer-role count (104 roles). A separate not-held layer covers 864 Saturdays
+without a held event in 75 archived event histories; it is not a count of confirmed cancellations.
 **Companion:** the paper at `#/`, the tables at `#/data`, the methods at `#/methods`.
 
 ## 1. Purpose
@@ -32,6 +33,8 @@ content.
   count and coverage.
 - `data/census/coverage.json` and `data/census/figures.json`: totals, concentration,
   coverage, rank correlations, repeat aggregates and activity volume.
+- `data/census/not-held.json`: Saturdays with no held event in an archived event history,
+  with daily weather context. The state is not-held, not a confirmed cancellation.
 - The acquisition and analysis code that rebuilds the artefacts.
 
 T0 is public. Derived aggregates and the paper text are released under CC BY 4.0. Code

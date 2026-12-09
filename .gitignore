@@ -27,3 +27,5 @@ public/routes/
 qa/shots/
 /freebuff-sites-build/
 samurairun.bundle
+
+data/census/notheld-*/

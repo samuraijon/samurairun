@@ -1599,6 +1599,27 @@ type OtherArchiveSummary = {
   note: string;
 };
 
+type NotHeld = {
+  summary: {
+    events: number;
+    history_weeks: number;
+    held_weeks: number;
+    not_held_weeks: number;
+    suspension_weeks: number;
+    not_held_share: number;
+    weather_joined_held: number;
+    weather_joined_not_held: number;
+    note: string;
+  };
+  means: {
+    held: Record<string, number | null>;
+    not_held: Record<string, number | null>;
+  };
+  conditions: { condition: string; held_n: number; held_rate: number | null; not_held_n: number; not_held_rate: number | null }[];
+  by_month: Record<string, { held: number; not_held: number }>;
+  weeks: { event: string; name: string; date: string; temperature_c: number | null; precipitation_mm: number | null; wind_kmh: number | null }[];
+};
+
 type RecoveryWeek = {
   event: string;
   name: string;
@@ -1623,6 +1644,7 @@ export function DataPage({
   const otherArchives = useJson<OtherArchiveSummary>("other-archives-summary.json");
   const recoveries = useJson<RecoveryWeek[]>("other-archive-weeks.json");
   const volunteerInfo = useJson<VolunteerSummary>("volunteers-summary.json");
+  const notHeld = useJson<NotHeld>("not-held.json");
   const countries = useMemo(() => ["all", ...Array.from(new Set(weeks.map((w) => w.country))).sort()], [weeks]);
   const filtered = country === "all" ? weeks : weeks.filter((w) => w.country === country);
   const columns = ["event", "country", "year", "date", "route_version", "finishers", "volunteers", "volunteer_ratio", "median_min", "p10_min", "p90_min", "apparent_temperature_c", "wind_kmh", "sunrise", "daylight_hours"];
@@ -1752,6 +1774,61 @@ export function DataPage({
             ? `${int(volunteerInfo.data.weeks_with_volunteers)} of ${int(volunteerInfo.data.published_weeks)} published weeks; ${int(volunteerInfo.data.history_volunteer_roles_all_events)} roles across ${int(volunteerInfo.data.events_with_history_capture)} archived event histories.`
             : "Volunteer summary is not in this build."}
         </p>
+      </section>
+
+      <section>
+        <h2>Cancellations and not-held weeks</h2>
+        <p>
+          A Saturday inside an archived event history with no row is a week when the event did
+          not run. The page does not give the reason, so these are <strong>not-held</strong>{" "}
+          weeks, not confirmed cancellations. They are not zero-attendance weeks.
+        </p>
+        {notHeld.data ? (
+          <>
+            <p>
+              {int(notHeld.data.summary.not_held_weeks)} of{" "}
+              {int(notHeld.data.summary.held_weeks + notHeld.data.summary.not_held_weeks)}{" "}
+              Saturdays ({(notHeld.data.summary.not_held_share * 100).toFixed(1)}%) were not held
+              across {int(notHeld.data.summary.events)} archived histories.{" "}
+              {int(notHeld.data.summary.suspension_weeks)} further weeks are the global COVID-19
+              suspension and are excluded from the comparison.
+            </p>
+            <div className="census-table-wrap">
+              <table>
+                <thead><tr><th>weather</th><th>held (weather-joined)</th><th>not-held Saturdays</th></tr></thead>
+                <tbody>
+                  <tr><td>mean temperature (°C)</td><td className="num">{one(notHeld.data.means.held.temperature_c, 1)}</td><td className="num">{one(notHeld.data.means.not_held.temperature_c, 1)}</td></tr>
+                  <tr><td>mean precipitation (mm)</td><td className="num">{one(notHeld.data.means.held.precipitation_mm, 2)}</td><td className="num">{one(notHeld.data.means.not_held.precipitation_mm, 2)}</td></tr>
+                  <tr><td>mean wind (km/h)</td><td className="num">{one(notHeld.data.means.held.wind_kmh, 1)}</td><td className="num">{one(notHeld.data.means.not_held.wind_kmh, 1)}</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="census-table-wrap">
+              <table>
+                <thead><tr><th>condition</th><th>held rate</th><th>not-held rate</th></tr></thead>
+                <tbody>
+                  {notHeld.data.conditions.map((row) => (
+                    <tr key={row.condition}>
+                      <td>{row.condition.replace(/_/g, " ")}</td>
+                      <td className="num">{row.held_rate === null ? "—" : `${(row.held_rate * 100).toFixed(1)}%`}</td>
+                      <td className="num">{row.not_held_rate === null ? "—" : `${(row.not_held_rate * 100).toFixed(1)}%`}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <button onClick={() => download("not-held-weeks.csv", toCsv(notHeld.data!.weeks as unknown as Record<string, unknown>[], ["event", "name", "date", "temperature_c", "precipitation_mm", "wind_kmh"]))}>
+              Download not-held weeks CSV · {int(notHeld.data.summary.not_held_weeks)}
+            </button>
+            <p className="census-note">
+              Weather is daily NASA POWER reanalysis at the event coordinate. The pattern is
+              descriptive, not causal: wetter, colder and windier Saturdays are more often
+              not-held, and winter has more not-held weeks. The archive page gives no reason.
+            </p>
+          </>
+        ) : (
+          <p className="census-note">Not-held weeks have not been built in this release.</p>
+        )}
       </section>
 
       <section>

@@ -1,0 +1,153 @@
+{
+ "generated": "2026-12-09",
+ "source": "de-identified harvest rows; salted name key",
+ "rows": 92217,
+ "keys": 81151,
+ "keys_multi_event": 5989,
+ "share_multi_event": 0.0738,
+ "max_events_for_one_key": 36,
+ "pairs": 4432,
+ "top_pairs": [
+  {
+   "events": [
+    "alexandra",
+    "stretford"
+   ],
+   "keys": 26
+  },
+  {
+   "events": [
+    "frimleylodge",
+    "rushmoor"
+   ],
+   "keys": 23
+  },
+  {
+   "events": [
+    "southtoowoomba",
+    "toowoomba"
+   ],
+   "keys": 20
+  },
+  {
+   "events": [
+    "arrowvalley",
+    "worcester"
+   ],
+   "keys": 18
+  },
+  {
+   "events": [
+    "horsham",
+    "ifieldmillpond"
+   ],
+   "keys": 17
+  },
+  {
+   "events": [
+    "mallingrec",
+    "seafordbeach"
+   ],
+   "keys": 16
+  },
+  {
+   "events": [
+    "brockenhurst",
+    "lymingtonwoodside"
+   ],
+   "keys": 16
+  },
+  {
+   "events": [
+    "peacehaven",
+    "seafordbeach"
+   ],
+   "keys": 16
+  },
+  {
+   "events": [
+    "leeonthesolent",
+    "meonvalleytrailwickham"
+   ],
+   "keys": 16
+  },
+  {
+   "events": [
+    "battersea",
+    "wimbledon"
+   ],
+   "keys": 15
+  },
+  {
+   "events": [
+    "bedford",
+    "greatdenham"
+   ],
+   "keys": 15
+  },
+  {
+   "events": [
+    "southmanchester",
+    "stretford"
+   ],
+   "keys": 15
+  },
+  {
+   "events": [
+    "albertmelbourne",
+    "karkarook"
+   ],
+   "keys": 14
+  },
+  {
+   "events": [
+    "holyrood",
+    "portobello"
+   ],
+   "keys": 14
+  },
+  {
+   "events": [
+    "fareham",
+    "meonvalleytrailwickham"
+   ],
+   "keys": 13
+  },
+  {
+   "events": [
+    "albertmelbourne",
+    "thepharlaptrack"
+   ],
+   "keys": 13
+  },
+  {
+   "events": [
+    "albertmelbourne",
+    "altonabeach"
+   ],
+   "keys": 12
+  },
+  {
+   "events": [
+    "burleygriffin",
+    "mountainslie"
+   ],
+   "keys": 12
+  },
+  {
+   "events": [
+    "auburnbotanicgardens",
+    "parramatta"
+   ],
+   "keys": 11
+  },
+  {
+   "events": [
+    "bracknell",
+    "dintonpastures"
+   ],
+   "keys": 11
+  }
+ ],
+ "note": "A repeated name key is not a verified person. Common names collide and a name change breaks the link. No key or person trajectory is published."
+}

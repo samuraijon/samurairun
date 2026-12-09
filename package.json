@@ -16,6 +16,7 @@
     "qa:panel": "node tools/qa-panel.mjs",
     "qa:other-archives": "node tools/qa-other-archives.mjs",
     "qa:volunteers": "node tools/qa-volunteers.mjs",
+    "qa:not-held": "node tools/qa-not-held.mjs",
     "qa:courses": "node tools/qa-courses.mjs",
     "qa:routes-census": "node tools/qa-routes-census.mjs",
     "places": "PYTHONPATH=pipeline python3 -m src.place",
