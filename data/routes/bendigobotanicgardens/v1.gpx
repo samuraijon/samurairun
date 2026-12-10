@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>bendigobotanicgardens parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20230303020713; map id 1ONAud57Rf01qkQ4N64RF9fAJBu0ebnDZ. Measured 4932 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1ONAud57Rf01qkQ4N64RF9fAJBu0ebnDZ. Source: https://web.archive.org/web/20230303020713id_/https://www.parkrun.com.au/bendigobotanicgardens/course/</desc>
+    <time>2026-12-10T18:57:56Z</time>
+  </metadata>
+  <trk>
+    <name>bendigobotanicgardens v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="-36.7256250" lon="144.3056560"/>
+      <trkpt lat="-36.7251860" lon="144.3056350"/>
+      <trkpt lat="-36.7246176" lon="144.3055107"/>
+      <trkpt lat="-36.7240900" lon="144.3053650"/>
+      <trkpt lat="-36.7239690" lon="144.3050220"/>
+      <trkpt lat="-36.7217850" lon="144.3066530"/>
+      <trkpt lat="-36.7193454" lon="144.3093292"/>
+      <trkpt lat="-36.7177090" lon="144.3110090"/>
+      <trkpt lat="-36.7160920" lon="144.3115670"/>
+      <trkpt lat="-36.7136520" lon="144.3117325"/>
+      <trkpt lat="-36.7130090" lon="144.3117610"/>
+      <trkpt lat="-36.7120110" lon="144.3118900"/>
+      <trkpt lat="-36.7104580" lon="144.3126400"/>
+      <trkpt lat="-36.7082994" lon="144.3131758"/>
+      <trkpt lat="-36.7049450" lon="144.3133910"/>
+      <trkpt lat="-36.7256250" lon="144.3056560"/>
+    </trkseg>
+  </trk>
+</gpx>

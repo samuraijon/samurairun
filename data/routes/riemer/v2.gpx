@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>riemer parkrun course v2 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20251203215921; map id 18xRCVkBgHoQmefqlANy-xyzFmozdPZE. Measured 5020 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=18xRCVkBgHoQmefqlANy-xyzFmozdPZE. Source: https://web.archive.org/web/20251203215921id_/https://www.parkrun.com.de/riemer/course/</desc>
+    <time>2026-12-10T18:00:30Z</time>
+  </metadata>
+  <trk>
+    <name>riemer v2</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="48.1267530" lon="11.6904920"/>
+      <trkpt lat="48.1268390" lon="11.7041960"/>
+      <trkpt lat="48.1269680" lon="11.7051720"/>
+      <trkpt lat="48.1283280" lon="11.7087120"/>
+      <trkpt lat="48.1296320" lon="11.7108480"/>
+      <trkpt lat="48.1296530" lon="11.7109980"/>
+      <trkpt lat="48.1296170" lon="11.7111590"/>
+      <trkpt lat="48.1295170" lon="11.7111910"/>
+      <trkpt lat="48.1262760" lon="11.7112540"/>
+      <trkpt lat="48.1246040" lon="11.7050000"/>
+      <trkpt lat="48.1245580" lon="11.6971140"/>
+      <trkpt lat="48.1259330" lon="11.6971140"/>
+      <trkpt lat="48.1268390" lon="11.7042060"/>
+      <trkpt lat="48.1269390" lon="11.7048390"/>
+      <trkpt lat="48.1285790" lon="11.7047960"/>
+      <trkpt lat="48.1284650" lon="11.6911830"/>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>anacostia parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20180302015248; map id 1n964vWt2CErIFO1C70jdM6RxMoI. Measured 4988 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1n964vWt2CErIFO1C70jdM6RxMoI. Source: https://web.archive.org/web/20180302015248id_/https://www.parkrun.us/anacostia/course/</desc>
+    <time>2026-12-10T18:55:45Z</time>
+  </metadata>
+  <trk>
+    <name>anacostia v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="38.8682480" lon="-76.9949980"/>
+      <trkpt lat="38.8681820" lon="-76.9939040"/>
+      <trkpt lat="38.8685830" lon="-76.9923160"/>
+      <trkpt lat="38.8692180" lon="-76.9912430"/>
+      <trkpt lat="38.8703870" lon="-76.9897840"/>
+      <trkpt lat="38.8732600" lon="-76.9844200"/>
+      <trkpt lat="38.8740960" lon="-76.9824460"/>
+      <trkpt lat="38.8748640" lon="-76.9802570"/>
+      <trkpt lat="38.8756990" lon="-76.9778540"/>
+      <trkpt lat="38.8763340" lon="-76.9753650"/>
+      <trkpt lat="38.8770690" lon="-76.9731330"/>
+      <trkpt lat="38.8775370" lon="-76.9724040"/>
+      <trkpt lat="38.8796750" lon="-76.9706870"/>
+      <trkpt lat="38.8682480" lon="-76.9949980"/>
+    </trkseg>
+  </trk>
+</gpx>

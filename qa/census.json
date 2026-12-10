@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:49:50.951Z",
+ "generated": "2026-12-10T19:05:44.377Z",
  "passed": true,
  "checks": [
   {
@@ -175,7 +175,7 @@
   {
    "ok": true,
    "label": "every traced course has a score row",
-   "detail": "20"
+   "detail": "49"
   },
   {
    "ok": true,

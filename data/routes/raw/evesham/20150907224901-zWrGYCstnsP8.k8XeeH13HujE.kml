@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Evesham parkrun</name>
+    <description/>
+    <Style id="icon-503-F4EB37-nodesc-normal">
+      <IconStyle>
+        <color>ff37ebf4</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-503-F4EB37-nodesc-highlight">
+      <IconStyle>
+        <color>ff37ebf4</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-503-F4EB37-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-503-F4EB37-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-503-F4EB37-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="line-4186F0-4100-normal">
+      <LineStyle>
+        <color>fff08641</color>
+        <width>4.1</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-4186F0-4100-highlight">
+      <LineStyle>
+        <color>fff08641</color>
+        <width>6.15</width>
+      </LineStyle>
+    </Style>
+    <StyleMap id="line-4186F0-4100">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-4186F0-4100-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-4186F0-4100-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Course</name>
+        <description>2 laps</description>
+        <styleUrl>#line-4186F0-4100</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            -1.95798,52.090588,0
+            -1.958367,52.089072,0
+            -1.957058,52.087859,0
+            -1.957637,52.087464,0
+            -1.957476,52.087352,0
+            -1.95738,52.087418,0
+            -1.955534,52.0866,0
+            -1.954494,52.086547,0
+            -1.952369,52.086686,0
+            -1.95209,52.086587,0
+            -1.951833,52.08666,0
+            -1.95179,52.086745,0
+            -1.95003,52.08722,0
+            -1.948314,52.087734,0
+            -1.946887,52.088354,0
+            -1.946704,52.088261,0
+            -1.947509,52.08782,0
+            -1.949708,52.087141,0
+            -1.951715,52.0866,0
+            -1.952734,52.086495,0
+            -1.954536,52.086396,0
+            -1.955706,52.086495,0
+            -1.95635,52.086739,0
+            -1.957337,52.087233,0
+            -1.958013,52.087589,0
+            -1.958678,52.088037,0
+            -1.958935,52.088334,0
+            -1.95901,52.08894,0
+            -1.958806,52.089554,0
+            -1.958431,52.090226,0
+            -1.958174,52.090747,0
+            -1.957927,52.090648,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Start / Finish</name>
+        <styleUrl>#icon-503-F4EB37-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.958098,52.090173,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

@@ -256,25 +256,40 @@ def route_from_kml(slug: str, mid: str, html: str, capture: str, page_url: str,
     lines.sort(key=lambda line: line_length(line), reverse=True)
     chosen = lines[0]
     raw_length = line_length(chosen)
+    # An out-and-back map often stops at the turn and leaves the return leg
+    # implied: a 2.5 km line whose ends sit 2.4 km apart is a 5 km course once it
+    # is closed.  Close it first, then measure, because multiplying an open line
+    # by its lap count counted the same ground twice and published ten km.
+    if haversine(chosen[0], chosen[-1]) > 30.0:
+        chosen = [*chosen, chosen[0]]
+    loop_length = line_length(chosen)
     laps = int(facts.get("laps") or 1)
     laps_source = "event-page" if facts.get("laps") else "single-line"
-    # The drawn line is often one lap.  Multiply when the event states its lap
-    # count.  If it does not, a 2.4-2.6 km or 1.6-1.8 km line is the same loop
-    # repeated 2 or 3 times; record that inference rather than drop the route.
-    if not facts.get("laps"):
-        for candidate in (2, 3):
-            if ACCEPT_LO <= raw_length * candidate <= ACCEPT_HI and (
-                (candidate == 2 and 2350 <= raw_length <= 2650)
-                or (candidate == 3 and 1550 <= raw_length <= 1850)
-            ):
-                laps = candidate
-                laps_source = "inferred-from-drawn-length"
-                break
-    length = raw_length * laps
+    # A closed drawing that already measures one course is published as it
+    # stands, even when the page says two laps: the volunteer drew the course in
+    # one line.  Only a short closed loop is repeated, and only inside the
+    # half-loop bands where the repeat is the same loop, not a guess.
+    if loop_length < ACCEPT_LO:
+        if not facts.get("laps"):
+            for candidate in (2, 3):
+                if ACCEPT_LO <= loop_length * candidate <= ACCEPT_HI and (
+                    (candidate == 2 and 2350 <= loop_length <= 2650)
+                    or (candidate == 3 and 1550 <= loop_length <= 1850)
+                ):
+                    laps = candidate
+                    laps_source = "inferred-from-drawn-length"
+                    break
+        if laps > 1:
+            chosen = make_full(chosen, laps)
+    # The route that is published must be one 5 km course.
+    length = line_length(chosen)
     if not ACCEPT_LO <= length <= ACCEPT_HI:
         return {
             "ok": False,
-            "reason": f"drawn line {raw_length:.0f} m x {laps} laps = {length:.0f} m, outside acceptance band",
+            "reason": (
+                f"published line {length:.0f} m over {laps} lap(s), drawn as "
+                f"{raw_length:.0f} m, outside acceptance band"
+            ),
             "source": source,
             "capture": capture,
             "mid": mid,
@@ -283,8 +298,6 @@ def route_from_kml(slug: str, mid: str, html: str, capture: str, page_url: str,
             "laps_source": laps_source,
             "facts": facts,
         }
-    if laps > 1:
-        chosen = make_full(chosen, laps)
     digest = hashlib.sha1(
         "|".join(f"{lat:.6f},{lon:.6f}" for lat, lon in simplify(chosen, 200)).encode()
     ).hexdigest()[:16]

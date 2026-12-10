@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>greenock parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20211207145155; map id 1_KFtkn6XXkhK1S9MGcPERbm98cA. Measured 4901 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1_KFtkn6XXkhK1S9MGcPERbm98cA. Source: https://web.archive.org/web/20211207145155id_/https://www.parkrun.org.uk/greenock/course/</desc>
+    <time>2026-12-10T17:58:14Z</time>
+  </metadata>
+  <trk>
+    <name>greenock v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="55.9565040" lon="-4.7673370"/>
+      <trkpt lat="55.9578250" lon="-4.7689890"/>
+      <trkpt lat="55.9586780" lon="-4.7706630"/>
+      <trkpt lat="55.9590750" lon="-4.7716280"/>
+      <trkpt lat="55.9621500" lon="-4.7834520"/>
+      <trkpt lat="55.9627980" lon="-4.7884940"/>
+      <trkpt lat="55.9628220" lon="-4.7894600"/>
+      <trkpt lat="55.9627860" lon="-4.7899960"/>
+      <trkpt lat="55.9628700" lon="-4.7893740"/>
+      <trkpt lat="55.9628100" lon="-4.7882370"/>
+      <trkpt lat="55.9621500" lon="-4.7833870"/>
+      <trkpt lat="55.9602520" lon="-4.7761990"/>
+      <trkpt lat="55.9621500" lon="-4.7835160"/>
+      <trkpt lat="55.9628100" lon="-4.7884510"/>
+      <trkpt lat="55.9628820" lon="-4.7895460"/>
+      <trkpt lat="55.9627980" lon="-4.7900180"/>
+      <trkpt lat="55.9628460" lon="-4.7893100"/>
+      <trkpt lat="55.9628220" lon="-4.7881940"/>
+      <trkpt lat="55.9621260" lon="-4.7834730"/>
+      <trkpt lat="55.9590870" lon="-4.7715640"/>
+      <trkpt lat="55.9586660" lon="-4.7705980"/>
+      <trkpt lat="55.9578250" lon="-4.7689890"/>
+    </trkseg>
+  </trk>
+</gpx>

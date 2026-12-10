@@ -4424,7 +4424,9 @@ export function Paper({
             weeks the same pairs read ρ {one(corr("course_corners", "median_min").rho, 2)} for
             corners and {one(corr("course_climb", "median_min").rho, 2)} for climb, because an event
             with many weeks pulls the pooled value toward its own. At {" "}
-            {int(courseCorr.n ?? figures.courses.traced)} events none of these is a finding. The
+            {int(courseCorr.n ?? figures.courses.traced)} events the score line is the strongest of
+            the five, and it stays descriptive: the courses differ in field, weather and size as
+            well as shape, and nothing here separates those. The
             drawings differ in resolution, from about 10 m to 120 m between vertices,
             so a sparse line undercounts corners, and the climb comes from a model of the ground at
             40 m spacing, not from a barometer. The course measures stay in the workbook and in the
@@ -4444,7 +4446,7 @@ export function Paper({
         <Figure
           number={16}
           title="The course lab"
-          caption={`Every archived course page the crawl reached, one at a time. Pick a course and the panel gives its traced line, its score, its corners and climb per kilometre, its total climb, its captured weeks and its weekly median. A corner is a heading change of 45 degrees or more; the climb is the sum of height gains above ${one(figures.courses.climb_step_m, 1)} m, read from the open elevation model at 40 m spacing. The score is the mean of a course's rank on corners and on climb, from 0 to 1. The three bars place the course among the traced courses, and the scatter puts the score against the median for every traced course. The courses without a line stay in the list with the reason the crawl could not draw them."}`}
+          caption={`Every archived course page the crawl reached, one at a time. Pick a course and the panel gives its traced line, its score, its corners and climb per kilometre, its total climb, its captured weeks and its weekly median. A corner is a heading change of 45 degrees or more; the climb is the sum of height gains above ${one(figures.courses.climb_step_m, 1)} m, read from the open elevation model at 40 m spacing. The score is the mean of a course's rank on corners and on climb, from 0 to 1. The three bars place the course among the traced courses, and the scatter puts the score against the median for every traced course. The courses without a line stay in the list with the reason the crawl could not draw them.`}
           source={`${int(figures.courses.traced)} traced courses · ${int(figures.courses.weeks_in_traced)} captured weeks · climb from the open elevation model`}
         >
           <CourseLab data={figures.courses} routes={routes} events={events} />

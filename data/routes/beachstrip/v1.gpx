@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>beachstrip parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20170517140512; map id 1189FRDrAhUfMc8_v0cwRw9-jNok. Measured 4818 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1189FRDrAhUfMc8_v0cwRw9-jNok. Source: https://web.archive.org/web/20170517140512id_/https://www.parkrun.ca/beachstrip/course/</desc>
+    <time>2026-12-10T18:57:16Z</time>
+  </metadata>
+  <trk>
+    <name>beachstrip v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="43.2621828" lon="-79.7681165"/>
+      <trkpt lat="43.2612024" lon="-79.7672689"/>
+      <trkpt lat="43.2607826" lon="-79.7672099"/>
+      <trkpt lat="43.2599945" lon="-79.7662684"/>
+      <trkpt lat="43.2584250" lon="-79.7645760"/>
+      <trkpt lat="43.2574240" lon="-79.7634600"/>
+      <trkpt lat="43.2570180" lon="-79.7631170"/>
+      <trkpt lat="43.2565810" lon="-79.7626880"/>
+      <trkpt lat="43.2560800" lon="-79.7620870"/>
+      <trkpt lat="43.2556430" lon="-79.7612720"/>
+      <trkpt lat="43.2550800" lon="-79.7607990"/>
+      <trkpt lat="43.2543610" lon="-79.7599410"/>
+      <trkpt lat="43.2536110" lon="-79.7590830"/>
+      <trkpt lat="43.2528920" lon="-79.7583530"/>
+      <trkpt lat="43.2522050" lon="-79.7573660"/>
+      <trkpt lat="43.2514550" lon="-79.7564650"/>
+      <trkpt lat="43.2512360" lon="-79.7560360"/>
+      <trkpt lat="43.2509230" lon="-79.7555210"/>
+      <trkpt lat="43.2504230" lon="-79.7551350"/>
+      <trkpt lat="43.2497980" lon="-79.7541480"/>
+      <trkpt lat="43.2493290" lon="-79.7532890"/>
+      <trkpt lat="43.2486730" lon="-79.7521730"/>
+      <trkpt lat="43.2482770" lon="-79.7515300"/>
+      <trkpt lat="43.2478080" lon="-79.7505860"/>
+      <trkpt lat="43.2475260" lon="-79.7501560"/>
+      <trkpt lat="43.2471510" lon="-79.7497700"/>
+      <trkpt lat="43.2468390" lon="-79.7486970"/>
+      <trkpt lat="43.2465960" lon="-79.7478492"/>
+      <trkpt lat="43.2621828" lon="-79.7681165"/>
+    </trkseg>
+  </trk>
+</gpx>
