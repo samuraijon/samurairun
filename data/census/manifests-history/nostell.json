@@ -1,0 +1,1 @@
+{"slug":"nostell","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107064654","url":"https://www.parkrun.org.uk/nostell/results/510/","path":"/nostell/results/510/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":6012,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

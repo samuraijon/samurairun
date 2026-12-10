@@ -345,8 +345,13 @@ def build_rows(
     extended: dict[str, Any] | None,
     start_hour: int,
     year: int,
+    days: set[str] | None = None,
 ) -> list[dict[str, Any]]:
-    """One row per Saturday in ``year`` with a complete environmental record."""
+    """One row per Saturday in ``year``, or per date in ``days`` if given.
+
+    parkrun also runs on Christmas Day and New Year's Day, so the census passes
+    the captured dates explicitly; the model keeps the Saturday default.
+    """
     hourly = payload.get("hourly") or {}
     daily = payload.get("daily") or {}
     times: list[str] = hourly.get("time") or []
@@ -387,7 +392,11 @@ def build_rows(
     rows: list[dict[str, Any]] = []
     day = date(year, 1, 1)
     while day.year == year:
-        if day.weekday() != 5:  # Saturday
+        if days is None:
+            if day.weekday() != 5:  # Saturday
+                day += timedelta(days=1)
+                continue
+        elif day.isoformat() not in days:
             day += timedelta(days=1)
             continue
 

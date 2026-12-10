@@ -55,3 +55,22 @@ The 2025 pilot paper also reports 207 runners at two or more events in its
 
 Any future cross-event analysis should use aggregate counts only, state the
 name-collision assumption, and keep the k-threshold rules.
+
+## How often a name returns
+
+Within the 46 events that have at least two usable weeks, 23,221 name keys are
+counted. 88.5% appear once, 10.3% twice, 0.88% three times, 0.24% four times,
+and 0.03% five or six times. The per-event split is published in
+`figures.json` (`repeats.by_appearances`) and drawn as Figure 13.
+
+## Movement between events
+
+`data/census/movement.json` lists same-country event pairs where at least three
+recorded names appear at both events. There are 745 such links across 241
+events; the strongest is Alexandra to Stretford with 36 repeated names. 600
+links are in the United Kingdom.
+
+Cross-country pairs are not published as flows. A name that appears in Britain
+and Australia is far more often a collision than a traveller. The link is still
+an upper bound: two people with the same name count as one, and a name change
+counts as two.

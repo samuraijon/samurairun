@@ -1,0 +1,1 @@
+{"slug":"clonmel","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107210135","url":"https://www.parkrun.ie/clonmel/results/338/","path":"/clonmel/results/338/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":14524,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

@@ -1,0 +1,1 @@
+{"slug":"karoolapark","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20240924193109","url":"https://www.parkrun.com.au/karoolapark/results/60/","path":"/karoolapark/results/60/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":4334,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:00:47.759Z",
+ "generated": "2026-12-10T00:48:08.411Z",
  "passed": true,
  "checks": [
   {
@@ -945,11 +945,6 @@
   {
    "ok": true,
    "label": "the paper renders a Plate",
-   "detail": ""
-  },
-  {
-   "ok": true,
-   "label": "the calendar section renders the seasonal strip",
    "detail": ""
   },
   {

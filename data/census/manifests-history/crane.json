@@ -1,0 +1,1 @@
+{"slug":"crane","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260426012643","url":"https://www.parkrun.org.uk/crane/results/531/","path":"/crane/results/531/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":115668,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

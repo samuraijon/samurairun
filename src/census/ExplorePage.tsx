@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 export type ExploreWeek = {
   event: string;
@@ -279,7 +279,73 @@ function TemperatureChart({ weeks, align, narrow }: { weeks: ExploreWeek[]; alig
   );
 }
 
-export function ExplorePage({ weeks }: { weeks: ExploreWeek[] }) {
+
+function Menu({
+  value,
+  options,
+  onChange,
+  label,
+}: {
+  value: string;
+  options: { key: string; label: string }[];
+  onChange: (key: string) => void;
+  label: string;
+}) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement | null>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (event: PointerEvent) => {
+      if (!ref.current?.contains(event.target as Node)) setOpen(false);
+    };
+    const key = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("keydown", key);
+    return () => {
+      document.removeEventListener("pointerdown", close);
+      document.removeEventListener("keydown", key);
+    };
+  }, [open]);
+  const current = options.find((option) => option.key === value)?.label ?? value;
+  return (
+    <div className="census-menu" ref={ref}>
+      <button
+        type="button"
+        className="census-menu__button"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-label={`${label}: ${current}`}
+        onClick={() => setOpen((state) => !state)}
+      >
+        <span>{current}</span>
+        <span aria-hidden="true">▾</span>
+      </button>
+      {open && (
+        <ul className="census-menu__list" role="listbox" aria-label={label}>
+          {options.map((option) => (
+            <li key={option.key}>
+              <button
+                type="button"
+                role="option"
+                aria-selected={option.key === value}
+                onClick={() => {
+                  onChange(option.key);
+                  setOpen(false);
+                }}
+              >
+                {option.label}
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+export function ExplorePage({ weeks, embedded = false }: { weeks: ExploreWeek[]; embedded?: boolean }) {
   const narrow = useNarrow();
   const dates = useMemo(
     () => [...new Set(weeks.filter((week) => week.median_min !== null).map((week) => week.date))].sort(),
@@ -377,8 +443,8 @@ export function ExplorePage({ weeks }: { weeks: ExploreWeek[] }) {
   };
 
   return (
-    <main className="census-explore">
-      <header>
+    <div className={`census-explore${embedded ? " census-explore--embedded" : ""}`}>
+      {!embedded && <header>
         <p className="census-kicker">Interactive · captured event-weeks</p>
         <h1>Explore the archive</h1>
         <p className="census-lede">
@@ -386,39 +452,44 @@ export function ExplorePage({ weeks }: { weeks: ExploreWeek[] }) {
           an event-week aggregate at k ≥ 10, not a runner. The archive kept {int(yearDates.length)} distinct
           Saturdays {year === "all" ? `across ${years.length} years` : `in ${year}`}, so gaps are missing captures rather than missing parkruns.
         </p>
-      </header>
+      </header>}
 
       <section className="census-explore__controls" aria-label="Dashboard filters">
-        <label className="census-explore__field">
+        <div className="census-explore__field">
           <span>Year</span>
-          <select
+          <Menu
+            label="Year"
             value={year}
-            onChange={(event) => {
-              setYear(event.target.value);
+            onChange={(next) => {
+              setYear(next);
               resetPeriod();
               setWeekIndex(0);
             }}
-          >
-            <option value="all">All years · {weeks.length} weeks</option>
-            {years.map((value) => (
-              <option key={value} value={value}>
-                {value} · {weeks.filter((week) => String(yearOf(week.date)) === value).length} weeks
-              </option>
-            ))}
-          </select>
-        </label>
+            options={[
+              { key: "all", label: `All years · ${weeks.length} weeks` },
+              ...years.map((value) => ({
+                key: value,
+                label: `${value} · ${weeks.filter((week) => String(yearOf(week.date)) === value).length} weeks`,
+              })),
+            ]}
+          />
+        </div>
 
-        <label className="census-explore__field">
+        <div className="census-explore__field">
           <span>Country</span>
-          <select value={country} onChange={(event) => setCountry(event.target.value)}>
-            <option value="all">All countries · {weeks.length} weeks</option>
-            {countries.map(([name, count]) => (
-              <option key={name} value={name}>
-                {name} · {count} week{count === 1 ? "" : "s"}
-              </option>
-            ))}
-          </select>
-        </label>
+          <Menu
+            label="Country"
+            value={country}
+            onChange={setCountry}
+            options={[
+              { key: "all", label: `All countries · ${weeks.length} weeks` },
+              ...countries.map(([name, count]) => ({
+                key: name,
+                label: `${name} · ${count} week${count === 1 ? "" : "s"}`,
+              })),
+            ]}
+          />
+        </div>
 
         <div className="census-explore__field">
           <span id="period-label">Period</span>
@@ -615,6 +686,6 @@ export function ExplorePage({ weeks }: { weeks: ExploreWeek[] }) {
           </div>
         </>
       )}
-    </main>
+    </div>
   );
 }

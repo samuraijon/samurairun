@@ -1,0 +1,1 @@
+{"slug":"stamfordpark","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20261008040416","url":"https://www.parkrun.org.uk/stamfordpark/results/248/","path":"/stamfordpark/results/248/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":7575,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

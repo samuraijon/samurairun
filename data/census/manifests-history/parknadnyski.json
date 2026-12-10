@@ -1,0 +1,1 @@
+{"slug":"parknadnyski","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20220523151610","url":"https://www.parkrun.pl/parknadnyski/results/4/","path":"/parknadnyski/results/4/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":971,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

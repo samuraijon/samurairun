@@ -1,0 +1,1 @@
+{"slug":"secunda","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107153616","url":"https://www.parkrun.co.za/secunda/results/489/","path":"/secunda/results/489/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":119645,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

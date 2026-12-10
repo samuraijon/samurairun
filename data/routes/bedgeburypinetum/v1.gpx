@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>bedgeburypinetum parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20160228080826; map id z1IWCRFkMAYk.k0dQcTPWFyg8. Measured 5255 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk. Source: https://web.archive.org/web/20160228080826id_/https://www.parkrun.org.uk/bedgeburypinetum/course/</desc>
+    <time>2026-12-10T16:46:10Z</time>
+  </metadata>
+  <trk>
+    <name>bedgeburypinetum v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="51.0718100" lon="0.4502580"/>
+      <trkpt lat="51.0717670" lon="0.4523870"/>
+      <trkpt lat="51.0729320" lon="0.4550470"/>
+      <trkpt lat="51.0715120" lon="0.4569920"/>
+      <trkpt lat="51.0708970" lon="0.4577970"/>
+      <trkpt lat="51.0700520" lon="0.4583780"/>
+      <trkpt lat="51.0724440" lon="0.4584310"/>
+      <trkpt lat="51.0737840" lon="0.4589780"/>
+      <trkpt lat="51.0738380" lon="0.4604720"/>
+      <trkpt lat="51.0717780" lon="0.4623260"/>
+      <trkpt lat="51.0749380" lon="0.4656900"/>
+      <trkpt lat="51.0754240" lon="0.4694150"/>
+      <trkpt lat="51.0748480" lon="0.4724950"/>
+      <trkpt lat="51.0737730" lon="0.4751660"/>
+      <trkpt lat="51.0725540" lon="0.4730030"/>
+      <trkpt lat="51.0731580" lon="0.4698620"/>
+      <trkpt lat="51.0729540" lon="0.4678190"/>
+      <trkpt lat="51.0722650" lon="0.4665180"/>
+      <trkpt lat="51.0720960" lon="0.4653680"/>
+      <trkpt lat="51.0719290" lon="0.4639050"/>
+      <trkpt lat="51.0713460" lon="0.4624460"/>
+      <trkpt lat="51.0721660" lon="0.4620340"/>
+      <trkpt lat="51.0738380" lon="0.4605750"/>
+      <trkpt lat="51.0737950" lon="0.4589780"/>
+      <trkpt lat="51.0728770" lon="0.4585040"/>
+      <trkpt lat="51.0718780" lon="0.4585770"/>
+      <trkpt lat="51.0700090" lon="0.4584120"/>
+      <trkpt lat="51.0709460" lon="0.4578140"/>
+      <trkpt lat="51.0716440" lon="0.4569230"/>
+      <trkpt lat="51.0729430" lon="0.4550470"/>
+      <trkpt lat="51.0717560" lon="0.4523520"/>
+      <trkpt lat="51.0717780" lon="0.4513220"/>
+    </trkseg>
+  </trk>
+</gpx>

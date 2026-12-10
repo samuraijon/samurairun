@@ -1,1 +1,1 @@
-{"slug":"muradilucca","status":"no captures","http":200,"endpoint":"https","captures":[],"attempts":[{"endpoint":"timemap","http":0,"bytes":46,"offline":true},{"endpoint":"https","http":200,"bytes":331,"offline":false}],"detail":"0 distinct result URLs via https","year_from":2010,"year_to":2024}
+{"slug":"muradilucca","status":"unavailable","http":0,"endpoint":"timemap","captures":[],"attempts":[{"endpoint":"timemap","http":0,"bytes":46,"offline":true}],"detail":"timemap=0","rounds":3,"terminal":true,"terminal_at":"2026-12-10","year_from":2004,"year_to":2026}

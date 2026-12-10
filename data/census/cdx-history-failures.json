@@ -1,3469 +1,4 @@
 {
- "agnew": {
-  "slug": "agnew",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "abingdon": {
-  "slug": "abingdon",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "albertmelbourne": {
-  "slug": "albertmelbourne",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "aintreereserve": {
-  "slug": "aintreereserve",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "alderleypark": {
-  "slug": "alderleypark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "alstervorland": {
-  "slug": "alstervorland",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "aliceholt": {
-  "slug": "aliceholt",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "alexandra": {
-  "slug": "alexandra",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "applecross": {
-  "slug": "applecross",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "armley": {
-  "slug": "armley",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "arrowvalley": {
-  "slug": "arrowvalley",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "ashbournerecreationground": {
-  "slug": "ashbournerecreationground",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "ashtoncourt": {
-  "slug": "ashtoncourt",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "aspen": {
-  "slug": "aspen",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "augustow": {
-  "slug": "augustow",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "auburnbotanicgardens": {
-  "slug": "auburnbotanicgardens",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "auldcathiedistrict": {
-  "slug": "auldcathiedistrict",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "australianstandingstones": {
-  "slug": "australianstandingstones",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "aviemore": {
-  "slug": "aviemore",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "avondaleuniversitycollege": {
-  "slug": "avondaleuniversitycollege",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "aylesbury": {
-  "slug": "aylesbury",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "banstead": {
-  "slug": "banstead",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "ballinacoast": {
-  "slug": "ballinacoast",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "balijbos": {
-  "slug": "balijbos",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "barclay": {
-  "slug": "barclay",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "batemansbay": {
-  "slug": "batemansbay",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bathskyline": {
-  "slug": "bathskyline",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bathurst": {
-  "slug": "bathurst",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bayeastgarden": {
-  "slug": "bayeastgarden",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "battersea": {
-  "slug": "battersea",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "beachstrip": {
-  "slug": "beachstrip",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "beatrixpark": {
-  "slug": "beatrixpark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bedfont": {
-  "slug": "bedfont",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bedford": {
-  "slug": "bedford",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bedgeburypinetum": {
-  "slug": "bedgeburypinetum",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bedokreservoir": {
-  "slug": "bedokreservoir",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "belfastvictoria": {
-  "slug": "belfastvictoria",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "belvedere": {
-  "slug": "belvedere",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bendigobotanicgardens": {
-  "slug": "bendigobotanicgardens",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bensyardely": {
-  "slug": "bensyardely",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "berrinba": {
-  "slug": "berrinba",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bicester": {
-  "slug": "bicester",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bideford": {
-  "slug": "bideford",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bigbay": {
-  "slug": "bigbay",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "billdalsparken": {
-  "slug": "billdalsparken",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "billrosesportscomplex": {
-  "slug": "billrosesportscomplex",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "birchallplayingfields": {
-  "slug": "birchallplayingfields",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "birkenhead": {
-  "slug": "birkenhead",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "birtinyaisland": {
-  "slug": "birtinyaisland",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "blackrocks": {
-  "slug": "blackrocks",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "blandford": {
-  "slug": "blandford",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "blenheim": {
-  "slug": "blenheim",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "blonie": {
-  "slug": "blonie",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bluegumhills": {
-  "slug": "bluegumhills",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bolton": {
-  "slug": "bolton",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bonessforeshore": {
-  "slug": "bonessforeshore",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "borrisokanetown": {
-  "slug": "borrisokanetown",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bournemouth": {
-  "slug": "bournemouth",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "brabrand": {
-  "slug": "brabrand",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bracknell": {
-  "slug": "bracknell",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bramley": {
-  "slug": "bramley",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "brandoncountrypark": {
-  "slug": "brandoncountrypark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "braunstone": {
-  "slug": "braunstone",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bressay": {
-  "slug": "bressay",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "brockwell": {
-  "slug": "brockwell",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "brooklands": {
-  "slug": "brooklands",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "brueton": {
-  "slug": "brueton",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "brookleys": {
-  "slug": "brookleys",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "brunswickpark": {
-  "slug": "brunswickpark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "buckingham": {
-  "slug": "buckingham",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "budapestpark": {
-  "slug": "budapestpark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bunbury": {
-  "slug": "bunbury",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bughunterwaters": {
-  "slug": "bughunterwaters",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "bunyaville": {
-  "slug": "bunyaville",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "burleygriffin": {
-  "slug": "burleygriffin",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "burgess": {
-  "slug": "burgess",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "burnage": {
-  "slug": "burnage",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "campbelltown": {
-  "slug": "campbelltown",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "cairns": {
-  "slug": "cairns",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "capestonelake": {
-  "slug": "capestonelake",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "castlehaven": {
-  "slug": "castlehaven",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "carlislepark": {
-  "slug": "carlislepark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "cardiff": {
-  "slug": "cardiff",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "centralplymouth": {
-  "slug": "centralplymouth",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "charzykowy": {
-  "slug": "charzykowy",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "chelm": {
-  "slug": "chelm",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "chevinforest": {
-  "slug": "chevinforest",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "chichester": {
-  "slug": "chichester",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "cieszyn": {
-  "slug": "cieszyn",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "collegepark": {
-  "slug": "collegepark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "cootehill": {
-  "slug": "cootehill",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "cranbrookcountrypark": {
-  "slug": "cranbrookcountrypark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "curlcurl": {
-  "slug": "curlcurl",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "dabrowka": {
-  "slug": "dabrowka",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "deeprun": {
-  "slug": "deeprun",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "delftsehout": {
-  "slug": "delftsehout",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "desmoinescreek": {
-  "slug": "desmoinescreek",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "donaupark": {
-  "slug": "donaupark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "dintonpastures": {
-  "slug": "dintonpastures",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "donauradweg": {
-  "slug": "donauradweg",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "dreilaendergarten": {
-  "slug": "dreilaendergarten",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "dudley": {
-  "slug": "dudley",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "dungloe": {
-  "slug": "dungloe",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "durlstoncountrypark": {
-  "slug": "durlstoncountrypark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "durhamnc": {
-  "slug": "durhamnc",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "eastbrighton": {
-  "slug": "eastbrighton",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "eastend": {
-  "slug": "eastend",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "eastcoastpark": {
-  "slug": "eastcoastpark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "easterntrailbiddeford": {
-  "slug": "easterntrailbiddeford",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "eastgrinstead": {
-  "slug": "eastgrinstead",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "ekebergsletta": {
-  "slug": "ekebergsletta",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "elk": {
-  "slug": "elk",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "emerald": {
-  "slug": "emerald",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "erris": {
-  "slug": "erris",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "etna": {
-  "slug": "etna",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "exeterriverside": {
-  "slug": "exeterriverside",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "falls": {
-  "slug": "falls",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "falkirk": {
-  "slug": "falkirk",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "farfalle": {
-  "slug": "farfalle",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "flaxmere": {
-  "slug": "flaxmere",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "foroitalico": {
-  "slug": "foroitalico",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "futakotamagawa": {
-  "slug": "futakotamagawa",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "gdanskpoludnie": {
-  "slug": "gdanskpoludnie",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "georgengarten": {
-  "slug": "georgengarten",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "glengarriff": {
-  "slug": "glengarriff",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "glogow": {
-  "slug": "glogow",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "goffert": {
-  "slug": "goffert",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "gostyn": {
-  "slug": "gostyn",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "greendalefarmshop": {
-  "slug": "greendalefarmshop",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "groenester": {
-  "slug": "groenester",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "haldonforest": {
-  "slug": "haldonforest",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "hasenheide": {
-  "slug": "hasenheide",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "hattoriryokuchi": {
-  "slug": "hattoriryokuchi",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "heartlands": {
-  "slug": "heartlands",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "hellbrunn": {
-  "slug": "hellbrunn",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "hermanus": {
-  "slug": "hermanus",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "horinouchikoen": {
-  "slug": "horinouchikoen",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "huddinge": {
-  "slug": "huddinge",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "inchbeach": {
-  "slug": "inchbeach",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "jablonna": {
-  "slug": "jablonna",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "jamaicapond": {
-  "slug": "jamaicapond",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "jersey": {
-  "slug": "jersey",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "jeziorogorne": {
-  "slug": "jeziorogorne",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "kagerzoom": {
-  "slug": "kagerzoom",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "kalisz": {
-  "slug": "kalisz",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "kastanienallee": {
-  "slug": "kastanienallee",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "katowice": {
-  "slug": "katowice",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "kewarrabeach": {
-  "slug": "kewarrabeach",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "killerton": {
-  "slug": "killerton",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "kingstonpark": {
-  "slug": "kingstonpark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "knockanacreewoods": {
-  "slug": "knockanacreewoods",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "kirkwall": {
-  "slug": "kirkwall",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "kolobrzeg": {
-  "slug": "kolobrzeg",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "krakow": {
-  "slug": "krakow",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lahdensatama": {
-  "slug": "lahdensatama",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "kralingsebos": {
-  "slug": "kralingsebos",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lakecolac": {
-  "slug": "lakecolac",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lanhydrock": {
-  "slug": "lanhydrock",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lasekmarcelinski": {
-  "slug": "lasekmarcelinski",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "laslagiewnicki": {
-  "slug": "laslagiewnicki",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "laytownbeach": {
-  "slug": "laytownbeach",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "leszno": {
-  "slug": "leszno",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lewscastle": {
-  "slug": "lewscastle",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lochoremeadows": {
-  "slug": "lochoremeadows",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lochendwoods": {
-  "slug": "lochendwoods",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lochleven": {
-  "slug": "lochleven",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lubin": {
-  "slug": "lubin",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lowerhutt": {
-  "slug": "lowerhutt",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "lymingtonwoodside": {
-  "slug": "lymingtonwoodside",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "maaraue": {
-  "slug": "maaraue",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "mackay": {
-  "slug": "mackay",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "malahide": {
-  "slug": "malahide",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "marecchia": {
-  "slug": "marecchia",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "marysyoung": {
-  "slug": "marysyoung",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "mauerweg": {
-  "slug": "mauerweg",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "maxima": {
-  "slug": "maxima",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "medina": {
-  "slug": "medina",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "mensola": {
-  "slug": "mensola",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "milanonord": {
-  "slug": "milanonord",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "muradilucca": {
-  "slug": "muradilucca",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "nansenparken": {
-  "slug": "nansenparken",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "navan": {
-  "slug": "navan",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "newcastlewest": {
-  "slug": "newcastlewest",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "nidda": {
-  "slug": "nidda",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "nightcliff": {
-  "slug": "nightcliff",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "nordrefaelled": {
-  "slug": "nordrefaelled",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "northsidebeltline": {
-  "slug": "northsidebeltline",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "nosehill": {
-  "slug": "nosehill",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "ogrodsaski": {
-  "slug": "ogrodsaski",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "oldtownhousepark": {
-  "slug": "oldtownhousepark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "oosterhout": {
-  "slug": "oosterhout",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "orebro": {
-  "slug": "orebro",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "oudewarande": {
-  "slug": "oudewarande",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "parke": {
-  "slug": "parke",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "peacehaven": {
-  "slug": "peacehaven",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "perrigo": {
-  "slug": "perrigo",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "penrose": {
-  "slug": "penrose",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "pferdebachtal": {
-  "slug": "pferdebachtal",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "phillipisland": {
-  "slug": "phillipisland",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "plymvalley": {
-  "slug": "plymvalley",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "pokkinen": {
-  "slug": "pokkinen",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "poole": {
-  "slug": "poole",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "porinmetsa": {
-  "slug": "porinmetsa",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "priessnitzgrund": {
-  "slug": "priessnitzgrund",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "prinzenpark": {
-  "slug": "prinzenpark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "puarenga": {
-  "slug": "puarenga",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "redmondcentralconnectortrail": {
-  "slug": "redmondcentralconnectortrail",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "reeuwijksehout": {
-  "slug": "reeuwijksehout",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "rezerwatstrzelnica": {
-  "slug": "rezerwatstrzelnica",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "riversideparkglenrothes": {
-  "slug": "riversideparkglenrothes",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "riverway": {
-  "slug": "riverway",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "romapineto": {
-  "slug": "romapineto",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "rooseveltislanddc": {
-  "slug": "rooseveltislanddc",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "rondeboschcommon": {
-  "slug": "rondeboschcommon",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "rosebud": {
-  "slug": "rosebud",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "ryanbonaminio": {
-  "slug": "ryanbonaminio",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "salmoncreektrail": {
-  "slug": "salmoncreektrail",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "seafordbeach": {
-  "slug": "seafordbeach",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "schoterbos": {
-  "slug": "schoterbos",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "seaton": {
-  "slug": "seaton",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "simmonspark": {
-  "slug": "simmonspark",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "sonsbeek": {
-  "slug": "sonsbeek",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "skatas": {
-  "slug": "skatas",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "southsea": {
-  "slug": "southsea",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "stadsparksittard": {
-  "slug": "stadsparksittard",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "standrews": {
-  "slug": "standrews",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "stavanger": {
-  "slug": "stavanger",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "swinoujscie": {
-  "slug": "swinoujscie",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "tampere": {
-  "slug": "tampere",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "szczecinek": {
-  "slug": "szczecinek",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "tapijn": {
-  "slug": "tapijn",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
  "tokoinranta": {
   "slug": "tokoinranta",
   "http": 0,
@@ -3476,8 +11,8 @@
     "offline": true
    }
   ],
-  "rounds": 1,
-  "at": "2026-12-08"
+  "rounds": 2,
+  "at": "2026-12-10"
  },
  "torvean": {
   "slug": "torvean",
@@ -3491,8 +26,8 @@
     "offline": true
    }
   ],
-  "rounds": 1,
-  "at": "2026-12-08"
+  "rounds": 2,
+  "at": "2026-12-10"
  },
  "torun": {
   "slug": "torun",
@@ -3506,8 +41,8 @@
     "offline": true
    }
   ],
-  "rounds": 1,
-  "at": "2026-12-08"
+  "rounds": 2,
+  "at": "2026-12-10"
  },
  "tralee": {
   "slug": "tralee",
@@ -3521,23 +56,8 @@
     "offline": true
    }
   ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "treviso": {
-  "slug": "treviso",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
+  "rounds": 2,
+  "at": "2026-12-10"
  },
  "tramorevalley": {
   "slug": "tramorevalley",
@@ -3551,23 +71,8 @@
     "offline": true
    }
   ],
-  "rounds": 1,
-  "at": "2026-12-08"
- },
- "tsurumiryokuchi": {
-  "slug": "tsurumiryokuchi",
-  "http": 0,
-  "detail": "timemap=0",
-  "attempts": [
-   {
-    "endpoint": "timemap",
-    "http": 0,
-    "bytes": 46,
-    "offline": true
-   }
-  ],
-  "rounds": 1,
-  "at": "2026-12-08"
+  "rounds": 2,
+  "at": "2026-12-10"
  },
  "tychy": {
   "slug": "tychy",
@@ -3988,5 +493,1340 @@
   ],
   "rounds": 1,
   "at": "2026-12-08"
+ },
+ "southshields": {
+  "slug": "southshields",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "southtoowoomba": {
+  "slug": "southtoowoomba",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "spinnaker": {
+  "slug": "spinnaker",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "squerryeswinery": {
+  "slug": "squerryeswinery",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "sskoopatrail": {
+  "slug": "sskoopatrail",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stadtparkchemnitz": {
+  "slug": "stadtparkchemnitz",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stadtparkgraz": {
+  "slug": "stadtparkgraz",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "standerton": {
+  "slug": "standerton",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "starraceway": {
+  "slug": "starraceway",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stevenage": {
+  "slug": "stevenage",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "sterkfontein": {
+  "slug": "sterkfontein",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stewart": {
+  "slug": "stewart",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stfrancis": {
+  "slug": "stfrancis",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stilbaaiwestbeach": {
+  "slug": "stilbaaiwestbeach",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stonehaven": {
+  "slug": "stonehaven",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stonebridgetrail": {
+  "slug": "stonebridgetrail",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stpatrickslane": {
+  "slug": "stpatrickslane",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stpeters": {
+  "slug": "stpeters",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stratforduponavon": {
+  "slug": "stratforduponavon",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "strathalbyn": {
+  "slug": "strathalbyn",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "strathconaisland": {
+  "slug": "strathconaisland",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "street": {
+  "slug": "street",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "stretford": {
+  "slug": "stretford",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "strokestown": {
+  "slug": "strokestown",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "sunbury": {
+  "slug": "sunbury",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "sunnynook": {
+  "slug": "sunnynook",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "sunrisebeach": {
+  "slug": "sunrisebeach",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "suratmemorialpark": {
+  "slug": "suratmemorialpark",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "suttonpark": {
+  "slug": "suttonpark",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "swanseabay": {
+  "slug": "swanseabay",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "swellendam": {
+  "slug": "swellendam",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "szczecin": {
+  "slug": "szczecin",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "tamworthwetlands": {
+  "slug": "tamworthwetlands",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "taree": {
+  "slug": "taree",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "teawa": {
+  "slug": "teawa",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tedscobieoval": {
+  "slug": "tedscobieoval",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "teifimarshesnaturereserve": {
+  "slug": "teifimarshesnaturereserve",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "teignmouthpromenade": {
+  "slug": "teignmouthpromenade",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "templemore": {
+  "slug": "templemore",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "templenewsam": {
+  "slug": "templenewsam",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tennogawakoen": {
+  "slug": "tennogawakoen",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "terme": {
+  "slug": "terme",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "terranova": {
+  "slug": "terranova",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "terryhershey": {
+  "slug": "terryhershey",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tewkesbury": {
+  "slug": "tewkesbury",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thamespathwoolwich": {
+  "slug": "thamespathwoolwich",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "theavenues": {
+  "slug": "theavenues",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thebeaches": {
+  "slug": "thebeaches",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thecindertrack": {
+  "slug": "thecindertrack",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thedemesnes": {
+  "slug": "thedemesnes",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "theentrance": {
+  "slug": "theentrance",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thefishermanswalk": {
+  "slug": "thefishermanswalk",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thegreatfield": {
+  "slug": "thegreatfield",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "theisendammen": {
+  "slug": "theisendammen",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thelostgardensofheligan": {
+  "slug": "thelostgardensofheligan",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "theoldshowfield": {
+  "slug": "theoldshowfield",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thepastures": {
+  "slug": "thepastures",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thepharlaptrack": {
+  "slug": "thepharlaptrack",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "theponds": {
+  "slug": "theponds",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thereeds": {
+  "slug": "thereeds",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thonocklanefarm": {
+  "slug": "thonocklanefarm",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thomasmills": {
+  "slug": "thomasmills",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thornbury": {
+  "slug": "thornbury",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thoulstone": {
+  "slug": "thoulstone",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "thousandhills": {
+  "slug": "thousandhills",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "threebrooks": {
+  "slug": "threebrooks",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "timboon": {
+  "slug": "timboon",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tinleymanor": {
+  "slug": "tinleymanor",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tolkavalley": {
+  "slug": "tolkavalley",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tonbridge": {
+  "slug": "tonbridge",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "toolerncreek": {
+  "slug": "toolerncreek",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tootingcommon": {
+  "slug": "tootingcommon",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "toowoomba": {
+  "slug": "toowoomba",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "torquay": {
+  "slug": "torquay",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "torrens": {
+  "slug": "torrens",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tourmakeadywood": {
+  "slug": "tourmakeadywood",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "townbeach": {
+  "slug": "townbeach",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "toyen": {
+  "slug": "toyen",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tramore": {
+  "slug": "tramore",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "traralgon": {
+  "slug": "traralgon",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "trebeckreserve": {
+  "slug": "trebeckreserve",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "trelaipark": {
+  "slug": "trelaipark",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "trelissick": {
+  "slug": "trelissick",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "trenthamgardens": {
+  "slug": "trenthamgardens",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "trenthammemorial": {
+  "slug": "trenthammemorial",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "troon": {
+  "slug": "troon",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tsakanewetlands": {
+  "slug": "tsakanewetlands",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tsujidokaihinkoen": {
+  "slug": "tsujidokaihinkoen",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
+ },
+ "tuffcraterreserve": {
+  "slug": "tuffcraterreserve",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 46,
+    "offline": true
+   }
+  ],
+  "rounds": 1,
+  "at": "2026-12-10"
  }
 }

@@ -1,0 +1,1 @@
+{"slug":"humberbridge","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106185626","url":"https://www.parkrun.org.uk/humberbridge/results/523/","path":"/humberbridge/results/523/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":93506,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

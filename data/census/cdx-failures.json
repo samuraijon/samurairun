@@ -1,1 +1,32 @@
-{}
+{
+ "ginninderra": {
+  "slug": "ginninderra",
+  "http": 503,
+  "detail": "timemap=503",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 503,
+    "bytes": 0,
+    "offline": false
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ },
+ "gorleston": {
+  "slug": "gorleston",
+  "http": 0,
+  "detail": "timemap=0",
+  "attempts": [
+   {
+    "endpoint": "timemap",
+    "http": 0,
+    "bytes": 28,
+    "offline": false
+   }
+  ],
+  "rounds": 2,
+  "at": "2026-12-10"
+ }
+}

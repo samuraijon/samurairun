@@ -99,6 +99,11 @@ if (!figures.coefficients.estimable) {
   check(!figures.coefficients.rows, "no coefficient rows are published when the design is not estimable");
 }
 check(
+  Number.isFinite(model?.mae?.ridge) && Number.isFinite(model?.wide?.mae?.linear),
+  "the benchmark carries every model row",
+  `ridge ${model?.mae?.ridge}, wide ${model?.wide?.mae?.linear}`,
+);
+check(
   figures.environment.multi_week_weeks ===
     Object.values(
       weeks.reduce((acc, week) => {
@@ -127,7 +132,10 @@ check(
 );
 check(
   correlations.pairs.every(
-    (pair) => Number.isFinite(pair.rho) && pair.n >= correlations.min_n && (pair.q === undefined || (pair.q >= 0 && pair.q <= 1)),
+    (pair) =>
+      Number.isFinite(pair.rho) &&
+      pair.n >= (pair.exploratory ? (correlations.exploratory?.min_n ?? 6) : correlations.min_n) &&
+      (pair.q === undefined || (pair.q >= 0 && pair.q <= 1)),
   ),
   "published correlation pairs clear the shared-week floor and carry a valid q",
 );
@@ -167,6 +175,17 @@ check(
   "activity by country reconciles to the total",
 );
 check(activity.finisher_hours > 0 && activity.by_country.every((row) => row.hours > 0), "activity hours are positive");
+const courses = figures.courses;
+check(courses.events.length === courses.traced, "every traced course has a score row", `${courses.traced}`);
+check(
+  courses.events.every((row) => row.length_m > 1000 && row.sharp_turns >= 0 && row.closure_m >= 0),
+  "course scores are finite and positive",
+);
+check(
+  courses.events.every((row) => row.median_min === null || row.weeks >= courses.joined_weeks_floor),
+  "a course median rests on the published join floor",
+  `${courses.joined_weeks_floor} weeks`,
+);
 check(
   figures.ridgeline.groups.every((group) => group.weeks >= figures.ridgeline.floor),
   "country profiles clear the published floor",
@@ -177,14 +196,16 @@ check(
 
 const source = fs.readFileSync("src/census/CensusApp.tsx", "utf8");
 const paperStart = source.indexOf("export function Paper");
-const dataStart = source.indexOf("export function DataPage");
-check(paperStart > 0 && dataStart > paperStart, "paper and data routes are separate components");
-check(!source.slice(paperStart, dataStart).includes("<table"), "the paper component contains no table");
-check(source.slice(dataStart).includes("<table"), "the data component contains the tables");
-for (let number = 1; number <= 13; number += 1) {
-  check(source.includes(`number={${number}}`), `figure ${number} is present`);
+const appendixStart = source.indexOf("export function AppendixPage(");
+check(paperStart > 0 && source.includes("route === \"appendix\""), "the paper and the appendix are separate routes");
+check(!source.slice(paperStart, appendixStart).includes("<table"), "the paper component contains no table");
+check(appendixStart > paperStart, "the appendix is a separate component");
+check(source.slice(paperStart, appendixStart).includes("AveragesFigure"), "results plot every variable with its spread");
+check(source.slice(appendixStart).includes("Download all tables"), "the appendix offers one workbook of every table");
+for (let number = 1; number <= 16; number += 1) {
+  check(source.includes(`number={${number}}`) || source.includes(`number="${number}"`), `figure ${number} is present`);
 }
-check(source.includes('id="open"') && source.includes('href="#/open"'), "the open-data route is present and linked");
+check(source.includes('id="appendix-c"') && !source.includes('href="#/methods"') && !source.includes('href="#/open"'), "methods and open data sit in the paper, not on their own pages");
 
 /* --- public copies ------------------------------------------------------- */
 

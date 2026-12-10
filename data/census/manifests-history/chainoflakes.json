@@ -1,0 +1,1 @@
+{"slug":"chainoflakes","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107034353","url":"https://www.parkrun.ca/chainoflakes/results/227/","path":"/chainoflakes/results/227/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":1548,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

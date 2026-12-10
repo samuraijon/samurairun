@@ -33,7 +33,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, as_completed, wait
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any, Callable, Iterable, Sequence
 
@@ -764,12 +764,23 @@ def stage_weather(minutes: float, workers: int, interval: float) -> None:
         site = EventSite(slug=item["slug"], name=item["name"], lat=item["lat"], lon=item["lon"])
         rows: list[dict[str, Any]] = []
         for year in sorted({int(day[:4]) for day in item["dates"]}):
+            # Ask only for the weeks this event needs, plus eight days of lead-in
+            # so the 168-hour antecedent rain windows still have data.  A whole
+            # year per event is what made the earlier pass slow and partial.
+            year_dates = sorted(day for day in item["dates"] if int(day[:4]) == year)
+            first = date.fromisoformat(year_dates[0]) - timedelta(days=8)
+            last = date.fromisoformat(year_dates[-1])
             core = _request(
-                item["lat"], item["lon"], f"{year}-01-01", f"{year}-12-31", CORE_HOURLY, CORE_DAILY
+                item["lat"],
+                item["lon"],
+                first.isoformat(),
+                last.isoformat(),
+                CORE_HOURLY,
+                CORE_DAILY,
             )
             tz = core.get("timezone") or "UTC"
             start_hour = START_HOUR_BY_TZ.get(tz, 9)
-            rows.extend(build_rows(site, core, None, start_hour, year))
+            rows.extend(build_rows(site, core, None, start_hour, year, days=set(year_dates)))
         wanted = set(item["dates"])
         return {"slug": item["slug"], "rows": [r for r in rows if r.get("event_date") in wanted]}
 

@@ -1,0 +1,1 @@
+{"slug":"haverfordwest","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260429021853","url":"https://www.parkrun.org.uk/haverfordwest/results/74/","path":"/haverfordwest/results/74/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":4579,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

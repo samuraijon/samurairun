@@ -17,9 +17,34 @@ for (const key of ["k", "runner_key", "name", "club", "barcode", "trajectory"]) 
 }
 if (!data.note || !data.note.includes("not a verified person")) fail("caveat missing");
 
+const movement = JSON.parse(await readFile("data/census/movement.json", "utf8"));
+const nodes = new Map(movement.events.map((event) => [event.slug, event]));
+if (!movement.flows.length) fail("movement flows missing");
+if (movement.flows.some((flow) => flow.keys < movement.floor)) fail("movement flow below the floor");
+if (movement.flows.some((flow) => !nodes.has(flow.a) || !nodes.has(flow.b))) fail("flow endpoint not in events");
+if (movement.flows.some((flow) => nodes.get(flow.a).country !== nodes.get(flow.b).country)) {
+  fail("cross-country flow published");
+}
+if (movement.flows.some((flow) => nodes.get(flow.a).country !== flow.country)) fail("flow country mismatch");
+if (!Array.isArray(movement.cross)) fail("cross-country layer missing");
+if (movement.cross.some((flow) => flow.keys < movement.cross_floor)) fail("cross-country flow below its floor");
+if (movement.cross.some((flow) => nodes.get(flow.a).country === nodes.get(flow.b).country)) {
+  fail("cross-country layer holds a same-country pair");
+}
+if (movement.totals.pairs_cross_country_at_floor !== movement.cross.length) {
+  fail("cross-country total does not match the layer");
+}
+for (const key of ["k", "runner_key", "name", "club", "barcode", "trajectory"]) {
+  if (key in movement) fail(`individual field ${key} leaked from movement`);
+}
+if (!movement.note || !movement.note.includes("upper bounds on movement")) fail("movement caveat missing");
+const published = JSON.parse(await readFile("public/census/movement.json", "utf8"));
+if (JSON.stringify(published) !== JSON.stringify(movement)) fail("public movement copy is stale");
+
 if (!process.exitCode) {
   console.log(
     `linkage QA: ${data.keys_multi_event} of ${data.keys} keys at 2+ events ` +
-      `(${(data.share_multi_event * 100).toFixed(1)}%), ${data.pairs} event pairs`,
+      `(${(data.share_multi_event * 100).toFixed(1)}%), ${data.pairs} event pairs; ` +
+      `${movement.flows.length} movement links at ${movement.floor}+ repeated names`,
   );
 }

@@ -1,0 +1,1 @@
+{"slug":"sixfieldsupton","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106185730","url":"https://www.parkrun.org.uk/sixfieldsupton/results/321/","path":"/sixfieldsupton/results/321/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":2528,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

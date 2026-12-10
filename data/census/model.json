@@ -1,19 +1,674 @@
 {
  "estimable": true,
- "rows": 164,
- "events": 141,
+ "generated": "2026-12-09",
+ "task": "Predict the median finish time (minutes) of one event-week from 8 event-week measures.",
+ "rows": 464,
+ "events": 398,
  "features": [
-  "apparent_temperature_c",
-  "wind_kmh",
+  "finishers",
+  "temperature_c",
   "humidity_pct",
-  "sun_elevation_deg",
-  "finishers"
+  "rain_mm",
+  "wind_kmh",
+  "cloud_pct",
+  "snow_depth_m",
+  "daylight_hours"
  ],
  "mae": {
-  "linear": 1.992,
-  "gbm": 2.179,
-  "constant": 2.03
+  "constant": 1.778,
+  "linear": 1.683,
+  "ridge": 1.682,
+  "gbm": 1.812
  },
- "gbm_vs_linear_pct": -9.39,
- "folds": 5
+ "gbm_vs_linear_pct": -7.66,
+ "skill_vs_constant_pct": 5.3,
+ "folds": 5,
+ "grouping": "event",
+ "coefficients": [
+  {
+   "feature": "temperature_c",
+   "beta": 0.728
+  },
+  {
+   "feature": "snow_depth_m",
+   "beta": 0.476
+  },
+  {
+   "feature": "finishers",
+   "beta": -0.382
+  },
+  {
+   "feature": "cloud_pct",
+   "beta": -0.233
+  },
+  {
+   "feature": "rain_mm",
+   "beta": 0.228
+  },
+  {
+   "feature": "daylight_hours",
+   "beta": -0.222
+  },
+  {
+   "feature": "wind_kmh",
+   "beta": -0.141
+  },
+  {
+   "feature": "humidity_pct",
+   "beta": 0.052
+  }
+ ],
+ "playground": {
+  "note": "Least squares on standardised inputs, grouped cross-validation by event; descriptive only. A predictor must clear an absolute \u03c1 above 0.1 with the target.",
+  "median_min": {
+   "label": "Weekly median finish time",
+   "unit": "minutes",
+   "n": 464,
+   "events": 398,
+   "intercept": 29.6563,
+   "mae": 1.636,
+   "cv_mae": 1.683,
+   "features": [
+    {
+     "key": "finishers",
+     "label": "field size",
+     "unit": "people",
+     "mean": 222.575,
+     "sd": 175.784,
+     "beta": -0.3819,
+     "rho": 0.0,
+     "min": 10.0,
+     "max": 972.0,
+     "p10": 43.3,
+     "p90": 473.4
+    },
+    {
+     "key": "temperature_c",
+     "label": "temperature",
+     "unit": "\u00b0C",
+     "mean": 12.34,
+     "sd": 7.39,
+     "beta": 0.7285,
+     "rho": 0.23,
+     "min": -18.0,
+     "max": 30.55,
+     "p10": 2.405,
+     "p90": 21.735
+    },
+    {
+     "key": "humidity_pct",
+     "label": "humidity",
+     "unit": "%",
+     "mean": 78.228,
+     "sd": 12.444,
+     "beta": 0.0517,
+     "rho": -0.006,
+     "min": 34.0,
+     "max": 100.0,
+     "p10": 62.5,
+     "p90": 92.5
+    },
+    {
+     "key": "rain_mm",
+     "label": "rain in the race window",
+     "unit": "mm",
+     "mean": 0.212,
+     "sd": 0.827,
+     "beta": 0.228,
+     "rho": 0.017,
+     "min": 0.0,
+     "max": 11.0,
+     "p10": 0.0,
+     "p90": 0.37
+    },
+    {
+     "key": "wind_kmh",
+     "label": "wind",
+     "unit": "km/h",
+     "mean": 13.17,
+     "sd": 7.965,
+     "beta": -0.1406,
+     "rho": -0.119,
+     "min": 0.7,
+     "max": 51.0,
+     "p10": 4.23,
+     "p90": 24.34
+    },
+    {
+     "key": "cloud_pct",
+     "label": "cloud cover",
+     "unit": "%",
+     "mean": 63.668,
+     "sd": 38.488,
+     "beta": -0.2334,
+     "rho": -0.094,
+     "min": 0.0,
+     "max": 100.0,
+     "p10": 0.3,
+     "p90": 100.0
+    },
+    {
+     "key": "snow_depth_m",
+     "label": "snow depth",
+     "unit": "m",
+     "mean": 0.002,
+     "sd": 0.013,
+     "beta": 0.4756,
+     "rho": -0.024,
+     "min": 0.0,
+     "max": 0.19,
+     "p10": 0.0,
+     "p90": 0.0
+    },
+    {
+     "key": "daylight_hours",
+     "label": "daylight",
+     "unit": "hours",
+     "mean": 12.116,
+     "sd": 2.96,
+     "beta": -0.2218,
+     "rho": 0.088,
+     "min": 5.59,
+     "max": 18.0,
+     "p10": 7.893,
+     "p90": 16.057
+    }
+   ]
+  },
+  "finishers": {
+   "label": "Finishers in the week",
+   "unit": "people",
+   "n": 464,
+   "events": 398,
+   "intercept": 222.5754,
+   "mae": 131.782,
+   "cv_mae": 135.209,
+   "features": [
+    {
+     "key": "temperature_c",
+     "label": "temperature",
+     "unit": "\u00b0C",
+     "mean": 12.34,
+     "sd": 7.39,
+     "beta": -1.1351,
+     "rho": 0.143,
+     "min": -18.0,
+     "max": 30.55,
+     "p10": 2.405,
+     "p90": 21.735
+    },
+    {
+     "key": "humidity_pct",
+     "label": "humidity",
+     "unit": "%",
+     "mean": 78.228,
+     "sd": 12.444,
+     "beta": -30.4311,
+     "rho": -0.182,
+     "min": 34.0,
+     "max": 100.0,
+     "p10": 62.5,
+     "p90": 92.5
+    },
+    {
+     "key": "rain_mm",
+     "label": "rain in the race window",
+     "unit": "mm",
+     "mean": 0.212,
+     "sd": 0.827,
+     "beta": -8.7664,
+     "rho": -0.071,
+     "min": 0.0,
+     "max": 11.0,
+     "p10": 0.0,
+     "p90": 0.37
+    },
+    {
+     "key": "wind_kmh",
+     "label": "wind",
+     "unit": "km/h",
+     "mean": 13.17,
+     "sd": 7.965,
+     "beta": -0.1006,
+     "rho": 0.05,
+     "min": 0.7,
+     "max": 51.0,
+     "p10": 4.23,
+     "p90": 24.34
+    },
+    {
+     "key": "cloud_pct",
+     "label": "cloud cover",
+     "unit": "%",
+     "mean": 63.668,
+     "sd": 38.488,
+     "beta": 9.4661,
+     "rho": -0.028,
+     "min": 0.0,
+     "max": 100.0,
+     "p10": 0.3,
+     "p90": 100.0
+    },
+    {
+     "key": "snow_depth_m",
+     "label": "snow depth",
+     "unit": "m",
+     "mean": 0.002,
+     "sd": 0.013,
+     "beta": -12.7236,
+     "rho": -0.105,
+     "min": 0.0,
+     "max": 0.19,
+     "p10": 0.0,
+     "p90": 0.0
+    },
+    {
+     "key": "daylight_hours",
+     "label": "daylight",
+     "unit": "hours",
+     "mean": 12.116,
+     "sd": 2.96,
+     "beta": -12.6342,
+     "rho": 0.16,
+     "min": 5.59,
+     "max": 18.0,
+     "p10": 7.893,
+     "p90": 16.057
+    },
+    {
+     "key": "sunrise_h",
+     "label": "sunrise_h",
+     "unit": "",
+     "mean": 6.61,
+     "sd": 1.121,
+     "beta": -27.9277,
+     "rho": -0.187,
+     "min": 4.15,
+     "max": 9.5,
+     "p10": 5.03,
+     "p90": 8.12
+    }
+   ]
+  },
+  "male_share": {
+   "label": "Male share of the field",
+   "unit": "share",
+   "n": 464,
+   "events": 398,
+   "intercept": 0.5536,
+   "mae": 0.06,
+   "cv_mae": 0.063,
+   "features": [
+    {
+     "key": "finishers",
+     "label": "field size",
+     "unit": "people",
+     "mean": 222.575,
+     "sd": 175.784,
+     "beta": 0.0105,
+     "rho": 0.0,
+     "min": 10.0,
+     "max": 972.0,
+     "p10": 43.3,
+     "p90": 473.4
+    },
+    {
+     "key": "temperature_c",
+     "label": "temperature",
+     "unit": "\u00b0C",
+     "mean": 12.34,
+     "sd": 7.39,
+     "beta": -0.0243,
+     "rho": -0.214,
+     "min": -18.0,
+     "max": 30.55,
+     "p10": 2.405,
+     "p90": 21.735
+    },
+    {
+     "key": "humidity_pct",
+     "label": "humidity",
+     "unit": "%",
+     "mean": 78.228,
+     "sd": 12.444,
+     "beta": 0.0112,
+     "rho": 0.06,
+     "min": 34.0,
+     "max": 100.0,
+     "p10": 62.5,
+     "p90": 92.5
+    },
+    {
+     "key": "rain_mm",
+     "label": "rain in the race window",
+     "unit": "mm",
+     "mean": 0.212,
+     "sd": 0.827,
+     "beta": -0.0044,
+     "rho": 0.007,
+     "min": 0.0,
+     "max": 11.0,
+     "p10": 0.0,
+     "p90": 0.37
+    },
+    {
+     "key": "wind_kmh",
+     "label": "wind",
+     "unit": "km/h",
+     "mean": 13.17,
+     "sd": 7.965,
+     "beta": 0.0159,
+     "rho": 0.137,
+     "min": 0.7,
+     "max": 51.0,
+     "p10": 4.23,
+     "p90": 24.34
+    },
+    {
+     "key": "cloud_pct",
+     "label": "cloud cover",
+     "unit": "%",
+     "mean": 63.668,
+     "sd": 38.488,
+     "beta": 0.0045,
+     "rho": 0.061,
+     "min": 0.0,
+     "max": 100.0,
+     "p10": 0.3,
+     "p90": 100.0
+    },
+    {
+     "key": "snow_depth_m",
+     "label": "snow depth",
+     "unit": "m",
+     "mean": 0.002,
+     "sd": 0.013,
+     "beta": 0.0026,
+     "rho": 0.138,
+     "min": 0.0,
+     "max": 0.19,
+     "p10": 0.0,
+     "p90": 0.0
+    },
+    {
+     "key": "daylight_hours",
+     "label": "daylight",
+     "unit": "hours",
+     "mean": 12.116,
+     "sd": 2.96,
+     "beta": 0.0133,
+     "rho": -0.134,
+     "min": 5.59,
+     "max": 18.0,
+     "p10": 7.893,
+     "p90": 16.057
+    }
+   ]
+  },
+  "first_timer_share": {
+   "label": "First-time share of the field",
+   "unit": "share",
+   "n": 464,
+   "events": 398,
+   "intercept": 0.2084,
+   "mae": 0.12,
+   "cv_mae": 0.123,
+   "features": [
+    {
+     "key": "finishers",
+     "label": "field size",
+     "unit": "people",
+     "mean": 222.575,
+     "sd": 175.784,
+     "beta": -0.0036,
+     "rho": 0.0,
+     "min": 10.0,
+     "max": 972.0,
+     "p10": 43.3,
+     "p90": 473.4
+    },
+    {
+     "key": "temperature_c",
+     "label": "temperature",
+     "unit": "\u00b0C",
+     "mean": 12.34,
+     "sd": 7.39,
+     "beta": 0.0232,
+     "rho": 0.209,
+     "min": -18.0,
+     "max": 30.55,
+     "p10": 2.405,
+     "p90": 21.735
+    },
+    {
+     "key": "humidity_pct",
+     "label": "humidity",
+     "unit": "%",
+     "mean": 78.228,
+     "sd": 12.444,
+     "beta": 0.0046,
+     "rho": -0.1,
+     "min": 34.0,
+     "max": 100.0,
+     "p10": 62.5,
+     "p90": 92.5
+    },
+    {
+     "key": "rain_mm",
+     "label": "rain in the race window",
+     "unit": "mm",
+     "mean": 0.212,
+     "sd": 0.827,
+     "beta": -0.0086,
+     "rho": 0.032,
+     "min": 0.0,
+     "max": 11.0,
+     "p10": 0.0,
+     "p90": 0.37
+    },
+    {
+     "key": "wind_kmh",
+     "label": "wind",
+     "unit": "km/h",
+     "mean": 13.17,
+     "sd": 7.965,
+     "beta": 0.0063,
+     "rho": -0.005,
+     "min": 0.7,
+     "max": 51.0,
+     "p10": 4.23,
+     "p90": 24.34
+    },
+    {
+     "key": "cloud_pct",
+     "label": "cloud cover",
+     "unit": "%",
+     "mean": 63.668,
+     "sd": 38.488,
+     "beta": -0.0068,
+     "rho": -0.096,
+     "min": 0.0,
+     "max": 100.0,
+     "p10": 0.3,
+     "p90": 100.0
+    },
+    {
+     "key": "snow_depth_m",
+     "label": "snow depth",
+     "unit": "m",
+     "mean": 0.002,
+     "sd": 0.013,
+     "beta": -0.0056,
+     "rho": -0.113,
+     "min": 0.0,
+     "max": 0.19,
+     "p10": 0.0,
+     "p90": 0.0
+    },
+    {
+     "key": "daylight_hours",
+     "label": "daylight",
+     "unit": "hours",
+     "mean": 12.116,
+     "sd": 2.96,
+     "beta": 0.0098,
+     "rho": 0.181,
+     "min": 5.59,
+     "max": 18.0,
+     "p10": 7.893,
+     "p90": 16.057
+    }
+   ]
+  },
+  "pb_share": {
+   "label": "Personal-best share of the field",
+   "unit": "share",
+   "n": 464,
+   "events": 398,
+   "intercept": 0.1194,
+   "mae": 0.047,
+   "cv_mae": 0.048,
+   "features": [
+    {
+     "key": "finishers",
+     "label": "field size",
+     "unit": "people",
+     "mean": 222.575,
+     "sd": 175.784,
+     "beta": 0.0062,
+     "rho": 0.0,
+     "min": 10.0,
+     "max": 972.0,
+     "p10": 43.3,
+     "p90": 473.4
+    },
+    {
+     "key": "temperature_c",
+     "label": "temperature",
+     "unit": "\u00b0C",
+     "mean": 12.34,
+     "sd": 7.39,
+     "beta": -0.0018,
+     "rho": 0.079,
+     "min": -18.0,
+     "max": 30.55,
+     "p10": 2.405,
+     "p90": 21.735
+    },
+    {
+     "key": "humidity_pct",
+     "label": "humidity",
+     "unit": "%",
+     "mean": 78.228,
+     "sd": 12.444,
+     "beta": 0.0038,
+     "rho": -0.009,
+     "min": 34.0,
+     "max": 100.0,
+     "p10": 62.5,
+     "p90": 92.5
+    },
+    {
+     "key": "rain_mm",
+     "label": "rain in the race window",
+     "unit": "mm",
+     "mean": 0.212,
+     "sd": 0.827,
+     "beta": -0.004,
+     "rho": -0.065,
+     "min": 0.0,
+     "max": 11.0,
+     "p10": 0.0,
+     "p90": 0.37
+    },
+    {
+     "key": "wind_kmh",
+     "label": "wind",
+     "unit": "km/h",
+     "mean": 13.17,
+     "sd": 7.965,
+     "beta": -0.0059,
+     "rho": -0.121,
+     "min": 0.7,
+     "max": 51.0,
+     "p10": 4.23,
+     "p90": 24.34
+    },
+    {
+     "key": "cloud_pct",
+     "label": "cloud cover",
+     "unit": "%",
+     "mean": 63.668,
+     "sd": 38.488,
+     "beta": -0.0014,
+     "rho": -0.029,
+     "min": 0.0,
+     "max": 100.0,
+     "p10": 0.3,
+     "p90": 100.0
+    },
+    {
+     "key": "snow_depth_m",
+     "label": "snow depth",
+     "unit": "m",
+     "mean": 0.002,
+     "sd": 0.013,
+     "beta": -0.0091,
+     "rho": -0.187,
+     "min": 0.0,
+     "max": 0.19,
+     "p10": 0.0,
+     "p90": 0.0
+    },
+    {
+     "key": "daylight_hours",
+     "label": "daylight",
+     "unit": "hours",
+     "mean": 12.116,
+     "sd": 2.96,
+     "beta": 0.0094,
+     "rho": 0.125,
+     "min": 5.59,
+     "max": 18.0,
+     "p10": 7.893,
+     "p90": 16.057
+    }
+   ]
+  }
+ },
+ "omitted": [
+  "returning_share"
+ ],
+ "wide": {
+  "mae": {
+   "constant": 1.778,
+   "linear": 1.552,
+   "ridge": 1.53,
+   "gbm": 1.611
+  },
+  "folds": 5,
+  "features": 17,
+  "rows": 464,
+  "feature_names": [
+   "finishers",
+   "temperature_c",
+   "humidity_pct",
+   "rain_mm",
+   "wind_kmh",
+   "cloud_pct",
+   "snow_depth_m",
+   "daylight_hours",
+   "lat",
+   "lon",
+   "male_share",
+   "first_timer_share",
+   "pb_share",
+   "sunrise_h",
+   "sunset_h",
+   "sunset_prev_h",
+   "sunrise_gap_min"
+  ]
+ },
+ "verdict": "Grouped by event, the linear model misses by 1.68 min against 1.78 min for the training mean, a gain of 5.3%. The tree model is worse at 1.81 min. Adding geography and runner composition lowers the miss to 1.55 min. The gain is small, so this is a check that the panel carries a little signal, not a forecast.",
+ "not_attempted": "A deep network is not justified: 419 event-weeks from 360 events cannot train one, and the grouped test would only measure overfitting."
 }

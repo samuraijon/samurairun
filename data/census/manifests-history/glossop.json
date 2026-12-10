@@ -1,0 +1,1 @@
+{"slug":"glossop","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260303180021","url":"https://www.parkrun.org.uk/glossop/results/434/","path":"/glossop/results/434/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":9128,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

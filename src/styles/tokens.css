@@ -28,11 +28,11 @@
 }
 
 :root {
-  --paper: #f3f2ef;
-  --paper-2: #ebeae6;
-  --white: #fbfaf8;
-  --ink: #1a1815;
-  --ink-soft: #2b2823;
+  --paper: #f6f7fa;
+  --paper-2: #edf0f5;
+  --white: #ffffff;
+  --ink: #14171d;
+  --ink-soft: #262b34;
   --muted: rgba(26, 24, 21, 0.58);
   --muted-2: rgba(26, 24, 21, 0.42);
   --line: rgba(26, 24, 21, 0.12);
@@ -40,8 +40,10 @@
 
   --accent: #d92b1f;
   --accent-ink: #a91f16;
-  --teal: #2a6a63;
-  --sand: #a8823c;
+  --blue: #1f6ff0;
+  --blue-ink: #1250bd;
+  --teal: #12756b;
+  --sand: #b07a1e;
   --slate: #5d6b78;
 
   --deep: #100f0d;
@@ -58,8 +60,9 @@
     Arial, "Samurai Arrow", sans-serif;
   --mono: ui-monospace, "SF Mono", SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Samurai Arrow", monospace;
 
-  --gutter: clamp(20px, 4.5vw, 56px);
-  --max: 1280px;
+  --gutter: clamp(20px, 3.6vw, 52px);
+  --max: 1440px;
+  --column: 980px;
 
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }

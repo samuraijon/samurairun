@@ -1,0 +1,20 @@
+{
+ "generated": "2026-12-09",
+ "scope": "317 events with a terminal Internet Archive CDX unavailable verdict",
+ "attempted": 317,
+ "answered": 94,
+ "reachable_with_captures": 68,
+ "no_captures": 26,
+ "still_unavailable": 223,
+ "failure_http": {
+  "0": 212,
+  "503": 11
+ },
+ "recovered_events": 38,
+ "usable_weeks": 45,
+ "recovered_finishers": 11058,
+ "harvest_total_weeks": 464,
+ "harvest_total_rows": 103275,
+ "method": "census.cdx_query, window 2004-2026, 3 workers, 0.35 s interval; captures merged into manifests; src.census --stage replay (1 page per event)",
+ "notes": "No other-archive (MemGator) sweep rerun: the memgator binary is not installed in this environment. Earlier sweep: 2 usable weeks from 176 blocked captures."
+}

@@ -230,7 +230,8 @@ def gpx(slug: str, points: Sequence[tuple[float, float]], *, version: str, lengt
         "    <desc>Course line drawn by the event on Google My Maps and read from its KML. "
         f"Archive capture {capture}; map id {mid}. Measured {length_m:.0f} m over {laps} lap(s). "
         "This is a volunteer-drawn route, not an official survey, and its reuse terms are not an "
-        "open-data licence. Source: " + esc(archive_url) + "</desc>",
+        "open-data licence. KML: https://www.google.com/maps/d/kml?mid=" + esc(mid) + ". Source: "
+        + esc(archive_url) + "</desc>",
         "    <time>" + datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") + "</time>",
         "  </metadata>",
         "  <trk>",

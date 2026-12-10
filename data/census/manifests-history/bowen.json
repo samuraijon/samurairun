@@ -1,0 +1,1 @@
+{"slug":"bowen","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107043740","url":"https://www.parkrun.com.au/bowen/results/460/","path":"/bowen/results/460/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":4567,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

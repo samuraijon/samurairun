@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-09T00:41:38.109Z",
+ "generated": "2026-12-10T17:07:44.797Z",
  "passed": true,
  "checks": [
   {
    "ok": true,
    "label": "weeks equal the headline count",
-   "detail": "419"
+   "detail": "464"
   },
   {
    "ok": true,
    "label": "finishers sum to the headline rows",
-   "detail": "92217"
+   "detail": "103275"
   },
   {
    "ok": true,
@@ -20,7 +20,7 @@
   {
    "ok": true,
    "label": "captured events equal the headline",
-   "detail": "360"
+   "detail": "398"
   },
   {
    "ok": true,
@@ -30,7 +30,7 @@
   {
    "ok": true,
    "label": "weather-joined weeks equal the headline",
-   "detail": "164"
+   "detail": "464"
   },
   {
    "ok": true,
@@ -75,7 +75,7 @@
   {
    "ok": true,
    "label": "every frame event is either answered or terminally unavailable",
-   "detail": "625 captures + 1488 no captures + 317 unavailable"
+   "detail": "693 captures + 1488 no captures + 249 unavailable"
   },
   {
    "ok": true,
@@ -94,8 +94,8 @@
   },
   {
    "ok": true,
-   "label": "no coefficient rows are published when the design is not estimable",
-   "detail": ""
+   "label": "the benchmark carries every model row",
+   "detail": "ridge 1.682, wide 1.552"
   },
   {
    "ok": true,
@@ -110,7 +110,7 @@
   {
    "ok": true,
    "label": "correlation matrix is square",
-   "detail": "13"
+   "detail": "27"
   },
   {
    "ok": true,
@@ -130,7 +130,7 @@
   {
    "ok": true,
    "label": "every multi-week event has a repeat row",
-   "detail": "46"
+   "detail": "53"
   },
   {
    "ok": true,
@@ -155,7 +155,7 @@
   {
    "ok": true,
    "label": "activity rows equal the headline finishers",
-   "detail": "92217"
+   "detail": "103275"
   },
   {
    "ok": true,
@@ -174,12 +174,27 @@
   },
   {
    "ok": true,
+   "label": "every traced course has a score row",
+   "detail": "20"
+  },
+  {
+   "ok": true,
+   "label": "course scores are finite and positive",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "a course median rests on the published join floor",
+   "detail": "2 weeks"
+  },
+  {
+   "ok": true,
    "label": "country profiles clear the published floor",
    "detail": "7 weeks"
   },
   {
    "ok": true,
-   "label": "paper and data routes are separate components",
+   "label": "the paper and the appendix are separate routes",
    "detail": ""
   },
   {
@@ -189,7 +204,17 @@
   },
   {
    "ok": true,
-   "label": "the data component contains the tables",
+   "label": "the appendix is a separate component",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "results plot every variable with its spread",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "the appendix offers one workbook of every table",
    "detail": ""
   },
   {
@@ -259,7 +284,22 @@
   },
   {
    "ok": true,
-   "label": "the open-data route is present and linked",
+   "label": "figure 14 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 15 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "figure 16 is present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "label": "methods and open data sit in the paper, not on their own pages",
    "detail": ""
   },
   {
@@ -300,19 +340,19 @@
  ],
  "totals": {
   "events_frame": 2430,
-  "events_with_captures": 360,
-  "cdx_captures": 625,
+  "events_with_captures": 398,
+  "cdx_captures": 693,
   "cdx_no_captures": 1488,
-  "cdx_unavailable": 317,
-  "cdx_answered": 2113,
+  "cdx_unavailable": 249,
+  "cdx_answered": 2181,
   "cdx_not_reached": 0,
-  "event_weeks": 419,
+  "event_weeks": 464,
   "possible_event_weeks": 1642680,
   "share_of_possible": 0.0003,
-  "rows": 92217,
+  "rows": 103275,
   "weeks_by_country": {
-   "United Kingdom": 206,
-   "Australia": 98,
+   "United Kingdom": 238,
+   "Australia": 111,
    "United States": 21,
    "Netherlands": 17,
    "Poland": 14,
@@ -331,18 +371,18 @@
    "Lithuania": 1
   },
   "weeks_by_month": {
-   "1": 51,
-   "2": 19,
-   "3": 19,
-   "4": 21,
+   "1": 64,
+   "2": 21,
+   "3": 21,
+   "4": 24,
    "5": 21,
-   "6": 23,
-   "7": 32,
-   "8": 55,
-   "9": 22,
-   "10": 34,
-   "11": 71,
-   "12": 51
+   "6": 26,
+   "7": 35,
+   "8": 59,
+   "9": 26,
+   "10": 36,
+   "11": 77,
+   "12": 54
   },
   "weeks_by_year": {
    "2012": 1,
@@ -350,25 +390,25 @@
    "2016": 5,
    "2017": 2,
    "2018": 2,
-   "2019": 3,
+   "2019": 5,
    "2020": 3,
-   "2021": 11,
-   "2022": 26,
-   "2023": 42,
-   "2024": 47,
-   "2025": 250,
-   "2026": 26
+   "2021": 12,
+   "2022": 28,
+   "2023": 47,
+   "2024": 54,
+   "2025": 267,
+   "2026": 37
   },
   "year_min": 2012,
   "year_max": 2026,
-  "row_hhi": 0.0058,
-  "top_event_share": 0.0305,
+  "row_hhi": 0.0051,
+  "top_event_share": 0.0272,
   "top_event": "albertmelbourne",
-  "weather_joined": 164,
+  "weather_joined": 464,
   "volunteers_joined": 7,
   "volunteer_roles": 104,
-  "volunteer_coverage": 0.0167,
-  "median_week_rows": 177,
+  "volunteer_coverage": 0.0151,
+  "median_week_rows": 178,
   "generated": "2026-12-08"
  },
  "temperatureEstimable": false,

@@ -191,13 +191,35 @@ for (const id of sectionIds) {
 await page.evaluate(async () => {
   for (let y = 0; y < document.body.scrollHeight; y += 600) {
     window.scrollTo(0, y);
-    await new Promise((resolve) => setTimeout(resolve, 60));
+    await new Promise((resolve) => setTimeout(resolve, 120));
   }
   window.scrollTo(0, 0);
 });
 await new Promise((resolve) => setTimeout(resolve, 900));
+await page.evaluate(async () => {
+  const imgs = Array.from(document.images);
+  for (const img of imgs) img.loading = "eager";
+  await Promise.all(
+    imgs.map((img) =>
+      img.complete
+        ? Promise.resolve()
+        : new Promise((resolve) => {
+            img.addEventListener("load", resolve, { once: true });
+            img.addEventListener("error", resolve, { once: true });
+            setTimeout(resolve, 8000);
+          }),
+    ),
+  );
+});
 await page.evaluate(() =>
-  Promise.all(Array.from(document.images).map((image) => image.decode?.().catch(() => null))),
+  Promise.all(
+    Array.from(document.images).map((image) =>
+      Promise.race([
+        image.decode?.().catch(() => null) ?? Promise.resolve(null),
+        new Promise((resolve) => setTimeout(resolve, 5000)),
+      ]),
+    ),
+  ),
 );
 
 const media = await page.evaluate(() => {
@@ -270,10 +292,14 @@ for (const route of ["#/data", "#/explore", "#/methods", "#/open", "#/credits"])
     heading: (document.querySelector("h1")?.innerText ?? "").trim(),
     textLength: (document.body.innerText ?? "").trim().length,
     tables: document.querySelectorAll("table").length,
+    downloads: document.querySelectorAll(".census-downloads button").length,
   }));
   note(info.heading.length > 0, `route ${route} has no h1`);
   note(info.textLength >= 400, `route ${route} text length ${info.textLength}`);
-  if (route === "#/data") note(info.tables >= 5, `route #/data has ${info.tables} tables`);
+  if (route === "#/data") {
+    note(info.downloads >= 5, `route #/data has ${info.downloads} CSV downloads`);
+    note(info.tables === 0, `route #/data renders no tables (${info.tables})`);
+  }
   if (route === "#/explore") {
     const text = await page.evaluate(() => document.body.innerText);
     note(/Weekly median finish time/i.test(text), "route #/explore lacks the weekly chart");

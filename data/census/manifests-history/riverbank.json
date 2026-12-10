@@ -1,0 +1,1 @@
+{"slug":"riverbank","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20250523234740","url":"https://www.parkrun.com.au/riverbank/results/194/","path":"/riverbank/results/194/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":5761,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

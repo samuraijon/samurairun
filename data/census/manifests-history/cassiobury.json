@@ -1,0 +1,1 @@
+{"slug":"cassiobury","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20261008061111","url":"https://www.parkrun.org.uk/cassiobury/results/272/","path":"/cassiobury/results/272/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":122805,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

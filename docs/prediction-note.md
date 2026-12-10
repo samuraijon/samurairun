@@ -5,18 +5,20 @@ prediction product and not individual forecasts.
 
 ## What has already been tested
 
-The current benchmark uses 164 weather-joined event-weeks from 141 events:
+The current benchmark uses 464 weather-joined event-weeks from 398 events:
 
-| Model | Median absolute error (seconds) |
+| Model | Mean absolute error (minutes) |
 |---|---:|
-| Constant | 2.030 |
-| Linear quantile | 1.992 |
-| Gradient boosting | 2.179 |
+| Training mean | 1.778 |
+| Linear, eight measures | 1.683 |
+| Ridge, eight measures | 1.682 |
+| Linear, wide feature set | 1.560 |
+| Gradient boosting | 1.812 |
 
-The gradient-boosted model is 9.4% worse than the linear model. The
-pre-registered temperature model is not estimable: only 11 weather-joined weeks
-from 3 events meet its design. This is a negative result, and the model card
-keeps it.
+The linear model beats the training mean by 5.3%, and the wide model by 12%. The
+gradient-boosted model is worse than both, which is the usual sign that the panel
+is small and the signal is smooth. The pre-registered temperature model is not
+estimable: only 29 weather-joined weeks from 8 events meet its design.
 
 The runner-versus-week benchmark shows that almost all predictive information is
 **runner identity**: warm-start skill is about 52% for age grade, while a new
@@ -35,7 +37,7 @@ model:
 - reporting: MAE, interval coverage, and calibration by event size;
 - release: event-level fitted values only, never a person score.
 
-With 419 weeks across 360 events, many events contribute one or two weeks. A
+With 464 weeks across 398 events, many events contribute one or two weeks. A
 hierarchical model can borrow strength, but the uncertainty will be wide. A
 gradient-boosted model has already failed to beat a simple linear baseline at
 this size, so a larger model is not justified yet.

@@ -2,14 +2,14 @@
 
 **Status:** v1.0, executed 2026-12-08 under decision D-007; census follow-up under D-009.
 This card records the predecessor benchmark on the 46-week pilot and the current census
-benchmark separately. The current release has **419 event-weeks, 360 usable events, 92,217
-finishers and 164 weather-joined weeks across 13 captured years (2012–2026)**. Its grouped
-finish-time benchmark is estimable on 164 rows from 141 events, but the gradient-boosting
-model is **9.39 % worse** than the linear benchmark (MAE 2.179 vs 1.992 s); the constant
-baseline is 2.030 s. The pre-registered primary temperature model remains **not estimable**
-(11 weather-joined weeks across 3 events; see `data/census/model.json`, D-009).
-**Artefacts:** `data/real/model-benchmark.json`, produced by
-`pipeline/src/model_benchmark.py`.
+benchmark separately. The current release has **464 event-weeks, 398 usable events, 103,275
+finisher rows and 464 weather-joined weeks across 15 captured years (2012–2026)**. Its grouped
+finish-time benchmark is estimable on 464 rows from 398 events. The linear model misses by
+**1.683 minutes** against **1.778** for the training mean (5.3 % skill); ridge is 1.682, the
+wide linear model 1.560, and gradient boosting is worse at **1.812**. The pre-registered
+primary temperature model remains **not estimable** (29 weather-joined weeks across 8 events;
+see `data/census/model.json`, D-009).
+**Artefacts:** `data/census/model.json`, produced by `pipeline/src/predictive_model.py`.
 **Pre-registration:** the two tasks, the validation scheme and the 5 % improvement
 criterion were written in `docs/plan.md` §16.4 before the benchmark ran.
 
@@ -39,9 +39,9 @@ prediction product:
 | Features | age band, sex, runs-to-date band, first-timer, PB, field size, week harmonics, event |
 | Feature count | 52 (after one-hot encoding) |
 
-No weather covariate is used: only three captured weeks join the ERA5 panel. (The current
-census has 164 joined weeks; that benchmark still refuses to fit because most of the 46
-multi-week events contribute too few repeated weeks for grouped validation.)
+No weather covariate is used in the pilot benchmark: only three captured weeks join the ERA5
+panel. (The current census joins weather to all 464 weeks; the pre-registered within-event
+temperature model still refuses to fit because only 8 events have three or more joined weeks.)
 
 ## 3. Task A — finish-time distribution
 

@@ -4,7 +4,7 @@ Reads ``data/census/event-weeks.json`` and ``events.json``; writes
 ``data/census/figures.json`` and ``data/census/model.json``.  The browser draws
 these series; it does not fit models.
 
-Primary estimand (D-008): within-event association between race-window apparent
+Primary estimand (D-008): within-event association between race-window air
 temperature and median finish time, among events with >= 3 usable weeks, with
 event and ISO-week fixed effects and event-clustered standard errors.
 
@@ -188,7 +188,7 @@ def cluster_ols(y: np.ndarray, X: np.ndarray, groups: np.ndarray) -> dict[str, A
 
 def temperature_model(weeks: pd.DataFrame) -> dict[str, Any]:
     """Primary: within event, events with >= 3 usable weeks."""
-    data = weeks.dropna(subset=["median_min", "apparent_temperature_c"]).copy()
+    data = weeks.dropna(subset=["median_min", "temperature_c"]).copy()
     counts = data.groupby("event").size()
     eligible = counts[counts >= 3].index
     data = data[data["event"].isin(eligible)]
@@ -196,9 +196,9 @@ def temperature_model(weeks: pd.DataFrame) -> dict[str, Any]:
     # estimable.  They are the check Figure 8 draws, so compute them first.
     slopes: list[dict[str, Any]] = []
     for slug, group in data.groupby("event"):
-        if len(group) < 4 or group["apparent_temperature_c"].std() < 0.5:
+        if len(group) < 4 or group["temperature_c"].std() < 0.5:
             continue
-        x = group["apparent_temperature_c"].to_numpy(float)
+        x = group["temperature_c"].to_numpy(float)
         yy = group["median_min"].to_numpy(float)
         slope = float(np.polyfit(x, yy, 1)[0])
         slopes.append({"event": slug, "slope_per_c": r(slope, 3), "weeks": int(len(group))})
@@ -216,7 +216,7 @@ def temperature_model(weeks: pd.DataFrame) -> dict[str, Any]:
                 "fixed effects would absorb the exposure contrast"
             ),
         }
-    temp = data["apparent_temperature_c"].to_numpy(float)
+    temp = data["temperature_c"].to_numpy(float)
     knots = np.quantile(temp, [0.25, 0.5, 0.75])
     basis = spline_basis(temp, knots)
     fe, _, _ = two_way_design(data)
@@ -327,12 +327,61 @@ def months(weeks: pd.DataFrame) -> list[dict[str, Any]]:
                 "daylight_hours": r(float(group["daylight_hours"].dropna().mean()), 2)
                 if group["daylight_hours"].notna().any()
                 else None,
+                # Daylight runs on opposite phases in the two hemispheres, so a
+                # pooled monthly mean mixes summer and winter. Keep them apart.
+                "daylight_north": r(float(group.loc[group["lat"] >= 0, "daylight_hours"].dropna().mean()), 2)
+                if group.loc[group["lat"] >= 0, "daylight_hours"].notna().any()
+                else None,
+                "daylight_south": r(float(group.loc[group["lat"] < 0, "daylight_hours"].dropna().mean()), 2)
+                if group.loc[group["lat"] < 0, "daylight_hours"].notna().any()
+                else None,
+                "daylight_north_weeks": int(group.loc[group["lat"] >= 0, "daylight_hours"].notna().sum()),
+                "daylight_south_weeks": int(group.loc[group["lat"] < 0, "daylight_hours"].notna().sum()),
                 "temperature_c": r(float(group["apparent_temperature_c"].dropna().mean()), 1)
                 if group["apparent_temperature_c"].notna().any()
                 else None,
             }
         )
     return rows
+
+
+def hemispheres(weeks: pd.DataFrame) -> dict[str, Any]:
+    """Mean attendance by calendar month, split by hemisphere.
+
+    Hemisphere is the sign of the event latitude, not the country label. The
+    panel is uneven: the north is mostly the United Kingdom and the south mostly
+    Australia, and a month's mean depends on which events were captured then.
+    """
+    data = weeks.dropna(subset=["finishers", "month", "lat"]).copy()
+    data["hemisphere"] = np.where(data["lat"] < 0, "south", "north")
+    rows = []
+    for month in range(1, 13):
+        entry: dict[str, Any] = {"month": month}
+        for key in ("north", "south"):
+            group = data[(data["month"] == month) & (data["hemisphere"] == key)]
+            values = group["finishers"].to_numpy(float)
+            entry[key] = {
+                "n": int(values.size),
+                "events": int(group["event"].nunique()),
+                "mean": r(float(values.mean()), 1) if values.size else None,
+                "median": r(float(np.median(values)), 1) if values.size else None,
+                "se": r(float(values.std(ddof=1) / math.sqrt(values.size)), 1)
+                if values.size > 1
+                else None,
+            }
+        rows.append(entry)
+    return {
+        "months": rows,
+        "weeks": {
+            "north": int((data["hemisphere"] == "north").sum()),
+            "south": int((data["hemisphere"] == "south").sum()),
+        },
+        "events": {
+            "north": int(data[data["hemisphere"] == "north"]["event"].nunique()),
+            "south": int(data[data["hemisphere"] == "south"]["event"].nunique()),
+        },
+        "method": "mean finishers per captured event-week, +/- one standard error",
+    }
 
 
 def environment(weeks: pd.DataFrame) -> dict[str, Any]:
@@ -376,7 +425,7 @@ def selection(events: list[dict[str, Any]]) -> dict[str, Any]:
 
 
 def model(weeks: pd.DataFrame) -> dict[str, Any]:
-    data = weeks.dropna(subset=["median_min", "apparent_temperature_c"]).copy()
+    data = weeks.dropna(subset=["median_min", "temperature_c"]).copy()
     features = ["apparent_temperature_c", "wind_kmh", "humidity_pct", "sun_elevation_deg", "finishers"]
     data = data.dropna(subset=features)
     if len(data) < 80 or data["event"].nunique() < 10:
@@ -415,21 +464,56 @@ def model(weeks: pd.DataFrame) -> dict[str, Any]:
     }
 
 
+#: Every measured event-week variable, in three blocks: what the results page
+#: yields, what the weather join adds, and the solar geometry computed locally.
+#: Identifiers and dates are left out because they are not measurements; sun
+#: azimuth is left out because it is a circular angle and a rank correlation
+#: across 0-360 degrees has no meaning.  Columns that are exact unit copies
+#: (median in seconds, precipitation_mm) or mirrors (female share) are kept
+#: once: their correlation is 1 or -1 by construction.
 CORRELATION_VARIABLES: list[tuple[str, str]] = [
+    # results page
     ("finishers", "field size"),
+    ("mean", "mean time"),
+    ("sd", "time SD"),
+    ("p25", "p25 time"),
+    ("p75", "p75 time"),
     ("median_min", "median time"),
+    ("p10_min", "p10 time"),
+    ("p90_min", "p90 time"),
     ("spread", "p10-p90 spread"),
-    ("apparent_temperature_c", "apparent temperature"),
-    ("precipitation_mm", "rain"),
-    ("wind_kmh", "wind"),
-    ("humidity_pct", "humidity"),
-    ("daylight_hours", "daylight"),
-    ("sun_elevation_deg", "sun elevation"),
+    ("male_share", "male share"),
     ("first_timer_share", "first-timer share"),
     ("pb_share", "PB share"),
-    ("male_share", "male share"),
     ("median_grade", "median age grade"),
+    ("returning_share", "returning runners"),
+    # weather join
+    ("temperature_c", "temperature"),
+    ("humidity_pct", "humidity"),
+    ("rain_mm", "rain in the race window"),
+    ("wind_kmh", "wind"),
+    ("cloud_pct", "cloud cover"),
+    ("snow_depth_m", "snow depth"),
+    # solar geometry
+    ("daylight_hours", "daylight hours"),
+    ("sunrise_gap_min", "minutes sunrise to start"),
+    ("sunset_prev_h", "sunset the day before"),
+    # Course score: corners and climb combined, one number per event.  Only the
+    # only the traced events carry it, so its pairs are exploratory.
+    ("course_score", "course score"),
+    ("course_corners", "course corners per km"),
+    ("course_climb", "course climb per km"),
+    # Weekly volunteer counts.  Only a handful of weeks carry a volunteer
+    # total, so these pairs are exploratory and labelled as such in the paper.
+    ("volunteers", "volunteers"),
 ]
+
+#: Pairs that involve a sparsely measured column.  They are computed at a lower
+#: floor and marked exploratory, so a cell is never mistaken for a tested pair.
+EXPLORATORY_KEYS = {"volunteers", "course_score", "course_corners", "course_climb"}
+EXPLORATORY_MIN_N = 6
+def _floor(keys: list[str], i: int, j: int) -> int:
+    return EXPLORATORY_MIN_N if (keys[i] in EXPLORATORY_KEYS or keys[j] in EXPLORATORY_KEYS) else 30
 
 
 def correlations(weeks: pd.DataFrame) -> dict[str, Any]:
@@ -457,7 +541,7 @@ def correlations(weeks: pd.DataFrame) -> dict[str, Any]:
         for j in range(i + 1, size):
             pair = data[[keys[i], keys[j]]].apply(pd.to_numeric, errors="coerce").dropna()
             counts[i][j] = counts[j][i] = int(len(pair))
-            if len(pair) < 30:
+            if len(pair) < _floor(keys, i, j):
                 continue
             value, pvalue = spearmanr(pair[keys[i]], pair[keys[j]])
             if not math.isfinite(float(value)) or not math.isfinite(float(pvalue)):
@@ -471,6 +555,7 @@ def correlations(weeks: pd.DataFrame) -> dict[str, Any]:
                     "label_b": labels[j],
                     "rho": r(float(value), 3),
                     "n": int(len(pair)),
+                    "exploratory": keys[i] in EXPLORATORY_KEYS or keys[j] in EXPLORATORY_KEYS,
                     "p": float(pvalue),
                 }
             )
@@ -485,6 +570,34 @@ def correlations(weeks: pd.DataFrame) -> dict[str, Any]:
             pair["q"] = r(float(q), 4)
             pair.pop("p", None)
     pairs.sort(key=lambda pair: -abs(pair["rho"]))
+    values = sorted(pair["rho"] for pair in pairs)
+
+    def quantile(share: float) -> float:
+        if not values:
+            return 0.0
+        return float(values[min(len(values) - 1, max(0, round(share * (len(values) - 1))))])
+
+    bins = []
+    for step in range(20):
+        lo = round(-1.0 + 0.1 * step, 1)
+        hi = round(lo + 0.1, 1)
+        group = [
+            pair
+            for pair in pairs
+            if (lo <= pair["rho"] < hi) or (hi == 1.0 and pair["rho"] == 1.0)
+        ]
+        bins.append(
+            {
+                "lo": lo,
+                "hi": hi,
+                "total": len(group),
+                "significant": sum(
+                    1
+                    for pair in group
+                    if pair.get("q") is not None and float(pair["q"]) < 0.05
+                ),
+            }
+        )
     return {
         "variables": [{"key": key, "label": label} for key, label in CORRELATION_VARIABLES],
         "rho": rho,
@@ -492,7 +605,26 @@ def correlations(weeks: pd.DataFrame) -> dict[str, Any]:
         "q": qvals,
         "pairs": pairs[:12],
         "pairs_tested": len(pairs),
+        "spread": {
+            "bins": bins,
+            "n": int(len(values)),
+            "min": r(quantile(0.0), 2),
+            "p10": r(quantile(0.1), 2),
+            "median": r(quantile(0.5), 2),
+            "p90": r(quantile(0.9), 2),
+            "max": r(quantile(1.0), 2),
+            "positive": int(sum(1 for value in values if value > 0)),
+            "significant": int(
+                sum(
+                    1
+                    for pair in pairs
+                    if pair.get("q") is not None and float(pair["q"]) < 0.05
+                )
+            ),
+            "bin_width": 0.1,
+        },
         "min_n": 30,
+        "exploratory": {"keys": sorted(EXPLORATORY_KEYS), "min_n": EXPLORATORY_MIN_N},
         "weeks": int(len(data)),
         "method": "Spearman rank, pairwise complete event-weeks, Benjamini-Hochberg q",
     }
@@ -547,6 +679,7 @@ def repeats(weeks: pd.DataFrame) -> dict[str, Any]:
             for (_, before), (_, after) in zip(appearances, appearances[1:]):
                 event_changes.append(after - before)
         runner_count = len(seen)
+        appearance_counts = Counter(len(appearances) for appearances in seen.values())
         rows_multi += len(rows)
         repeat_appearances += repeats
         repeat_runners += returning
@@ -562,9 +695,14 @@ def repeats(weeks: pd.DataFrame) -> dict[str, Any]:
                 "repeat_appearances": int(repeats),
                 "repeat_share": r(repeats / len(rows), 4),
                 "median_change_secs": r(float(np.median(event_changes)), 1) if event_changes else None,
+                "appearances": {str(k): int(appearance_counts[k]) for k in sorted(appearance_counts)},
             }
         )
     by_event.sort(key=lambda row: -row["rows"])
+    pooled = Counter()
+    for row in by_event:
+        for appearances, keys in row["appearances"].items():
+            pooled[int(appearances)] += keys
     all_rows = int(len(weeks))
     return {
         "events_with_multiple_weeks": int(len(by_event)),
@@ -582,6 +720,14 @@ def repeats(weeks: pd.DataFrame) -> dict[str, Any]:
         "median_change_secs": r(float(np.median(changes)), 1) if changes else None,
         "share_faster": r(float(np.mean(np.array(changes) < 0)), 4) if changes else None,
         "by_event": by_event,
+        "by_appearances": [
+            {
+                "appearances": int(k),
+                "keys": int(pooled[k]),
+                "share": r(pooled[k] / sum(pooled.values()), 4) if pooled else None,
+            }
+            for k in sorted(pooled)
+        ],
         "floor_weeks": REPEAT_FLOOR,
         "method": "salted name key, within event; collisions possible; aggregates only",
     }
@@ -654,8 +800,12 @@ def activity(weeks: pd.DataFrame) -> dict[str, Any]:
 
 def main() -> None:
     weeks, events, coverage = load()
+    # Keep the blocks that other builders add (attendance by temperature, the
+    # sunrise gap, the traced courses), so a rerun of this module does not drop
+    # them from the published artefact.
+    existing = json.loads(OUT.read_text()) if OUT.exists() else {}
     figures = {
-        "generated": "2026-12-08",
+        "generated": "2026-12-09",
         "coverage": coverage_figure(weeks, events, coverage),
         "map": map_figure(events),
         "ridgeline": ridgeline(weeks),
@@ -665,13 +815,24 @@ def main() -> None:
         "variance": variance(weeks),
         "selection": selection(events),
         "months": months(weeks),
+        "hemispheres": hemispheres(weeks),
         "environment": environment(weeks),
         "correlations": correlations(weeks),
         "repeats": repeats(weeks),
         "activity": activity(weeks),
     }
+    figures = {**existing, **figures}
     OUT.write_text(json.dumps(figures, separators=(",", ":")) + "\n")
-    MODEL_OUT.write_text(json.dumps(model(weeks), indent=1) + "\n")
+    # predictive_model.py owns the full benchmark, with the ridge and wide rows.
+    # This module only fills a key that is missing, so a rerun here cannot strip
+    # those rows from the published model.
+    benchmark = model(weeks)
+    if MODEL_OUT.exists():
+        previous = json.loads(MODEL_OUT.read_text())
+        for key, value in benchmark.items():
+            previous.setdefault(key, value)
+        benchmark = previous
+    MODEL_OUT.write_text(json.dumps(benchmark, indent=1) + "\n")
     print(f"wrote {OUT.relative_to(ROOT)} and {MODEL_OUT.relative_to(ROOT)}")
     print(
         f"weeks={len(weeks)} events={weeks['event'].nunique()} "

@@ -1,0 +1,1 @@
+{"slug":"shipleycountry","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106153033","url":"https://www.parkrun.org.uk/shipleycountry/results/362/","path":"/shipleycountry/results/362/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":3976,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

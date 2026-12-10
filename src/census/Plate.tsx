@@ -50,6 +50,32 @@ function Credit({ image }: { image: ImageRecord }) {
   );
 }
 
+export function Picture({
+  image,
+  sizes,
+  eager = false,
+}: {
+  image: ImageRecord;
+  sizes?: string;
+  eager?: boolean;
+}) {
+  return (
+    <picture>
+      <source type="image/webp" srcSet={srcSet(image.webp)} sizes={sizes ?? image.sizes} />
+      <img
+        src={asset(image.fallback)}
+        srcSet={srcSet(image.jpeg)}
+        sizes={sizes ?? image.sizes}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+      />
+    </picture>
+  );
+}
+
 export function Plate({
   image,
   variant = "inset",

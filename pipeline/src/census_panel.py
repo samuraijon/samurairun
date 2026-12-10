@@ -44,6 +44,63 @@ def _quantile(values: np.ndarray, q: float) -> float | None:
     return round(float(np.quantile(values, q)), 1) if values.size else None
 
 
+def _clock_gap(start: str | None, sunrise: str | None) -> int | None:
+    """Minutes between sunrise and the start, from two ISO local timestamps."""
+    if not start or not sunrise:
+        return None
+    return round((_clock(start) or 0) * 60 - (_clock(sunrise) or 0) * 60)
+
+
+def _clock(value: Any) -> float | None:
+    """Local clock time as decimal hours, e.g. '2025-11-22T07:39' -> 7.65."""
+    match = re.search(r"T(\d{2}):(\d{2})", str(value or ""))
+    if not match:
+        return None
+    return round(int(match.group(1)) + int(match.group(2)) / 60, 2)
+
+
+def _sunset_utc(day: pd.Timestamp, lat: float, lon: float) -> float | None:
+    """Sunset as UTC decimal hours, from the NOAA sunrise equation (~1 min)."""
+    n = day.timetuple().tm_yday
+    lng_hour = lon / 15.0
+    t = n + ((18.0 - lng_hour) / 24.0)
+    m = (0.9856 * t) - 3.289
+    l = (
+        m
+        + (1.916 * math.sin(math.radians(m)))
+        + (0.020 * math.sin(math.radians(2 * m)))
+        + 282.634
+    ) % 360.0
+    ra = math.degrees(math.atan(0.91764 * math.tan(math.radians(l)))) % 360.0
+    ra = (ra + (math.floor(l / 90.0) * 90.0 - math.floor(ra / 90.0) * 90.0)) / 15.0
+    sin_dec = 0.39782 * math.sin(math.radians(l))
+    cos_dec = math.cos(math.asin(sin_dec))
+    cos_h = (math.cos(math.radians(90.833)) - (sin_dec * math.sin(math.radians(lat)))) / (
+        cos_dec * math.cos(math.radians(lat))
+    )
+    if cos_h > 1 or cos_h < -1:
+        return None
+    h = math.degrees(math.acos(cos_h)) / 15.0
+    return (h + ra - (0.06571 * t) - 6.622 - lng_hour) % 24.0
+
+
+def _sunset_previous(day: pd.Timestamp, lat: float, lon: float, local_sunset: Any) -> float | None:
+    """Sunset on the calendar day before the run, as local clock hours.
+
+    The archive gives the sun times of the race day only.  We compute the
+    previous evening with the same NOAA equation and shift it into local time
+    with the offset implied by the race day's own sunset, so no offset table or
+    extra request is needed.
+    """
+    local = _clock(local_sunset)
+    today_utc = _sunset_utc(day, lat, lon)
+    before_utc = _sunset_utc(day - pd.Timedelta(days=1), lat, lon)
+    if local is None or today_utc is None or before_utc is None:
+        return None
+    offset = round((local - today_utc) * 4) / 4
+    return round((before_utc + offset) % 24.0, 2)
+
+
 def age_band(age: str) -> str | None:
     match = re.fullmatch(r"[JVS][MF](\d{1,2})(?:-(\d{2}))?", str(age))
     if not match:
@@ -145,6 +202,28 @@ def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]
         frame_rows = frame_rows.drop_duplicates(subset=["date", "pos"])
         declared = {w["date"]: w.get("finishers") for w in payload.get("weeks") or []}
         capture = {w["date"]: w.get("capture") for w in payload.get("weeks") or []}
+        # Returning share: a name key that also appears in another captured
+        # week of the same event.  Single-week events have no cohort to
+        # measure, so their share stays null rather than zero.
+        usable_days = {
+            str(day)
+            for day, group in frame_rows.groupby("date", sort=True)
+            if len(group) >= MIN_CELL
+        }
+        returning_by_day: Counter[str] = Counter()
+        if len(usable_days) >= 2:
+            key_days: dict[str, set[str]] = {}
+            for day, group in frame_rows.groupby("date", sort=True):
+                label = str(day)
+                if label not in usable_days:
+                    continue
+                for key in group["k"]:
+                    if key:
+                        key_days.setdefault(str(key), set()).add(label)
+            for days in key_days.values():
+                if len(days) >= 2:
+                    for label in days:
+                        returning_by_day[label] += 1
 
         for day, group in frame_rows.groupby("date", sort=True):
             n = int(len(group))
@@ -189,6 +268,9 @@ def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]
                     "male_share": round(float((group["sex"] == "M").mean()), 4),
                     "female_share": round(float((group["sex"] == "F").mean()), 4),
                     "first_timer_share": round(float(group["first_timer"].fillna(0).mean()), 4),
+                    "returning_share": round(returning_by_day[str(day)] / n, 4)
+                    if len(usable_days) >= 2
+                    else None,
                     "pb_share": round(float(group["pb"].fillna(0).mean()), 4),
                     "median_grade": round(float(np.median(grades)), 2) if grades.size >= MIN_CELL else None,
                     "age_bands": bands,
@@ -219,6 +301,14 @@ def build() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]
                     },
                     "sunrise": env.get("sunrise_local"),
                     "sunset": env.get("sunset_local"),
+                    "sunrise_h": _clock(env.get("sunrise_local")),
+                    # Minutes from sunrise to the recorded start. Negative when the run
+                    # began before sunrise, which happens in a dark northern winter.
+                    "sunrise_gap_min": _clock_gap(env.get("start_local"), env.get("sunrise_local")),
+                    "sunset_h": _clock(env.get("sunset_local")),
+                    "sunset_prev_h": _sunset_previous(
+                        date, float(site["lat"]), float(site["lon"]), env.get("sunset_local")
+                    ),
                     "weather_missing": not bool(env),
                 }
             )

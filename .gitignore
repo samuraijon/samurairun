@@ -24,7 +24,10 @@ data/census/weather.jsonl
 data/census/state.json
 public/census/
 public/routes/
+public/geo/
 qa/shots/
+/shots/
+/*.png
 /freebuff-sites-build/
 samurairun.bundle
 

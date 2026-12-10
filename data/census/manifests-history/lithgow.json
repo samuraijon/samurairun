@@ -1,0 +1,1 @@
+{"slug":"lithgow","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20240924193701","url":"https://www.parkrun.com.au/lithgow/results/286/","path":"/lithgow/results/286/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":10193,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

@@ -1,0 +1,1 @@
+{"slug":"northharbour","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260426204216","url":"https://www.parkrun.com.au/northharbour/results/185/","path":"/northharbour/results/185/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":4816,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

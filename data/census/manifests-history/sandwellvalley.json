@@ -1,0 +1,1 @@
+{"slug":"sandwellvalley","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260426014054","url":"https://www.parkrun.org.uk/sandwellvalley/results/176/","path":"/sandwellvalley/results/176/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":6776,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

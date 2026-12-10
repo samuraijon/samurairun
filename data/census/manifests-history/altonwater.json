@@ -1,0 +1,1 @@
+{"slug":"altonwater","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106190811","url":"https://www.parkrun.org.uk/altonwater/results/221/","path":"/altonwater/results/221/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":158,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

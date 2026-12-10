@@ -1,0 +1,1 @@
+{"slug":"bramshallroad","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107064656","url":"https://www.parkrun.org.uk/bramshallroad/results/175/","path":"/bramshallroad/results/175/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":637,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

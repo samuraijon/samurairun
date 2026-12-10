@@ -1,0 +1,1 @@
+{"slug":"newark","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20261008095111","url":"https://www.parkrun.org.uk/newark/results/354/","path":"/newark/results/354/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":10543,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

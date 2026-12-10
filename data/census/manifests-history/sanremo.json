@@ -1,0 +1,1 @@
+{"slug":"sanremo","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20240924192910","url":"https://www.parkrun.com.au/sanremo/results/200/","path":"/sanremo/results/200/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":16365,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

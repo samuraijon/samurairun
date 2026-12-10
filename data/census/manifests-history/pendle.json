@@ -1,0 +1,1 @@
+{"slug":"pendle","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107032256","url":"https://www.parkrun.org.uk/pendle/results/522/","path":"/pendle/results/522/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":29176,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

@@ -8,7 +8,7 @@
   align-items: center;
   gap: 22px;
   padding: 12px clamp(16px, 4vw, 40px);
-  background: rgba(244, 244, 242, 0.92);
+  background: rgba(246, 247, 250, 0.92);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
@@ -82,7 +82,7 @@
 
 .census-paper > section,
 .census-paper > header {
-  width: min(100% - 2 * var(--gutter), 800px);
+  width: min(100% - 2 * var(--gutter), var(--column));
   margin: 0 auto;
 }
 
@@ -173,9 +173,9 @@
 }
 
 .census-abstract > * {
-  width: min(100% - 2 * var(--gutter), 800px);
-  margin-left: auto;
-  margin-right: auto;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
 }
 
 .census-abstract h2 {
@@ -205,15 +205,19 @@
   color: var(--accent-ink);
 }
 
-.census-abstract p {
+.census-abstract > div p {
   margin: 0;
+  max-width: 72ch;
   font-size: 14.5px;
   line-height: 1.62;
   color: var(--ink-soft);
 }
 
 .census-keywords {
-  margin-top: 8px !important;
+  width: 100% !important;
+  margin: 8px 0 0 !important;
+  padding-left: 114px;
+  max-width: none !important;
   padding-top: 14px;
   border-top: 1px solid var(--line);
   font-size: 12.5px !important;
@@ -228,16 +232,16 @@
 }
 
 .census-section > header {
-  display: grid;
-  grid-template-columns: 44px minmax(0, 1fr);
-  gap: 16px;
+  display: block;
   margin-bottom: 22px;
 }
 
 .census-section > header > span {
-  padding-top: 7px;
+  display: block;
+  margin-bottom: 6px;
   font-family: var(--mono);
   font-size: 12px;
+  letter-spacing: 0.08em;
   color: var(--accent);
 }
 
@@ -261,7 +265,7 @@
 .census-section > figure,
 .census-section > .census-readiness,
 .census-section > .census-artefacts {
-  margin-left: 60px;
+  margin-left: 0;
 }
 
 .census-section > p {
@@ -286,43 +290,39 @@
 /* Figures -------------------------------------------------------- */
 
 .census-figure {
-  margin: 28px 0 32px;
-}
-
-.census-figure__head {
-  display: flex;
-  align-items: baseline;
-  gap: 12px;
-  margin-bottom: 8px;
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--muted-2);
-}
-
-.census-figure__head strong {
-  font-family: inherit;
-  color: var(--ink);
-  letter-spacing: 0.02em;
+  margin: 28px 0 34px;
 }
 
 .census-figure__body {
   border: 1px solid var(--line);
   background: var(--white);
   padding: 14px;
-  overflow: hidden;
+  overflow: visible;
+  position: relative;
 }
 
+/* The label sits under the graph, like a printed figure. */
 .census-figure figcaption {
-  margin-top: 9px;
+  margin-top: 10px;
+  padding-left: 14px;
+  padding-right: 14px;
   max-width: 100%;
   font-size: 13px;
   line-height: 1.55;
-  color: var(--muted);
+  color: var(--ink-soft);
   overflow-wrap: break-word;
-  padding-right: 6px;
   box-sizing: border-box;
+}
+
+.census-figure figcaption strong {
+  display: block;
+  margin-bottom: 3px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink);
 }
 
 .census-figure figcaption a {
@@ -336,7 +336,69 @@
   margin-top: 4px;
   font-family: var(--mono);
   font-size: 10px;
-  color: var(--muted-2);
+  color: var(--muted);
+}
+
+.census-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.census-table-block {
+  margin: 26px 0 30px;
+}
+
+.census-table-block table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.census-table-block caption {
+  caption-side: top;
+  padding-bottom: 8px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-align: left;
+  color: var(--ink);
+}
+
+.census-table-block th,
+.census-table-block td {
+  padding: 6px 9px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+
+.census-table-block th {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom-color: var(--line-strong);
+}
+
+.census-table-block td.num,
+.census-table-block th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.census-table-block td.num {
+  font-family: var(--mono);
+}
+
+.census-table-block figcaption,
+.census-table-block .census-table-note {
+  margin-top: 7px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
 .census-svg svg {
@@ -386,16 +448,318 @@
   font-size: 10px;
 }
 
+.dot--blue {
+  background: var(--blue);
+}
+
+.dot--hatch {
+  background: repeating-linear-gradient(45deg, var(--ink) 0 1px, var(--white) 1px 3px);
+  border: 1px solid var(--line-strong);
+}
+
 .census-corr-row {
   font-family: var(--mono);
   font-size: 8px;
   fill: var(--ink-soft);
 }
 
+.census-map {
+  position: relative;
+}
+
+.census-map-controls {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  gap: 4px;
+  z-index: 2;
+}
+
+.census-map-controls button {
+  min-width: 28px;
+  height: 26px;
+  padding: 0 7px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.census-map-controls button:hover {
+  border-color: var(--ink);
+}
+
+.census-pair,
+.census-flow {
+  border-top: 1px solid var(--line);
+  margin-top: 12px;
+  padding-top: 8px;
+}
+
+.census-pair-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px 16px;
+  margin: 2px 0 6px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.census-picker {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+}
+
+.census-picker__label {
+  padding-top: 5px;
+  white-space: nowrap;
+}
+
+.census-picker__control {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  position: relative;
+}
+
+.census-picker__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 230px;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.census-picker__button:hover,
+.census-picker__button[aria-expanded="true"] {
+  border-color: var(--accent);
+}
+
+.census-picker__caret {
+  color: var(--muted);
+  font-size: 8px;
+  line-height: 1;
+}
+
+/* The list floats over the graph; it never pushes the plot down. */
+.census-picker__list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 30;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  width: max-content;
+  min-width: 100%;
+  max-width: 300px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  background: var(--white);
+  box-shadow: 0 14px 28px rgba(20, 23, 29, 0.18);
+}
+
+.census-picker__option {
+  padding: 4px 6px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.census-picker__option:hover,
+.census-picker__option:focus-visible {
+  background: rgba(26, 24, 21, 0.07);
+}
+
+.census-picker__option.is-current {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.census-picker__option.is-current::after {
+  content: " ✓";
+}
+
+.census-averages {
+  display: grid;
+  gap: 20px;
+  margin-top: 12px;
+}
+
+.census-average-group h3 {
+  margin: 0 0 8px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.census-average-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px 20px;
+}
+
+.census-average {
+  border-top: 1px solid rgba(26, 24, 21, 0.12);
+  padding-top: 6px;
+  min-width: 0;
+}
+
+.census-dotplot {
+  display: block;
+  width: 100%;
+  height: 84px;
+  margin: 2px 0 0;
+}
+
+.census-average-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.census-average-head strong {
+  min-width: 0;
+  font-weight: 600;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.census-average-head span {
+  flex: 0 0 auto;
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.census-average svg {
+  display: block;
+  width: 100%;
+  height: 26px;
+  margin-top: 4px;
+}
+
+.census-average-range {
+  margin: 2px 0 0;
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--muted);
+}
+
+.census-fields {
+  display: grid;
+  gap: 22px;
+  margin-top: 14px;
+}
+
+.census-field-group h3 {
+  margin: 0 0 2px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.census-field-group .census-note {
+  margin: 0 0 8px;
+}
+
+.census-field-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px 18px;
+}
+
+.census-field {
+  border-top: 1px solid rgba(26, 24, 21, 0.12);
+  padding-top: 6px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.census-field-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.census-field-head strong {
+  min-width: 0;
+  font-weight: 600;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.census-field-head span {
+  flex: 0 0 auto;
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.census-field-hist {
+  display: block;
+  width: 100%;
+  height: 34px;
+  margin-top: 4px;
+  color: var(--ink);
+}
+
+.census-field-range {
+  margin: 4px 0 0;
+  font-family: var(--mono);
+  font-size: 8.5px;
+  color: var(--muted);
+}
+
+.census-field-empty {
+  margin: 8px 0 0;
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--muted-2);
+}
+
 .census-legend {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 14px;
+  gap: 6px 14px;
   margin: 8px 0 0;
   font-family: var(--mono);
   font-size: 9.5px;
@@ -416,6 +780,21 @@
 
 .dot--accent {
   background: var(--accent);
+}
+
+.dot--muted {
+  background: transparent;
+  border: 1px solid rgba(26, 24, 21, 0.35);
+}
+
+.census-legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.census-legend > span .dot {
+  margin-right: 0;
 }
 
 .census-empty {
@@ -684,6 +1063,15 @@
   color: var(--ink);
 }
 
+.census-footer > div:last-child {
+  grid-column: 1 / -1;
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 10.5px;
+  color: var(--muted-2);
+}
+
 .census-loading {
   width: min(100% - 2 * var(--gutter), 800px);
   margin: 0 auto;
@@ -817,12 +1205,17 @@
     gap: 4px;
   }
 
+  .census-keywords {
+    padding-left: 0;
+  }
+
   .census-figure__body {
     padding: 8px;
   }
 
   .census-figure figcaption {
-    padding-right: 22px;
+    padding-left: 10px;
+    padding-right: 10px;
     font-size: 12px;
   }
 
@@ -1331,4 +1724,1117 @@
   .census-explore__tick {
     font-size: 9.5px;
   }
+}
+
+/* Paper sub-structure --------------------------------------------- */
+
+.census-sub {
+  margin: 0 0 6px;
+}
+
+.census-sub > h3 {
+  margin: 26px 0 10px 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.census-sub > p,
+.census-sub > .census-plate,
+.census-sub > ol,
+.census-sub > dl,
+.census-sub > .census-table-block {
+  margin-left: 0;
+}
+
+.census-sub > p {
+  margin-top: 0;
+  margin-bottom: 15px;
+  max-width: 70ch;
+  font-size: 16.5px;
+  line-height: 1.68;
+  color: var(--ink-soft);
+}
+
+.census-cite {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  vertical-align: super;
+  line-height: 0;
+}
+
+.census-cite a {
+  color: var(--accent-ink);
+  text-decoration: none;
+}
+
+.census-cite a:hover {
+  text-decoration: underline;
+}
+
+.census-objectives {
+  max-width: none;
+  margin: 0 0 18px;
+  padding-left: 0 !important;
+  list-style: none;
+  counter-reset: obj var(--start, 0);
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--ink-soft);
+}
+
+.census-objectives > li {
+  position: relative;
+  margin-bottom: 6px;
+  padding-left: 60px;
+  counter-increment: obj;
+}
+
+.census-objectives > li::before {
+  content: "1.4." counter(obj);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Fourth level: a lettered list inside a numbered item. */
+.census-objectives > li > ol,
+.census-objectives > li > ul {
+  margin: 6px 0 8px;
+  padding-left: 24px;
+  list-style: lower-alpha;
+}
+
+.census-objectives > li > ol > li,
+.census-objectives > li > ul > li {
+  margin-bottom: 4px;
+  padding-left: 0;
+}
+
+.census-hypotheses {
+  max-width: 70ch;
+  margin: 0 0 18px;
+}
+
+.census-hypotheses dt {
+  margin-top: 10px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+
+.census-hypotheses dd {
+  margin: 2px 0 0;
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--ink-soft);
+}
+
+.census-refs {
+  max-width: 78ch;
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+  counter-reset: ref;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.census-refs li {
+  margin-bottom: 9px;
+  padding-left: 34px;
+  position: relative;
+  counter-increment: ref;
+}
+
+.census-refs li::before {
+  content: "[" counter(ref) "]";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--accent-ink);
+}
+
+.census-refs li:target {
+  background: rgba(31, 111, 240, 0.10);
+}
+
+.census-refs a {
+  color: var(--blue-ink);
+  text-decoration: none;
+}
+
+.census-panel-block {
+  margin: 26px 0 30px 0;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.census-panel-title {
+  margin: 0 0 4px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.census-reset {
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper-2);
+  font: inherit;
+  font-size: 10.5px;
+  cursor: pointer;
+}
+
+.census-reset:hover {
+  border-color: var(--blue);
+  color: var(--blue-ink);
+}
+
+/* Rank-matrix hover: the row, the column and the cell read together. */
+.census-corr-cell.is-axis {
+  opacity: 0.45;
+}
+
+.census-corr-cell.is-spot {
+  outline: 1.5px solid var(--blue);
+  outline-offset: -1.5px;
+}
+
+.census-corr-rowtext.is-axis {
+  fill: var(--blue-ink);
+  font-weight: 700;
+}
+
+.census-corr-rowtext.is-spot {
+  fill: var(--blue-ink);
+  font-weight: 700;
+}
+
+.census-playground {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px 20px;
+  padding: 6px 0 2px;
+}
+
+.census-playground label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 8px;
+  align-items: baseline;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--muted);
+}
+
+.census-playground label > span:first-child {
+  grid-column: 1 / -1;
+  color: var(--ink-soft);
+}
+
+.census-playground input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.census-playground output {
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.census-playground__out {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  align-items: flex-end;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.census-playground__out div {
+  min-width: 130px;
+}
+
+.census-playground__out strong {
+  display: block;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-ink);
+}
+
+.census-playground__out span {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.census-playground__out .is-blue strong {
+  color: var(--blue-ink);
+}
+
+.census-playground__out strong .census-playground__pm {
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.census-model-table {
+  width: 100%;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.census-model-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(26, 24, 21, 0.12);
+}
+
+.census-model-row span:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.census-model-row--head {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+
+/* Paper alignment and the discussion panel ----------------------- */
+
+/* Photographs sit centred in the figure box, not flush to one edge. */
+.census-figure--photo .census-figure__body {
+  display: grid;
+  place-items: center;
+}
+
+.census-figure--photo .census-figure__body img {
+  max-height: 460px;
+  width: auto;
+  max-width: 100%;
+}
+
+.census-playground-panel {
+  margin: 26px 0 30px;
+  padding: 20px 22px 22px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.census-playground-panel h4 {
+  margin: 0 0 8px;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.census-playground-panel > p {
+  margin: 0 0 14px;
+  max-width: 72ch;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.census-playground__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.census-playground__head button {
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.census-playground-panel .census-playground {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px 26px;
+}
+
+.census-playground-panel .census-playground label {
+  font-size: 11.5px;
+}
+
+.census-playground-panel .census-playground input[type="range"] {
+  height: 22px;
+}
+
+.census-playground-panel .census-playground__out strong {
+  font-size: 32px;
+}
+
+.census-playground-panel .census-head {
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
+/* ------------------------------------------------------------------
+ * Layout rules for the paper
+ * 1. One column, 980 px, centred. Every block starts at its left edge.
+ * 2. Prose is capped at 68 characters but stays on the column edge.
+ * 3. Figures and tables fill the column. Captions are padded to the plot.
+ * 4. The abstract is the one inset block: 52 px on both sides, with a
+ *    96 px label column; its keywords share that inset.
+ * 5. Vertical rhythm: 26 px before a heading, 10 px after; 16 px between
+ *    paragraphs; 28 px before and 34 px after a figure.
+ * 6. Two-column blocks inside a figure use equal widths and equal gaps.
+ * ------------------------------------------------------------------ */
+
+:root {
+  --pk-navy: #10263f;
+  --pk-blue: #1f6ff0;
+  --pk-sky: #7fc4e8;
+  --pk-lime: #a8d24a;
+  --pk-apricot: #f0a15c;
+  --pk-sand: #fbf7ef;
+}
+
+/* A faint course line, like a parkrun route drawn in pencil. */
+.census-paper {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='260' viewBox='0 0 420 260'%3E%3Cpath d='M-20 210 C60 150 90 250 150 200 S250 90 320 150 S380 250 450 190' fill='none' stroke='%2310263f' stroke-width='1.1' stroke-dasharray='7 9' stroke-linecap='round' opacity='0.055'/%3E%3Ccircle cx='150' cy='200' r='3' fill='%2310263f' opacity='0.05'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+.census-section h2 {
+  color: var(--pk-navy);
+}
+
+.census-section > header > span {
+  color: var(--accent-ink);
+}
+
+.census-sub > h3 {
+  color: var(--pk-navy);
+  padding-left: 10px;
+  border-left: 3px solid var(--pk-lime);
+}
+
+.census-figure__body {
+  background: linear-gradient(180deg, #ffffff 0%, var(--pk-sand) 100%);
+}
+
+.census-figure figcaption strong {
+  color: var(--pk-navy);
+}
+
+.census-table-block caption {
+  color: var(--pk-navy);
+}
+
+.census-abstract {
+  background: linear-gradient(180deg, var(--paper-2), #eef5fb);
+}
+
+/* Restore the abstract inset, and keep its keywords on the same edge. */
+.census-abstract > * {
+  width: calc(100% - 104px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.census-keywords {
+  padding-left: 114px;
+}
+
+@media (max-width: 760px) {
+  .census-abstract > * {
+    width: 100%;
+  }
+
+  .census-keywords {
+    padding-left: 0;
+  }
+}
+
+
+/* Panel as Figure 18: one block, one edge, one set of gaps. */
+.census-playground__explain {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.census-playground__explain p {
+  margin: 0;
+  max-width: 68ch;
+}
+
+.census-playground-panel {
+  border-top: 2px solid var(--pk-navy);
+  padding-top: 16px;
+}
+
+.census-playground-panel h4 {
+  display: none;
+}
+
+.census-playground__out .is-typical {
+  border-left: 2px dashed rgba(26, 24, 21, 0.28);
+  padding-left: 16px;
+}
+
+.census-playground__out .is-typical strong {
+  color: rgba(26, 24, 21, 0.55);
+}
+
+.census-playground__out .is-typical em {
+  font-style: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.72em;
+  color: rgba(26, 24, 21, 0.55);
+}
+
+a.doi {
+  color: var(--pk-blue);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(31, 111, 240, 0.3);
+}
+
+a.doi:hover {
+  border-bottom-color: var(--pk-blue);
+}
+
+/* Abstract inset: keywords share the row edge, not the page edge. */
+.census-abstract .census-keywords {
+  width: calc(100% - 104px) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 114px;
+}
+
+
+/* ------------------------------------------------------------------
+ * Data page: air between groups, bigger and warmer dot plots
+ * ------------------------------------------------------------------ */
+.census-data > section {
+  margin: 52px 0 0;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.census-data > section > h2 {
+  margin: 0 0 10px;
+  font-size: clamp(22px, 2.4vw, 30px);
+  letter-spacing: -0.01em;
+}
+
+.census-data > section > p {
+  margin: 0 0 26px;
+}
+
+.census-averages {
+  gap: 38px;
+  margin-top: 26px;
+}
+
+.census-average-group {
+  padding-top: 18px;
+  border-top: 2px solid var(--pk-navy);
+}
+
+.census-average-group h3 {
+  margin: 0 0 16px;
+  font-size: 11.5px;
+  letter-spacing: 0.16em;
+  color: var(--pk-navy);
+}
+
+.census-average-grid {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 22px 28px;
+}
+
+.census-average {
+  border-top: 1px solid rgba(26, 24, 21, 0.14);
+  padding-top: 10px;
+}
+
+.census-dotplot {
+  height: 118px;
+  margin-top: 6px;
+}
+
+.census-downloads {
+  margin-top: 18px;
+}
+
+/* Footer: fewer cells, more air. */
+.census-footer {
+  padding: 42px 0 46px;
+  gap: 28px 56px;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr) minmax(0, 1fr);
+}
+
+.census-footer > div:last-child {
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .census-footer {
+    grid-template-columns: 1fr;
+  }
+
+  .census-footer > div:last-child {
+    text-align: left;
+  }
+}
+
+/* Protocol line sits with the byline, not in the global header. */
+.census-byline__protocol {
+  flex-basis: 100%;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+
+/* Explore: make the two menus look like menus, not labels. */
+.census-explore select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 12px 38px 12px 12px;
+  border: 1px solid var(--pk-navy);
+  background-color: var(--white);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2310263f' stroke-width='1.6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 13px center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.census-explore select:hover {
+  border-color: var(--pk-blue);
+}
+
+.census-explore select:focus-visible {
+  outline: 2px solid var(--pk-blue);
+  outline-offset: 2px;
+}
+
+.census-explore__field > span {
+  font-size: 10.5px;
+  color: var(--pk-navy);
+}
+
+
+/* Dashboard as a framed figure: one giant box, equal columns. */
+.census-explore--embedded {
+  margin: 0;
+  padding: 0;
+}
+
+.census-explore--embedded .census-explore__controls {
+  margin-top: 0;
+}
+
+.census-explore--embedded .census-explore__grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.census-explore--embedded .census-explore__panel {
+  padding: 18px 18px 22px;
+  border: 1px solid rgba(16, 38, 63, 0.18);
+  background: var(--white);
+}
+
+.census-explore--embedded .census-explore__panel--wide {
+  border-width: 1px;
+}
+
+.census-explore__grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Click menus: work in every browser, no native popup. */
+.census-menu {
+  position: relative;
+  min-width: 0;
+}
+
+.census-menu__button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 12px;
+  border: 1px solid var(--pk-navy);
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.census-menu__button:hover {
+  border-color: var(--pk-blue);
+}
+
+.census-menu__list {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 280px;
+  overflow: auto;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  border: 1px solid var(--pk-navy);
+  background: var(--white);
+  box-shadow: 0 12px 30px rgba(16, 38, 63, 0.16);
+}
+
+.census-menu__list button {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.census-menu__list button:hover,
+.census-menu__list button[aria-selected="true"] {
+  background: rgba(127, 196, 232, 0.28);
+}
+
+/* Appendix page sits on the paper column. */
+.census-appendix__head {
+  margin: 10px 0 40px;
+}
+
+.census-appendix__head h1 {
+  margin: 6px 0 12px;
+  color: var(--pk-navy);
+}
+
+.census-appendix .census-downloads {
+  margin-top: 18px;
+  gap: 10px;
+}
+
+
+/* One column, equal margins: the abstract uses the full column. */
+.census-abstract > * {
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.census-abstract .census-keywords {
+  width: 100% !important;
+  margin: 0 !important;
+  padding-left: 0;
+}
+
+.census-keywords strong {
+  display: inline;
+  margin-right: 6px;
+}
+
+/* Dashboard inside Figure 4: full column, equal panels. */
+.census-explore--embedded,
+.census-explore--embedded .census-explore__controls,
+.census-explore--embedded .census-explore__map,
+.census-explore--embedded .census-explore__panel {
+  width: 100%;
+  max-width: none;
+}
+
+.census-explore--embedded .census-explore__controls {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.census-explore--embedded .census-explore__panel {
+  margin: 0;
+}
+
+
+/* Keywords share the abstract's label column and measure. */
+.census-abstract .census-keywords {
+  width: 100% !important;
+  max-width: calc(67% + 114px) !important;
+  margin: 0 !important;
+  padding-left: 114px;
+}
+
+
+/* Body prose fills the paper column, so both margins match the figures. */
+.census-section > p,
+.census-sub > p,
+.census-abstract p {
+  max-width: none;
+}
+
+
+/* Abstract on the same edges as the body: label above text, no inset column. */
+.census-abstract > div {
+  display: block;
+  padding: 12px 0;
+}
+
+.census-abstract > div h3 {
+  margin: 0 0 5px;
+}
+
+.census-abstract > div p {
+  max-width: none;
+}
+
+.census-abstract .census-keywords {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding-left: 0;
+}
+
+
+/* Lists and definition blocks share the column edges, like the paragraphs. */
+.census-hypotheses,
+.census-refs {
+  max-width: none;
+}
+
+
+/* Tier list shares the column edges too. */
+.census-tier-list {
+  max-width: none;
+}
+
+
+/* Methods and appendix paragraphs run to the same edges as the body. */
+.census-methods p {
+  max-width: none;
+}
+
+
+/* No accent rule on the tier list: the text sits flush with the column. */
+.census-tier-list li {
+  border-left: 0;
+  padding-left: 0;
+}
+
+
+/* Stacked panels inside one figure. */
+.census-panels {
+  display: grid;
+  gap: 4px;
+}
+
+.census-panel-label {
+  margin: 12px 0 2px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.census-panel-label:first-child {
+  margin-top: 0;
+}
+
+
+/* Space between the map legend and the note under it. */
+.census-flow .census-legend {
+  margin-bottom: 12px;
+}
+
+
+/* References use the paper's text size and the full column. */
+.census-refs {
+  font-size: 15px;
+  line-height: 1.62;
+  max-width: none;
+}
+
+.census-refs li {
+  padding-left: 30px;
+}
+
+
+/* Definition terms use the same run-in label style as the bold leads in the
+   next subsection, so the two heading patterns match. */
+.census-hypotheses dt {
+  margin-top: 12px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
+
+/* Footer text sits on the same column edges as the paper, in two cells. */
+.census-footer {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px 32px;
+  padding: 26px max(16px, calc((100% - var(--column)) / 2));
+  background: transparent;
+}
+
+.census-footer > div:first-child {
+  max-width: 62ch;
+}
+
+.census-footer > div:last-child {
+  grid-column: auto;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  .census-footer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .census-footer > div:last-child {
+    text-align: left;
+    white-space: normal;
+  }
+}
+
+
+.census-footer > div:first-child {
+  max-width: none;
+}
+
+
+.census-footer {
+  border-top: 0;
+}
+
+
+/* No rule between the last section and the footer. */
+.census-paper > section:last-of-type {
+  border-bottom: 0;
+}
+
+
+/* The footer continues the paper surface, so no tonal edge cuts across it. */
+.census-footer {
+  background: var(--paper);
+}
+
+/* Objectives list fills the paper column, like the paragraphs around it. */
+.census-objectives {
+  max-width: none;
+}
+
+/* Heading numbers: section, subsection, list. */
+.census-headnum {
+  margin-right: 12px;
+  font-family: var(--mono);
+  font-size: 0.6em;
+  font-weight: 600;
+  letter-spacing: 0;
+  vertical-align: 0.16em;
+  color: var(--accent-ink);
+}
+
+.census-subnum {
+  margin-right: 8px;
+  color: var(--accent-ink);
+  opacity: 0.75;
+}
+
+/* Flat figure surface: the paper body continues through the frame. */
+.census-figure__body {
+  background: #ffffff;
+  background-image: none;
+}
+
+/* Course lab: real traced courses, one at a time. */
+.census-lab {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 18px 28px;
+  align-items: start;
+}
+
+.census-lab__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+  max-height: 248px;
+  overflow-y: auto;
+}
+
+.census-lab__list button {
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.census-lab__list button:hover {
+  color: var(--ink);
+  border-color: rgba(20, 23, 29, 0.3);
+}
+
+.census-lab__list button.is-on {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  background: rgba(214, 92, 62, 0.06);
+}
+
+.census-lab__ranks {
+  display: grid;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.census-lab__rank {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.census-lab__rank i {
+  display: block;
+  height: 6px;
+  background: rgba(20, 23, 29, 0.08);
+  position: relative;
+}
+
+.census-lab__rank i b {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--accent);
+}
+
+@media (max-width: 760px) {
+  .census-lab {
+    grid-template-columns: 1fr;
+  }
+}
+/* The lab draws inside its column, so no horizontal scroll and no 520px floor. */
+.census-lab .census-svg {
+  overflow: hidden;
+}
+
+.census-lab .census-svg svg {
+  min-width: 0;
+}
+
+.census-lab__shape {
+  max-width: 430px;
+}
+
+.census-lab__list button.is-empty {
+  border-style: dashed;
+  color: rgba(20, 23, 29, 0.4);
+}
+
+.census-lab__stop {
+  max-width: 430px;
+  padding: 16px 18px;
+  border: 1px dashed var(--line);
+  background: rgba(20, 23, 29, 0.02);
+}
+
+.census-lab__stop p {
+  margin: 0 0 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.census-lab__stop p:last-child {
+  margin-bottom: 0;
+}
+
+/* A lab panel inside a figure body drops its own frame: the figure already has one. */
+.census-figure__body .census-playground-panel {
+  margin: 0;
+  padding: 6px 0 4px;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.census-figure__body .census-playground__head {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+}
+
+.census-figure__body .census-playground-panel > p {
+  font-size: 13px;
+  line-height: 1.55;
 }

@@ -4,6 +4,7 @@ import { copyFile, mkdir, readFile, writeFile, stat } from "node:fs/promises";
 
 const files = [
   "figures.json",
+  "fields.json",
   "events.json",
   "event-weeks.json",
   "coverage.json",
@@ -13,7 +14,15 @@ const files = [
   "volunteers-summary.json",
   "not-held.json",
   "linkage.json",
+  "movement.json",
 ];
+await mkdir("public/geo", { recursive: true });
+try {
+  await copyFile("data/geo/world-110m.json", "public/geo/world-110m.json");
+  console.log("copied geo/world-110m.json");
+} catch {
+  console.warn("skip missing data/geo/world-110m.json");
+}
 await mkdir("public/census", { recursive: true });
 for (const file of files) {
   try {

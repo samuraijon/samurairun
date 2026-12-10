@@ -1,0 +1,1 @@
+{"slug":"roundshaw","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107001042","url":"https://www.parkrun.org.uk/roundshaw/results/809/","path":"/roundshaw/results/809/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":106004,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

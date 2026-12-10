@@ -1,0 +1,1 @@
+{"slug":"breareservoir","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106220103","url":"https://www.parkrun.us/breareservoir/results/39/","path":"/breareservoir/results/39/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":154,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

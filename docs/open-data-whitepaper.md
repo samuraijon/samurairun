@@ -4,7 +4,7 @@
 **Scope:** 2,430 senior events in the archived frame, all with a terminal CDX outcome:
 2,113 answered (625 with at least one listed capture, 1,488 with no captures) and 317
 terminal-unavailable. 360 events yield a usable week; 419 event-weeks across 13 captured
-years (2012–2026) and 18 countries; 92,217 finishers; 164 weather-joined weeks; 7 weeks
+years (2012–2026) and 18 countries; 92,217 finishers; 419 weather-joined weeks; 7 weeks
 with an archived volunteer-role count (104 roles). A separate not-held layer covers 864 Saturdays
 without a held event in 75 archived event histories; it is not a count of confirmed cancellations.
 An aggregate name-key table counts 5,989 keys at two or more events; it is not a count of people.

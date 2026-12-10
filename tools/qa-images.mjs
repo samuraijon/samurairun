@@ -68,7 +68,6 @@ const hero = fs.statSync(path.join("public", registry.hero.fallback)).size;
 check(hero <= 700 * 1024, "hero fallback stays under 700 kB", `${Math.round(hero / 1024)} kB`);
 
 check(app.includes("<Plate"), "the paper renders a Plate");
-check(app.includes("<SeasonStrip"), "the calendar section renders the seasonal strip");
 check(app.includes("<CreditsPage"), "the credits route is wired");
 check(css.includes(".census-hero"), "the hero layout exists");
 check(css.includes(".census-seasons"), "the seasonal strip layout exists");

@@ -1,0 +1,1 @@
+{"slug":"barnstaple","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107113235","url":"https://www.parkrun.org.uk/barnstaple/results/583/","path":"/barnstaple/results/583/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":108863,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

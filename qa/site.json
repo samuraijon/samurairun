@@ -1,26 +1,26 @@
 {
- "url": "http://127.0.0.1:4173/",
+ "url": "http://127.0.0.1:3000/",
  "document": {
   "status": 200,
-  "bytes": 1017
+  "bytes": 1190
  },
  "assets": [
   {
-   "url": "http://127.0.0.1:4173/assets/index-BcZCVpkb.js",
+   "url": "http://127.0.0.1:3000/@vite/client",
    "status": 200,
    "type": "text/javascript"
   },
   {
-   "url": "http://127.0.0.1:4173/assets/index-CWK6tEX4.css",
+   "url": "http://127.0.0.1:3000/src/main.tsx?t=1796854458941",
    "status": 200,
-   "type": "text/css"
+   "type": "text/javascript"
   }
  ],
  "sections": [
   {
    "id": "archive",
-   "height": 2432,
-   "textLength": 2509,
+   "height": 2481,
+   "textLength": 2689,
    "heading": "What the archive preserved",
    "headingVisible": true,
    "opacity": 1,
@@ -30,7 +30,7 @@
   {
    "id": "saturdays",
    "height": 2250,
-   "textLength": 1661,
+   "textLength": 1663,
    "heading": "A Saturday in the record",
    "headingVisible": true,
    "opacity": 1,
@@ -49,8 +49,8 @@
   },
   {
    "id": "weather",
-   "height": 1799,
-   "textLength": 2000,
+   "height": 1771,
+   "textLength": 1980,
    "heading": "What the weather data can and cannot tell us",
    "headingVisible": true,
    "opacity": 1,
@@ -59,8 +59,8 @@
   },
   {
    "id": "together",
-   "height": 1565,
-   "textLength": 1928,
+   "height": 3277,
+   "textLength": 6313,
    "heading": "What moves together",
    "headingVisible": true,
    "opacity": 1,
@@ -69,8 +69,8 @@
   },
   {
    "id": "runners",
-   "height": 2012,
-   "textLength": 2413,
+   "height": 4306,
+   "textLength": 6916,
    "heading": "The same runners, week after week",
    "headingVisible": true,
    "opacity": 1,
@@ -79,8 +79,8 @@
   },
   {
    "id": "calendar",
-   "height": 1518,
-   "textLength": 1368,
+   "height": 1660,
+   "textLength": 1767,
    "heading": "The year the archive kept",
    "headingVisible": true,
    "opacity": 1,
@@ -90,7 +90,7 @@
   {
    "id": "selection",
    "height": 917,
-   "textLength": 1220,
+   "textLength": 1222,
    "heading": "Which events were preserved",
    "headingVisible": true,
    "opacity": 1,
@@ -99,8 +99,8 @@
   },
   {
    "id": "activity",
-   "height": 1505,
-   "textLength": 2425,
+   "height": 2178,
+   "textLength": 3529,
    "heading": "The activity dividend",
    "headingVisible": true,
    "opacity": 1,
@@ -110,7 +110,7 @@
   {
    "id": "power",
    "height": 662,
-   "textLength": 1084,
+   "textLength": 1147,
    "heading": "What it would take to answer the weather question",
    "headingVisible": true,
    "opacity": 1,
@@ -140,44 +140,49 @@
  ],
  "media": {
   "images": 10,
-  "svgs": 12,
-  "chartsWithGeometry": 12,
+  "svgs": 17,
+  "chartsWithGeometry": 17,
   "fontsStatus": "loaded"
  },
  "links": {
-  "total": 46,
+  "total": 51,
   "broken": []
  },
  "routes": [
   {
    "route": "#/data",
    "heading": "Data",
-   "textLength": 145781,
-   "tables": 5
+   "textLength": 3151,
+   "tables": 0,
+   "downloads": 7
   },
   {
    "route": "#/explore",
    "heading": "Explore the archive",
-   "textLength": 3012,
-   "tables": 0
+   "textLength": 3031,
+   "tables": 0,
+   "downloads": 0
   },
   {
    "route": "#/methods",
    "heading": "Methods",
-   "textLength": 4290,
-   "tables": 0
+   "textLength": 5413,
+   "tables": 0,
+   "downloads": 0
   },
   {
    "route": "#/open",
    "heading": "Open data",
-   "textLength": 4003,
-   "tables": 0
+   "textLength": 4430,
+   "tables": 0,
+   "downloads": 0
   },
   {
    "route": "#/credits",
    "heading": "Image credits",
-   "textLength": 3097,
-   "tables": 0
+   "textLength": 3114,
+   "tables": 0,
+   "downloads": 0
   }
  ],
  "consoleErrors": [],

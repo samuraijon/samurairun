@@ -1,0 +1,1 @@
+{"slug":"presint18","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106190705","url":"https://www.parkrun.my/presint18/results/242/","path":"/presint18/results/242/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":3994,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

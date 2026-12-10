@@ -1,1 +1,0 @@
-{"slug":"tokoinranta","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20240111170936","url":"https://www.parkrun.fi/tokoinranta/results/151/","path":"/tokoinranta/results/151/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":8152,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2010,"year_to":2024}

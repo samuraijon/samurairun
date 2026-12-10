@@ -1,0 +1,1 @@
+{"slug":"burystedmunds","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107154207","url":"https://www.parkrun.org.uk/burystedmunds/results/561/","path":"/burystedmunds/results/561/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":108449,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

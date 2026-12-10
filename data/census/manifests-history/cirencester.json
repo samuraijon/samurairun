@@ -1,0 +1,1 @@
+{"slug":"cirencester","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106221418","url":"https://www.parkrun.org.uk/cirencester/results/325/","path":"/cirencester/results/325/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":2994,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

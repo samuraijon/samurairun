@@ -1,0 +1,1 @@
+{"slug":"nobles","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106170056","url":"https://www.parkrun.org.uk/nobles/results/362/","path":"/nobles/results/362/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":9528,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

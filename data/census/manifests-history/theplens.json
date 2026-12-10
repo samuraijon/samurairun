@@ -1,0 +1,1 @@
+{"slug":"theplens","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260107081829","url":"https://www.parkrun.org.uk/theplens/results/60/","path":"/theplens/results/60/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":152,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}

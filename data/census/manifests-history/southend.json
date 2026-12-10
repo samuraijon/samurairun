@@ -1,0 +1,1 @@
+{"slug":"southend","status":"captures","http":200,"endpoint":"timemap","captures":[{"timestamp":"20260106190347","url":"https://www.parkrun.org.uk/southend/results/628/","path":"/southend/results/628/"}],"attempts":[{"endpoint":"timemap","http":200,"bytes":119161,"offline":false}],"detail":"1 distinct result URLs via timemap","year_from":2004,"year_to":2026}
