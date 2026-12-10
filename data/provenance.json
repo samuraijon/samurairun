@@ -1,264 +1,298 @@
 {
-  "version": 1,
-  "updated": "2026-12-08",
-  "excluded": [
-    {
-      "path": "data/parkrun/archive/salt",
-      "reason": "Pseudonymisation key. Local-only, git-ignored, never read by src/ and never committed. Excluded from the registry deliberately, not by omission."
-    }
-  ],
-  "opennessLegend": {
-    "open": "Licence permits redistribution with attribution; safe to publish and to build published claims on.",
-    "needs-review": "Acquired and usable internally, but the redistribution position is not settled. May back figures only when the figure carries the tag.",
-    "restricted": "Person-level or contractually limited. May not be read by src/ and may never be published."
+ "version": 1,
+ "updated": "2026-12-08",
+ "excluded": [
+  {
+   "path": "data/parkrun/archive/salt",
+   "reason": "Pseudonymisation key. Local-only, git-ignored, never read by src/ and never committed. Excluded from the registry deliberately, not by omission."
+  }
+ ],
+ "opennessLegend": {
+  "open": "Licence permits redistribution with attribution; safe to publish and to build published claims on.",
+  "needs-review": "Acquired and usable internally, but the redistribution position is not settled. May back figures only when the figure carries the tag.",
+  "restricted": "Person-level or contractually limited. May not be read by src/ and may never be published."
+ },
+ "datasets": [
+  {
+   "id": "environment-openmeteo",
+   "label": "Open-Meteo ERA5 / ERA5-Land environmental panel, 2025",
+   "paths": [
+    "data/environment/*.json"
+   ],
+   "source": "https://archive-api.open-meteo.com/v1/archive",
+   "method": "One archive request per event per variable set, sliced to the 90-minute race window and to e.g. 2025 Saturdays, 07:00/09:00 local start by timezone",
+   "licence": "CC-BY 4.0, non-commercial (Open-Meteo free tier); ERA5 (ECMWF) underlying",
+   "attribution": "\"Weather data by Open-Meteo.com (CC-BY 4.0); ERA5 reanalysis, ECMWF\"",
+   "openness": "open",
+   "redistribution": true,
+   "personLevel": false,
+   "kMin": null,
+   "retrieved": "2026-12-08",
+   "code": "pipeline/src/environment.py",
+   "notes": "Reanalysis grid, not a park-level measurement (~25 km ERA5 / ~9 km ERA5-Land). Per-file 'variables.unavailable' records any field the archive did not serve for that grid."
   },
-  "datasets": [
-    {
-      "id": "environment-openmeteo",
-      "label": "Open-Meteo ERA5 / ERA5-Land environmental panel, 2025",
-      "paths": [
-        "data/environment/*.json"
-      ],
-      "source": "https://archive-api.open-meteo.com/v1/archive",
-      "method": "One archive request per event per variable set, sliced to the 90-minute race window and to e.g. 2025 Saturdays, 07:00/09:00 local start by timezone",
-      "licence": "CC-BY 4.0, non-commercial (Open-Meteo free tier); ERA5 (ECMWF) underlying",
-      "attribution": "\"Weather data by Open-Meteo.com (CC-BY 4.0); ERA5 reanalysis, ECMWF\"",
-      "openness": "open",
-      "redistribution": true,
-      "personLevel": false,
-      "kMin": null,
-      "retrieved": "2026-12-08",
-      "code": "pipeline/src/environment.py",
-      "notes": "Reanalysis grid, not a park-level measurement (~25 km ERA5 / ~9 km ERA5-Land). Per-file 'variables.unavailable' records any field the archive did not serve for that grid."
-    },
-    {
-      "id": "parkrun-frame",
-      "label": "parkrun event frame \u2014 slug, country, coordinate (3,029 events)",
-      "paths": [
-        "data/parkrun/archive/frame.json"
-      ],
-      "source": "https://images.parkrun.com/events.json (archived capture 2026-11-24)",
-      "method": "Archived copy retrieved under decision D-002 (archive only; no request to a parkrun host)",
-      "licence": "parkrun content; no reuse licence granted",
-      "attribution": "parkrun (event listing), retrieved from an Internet Archive capture",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": false,
-      "kMin": null,
-      "retrieved": "2026-12-07",
-      "code": "pipeline/src/environment.py (coordinates only)",
-      "notes": "Used as the coordinate frame for open covariates. Coordinates are facts about locations; the listing itself is parkrun's."
-    },
-    {
-      "id": "parkrun-archive-rows",
-      "label": "Archived parkrun result rows (de-identified)",
-      "paths": [
-        "data/parkrun/archive/*-rows*.jsonl",
-        "data/parkrun/archive/harvest/**"
-      ],
-      "source": "Internet Archive captures of parkrun event result pages",
-      "method": "Archive-only retrieval (D-002); parser keeps position, time, age category, sex, club-suppressed, with names/barcodes dropped at parse time",
-      "licence": "parkrun content; no reuse licence granted",
-      "attribution": "parkrun result pages, retrieved from Internet Archive captures",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": true,
-      "kMin": 10,
-      "retrieved": "2026-12-07",
-      "code": "pipeline/src/ingest.py",
-      "notes": "Never published. Aggregate outputs only, at k >= 10. Held under the unresolved question of whether archived capture counts as permitted acquisition."
-    },
-    {
-      "id": "parkrun-archive-harvest",
-      "label": "Harvest run metadata: manifests, progress, per-week aggregates, event listing capture",
-      "paths": [
-        "data/parkrun/archive/bushy-2025-manifest.json",
-        "data/parkrun/archive/bushy-2025-progress.json",
-        "data/parkrun/archive/bushy-2025-season.json",
-        "data/parkrun/archive/bushy-2025-weeks.json",
-        "data/parkrun/archive/harvest-2025-run.json",
-        "data/parkrun/archive/harvest-2025-state.json",
-        "data/parkrun/archive/harvest-2025-summary.json",
-        "data/parkrun/archive/harvest-2025-verdicts.json",
-        "data/parkrun/archive/parkrun-events-2026-11-24.json"
-      ],
-      "source": "Internet Archive captures of parkrun event pages and the archived parkrun event listing",
-      "method": "Archive-only retrieval (D-002); manifests carry URL, capture timestamp and SHA-256 per page",
-      "licence": "parkrun content; no reuse licence granted",
-      "attribution": "parkrun, retrieved from Internet Archive captures",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": false,
-      "kMin": null,
-      "retrieved": "2026-12-07",
-      "code": "pipeline/parkrun/harvest (collection only)",
-      "notes": "Operational records of the harvest, not analytical data. The 2026-12-08 D-006 sweep recorded a verdict for all 16 targets (captured / no captures / out of year / unusable / fetch failed) in harvest-2025-verdicts.json; coverage rose from 24 to 46 event-weeks."
-    },
-    {
-      "id": "parkrun-raw-results",
-      "label": "Parsed result tables for the four sample events",
-      "paths": [
-        "data/parkrun/raw/*.csv"
-      ],
-      "source": "Archived parkrun event result pages, parsed to CSV",
-      "method": "Archive-only retrieval; position, time and category retained per the de-identification allowlist",
-      "licence": "parkrun content; no reuse licence granted",
-      "attribution": "parkrun event results, archived copies",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": true,
-      "kMin": 10,
-      "retrieved": "2026-12-07",
-      "code": "pipeline/src/ingest.py",
-      "notes": "Never published. Exists to make the published aggregates reproducible."
-    },
-    {
-      "id": "parkrun-published-samples",
-      "label": "Four published sample events with official aggregate descriptors",
-      "paths": [
-        "data/parkrun/chermside-2021-09-18.json",
-        "data/parkrun/delftsehout-2025-08-23.json",
-        "data/parkrun/newfarm-2021-09-18.json",
-        "data/parkrun/southbank-2021-10-16.json",
-        "data/parkrun/sample-index.json"
-      ],
-      "source": "Official parkrun event result pages, archived",
-      "method": "Aggregate descriptors as published (finishers, sex split, ECDF), no person rows retained",
-      "licence": "parkrun content; no reuse licence granted",
-      "attribution": "parkrun event results, archived copies",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": false,
-      "kMin": 10,
-      "retrieved": "2026-12-07",
-      "code": "src/lib/parkrunSample.ts",
-      "notes": "Published on the site as aggregate descriptors with attribution; the redistribution question is open, so the tag applies."
-    },
-    {
-      "id": "parkrun-sample-weather",
-      "label": "Sample-event race-window weather (four events)",
-      "paths": [
-        "data/parkrun/weather.json"
-      ],
-      "source": "https://archive-api.open-meteo.com/v1/archive",
-      "method": "One request per sample event date at the city coordinate and local start hour",
-      "licence": "CC-BY 4.0, non-commercial (Open-Meteo free tier)",
-      "attribution": "\"Weather data by Open-Meteo.com (CC-BY 4.0); ERA5 reanalysis, ECMWF\"",
-      "openness": "open",
-      "redistribution": true,
-      "personLevel": false,
-      "kMin": null,
-      "retrieved": "2026-12-07",
-      "code": "src/lib/parkrunSample.ts",
-      "notes": "Superseded for feature work by environment-openmeteo; retained because the sample-event pages cite it."
-    },
-    {
-      "id": "benchmark-pedlar-2021",
-      "label": "UK parkrun 5K median finish time by sex, 2014-2019",
-      "paths": [
-        "data/benchmarks/pedlar-2021-uk-parkrun-medians.json"
-      ],
-      "source": "Pedlar et al. 2021, BJSM 55(24):1420-1426, accepted manuscript via UCL Discovery",
-      "method": "Transcribed from Table 1 of the deposited manuscript",
-      "licence": "No licence statement on the deposited manuscript; cite the published article (doi:10.1136/bjsports-2021-104256)",
-      "attribution": "Pedlar CR et al., Br J Sports Med 2021",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": false,
-      "kMin": null,
-      "retrieved": "2026-12-07",
-      "code": "src/lib/benchmark.ts",
-      "notes": "Descriptive medians used as an anchor. Cite the article; do not redistribute the table as a dataset."
-    },
-    {
-      "id": "benchmark-runrepeat-2018",
-      "label": "US 5K mean finish time by age group and sex, 2018",
-      "paths": [
-        "data/benchmarks/runrepeat-us-5k-age-sex-2018.json"
-      ],
-      "source": "https://runrepeat.com/the-us-5k-stats-page (2019-11-19, updated 2023-11-03)",
-      "method": "Transcribed from the printed 2018 column of the age/sex tables",
-      "licence": "Publisher states the information may be used with a link to the original source",
-      "attribution": "RunRepeat, in collaboration with the IAAF; link to the source page",
-      "openness": "open",
-      "redistribution": true,
-      "personLevel": false,
-      "kMin": null,
-      "retrieved": "2026-12-07",
-      "code": "src/lib/benchmark.ts",
-      "notes": "US road races only; excludes parkrun by the publisher's own note."
-    },
-    {
-      "id": "course-geometry-osm",
-      "label": "Course geometry derived from OpenStreetMap (none published)",
-      "paths": [
-        "data/courses/**"
-      ],
-      "source": "OpenStreetMap route relations via the OSM API",
-      "method": "Relation geometry assembled and measured; rejected unless within the 5,000 m +/- 2% acceptance band",
-      "licence": "ODbL 1.0 (OpenStreetMap contributors)",
-      "attribution": "\"Course geometry derived from OpenStreetMap (c) OpenStreetMap contributors, ODbL 1.0\"",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": false,
-      "kMin": null,
-      "retrieved": "2026-12-08",
-      "code": "pipeline/src/geometry.py",
-      "notes": "ODbL share-alike: publishing these files obliges us to license them ODbL. Rung 2 (named running/fitness routes within 3 km, course-page lap cross-check) ran for all 16 events on 2026-12-08: 0 accepted. Kingston 7,170 m disjoint, Preston 5,273 m disjoint, Reading 39 km, Southampton 34 km, Banstead 80 km, Finsbury/Richmond master relations with no geometry, Bushy/Townmoor no relation within 3 km, Bromley/Amager no captures-scale candidate. No .gpx is published; REG-02 L7 unchanged."
-    },
-    {
-      "id": "parkrun-archive-panel",
-      "label": "2025 archive results panel (event-week aggregates, published)",
-      "paths": [
-        "data/real/panel-2025.json"
-      ],
-      "source": "Internet Archive captures of parkrun event results pages",
-      "method": "De-identified rows reduced to event-week aggregates at k >= 10; completeness checked against the page's finisher count",
-      "licence": "parkrun content; no reuse licence granted",
-      "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": false,
-      "kMin": 10,
-      "retrieved": "2026-12-08",
-      "code": "pipeline/src/panel.py",
-      "notes": "Aggregates only; rows stay in the git-ignored harvest. 46 event-weeks / 24,363 rows from 16 targets (D-006 sweep). Published with the needs-review tag and explicit coverage (46 of 832 event-weeks)."
-    },
-    {
-      "id": "analysis-2025",
-      "label": "Paper analysis: coverage, distributions, variance decomposition and repeat-runner week effects",
-      "paths": [
-        "data/real/analysis-2025.json"
-      ],
-      "source": "Derived from the 2025 archive panel",
-      "method": "Cluster bootstrap by event-week (1,000) and by runner (200); permutation null (199); nested variance components; within-runner week effects on age grade",
-      "licence": "parkrun content; no reuse licence granted",
-      "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": false,
-      "kMin": 10,
-      "retrieved": "2026-12-08",
-      "code": "pipeline/src/analysis.py",
-      "notes": "Aggregates only. The repeat-runner model publishes variance components and week effects, never a runner estimate. Weather is reported as not estimable (three Bushy weeks)."
-    },
-    {
-      "id": "model-benchmark-2025",
-      "label": "Pre-registered model benchmark: quantile models and additive runner-plus-week evaluation",
-      "paths": [
-        "data/real/model-benchmark.json"
-      ],
-      "source": "Derived from the 2025 archive panel",
-      "method": "5-fold GroupKFold by event-week; pinball loss; held-out appearances for warm and cold start; deterministic seeds",
-      "licence": "parkrun content; no reuse licence granted",
-      "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
-      "openness": "needs-review",
-      "redistribution": false,
-      "personLevel": false,
-      "kMin": 10,
-      "retrieved": "2026-12-08",
-      "code": "pipeline/src/model_benchmark.py; docs/model-card.md",
-      "notes": "Metrics and configuration only. No per-runner prediction, embedding or trajectory is written. The MLP did not beat the linear comparator, so no improvement is claimed."
-    }
-  ]
+  {
+   "id": "parkrun-frame",
+   "label": "parkrun event frame \u2014 slug, country, coordinate (3,029 events)",
+   "paths": [
+    "data/parkrun/archive/frame.json"
+   ],
+   "source": "https://images.parkrun.com/events.json (archived capture 2026-11-24)",
+   "method": "Archived copy retrieved under decision D-002 (archive only; no request to a parkrun host)",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "parkrun (event listing), retrieved from an Internet Archive capture",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "kMin": null,
+   "retrieved": "2026-12-07",
+   "code": "pipeline/src/environment.py (coordinates only)",
+   "notes": "Used as the coordinate frame for open covariates. Coordinates are facts about locations; the listing itself is parkrun's."
+  },
+  {
+   "id": "parkrun-archive-rows",
+   "label": "Archived parkrun result rows (de-identified)",
+   "paths": [
+    "data/parkrun/archive/*-rows*.jsonl",
+    "data/parkrun/archive/harvest/**"
+   ],
+   "source": "Internet Archive captures of parkrun event result pages",
+   "method": "Archive-only retrieval (D-002); parser keeps position, time, age category, sex, club-suppressed, with names/barcodes dropped at parse time",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "parkrun result pages, retrieved from Internet Archive captures",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": true,
+   "kMin": 10,
+   "retrieved": "2026-12-07",
+   "code": "pipeline/src/ingest.py",
+   "notes": "Never published. Aggregate outputs only, at k >= 10. Held under the unresolved question of whether archived capture counts as permitted acquisition."
+  },
+  {
+   "id": "parkrun-archive-harvest",
+   "label": "Harvest run metadata: manifests, progress, per-week aggregates, event listing capture",
+   "paths": [
+    "data/parkrun/archive/bushy-2025-manifest.json",
+    "data/parkrun/archive/bushy-2025-progress.json",
+    "data/parkrun/archive/bushy-2025-season.json",
+    "data/parkrun/archive/bushy-2025-weeks.json",
+    "data/parkrun/archive/harvest-2025-run.json",
+    "data/parkrun/archive/harvest-2025-state.json",
+    "data/parkrun/archive/harvest-2025-summary.json",
+    "data/parkrun/archive/harvest-2025-verdicts.json",
+    "data/parkrun/archive/parkrun-events-2026-11-24.json"
+   ],
+   "source": "Internet Archive captures of parkrun event pages and the archived parkrun event listing",
+   "method": "Archive-only retrieval (D-002); manifests carry URL, capture timestamp and SHA-256 per page",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "parkrun, retrieved from Internet Archive captures",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "kMin": null,
+   "retrieved": "2026-12-07",
+   "code": "pipeline/parkrun/harvest (collection only)",
+   "notes": "Operational records of the harvest, not analytical data. The 2026-12-08 D-006 sweep recorded a verdict for all 16 targets (captured / no captures / out of year / unusable / fetch failed) in harvest-2025-verdicts.json; coverage rose from 24 to 46 event-weeks."
+  },
+  {
+   "id": "parkrun-raw-results",
+   "label": "Parsed result tables for the four sample events",
+   "paths": [
+    "data/parkrun/raw/*.csv"
+   ],
+   "source": "Archived parkrun event result pages, parsed to CSV",
+   "method": "Archive-only retrieval; position, time and category retained per the de-identification allowlist",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "parkrun event results, archived copies",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": true,
+   "kMin": 10,
+   "retrieved": "2026-12-07",
+   "code": "pipeline/src/ingest.py",
+   "notes": "Never published. Exists to make the published aggregates reproducible."
+  },
+  {
+   "id": "parkrun-published-samples",
+   "label": "Four published sample events with official aggregate descriptors",
+   "paths": [
+    "data/parkrun/chermside-2021-09-18.json",
+    "data/parkrun/delftsehout-2025-08-23.json",
+    "data/parkrun/newfarm-2021-09-18.json",
+    "data/parkrun/southbank-2021-10-16.json",
+    "data/parkrun/sample-index.json"
+   ],
+   "source": "Official parkrun event result pages, archived",
+   "method": "Aggregate descriptors as published (finishers, sex split, ECDF), no person rows retained",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "parkrun event results, archived copies",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "kMin": 10,
+   "retrieved": "2026-12-07",
+   "code": "src/lib/parkrunSample.ts",
+   "notes": "Published on the site as aggregate descriptors with attribution; the redistribution question is open, so the tag applies."
+  },
+  {
+   "id": "parkrun-sample-weather",
+   "label": "Sample-event race-window weather (four events)",
+   "paths": [
+    "data/parkrun/weather.json"
+   ],
+   "source": "https://archive-api.open-meteo.com/v1/archive",
+   "method": "One request per sample event date at the city coordinate and local start hour",
+   "licence": "CC-BY 4.0, non-commercial (Open-Meteo free tier)",
+   "attribution": "\"Weather data by Open-Meteo.com (CC-BY 4.0); ERA5 reanalysis, ECMWF\"",
+   "openness": "open",
+   "redistribution": true,
+   "personLevel": false,
+   "kMin": null,
+   "retrieved": "2026-12-07",
+   "code": "src/lib/parkrunSample.ts",
+   "notes": "Superseded for feature work by environment-openmeteo; retained because the sample-event pages cite it."
+  },
+  {
+   "id": "benchmark-pedlar-2021",
+   "label": "UK parkrun 5K median finish time by sex, 2014-2019",
+   "paths": [
+    "data/benchmarks/pedlar-2021-uk-parkrun-medians.json"
+   ],
+   "source": "Pedlar et al. 2021, BJSM 55(24):1420-1426, accepted manuscript via UCL Discovery",
+   "method": "Transcribed from Table 1 of the deposited manuscript",
+   "licence": "No licence statement on the deposited manuscript; cite the published article (doi:10.1136/bjsports-2021-104256)",
+   "attribution": "Pedlar CR et al., Br J Sports Med 2021",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "kMin": null,
+   "retrieved": "2026-12-07",
+   "code": "src/lib/benchmark.ts",
+   "notes": "Descriptive medians used as an anchor. Cite the article; do not redistribute the table as a dataset."
+  },
+  {
+   "id": "benchmark-runrepeat-2018",
+   "label": "US 5K mean finish time by age group and sex, 2018",
+   "paths": [
+    "data/benchmarks/runrepeat-us-5k-age-sex-2018.json"
+   ],
+   "source": "https://runrepeat.com/the-us-5k-stats-page (2019-11-19, updated 2023-11-03)",
+   "method": "Transcribed from the printed 2018 column of the age/sex tables",
+   "licence": "Publisher states the information may be used with a link to the original source",
+   "attribution": "RunRepeat, in collaboration with the IAAF; link to the source page",
+   "openness": "open",
+   "redistribution": true,
+   "personLevel": false,
+   "kMin": null,
+   "retrieved": "2026-12-07",
+   "code": "src/lib/benchmark.ts",
+   "notes": "US road races only; excludes parkrun by the publisher's own note."
+  },
+  {
+   "id": "course-geometry-osm",
+   "label": "Course geometry derived from OpenStreetMap (none published)",
+   "paths": [
+    "data/courses/**"
+   ],
+   "source": "OpenStreetMap route relations via the OSM API",
+   "method": "Relation geometry assembled and measured; rejected unless within the 5,000 m +/- 2% acceptance band",
+   "licence": "ODbL 1.0 (OpenStreetMap contributors)",
+   "attribution": "\"Course geometry derived from OpenStreetMap (c) OpenStreetMap contributors, ODbL 1.0\"",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "kMin": null,
+   "retrieved": "2026-12-08",
+   "code": "pipeline/src/geometry.py",
+   "notes": "ODbL share-alike: publishing these files obliges us to license them ODbL. Rung 2 (named running/fitness routes within 3 km, course-page lap cross-check) ran for all 16 events on 2026-12-08: 0 accepted. Kingston 7,170 m disjoint, Preston 5,273 m disjoint, Reading 39 km, Southampton 34 km, Banstead 80 km, Finsbury/Richmond master relations with no geometry, Bushy/Townmoor no relation within 3 km, Bromley/Amager no captures-scale candidate. No .gpx is published; REG-02 L7 unchanged."
+  },
+  {
+   "id": "parkrun-archive-panel",
+   "label": "2025 archive results panel (event-week aggregates, published)",
+   "paths": [
+    "data/real/panel-2025.json"
+   ],
+   "source": "Internet Archive captures of parkrun event results pages",
+   "method": "De-identified rows reduced to event-week aggregates at k >= 10; completeness checked against the page's finisher count",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "kMin": 10,
+   "retrieved": "2026-12-08",
+   "code": "pipeline/src/panel.py",
+   "notes": "Aggregates only; rows stay in the git-ignored harvest. 46 event-weeks / 24,363 rows from 16 targets (D-006 sweep). Published with the needs-review tag and explicit coverage (46 of 832 event-weeks)."
+  },
+  {
+   "id": "analysis-2025",
+   "label": "Paper analysis: coverage, distributions, variance decomposition and repeat-runner week effects",
+   "paths": [
+    "data/real/analysis-2025.json"
+   ],
+   "source": "Derived from the 2025 archive panel",
+   "method": "Cluster bootstrap by event-week (1,000) and by runner (200); permutation null (199); nested variance components; within-runner week effects on age grade",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "kMin": 10,
+   "retrieved": "2026-12-08",
+   "code": "pipeline/src/analysis.py",
+   "notes": "Aggregates only. The repeat-runner model publishes variance components and week effects, never a runner estimate. Weather is reported as not estimable (three Bushy weeks)."
+  },
+  {
+   "id": "model-benchmark-2025",
+   "label": "Pre-registered model benchmark: quantile models and additive runner-plus-week evaluation",
+   "paths": [
+    "data/real/model-benchmark.json"
+   ],
+   "source": "Derived from the 2025 archive panel",
+   "method": "5-fold GroupKFold by event-week; pinball loss; held-out appearances for warm and cold start; deterministic seeds",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "kMin": 10,
+   "retrieved": "2026-12-08",
+   "code": "pipeline/src/model_benchmark.py; docs/model-card.md",
+   "notes": "Metrics and configuration only. No per-runner prediction, embedding or trajectory is written. The MLP did not beat the linear comparator, so no improvement is claimed."
+  },
+  {
+   "id": "census-winners",
+   "label": "First finishers and repeat winners per captured event",
+   "paths": [
+    "data/census/winners.json"
+   ],
+   "source": "Captured parkrun result rows, salted name key",
+   "method": "The row at the top of each sex in a captured week gives the first finisher's salted key; the same key at the same event a second time counts as a repeat. Counts only.",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "retrieved": "2026-12-10",
+   "code": "tools/build-collect.py",
+   "notes": "No name and no key is published, only the number of distinct first finishers and the number of repeat wins per event."
+  },
+  {
+   "id": "census-collect",
+   "label": "Inaugural weeks, calendar specials and event-name initials against attendance",
+   "paths": [
+    "data/census/collect.json"
+   ],
+   "source": "Captured event-weeks and their result rows",
+   "method": "Event number one marks an inaugural week; 25 December and 1 January mark calendar specials; the first letter of the event name groups the weeks. Medians only.",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "retrieved": "2026-12-10",
+   "code": "tools/build-collect.py",
+   "notes": "Descriptive only. The captured weeks are not a random sample of event weeks, so a letter or a special date carries no causal claim."
+  }
+ ]
 }

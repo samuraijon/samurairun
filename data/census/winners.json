@@ -1,0 +1,545 @@
+{
+ "generated": "2026-12-10",
+ "source": "captured result rows; salted key of the first finisher of each sex",
+ "note": "The first finisher of each sex is read from the captured result row at the top of that sex. No name is published, only counts of how often a key takes that place again at the same event. A repeat counts the same key twice or more; two people with the same name would look like one repeat.",
+ "events": [
+  {
+   "slug": "aberystwyth",
+   "name": "Aberystwyth",
+   "country": "United Kingdom",
+   "weeks": 4,
+   "first_male_distinct": 4,
+   "first_female_distinct": 3,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 1
+  },
+  {
+   "slug": "albertmelbourne",
+   "name": "Albert Melbourne",
+   "country": "Australia",
+   "weeks": 5,
+   "first_male_distinct": 5,
+   "first_female_distinct": 4,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 1
+  },
+  {
+   "slug": "alexandra",
+   "name": "Alexandra",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "amager",
+   "name": "Amager F\u00e6lled",
+   "country": "Denmark",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 0,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "amsterdamsebos",
+   "name": "Amsterdamse Bos",
+   "country": "Netherlands",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 0,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "anacostia",
+   "name": "Anacostia",
+   "country": "United States",
+   "weeks": 3,
+   "first_male_distinct": 3,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 1
+  },
+  {
+   "slug": "arrowvalley",
+   "name": "Arrow Valley",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "bathskyline",
+   "name": "Bath Skyline",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "bathurst",
+   "name": "Bathurst",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 1,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 1,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "bedford",
+   "name": "Bedford",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "bonessforeshore",
+   "name": "Bo\u2019ness Foreshore",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "bournemouth",
+   "name": "Bournemouth",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "burleygriffin",
+   "name": "Burley Griffin",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "bushy",
+   "name": "Bushy Park",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "campbelltown",
+   "name": "Campbelltown",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 1,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 1
+  },
+  {
+   "slug": "cardiff",
+   "name": "Cardiff",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "chevinforest",
+   "name": "Chevin Forest",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "collegepark",
+   "name": "College Park",
+   "country": "United States",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 1,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 1
+  },
+  {
+   "slug": "corkagh",
+   "name": "Corkagh",
+   "country": "Ireland",
+   "weeks": 4,
+   "first_male_distinct": 4,
+   "first_female_distinct": 4,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "crystalpalace",
+   "name": "Crystal Palace",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 1,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 1,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "curlcurl",
+   "name": "Curl Curl",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "dalby",
+   "name": "Dalby",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "darebin",
+   "name": "Darebin",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "delftsehout",
+   "name": "Delftse Hout",
+   "country": "Netherlands",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 0,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "eastville",
+   "name": "Eastville",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "fountainsabbey",
+   "name": "Fountains Abbey",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "frimleylodge",
+   "name": "Frimley Lodge",
+   "country": "United Kingdom",
+   "weeks": 3,
+   "first_male_distinct": 3,
+   "first_female_distinct": 3,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "glengarriff",
+   "name": "Glengarriff",
+   "country": "Ireland",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "goffert",
+   "name": "Goffert",
+   "country": "Netherlands",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 0,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "greenock",
+   "name": "Greenock",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "houghtonhall",
+   "name": "Houghton Hall",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "hyde",
+   "name": "Hyde",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "inverloch",
+   "name": "Inverloch",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "kingstonpark",
+   "name": "Kingston Park",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "leazes",
+   "name": "Leazes",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "newy",
+   "name": "Newy",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "nonsuch",
+   "name": "Nonsuch",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "nosehill",
+   "name": "Nose Hill",
+   "country": "Canada",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "orebro",
+   "name": "\u00d6rebro",
+   "country": "Sweden",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 0,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "pakapakanthi",
+   "name": "Pakapakanthi",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "penrith",
+   "name": "Penrith",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "perrigo",
+   "name": "Perrigo",
+   "country": "United States",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "perth",
+   "name": "Perth",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "potternewton",
+   "name": "Potternewton",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "riemer",
+   "name": "Riemer",
+   "country": "Germany",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 0,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "rockcreektrail",
+   "name": "Rock Creek Trail",
+   "country": "United States",
+   "weeks": 3,
+   "first_male_distinct": 3,
+   "first_female_distinct": 3,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "schoterbos",
+   "name": "Schoterbos",
+   "country": "Netherlands",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 0,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "seafordbeach",
+   "name": "Seaford Beach",
+   "country": "United Kingdom",
+   "weeks": 4,
+   "first_male_distinct": 3,
+   "first_female_distinct": 4,
+   "male_repeat_wins": 1,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "sencevalleyforestpark",
+   "name": "Sence Valley Forest Park",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "sizewell",
+   "name": "Sizewell",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "stockleycountry",
+   "name": "Stockley Country",
+   "country": "United Kingdom",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 2,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  },
+  {
+   "slug": "taree",
+   "name": "Taree",
+   "country": "Australia",
+   "weeks": 2,
+   "first_male_distinct": 2,
+   "first_female_distinct": 1,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 1
+  },
+  {
+   "slug": "westernsprings",
+   "name": "Western Springs",
+   "country": "New Zealand",
+   "weeks": 3,
+   "first_male_distinct": 3,
+   "first_female_distinct": 3,
+   "male_repeat_wins": 0,
+   "female_repeat_wins": 0
+  }
+ ],
+ "summary": {
+  "events_with_two_weeks": 53,
+  "weeks": 119,
+  "male_slots": 119,
+  "female_slots": 105,
+  "male_repeat_share": 0.0252,
+  "female_repeat_share": 0.0571
+ }
+}

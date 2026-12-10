@@ -1,0 +1,180 @@
+{
+ "generated": "2026-12-10",
+ "source": "captured event-weeks and their result rows",
+ "note": "Attendance describes the weeks the archive kept, not every week an event ran. An event with one captured week says nothing about its inaugural field unless that week was the inaugural.",
+ "inaugural": [],
+ "special_weeks": [
+  {
+   "slug": "albertmelbourne",
+   "name": "Albert Melbourne",
+   "date": "2022-12-25",
+   "finishers": 370,
+   "event_median": 666.5
+  },
+  {
+   "slug": "seafordbeach",
+   "name": "Seaford Beach",
+   "date": "2023-01-01",
+   "finishers": 224,
+   "event_median": 94
+  }
+ ],
+ "letters": [
+  {
+   "letter": "A",
+   "events": 28,
+   "weeks": 41,
+   "median_finishers": 141
+  },
+  {
+   "letter": "B",
+   "events": 49,
+   "weeks": 56,
+   "median_finishers": 204.5
+  },
+  {
+   "letter": "C",
+   "events": 26,
+   "weeks": 35,
+   "median_finishers": 169
+  },
+  {
+   "letter": "D",
+   "events": 12,
+   "weeks": 15,
+   "median_finishers": 145
+  },
+  {
+   "letter": "E",
+   "events": 8,
+   "weeks": 9,
+   "median_finishers": 207
+  },
+  {
+   "letter": "F",
+   "events": 21,
+   "weeks": 24,
+   "median_finishers": 154.5
+  },
+  {
+   "letter": "G",
+   "events": 19,
+   "weeks": 22,
+   "median_finishers": 132.0
+  },
+  {
+   "letter": "H",
+   "events": 21,
+   "weeks": 23,
+   "median_finishers": 260
+  },
+  {
+   "letter": "I",
+   "events": 2,
+   "weeks": 3,
+   "median_finishers": 129
+  },
+  {
+   "letter": "J",
+   "events": 1,
+   "weeks": 1,
+   "median_finishers": 33
+  },
+  {
+   "letter": "K",
+   "events": 17,
+   "weeks": 18,
+   "median_finishers": 152.0
+  },
+  {
+   "letter": "L",
+   "events": 19,
+   "weeks": 20,
+   "median_finishers": 196.0
+  },
+  {
+   "letter": "M",
+   "events": 23,
+   "weeks": 23,
+   "median_finishers": 248
+  },
+  {
+   "letter": "N",
+   "events": 11,
+   "weeks": 14,
+   "median_finishers": 235.5
+  },
+  {
+   "letter": "O",
+   "events": 6,
+   "weeks": 6,
+   "median_finishers": 127.5
+  },
+  {
+   "letter": "P",
+   "events": 24,
+   "weeks": 29,
+   "median_finishers": 230
+  },
+  {
+   "letter": "Q",
+   "events": 1,
+   "weeks": 1,
+   "median_finishers": 96
+  },
+  {
+   "letter": "R",
+   "events": 21,
+   "weeks": 24,
+   "median_finishers": 109.0
+  },
+  {
+   "letter": "S",
+   "events": 35,
+   "weeks": 42,
+   "median_finishers": 181.5
+  },
+  {
+   "letter": "T",
+   "events": 15,
+   "weeks": 16,
+   "median_finishers": 205.5
+  },
+  {
+   "letter": "U",
+   "events": 3,
+   "weeks": 3,
+   "median_finishers": 158
+  },
+  {
+   "letter": "V",
+   "events": 4,
+   "weeks": 4,
+   "median_finishers": 160.5
+  },
+  {
+   "letter": "W",
+   "events": 27,
+   "weeks": 29,
+   "median_finishers": 178
+  },
+  {
+   "letter": "Y",
+   "events": 2,
+   "weeks": 2,
+   "median_finishers": 355.0
+  },
+  {
+   "letter": "Z",
+   "events": 2,
+   "weeks": 2,
+   "median_finishers": 33.0
+  },
+  {
+   "letter": "\u00d6",
+   "events": 1,
+   "weeks": 2,
+   "median_finishers": 59.0
+  }
+ ]
+}

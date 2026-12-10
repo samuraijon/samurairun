@@ -2698,15 +2698,24 @@ function FlowFigure({ data }: { data: Movement }) {
   // A tall country keeps a little side margin, so the figure does not run the
   // whole page height; a wide one keeps its own shape. No minimum width is
   // forced, because that stretched square countries sideways and made the map
-  // look squashed.
-  const aspect = Math.min(2.6, frameW / frameH);
+  // look squashed.  A very wide frame is not cropped to a fixed width either:
+  // a few events in one band of latitudes make a flat strip, and cropping it
+  // pushed the events themselves outside the box, so the layer drew nothing.
+  // Instead the frame gains empty latitude above and below, which keeps every
+  // point in view at a readable shape.
+  const targetH = frameW / 2.6;
+  const padded = Math.max(0, (targetH - frameH) / 2);
+  const viewV0 = v0 - padded;
+  const viewV1 = v1 + padded;
+  const viewH = viewV1 - viewV0;
+  const aspect = frameW / viewH;
   const width = Math.round(height * aspect);
-  const scale = height / frameH;
+  const scale = height / viewH;
   const offsetX = (width - frameW * scale) / 2;
   const offsetY = 0;
   const project = (lon: number, lat: number) => ({
     x: offsetX + (lon * k - u0) * scale,
-    y: height - offsetY - (lat - v0) * scale,
+    y: height - offsetY - (lat - viewV0) * scale,
   });
   const points = nodes.map((node) => ({ ...node, ...project(node.lon, node.lat) }));
   const at = new Map(points.map((point) => [point.slug, point]));
@@ -2729,8 +2738,8 @@ function FlowFigure({ data }: { data: Movement }) {
   const pad = 4;
   const lonMin = u0 / k - pad;
   const lonMax = u1 / k + pad;
-  const latMin = v0 - pad;
-  const latMax = v1 + pad;
+  const latMin = viewV0 - pad;
+  const latMax = viewV1 + pad;
   // Longitudes are unwrapped along each ring and moved to the copy nearest the
   // frame. Without this, a country that crosses the antimeridian (Russia, Fiji)
   // has a longitude span near 360 degrees and was skipped, so it went missing
@@ -2930,8 +2939,8 @@ function FlowFigure({ data }: { data: Movement }) {
           : `A line joins two events in the same country where the same recorded name appears at both, at least ${floor} ${floor === 1 ? "time" : "times"} over. `}
         Strongest: {strongest.map((flow) => `${nameOf(flow.a)} ↔ ${nameOf(flow.b)} (${int(flow.keys)})`).join(" · ") || `${int(top)} repeated names`}.
         {cross
-          ? " Across countries a shared name is a common name far more often than a journey, so read these lines as the upper bound of international travel, not as tourists. The archive cannot separate the two."
-          : " Common names collide and a name change breaks the link, so these lines are an upper bound on movement, not a count of people."}
+          ? " Across countries a shared name is a common name far more often than a journey, so read these lines as the upper bound of international travel, not as tourists. The archive cannot separate the two. A pair is kept only when the recorded age band fits the gap between the dates and the sex agrees."
+          : " Common names collide and a name change breaks the link, so these lines are an upper bound on movement, not a count of people. A pair is kept only when the recorded age band fits the gap between the dates and the sex agrees."}
         {offFrame > 0
           ? ` ${int(offFrame)} ${offFrame === 1 ? "link leaves" : "links leave"} the frame, because one end sits far from the rest of the country.`
           : ""}
@@ -4212,9 +4221,11 @@ export function Paper({
             self-selected and the gap between Saturdays varies.
           </p>
           <p>
-            Figure 10 draws the links between events. Within a country the release carries a link
-            from one shared name up, and the figure opens at three, where the lines are short: they
-            join neighbouring events, so the movement signal is local and small. Dropped to one,
+            Figure 10 draws the links between events. A name pair counts only when the recorded age
+            band can be one person at both dates and the recorded sex agrees, which removes about
+            half of the name pairs before anything is drawn. Within a country the release carries a
+            link from one shared name up, and the figure opens at three, where the lines are short:
+            they join neighbouring events, so the movement signal is local and small. Dropped to one,
             nearly every line is a common name. The second layer answers the tourist question. Only{" "}
             {int((movement?.cross ?? []).filter((flow) => flow.keys >= (movement?.cross_floor ?? 5)).length)}{" "}
             pairs in two countries reach five shared names, and
@@ -4245,7 +4256,7 @@ export function Paper({
           <Figure
           number={10}
             title="Links between events, and the tourist check"
-            caption="Each line joins two events where the same recorded name appears at both. The first layer opens at three shared names in one country and can drop to one, where most lines are common names; the second opens at five across two countries, can drop to one, and is drawn dashed. Raise the floor to see only the strongest links, and switch the layer with the first menu. The coastline is Natural Earth 1:10m, drawn through the same projection as the events, with the true shape of the frame kept on both axes. In the cross-country layer the map covers every country that holds a linked event, including the ones that cross the 180th meridian, and each outline is drawn once. A shared name is not a person: within a country the lines are short, across countries they are common names far more often than travellers."
+            caption="Each line joins two events where the same recorded name appears at both, and the recorded age band can be one person at both dates with the same sex. The first layer opens at three shared names in one country and can drop to one, where most lines are common names; the second opens at five across two countries, can drop to one, and is drawn dashed. Raise the floor to see only the strongest links, and switch the layer with the first menu. The coastline is Natural Earth 1:10m, drawn through the same projection as the events, with the true shape of the frame kept on both axes. In the cross-country layer the map covers every country that holds a linked event, including the ones that cross the 180th meridian, and each outline is drawn once. A shared name is not a person: within a country the lines are short, across countries they are common names far more often than travellers."
             source={`Natural Earth 1:10m · ${int(movement.totals.pairs_same_country_at_floor)} same-country links at three or more · ${int(movement.totals.pairs_cross_country_at_floor)} cross-country links at five or more`}
           >
             <FlowFigure data={movement} />
