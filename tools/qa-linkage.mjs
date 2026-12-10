@@ -20,19 +20,29 @@ if (!data.note || !data.note.includes("not a verified person")) fail("caveat mis
 const movement = JSON.parse(await readFile("data/census/movement.json", "utf8"));
 const nodes = new Map(movement.events.map((event) => [event.slug, event]));
 if (!movement.flows.length) fail("movement flows missing");
-if (movement.flows.some((flow) => flow.keys < movement.floor)) fail("movement flow below the floor");
+const sameMin = movement.min_floor ?? movement.floor;
+if (movement.flows.some((flow) => flow.keys < sameMin)) fail("movement flow below the floor");
+if (!movement.flows.some((flow) => flow.keys >= movement.floor)) fail("movement layer reaches no read floor");
 if (movement.flows.some((flow) => !nodes.has(flow.a) || !nodes.has(flow.b))) fail("flow endpoint not in events");
 if (movement.flows.some((flow) => nodes.get(flow.a).country !== nodes.get(flow.b).country)) {
   fail("cross-country flow published");
 }
 if (movement.flows.some((flow) => nodes.get(flow.a).country !== flow.country)) fail("flow country mismatch");
 if (!Array.isArray(movement.cross)) fail("cross-country layer missing");
-if (movement.cross.some((flow) => flow.keys < movement.cross_floor)) fail("cross-country flow below its floor");
+const crossMin = movement.cross_min_floor ?? movement.cross_floor;
+if (movement.cross.some((flow) => flow.keys < crossMin)) fail("cross-country flow below its floor");
+if (!movement.cross.some((flow) => flow.keys >= movement.cross_floor)) fail("cross-country layer reaches no read floor");
 if (movement.cross.some((flow) => nodes.get(flow.a).country === nodes.get(flow.b).country)) {
   fail("cross-country layer holds a same-country pair");
 }
-if (movement.totals.pairs_cross_country_at_floor !== movement.cross.length) {
+if (movement.totals.pairs_cross_country_at_min !== movement.cross.length) {
   fail("cross-country total does not match the layer");
+}
+if (
+  movement.totals.pairs_cross_country_at_floor !==
+  movement.cross.filter((flow) => flow.keys >= movement.cross_floor).length
+) {
+  fail("cross-country read-floor total does not match the layer");
 }
 for (const key of ["k", "runner_key", "name", "club", "barcode", "trajectory"]) {
   if (key in movement) fail(`individual field ${key} leaked from movement`);
@@ -45,6 +55,6 @@ if (!process.exitCode) {
   console.log(
     `linkage QA: ${data.keys_multi_event} of ${data.keys} keys at 2+ events ` +
       `(${(data.share_multi_event * 100).toFixed(1)}%), ${data.pairs} event pairs; ` +
-      `${movement.flows.length} movement links at ${movement.floor}+ repeated names`,
+      `${movement.totals.pairs_same_country_at_floor} movement links at ${movement.floor}+ repeated names`,
   );
 }

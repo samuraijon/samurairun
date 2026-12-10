@@ -3,12 +3,13 @@
 A name key that appears at two events in the same country is a candidate move.
 It is not a verified person: common names collide, and a name change breaks the
 link. The release publishes event pairs and counts only, never a key or a
-trajectory, and only pairs with at least three repeated names.
+trajectory, and only pairs with at least one repeated name.
 
 Same-country pairs are the movement flows. Cross-country pairs are published
-separately, at a higher floor, because a name that shows up in Britain and
-Australia is far more likely to be a collision than a traveller. They are
-drawn as a tourist check, not as a count of journeys.
+separately, and the figure draws them at a higher floor by default, because a
+name that shows up in Britain and Australia is far more likely to be a
+collision than a traveller. They are drawn as a tourist check, not as a count
+of journeys.
 
 Usage::
 
@@ -32,9 +33,12 @@ FLOW_FLOOR = 3
 # figure can be read at any floor.  Three is the default, because one shared
 # name is usually a common name rather than a move.
 MIN_FLOOR = 1
-# Cross-country pairs need a higher floor: two events in different countries
-# that share five names are still usually common names, not five tourists.
+# Cross-country pairs are published from one repeated name up, so the reader
+# can lower the floor and see every candidate.  Five is the default, because
+# two events in different countries that share five names are still usually
+# common names, not five tourists.
 CROSS_FLOOR = 5
+CROSS_MIN_FLOOR = 1
 
 
 def main() -> int:
@@ -93,7 +97,7 @@ def main() -> int:
             "keys": count,
         }
         for (a, b), count in cross.items()
-        if count >= CROSS_FLOOR
+        if count >= CROSS_MIN_FLOOR
     ]
     cross_flows.sort(key=lambda flow: -flow["keys"])
     countries = Counter(flow["country"] for flow in flows)
@@ -127,6 +131,7 @@ def main() -> int:
         "floor": FLOW_FLOOR,
         "min_floor": MIN_FLOOR,
         "cross_floor": CROSS_FLOOR,
+        "cross_min_floor": CROSS_MIN_FLOOR,
         "events": sorted(nodes.values(), key=lambda node: node["name"]),
         "flows": flows,
         "cross": cross_flows,
@@ -136,16 +141,20 @@ def main() -> int:
             "keys": len(seen),
             "pairs_same_country_at_floor": sum(1 for flow in flows if flow["keys"] >= FLOW_FLOOR),
             "pairs_same_country_at_min": len(flows),
-            "pairs_cross_country_at_floor": len(cross_flows),
+            "pairs_cross_country_at_floor": sum(
+                1 for flow in cross_flows if flow["keys"] >= CROSS_FLOOR
+            ),
+            "pairs_cross_country_at_min": len(cross_flows),
             "linked_events": len(nodes),
         },
         "note": (
             "A link is a repeated recorded name at two events. Common names collide "
             "and a name change breaks the link, so these are upper bounds on "
-            "movement, not counts of people. Same-country pairs are published from "
-            "one repeated name up, and the figure opens at three; cross-country links "
-            "need five, because across countries a shared name is far more often a "
-            "collision than a journey."
+            "movement, not counts of people. Both layers are published from one "
+            "repeated name up; the same-country figure opens there and can be raised, "
+            "and the cross-country layer opens at one and is read at five or more, "
+            "because across countries a shared name is far more often a collision "
+            "than a journey."
         ),
     }
     OUT.write_text(json.dumps(payload, indent=1) + "\n")

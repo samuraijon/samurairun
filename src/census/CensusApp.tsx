@@ -66,12 +66,14 @@ type Movement = {
   flows: { a: string; b: string; country: string; keys: number }[];
   cross: { a: string; b: string; country: string; other_country: string; keys: number }[];
   cross_floor: number;
+  cross_min_floor?: number;
   countries: { country: string; flows: number; keys: number; events: number }[];
   totals: {
     captured_events: number;
     keys: number;
     pairs_same_country_at_floor: number;
     pairs_cross_country_at_floor: number;
+    pairs_cross_country_at_min?: number;
     linked_events: number;
   };
   note: string;
@@ -2631,13 +2633,21 @@ function FlowFigure({ data }: { data: Movement }) {
   const countries = data.countries.filter((country) => country.flows > 0);
   const [country, setCountry] = useState(countries[0]?.country ?? "");
   const [mode, setMode] = useState("country");
+  // One shared name is the lowest floor both layers carry, so the reader can
+  // always widen the net to see every candidate.  The figure opens higher,
+  // because one shared name draws thousands of lines that are mostly common
+  // names, and a country with no link at the opening floor drops to the lowest
+  // floor that draws one, so the panel never opens empty.
+  const sameMin = data.min_floor ?? 1;
+  const crossMin = data.cross_min_floor ?? data.cross_floor ?? 1;
+  const crossMax = data.cross.length ? Math.max(...data.cross.map((flow) => flow.keys)) : crossMin;
   const [floor, setFloor] = useState(data.floor);
   const cross = mode === "cross";
-  // One shared name is the lowest floor the release carries; three is the
-  // default, because a single shared name is usually a common name.
   const floorOptions = cross
-    ? [5, 6, 7]
-    : [...new Set([data.min_floor ?? 1, data.floor, 5, 10, 25])].sort((a, b) => a - b);
+    ? [...new Set([crossMin, 2, 3, data.cross_floor, 10])]
+        .filter((value) => value >= crossMin && value <= crossMax)
+        .sort((a, b) => a - b)
+    : [...new Set([sameMin, data.floor, 5, 10, 25])].sort((a, b) => a - b);
   // Same-country links are movement. Cross-country links are a tourist check,
   // published at a higher floor: across countries a shared name is far more
   // often two people with the same name than one traveller.
@@ -2818,7 +2828,13 @@ function FlowFigure({ data }: { data: Movement }) {
             label="Country"
             value={country}
             options={countries.map((item) => ({ key: item.country, label: item.country }))}
-            onChange={setCountry}
+            onChange={(value) => {
+              const rows = data.flows.filter((flow) => flow.country === value);
+              if (rows.length && !rows.some((flow) => flow.keys >= floor)) {
+                setFloor(Math.min(...rows.map((flow) => flow.keys)));
+              }
+              setCountry(value);
+            }}
           />
         )}
         <Picker
@@ -2910,7 +2926,7 @@ function FlowFigure({ data }: { data: Movement }) {
       )}
       <p className="census-note">
         {cross
-          ? `A dashed line joins two events in different countries where the same recorded name appears at both, at least ${Math.max(floor, data.cross_floor)} times over. `
+          ? `A dashed line joins two events in different countries where the same recorded name appears at both, at least ${floor} ${floor === 1 ? "time" : "times"} over. `
           : `A line joins two events in the same country where the same recorded name appears at both, at least ${floor} ${floor === 1 ? "time" : "times"} over. `}
         Strongest: {strongest.map((flow) => `${nameOf(flow.a)} ↔ ${nameOf(flow.b)} (${int(flow.keys)})`).join(" · ") || `${int(top)} repeated names`}.
         {cross
@@ -4196,10 +4212,12 @@ export function Paper({
             self-selected and the gap between Saturdays varies.
           </p>
           <p>
-            Figure 10 draws the links between events. Within a country the release floor is three
-            shared names, and the lines are short: they join neighbouring events, so the movement
-            signal is local and small. The second layer answers the tourist question. Only{" "}
-            {int(movement?.cross.length ?? 0)} pairs in two countries reach five shared names, and
+            Figure 10 draws the links between events. Within a country the release carries a link
+            from one shared name up, and the figure opens at three, where the lines are short: they
+            join neighbouring events, so the movement signal is local and small. Dropped to one,
+            nearly every line is a common name. The second layer answers the tourist question. Only{" "}
+            {int((movement?.cross ?? []).filter((flow) => flow.keys >= (movement?.cross_floor ?? 5)).length)}{" "}
+            pairs in two countries reach five shared names, and
             the strongest reaches {int(movement?.cross[0]?.keys ?? 0)}. A name that appears at two
             events a continent apart is far more often a common name than a journey, so those lines
             are an upper bound on international travel, not a count of tourists. This archive cannot
@@ -4227,8 +4245,8 @@ export function Paper({
           <Figure
           number={10}
             title="Links between events, and the tourist check"
-            caption="Each line joins two events where the same recorded name appears at both. The first layer opens at three shared names in one country and can drop to one, where most lines are common names; the second needs five across two countries and is drawn dashed. Raise the floor to see only the strongest links, and switch the layer with the first menu. The coastline is Natural Earth 1:10m, drawn through the same projection as the events, with the true shape of the frame kept on both axes. In the cross-country layer the map covers every country that holds a linked event, including the ones that cross the 180th meridian, and each outline is drawn once. A shared name is not a person: within a country the lines are short, across countries they are common names far more often than travellers."
-            source={`Natural Earth 1:10m · ${int(movement.flows.length)} same-country links · ${int(movement.cross.length)} cross-country links`}
+            caption="Each line joins two events where the same recorded name appears at both. The first layer opens at three shared names in one country and can drop to one, where most lines are common names; the second opens at five across two countries, can drop to one, and is drawn dashed. Raise the floor to see only the strongest links, and switch the layer with the first menu. The coastline is Natural Earth 1:10m, drawn through the same projection as the events, with the true shape of the frame kept on both axes. In the cross-country layer the map covers every country that holds a linked event, including the ones that cross the 180th meridian, and each outline is drawn once. A shared name is not a person: within a country the lines are short, across countries they are common names far more often than travellers."
+            source={`Natural Earth 1:10m · ${int(movement.totals.pairs_same_country_at_floor)} same-country links at three or more · ${int(movement.totals.pairs_cross_country_at_floor)} cross-country links at five or more`}
           >
             <FlowFigure data={movement} />
           </Figure>
