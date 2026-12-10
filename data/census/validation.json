@@ -143,5 +143,103 @@
    ],
    "note": "Attendance against event number in the 2025 weeks is a cross-section, not a time series: it says mature events draw more than new ones at the same moment, not that a given event grew."
   }
+ },
+ "age": {
+  "weeks_with_number": 464,
+  "pooled_rho": 0.473,
+  "pooled_p": 0.0,
+  "within_event": {
+   "events_with_three_weeks": 8,
+   "median_rho": 0.65,
+   "events": [
+    {
+     "slug": "albertmelbourne",
+     "weeks": 5,
+     "rho": 0.9
+    },
+    {
+     "slug": "aberystwyth",
+     "weeks": 4,
+     "rho": 0.0
+    },
+    {
+     "slug": "corkagh",
+     "weeks": 4,
+     "rho": 0.8
+    },
+    {
+     "slug": "seafordbeach",
+     "weeks": 4,
+     "rho": -0.2
+    },
+    {
+     "slug": "anacostia",
+     "weeks": 3,
+     "rho": 1.0
+    },
+    {
+     "slug": "frimleylodge",
+     "weeks": 3,
+     "rho": 0.5
+    },
+    {
+     "slug": "rockcreektrail",
+     "weeks": 3,
+     "rho": 0.5
+    },
+    {
+     "slug": "westernsprings",
+     "weeks": 3,
+     "rho": 1.0
+    }
+   ]
+  },
+  "by_country": [
+   {
+    "country": "United Kingdom",
+    "weeks": 238,
+    "rho": 0.451,
+    "p": 0.0
+   },
+   {
+    "country": "Australia",
+    "weeks": 111,
+    "rho": 0.477,
+    "p": 0.0
+   }
+  ],
+  "age_bins": [
+   {
+    "event_number": "1-52",
+    "years": 0.5,
+    "weeks": 43,
+    "median_finishers": 129
+   },
+   {
+    "event_number": "53-104",
+    "years": 1.5,
+    "weeks": 24,
+    "median_finishers": 82.0
+   },
+   {
+    "event_number": "105-260",
+    "years": 3.0,
+    "weeks": 121,
+    "median_finishers": 102
+   },
+   {
+    "event_number": "261-520",
+    "years": 6.0,
+    "weeks": 181,
+    "median_finishers": 203
+   },
+   {
+    "event_number": "521+",
+    "years": 11.0,
+    "weeks": 95,
+    "median_finishers": 328
+   }
+  ],
+  "note": "Event number is the age of the event in weeks. The pooled correlation mixes events of different size and country, and a bigger event also tends to be older, so it is a description of the captured weeks, not an effect of age. The within-event column asks the narrower question, and only eight events carry three or more weeks."
  }
 }

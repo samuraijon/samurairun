@@ -199,6 +199,104 @@ def growth(weeks: list[dict], rows_by_week: dict[tuple[str, str], list[dict]]) -
     }
 
 
+def rank(values: list[float]) -> list[int]:
+    order = sorted(range(len(values)), key=lambda i: values[i])
+    ranks = [0] * len(values)
+    for place, i in enumerate(order):
+        ranks[i] = place + 1
+    return ranks
+
+
+def rho_p(rho: float, n: int) -> float:
+    """Two-sided p for a rank correlation, through the t approximation."""
+    if n < 4 or abs(rho) >= 1:
+        return 0.0
+    t = rho * math.sqrt((n - 2) / (1 - rho * rho))
+    return math.erfc(abs(t) / math.sqrt(2.0))
+
+
+def spearman(a: list[float], b: list[float]) -> float | None:
+    if len(a) < 3:
+        return None
+    ra, rb = rank(a), rank(b)
+    ma, mb = statistics.mean(ra), statistics.mean(rb)
+    num = sum((x - ma) * (y - mb) for x, y in zip(ra, rb))
+    den = (sum((x - ma) ** 2 for x in ra) * sum((y - mb) ** 2 for y in rb)) ** 0.5
+    return None if den == 0 else num / den
+
+
+def age(weeks: list[dict], rows_by_week: dict[tuple[str, str], list[dict]]) -> dict:
+    """Event number, which is the age of the event in weeks, against attendance."""
+    numbered: list[dict] = []
+    for row in weeks:
+        entries = rows_by_week.get((str(row["event"]), str(row["date"]))) or []
+        number = next((int(entry["number"]) for entry in entries if entry.get("number")), None)
+        if number:
+            numbered.append({**row, "number": number})
+    if not numbered:
+        return {"note": "no captured week carries an event number"}
+    pooled = spearman([row["number"] for row in numbered], [row["finishers"] for row in numbered])
+    by_event: dict[str, list[dict]] = {}
+    for row in numbered:
+        by_event.setdefault(str(row["event"]), []).append(row)
+    within = []
+    for slug, seen in by_event.items():
+        if len(seen) < 3:
+            continue
+        rho = spearman([row["number"] for row in seen], [row["finishers"] for row in seen])
+        if rho is not None:
+            within.append({"slug": slug, "weeks": len(seen), "rho": round(rho, 3)})
+    within.sort(key=lambda row: -row["weeks"])
+    by_country: dict[str, list[dict]] = {}
+    for row in numbered:
+        by_country.setdefault(str(row["country"]), []).append(row)
+    countries = []
+    for country, seen in by_country.items():
+        if len(seen) < 30:
+            continue
+        rho = spearman([row["number"] for row in seen], [row["finishers"] for row in seen])
+        if rho is not None:
+                countries.append(
+                {
+                    "country": country,
+                    "weeks": len(seen),
+                    "rho": round(rho, 3),
+                    "p": round(rho_p(rho, len(seen)), 6),
+                }
+            )
+    bins = [(1, 52), (53, 104), (105, 260), (261, 520), (521, 10_000)]
+    binned = []
+    for low, high in bins:
+        values = [row["finishers"] for row in numbered if low <= row["number"] <= high]
+        if values:
+            binned.append(
+                {
+                    "event_number": f"{low}-{high}" if high < 10_000 else f"{low}+",
+                    "years": round((low + min(high, low + 104)) / 104, 1),
+                    "weeks": len(values),
+                    "median_finishers": statistics.median(values),
+                }
+            )
+    return {
+        "weeks_with_number": len(numbered),
+        "pooled_rho": round(pooled, 3) if pooled is not None else None,
+        "pooled_p": round(rho_p(pooled, len(numbered)), 12) if pooled is not None else None,
+        "within_event": {
+            "events_with_three_weeks": len(within),
+            "median_rho": round(statistics.median([row["rho"] for row in within]), 3) if within else None,
+            "events": within,
+        },
+        "by_country": sorted(countries, key=lambda row: -row["weeks"]),
+        "age_bins": binned,
+        "note": (
+            "Event number is the age of the event in weeks. The pooled correlation mixes events of "
+            "different size and country, and a bigger event also tends to be older, so it is a "
+            "description of the captured weeks, not an effect of age. The within-event column asks "
+            "the narrower question, and only eight events carry three or more weeks."
+        ),
+    }
+
+
 def main() -> None:
     weeks = json.loads((CENSUS / "event-weeks.json").read_text())
     rows_by_week: dict[tuple[str, str], list[dict]] = {}
@@ -212,6 +310,7 @@ def main() -> None:
         "source": "captured event-weeks, result rows, and the event's own published statistics",
         "validation": validate(weeks),
         "growth": growth(weeks, rows_by_week),
+        "age": age(weeks, rows_by_week),
     }
     OUT.write_text(json.dumps(payload, indent=1) + "\n")
     for claim in payload["validation"]["claims"]:
@@ -219,6 +318,9 @@ def main() -> None:
     print(payload["validation"]["coverage"])
     print("growth events", payload["growth"]["per_event"]["events_with_three_weeks"], payload["growth"]["per_event"]["pooled"])
     print(payload["growth"]["event_age_2025"]["bins"])
+    print("age", payload["age"]["weeks_with_number"], "rho", payload["age"]["pooled_rho"], payload["age"]["age_bins"])
+    print("age by country", payload["age"]["by_country"])
+    print("age within event", payload["age"]["within_event"])
 
 
 if __name__ == "__main__":
