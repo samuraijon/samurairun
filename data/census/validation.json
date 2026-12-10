@@ -1,0 +1,147 @@
+{
+ "generated": "2026-12-10",
+ "source": "captured event-weeks, result rows, and the event's own published statistics",
+ "validation": {
+  "event": "delftsehout",
+  "site": {
+   "events": 240,
+   "finishers": 4496,
+   "participations": 12804,
+   "volunteers": 284,
+   "pbs": 1765,
+   "mean_secs": 1784,
+   "groups": 591
+  },
+  "captured_weeks": [
+   {
+    "date": "2025-06-07",
+    "finishers": 121,
+    "median_min": 27.6
+   },
+   {
+    "date": "2025-08-23",
+    "finishers": 70,
+    "median_min": 27.73
+   }
+  ],
+  "claims": [
+   {
+    "claim": "mean finish time",
+    "published": 1784,
+    "ours": 1751.6,
+    "difference": -32.4,
+    "sd": 484.6,
+    "se": 35.1,
+    "z": -0.923,
+    "p": 0.3562,
+    "within_one_sd": true,
+    "verdict": "agrees"
+   },
+   {
+    "claim": "PB share",
+    "published": 0.1378,
+    "ours": 0.0,
+    "n": 191,
+    "p": 0.0,
+    "verdict": "disagrees"
+   }
+  ],
+  "coverage": {
+   "events_captured": 2,
+   "events_published": 240,
+   "event_share": 0.0083,
+   "appearances_captured": 191,
+   "appearances_published": 12804,
+   "appearance_share": 0.0149,
+   "finishers_captured_distinct": 189,
+   "finishers_published": 4496,
+   "note": "Totals cannot be compared at this coverage. An event share of one per cent cannot confirm or reject a total, and the archive holds no club field, no volunteer total for this event and no holiday-week results."
+  }
+ },
+ "growth": {
+  "per_event": {
+   "events_with_three_weeks": 8,
+   "note": "A slope needs a run of weeks at one event. The panel holds 464 weeks across 398 events, and 345 events have a single week, so most locations cannot carry a growth rate at all.",
+   "slopes": [
+    {
+     "slug": "albertmelbourne",
+     "weeks": 5,
+     "slope_log_per_year": 0.2769
+    },
+    {
+     "slug": "aberystwyth",
+     "weeks": 4,
+     "slope_log_per_year": 0.0993
+    },
+    {
+     "slug": "corkagh",
+     "weeks": 4,
+     "slope_log_per_year": 0.0719
+    },
+    {
+     "slug": "seafordbeach",
+     "weeks": 4,
+     "slope_log_per_year": 0.4383
+    },
+    {
+     "slug": "anacostia",
+     "weeks": 3,
+     "slope_log_per_year": 0.1427
+    },
+    {
+     "slug": "frimleylodge",
+     "weeks": 3,
+     "slope_log_per_year": 0.0661
+    },
+    {
+     "slug": "rockcreektrail",
+     "weeks": 3,
+     "slope_log_per_year": 4.7131
+    },
+    {
+     "slug": "westernsprings",
+     "weeks": 3,
+     "slope_log_per_year": 0.1153
+    }
+   ],
+   "pooled": {
+    "events": 8,
+    "median_log_per_year": 0.129,
+    "ci_low": 0.0719,
+    "ci_high": 0.4383,
+    "median_pct_per_year": 13.8
+   }
+  },
+  "event_age_2025": {
+   "weeks": 267,
+   "bins": [
+    {
+     "event_number": "1-25",
+     "weeks": 24,
+     "median_finishers": 174.5
+    },
+    {
+     "event_number": "26-50",
+     "weeks": 6,
+     "median_finishers": 74.0
+    },
+    {
+     "event_number": "51-100",
+     "weeks": 10,
+     "median_finishers": 58.5
+    },
+    {
+     "event_number": "101-200",
+     "weeks": 35,
+     "median_finishers": 100
+    },
+    {
+     "event_number": "201+",
+     "weeks": 192,
+     "median_finishers": 202.0
+    }
+   ],
+   "note": "Attendance against event number in the 2025 weeks is a cross-section, not a time series: it says mature events draw more than new ones at the same moment, not that a given event grew."
+  }
+ }
+}

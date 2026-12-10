@@ -1,10 +1,10 @@
 {
  "registry": "data/provenance.json",
- "datasets": 15,
- "files": 6182,
+ "datasets": 16,
+ "files": 6183,
  "byOpenness": {
   "open": 3,
-  "needs-review": 12
+  "needs-review": 13
  },
  "coverage": [
   {
@@ -145,6 +145,11 @@
   {
    "id": "census-collect",
    "glob": "data/census/collect.json",
+   "files": 1
+  },
+  {
+   "id": "census-validation",
+   "glob": "data/census/validation.json",
    "files": 1
   }
  ],

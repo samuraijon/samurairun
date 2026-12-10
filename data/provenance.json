@@ -293,6 +293,23 @@
    "retrieved": "2026-12-10",
    "code": "tools/build-collect.py",
    "notes": "Descriptive only. The captured weeks are not a random sample of event weeks, so a letter or a special date carries no causal claim."
+  },
+  {
+   "id": "census-validation",
+   "label": "External validation against an event's published statistics, and attendance against event age",
+   "paths": [
+    "data/census/validation.json"
+   ],
+   "source": "Captured event-weeks and result rows; the event's own published totals, copied by the reader",
+   "method": "One-sample test of the captured mean finish time and exact binomial test of the PB share against the published share; coverage arithmetic for the totals; log-linear slope where an event has three or more captured weeks, with a bootstrap interval over events",
+   "licence": "parkrun content; no reuse licence granted",
+   "attribution": "\"parkrun event results, retrieved from Internet Archive captures\"",
+   "openness": "needs-review",
+   "redistribution": false,
+   "personLevel": false,
+   "retrieved": "2026-12-10",
+   "code": "tools/build-validation.py",
+   "notes": "The published totals shown are a reader's copy of the event page, not an archive capture, and are stored only to test the panel. No name or key is published."
   }
  ]
 }
