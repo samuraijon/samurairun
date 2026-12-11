@@ -159,8 +159,15 @@ export function SeasonStrip() {
   );
 }
 
+/**
+ * The images the paper actually shows.  Only the hero is in use today: the
+ * plate and season entries stay in the registry for later use, but a credit
+ * line must not describe a photograph a reader cannot see.
+ */
+export const shownImages: ImageRecord[] = [images.hero];
+
 export function CreditsPage() {
-  const all = [images.hero, ...images.plates, ...images.season];
+  const all = shownImages;
   return (
     <main className="census-credits">
       <h1>Image credits</h1>
