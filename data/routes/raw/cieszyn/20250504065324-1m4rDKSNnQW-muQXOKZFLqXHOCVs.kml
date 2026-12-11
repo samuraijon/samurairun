@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Cieszyn parkrun</name>
+    <description/>
+    <Style id="icon-1899-FFEA00-nodesc-normal">
+      <IconStyle>
+        <color>ff00eaff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-FFEA00-nodesc-highlight">
+      <IconStyle>
+        <color>ff00eaff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-FFEA00-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-FFEA00-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-FFEA00-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="line-4186F0-5456-nodesc-normal">
+      <LineStyle>
+        <color>fff08641</color>
+        <width>5.456</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-4186F0-5456-nodesc-highlight">
+      <LineStyle>
+        <color>fff08641</color>
+        <width>8.184</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-4186F0-5456-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-4186F0-5456-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-4186F0-5456-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Course</name>
+        <styleUrl>#line-4186F0-5456-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            18.6281485,49.7301593,0
+            18.627269,49.730263,0
+            18.627183,49.731553,0
+            18.6280304,49.7331135,0
+            18.628342,49.733647,0
+            18.628148,49.735395,0
+            18.627873,49.7361406,0
+            18.627764,49.7367735,0
+            18.6279433,49.737027,0
+            18.6282299,49.7371003,0
+            18.628921,49.737226,0
+            18.6285559,49.7382098,0
+            18.628878,49.739528,0
+            18.629257,49.7410914,0
+            18.628878,49.739528,0
+            18.6285559,49.7382098,0
+            18.628921,49.737226,0
+            18.6266071,49.7380752,0
+            18.626482,49.7380837,0
+            18.6268025,49.7379586,0
+            18.626719,49.737835,0
+            18.6266592,49.73756,0
+            18.6265182,49.7370101,0
+            18.6268431,49.7357662,0
+            18.626797,49.735464,0
+            18.6265426,49.7353501,0
+            18.626067,49.735423,0
+            18.625767,49.736671,0
+            18.62581,49.73717,0
+            18.6261157,49.7377663,0
+            18.6261934,49.7379397,0
+            18.6262926,49.7380714,0
+            18.626482,49.7380837,0
+            18.6268109,49.7381792,0
+            18.6269075,49.7380197,0
+            18.6279374,49.7396214,0
+            18.6282057,49.7400652,0
+            18.6282915,49.7405158,0
+            18.628363,49.74298,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Start/Meta</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            18.629136,49.741122,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

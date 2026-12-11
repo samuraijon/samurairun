@@ -278,9 +278,16 @@ def au_fields() -> tuple[dict[int, str], str | None, dict[str, str]]:
         ages, total, others = {}, None, {}
         for field in meta.get("fields", []):
             alias = (field.get("alias") or "").lower()
-            match = re.search(r"residents? aged (\d+) years?", alias) or re.search(r"persons aged (\d+) years?", alias)
-            if match:
-                ages[int(match.group(1))] = field["name"]
+            if "aged" in alias and ("(%)" in alias or "male" in alias):
+                continue
+            band = re.search(r"aged (\d+)-(\d+) years", alias)
+            if band:
+                # The ABS publishes five-year bands, not single years.
+                ages[int(band.group(1))] = field["name"]
+                continue
+            top = re.search(r"aged (\d+) years and over", alias) or re.search(r"aged (\d+)\+", alias)
+            if top:
+                ages[int(top.group(1))] = field["name"]
             if "estimated resident population: persons (no.)" in alias:
                 total = field["name"]
             if "median age: persons" in alias:
@@ -314,8 +321,12 @@ def au_row(lat: float, lon: float) -> dict:
     total = row.get(total_field or "")
     if not total:
         return {}
-    under18 = sum(row.get(ages[age]) or 0 for age in range(0, 18) if age in ages)
-    over65 = sum(row.get(ages[age]) or 0 for age in range(65, 101) if age in ages)
+    # Under 18 is not a published band: the 15-19 band is split 3/5 to under 18
+    # (ages 15, 16 and 17). The other bands are exact.
+    under18 = sum(row.get(ages[start]) or 0 for start in (0, 5, 10) if start in ages)
+    if 15 in ages:
+        under18 += 0.6 * (row.get(ages[15]) or 0)
+    over65 = sum(row.get(ages[start]) or 0 for start in ages if start >= 65)
     male = row.get(other.get("male", ""))
     female = row.get(other.get("female", ""))
     return {

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>cieszyn parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20200927100906; map id 1m4rDKSNnQW-muQXOKZFLqXHOCVs. Measured 4708 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs. Source: https://web.archive.org/web/20200927100906id_/https://www.parkrun.pl/cieszyn/course/</desc>
+    <time>2026-12-11T10:28:46Z</time>
+  </metadata>
+  <trk>
+    <name>cieszyn v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="49.7301593" lon="18.6281485"/>
+      <trkpt lat="49.7302630" lon="18.6272690"/>
+      <trkpt lat="49.7315530" lon="18.6271830"/>
+      <trkpt lat="49.7331135" lon="18.6280304"/>
+      <trkpt lat="49.7336470" lon="18.6283420"/>
+      <trkpt lat="49.7353950" lon="18.6281480"/>
+      <trkpt lat="49.7361406" lon="18.6278730"/>
+      <trkpt lat="49.7367735" lon="18.6277640"/>
+      <trkpt lat="49.7370270" lon="18.6279433"/>
+      <trkpt lat="49.7371003" lon="18.6282299"/>
+      <trkpt lat="49.7372260" lon="18.6289210"/>
+      <trkpt lat="49.7382098" lon="18.6285559"/>
+      <trkpt lat="49.7395280" lon="18.6288780"/>
+      <trkpt lat="49.7410914" lon="18.6292570"/>
+      <trkpt lat="49.7395280" lon="18.6288780"/>
+      <trkpt lat="49.7382098" lon="18.6285559"/>
+      <trkpt lat="49.7372260" lon="18.6289210"/>
+      <trkpt lat="49.7380752" lon="18.6266071"/>
+      <trkpt lat="49.7380837" lon="18.6264820"/>
+      <trkpt lat="49.7379586" lon="18.6268025"/>
+      <trkpt lat="49.7378350" lon="18.6267190"/>
+      <trkpt lat="49.7375600" lon="18.6266592"/>
+      <trkpt lat="49.7370101" lon="18.6265182"/>
+      <trkpt lat="49.7357662" lon="18.6268431"/>
+      <trkpt lat="49.7354640" lon="18.6267970"/>
+      <trkpt lat="49.7353501" lon="18.6265426"/>
+      <trkpt lat="49.7354230" lon="18.6260670"/>
+      <trkpt lat="49.7366710" lon="18.6257670"/>
+      <trkpt lat="49.7371700" lon="18.6258100"/>
+      <trkpt lat="49.7377663" lon="18.6261157"/>
+      <trkpt lat="49.7379397" lon="18.6261934"/>
+      <trkpt lat="49.7380714" lon="18.6262926"/>
+      <trkpt lat="49.7380837" lon="18.6264820"/>
+      <trkpt lat="49.7381792" lon="18.6268109"/>
+      <trkpt lat="49.7380197" lon="18.6269075"/>
+      <trkpt lat="49.7396214" lon="18.6279374"/>
+      <trkpt lat="49.7400652" lon="18.6282057"/>
+      <trkpt lat="49.7405158" lon="18.6282915"/>
+      <trkpt lat="49.7429800" lon="18.6283630"/>
+      <trkpt lat="49.7301593" lon="18.6281485"/>
+    </trkseg>
+  </trk>
+</gpx>

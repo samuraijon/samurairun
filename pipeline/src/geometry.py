@@ -538,6 +538,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--harvest-dir", default="data/parkrun/archive/harvest")
     parser.add_argument("--out", default="data/courses")
     parser.add_argument("--force", action="store_true", help="re-test events already in the index")
+    parser.add_argument(
+        "--lenient-name",
+        action="store_true",
+        help="accept the nearest route relation when its name does not match the slug; the row records the mismatch",
+    )
     args = parser.parse_args(argv)
 
     sites = _sites(Path(args.frame), Path(args.harvest_dir), args.events.split(",") if args.events else None)
@@ -588,7 +593,8 @@ def main(argv: Sequence[str] | None = None) -> int:
                 tags = {t.get("k"): t.get("v") for t in relation.findall("tag")}
                 relation_name = str(tags.get("name", ""))
                 needle = site.slug.replace("-", "").replace("_", "")
-                if relation_name and needle not in relation_name.lower().replace(" ", "").replace("-", ""):
+                named = bool(relation_name) and needle in relation_name.lower().replace(" ", "").replace("-", "")
+                if relation_name and not named and not args.lenient_name:
                     row.update(
                         status="rejected",
                         reason=f'no relation for this event within 3 km; nearest is "{relation_name}"',
@@ -599,6 +605,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                     index_path.write_text(json.dumps(index, indent=1) + "\n")
                     print(f"{site.slug:16s} {row['status']:8s} :: {row['reason']}", file=sys.stderr)
                     continue
+                row["name_match"] = named
                 points, max_join_gap = assemble_members(relation, ways, nodes, (site.lat, site.lon))
                 # Geometry must stand at the event, not merely be the nearest
                 # relation to it.

@@ -676,7 +676,7 @@
    "lat": 53.450142,
    "lon": -2.248827,
    "status": "error",
-   "reason": "drawn line 3206 m x 2 laps = 6411 m, outside acceptance band",
+   "reason": "published line 6477 m over 2 lap(s), drawn as 3206 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/alexandra/course/",
@@ -684,7 +684,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 3206 m x 2 laps = 6411 m, outside acceptance band",
+     "reason": "published line 6477 m over 2 lap(s), drawn as 3206 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20220528125831",
      "mid": "13klEMyuLXZr5sU1W68a-v4ahbGMmo2yx",
@@ -700,7 +700,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 3206 m x 2 laps = 6411 m, outside acceptance band",
+     "reason": "published line 6477 m over 2 lap(s), drawn as 3206 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20240601103325",
      "mid": "13klEMyuLXZr5sU1W68a-v4ahbGMmo2yx",
@@ -717,7 +717,7 @@
     {
      "capture": "20241001174608",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -1052,10 +1052,32 @@
    "lat": 52.305986,
    "lon": -1.913661,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "no Google My Maps mid on archived course page",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/arrowvalley/course/"
+   "course_page": "https://www.parkrun.org.uk/arrowvalley/course/",
+   "captures": 26,
+   "observations": [
+    {
+     "capture": "20121105051207",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20121105051207id_/https://www.parkrun.org.uk/arrowvalley/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "capture": "20170825065921",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20170825065921id_/https://www.parkrun.org.uk/arrowvalley/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "capture": "20260206211209",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ]
   },
   "bathurst": {
    "slug": "bathurst",
@@ -1196,8 +1218,8 @@
    "country": "United Kingdom",
    "lat": 56.020326,
    "lon": -3.605223,
-   "status": "no-archive",
-   "reason": "no archived course page",
+   "status": "error",
+   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/bonessforeshore/course/"
@@ -1322,7 +1344,7 @@
    "country": "Australia",
    "lat": -35.292148,
    "lon": 149.088585,
-   "status": "error",
+   "status": "no-map",
    "reason": "published line 3572 m over 1 lap(s), drawn as 2601 m, outside acceptance band",
    "domain": "www.parkrun.com.au",
    "versions": [],
@@ -1362,9 +1384,20 @@
      "map_kind": "google-my-maps"
     },
     {
+     "ok": false,
+     "reason": "published line 3572 m over 1 lap(s), drawn as 2601 m, outside acceptance band",
+     "source": "archived-course-page",
      "capture": "20230319131406",
-     "source": "wayback",
-     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+     "mid": "1zhPb-ZmNVZuKXN7eXpKdJ0TsH5Y",
+     "raw_length_m": 2600.6,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1zhPb-ZmNVZuKXN7eXpKdJ0TsH5Y",
+     "map_kind": "google-my-maps"
     }
    ]
   },
@@ -1504,7 +1537,7 @@
     {
      "capture": "20250705023730",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -1603,10 +1636,39 @@
    "country": "United Kingdom",
    "lat": 51.49736,
    "lon": -3.207107,
-   "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4689.4,
+     "points": 43,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20240611055237",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20240611055237id_/https://www.parkrun.org.uk/cardiff/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1nlmyCzb5vB3HHEbT8sBIFx7xRzc&forcekml=1",
+       "mid": "1nlmyCzb5vB3HHEbT8sBIFx7xRzc",
+       "raw_length_m": 3157.1,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "e56005748200c937"
+      }
+     ],
+     "first_seen": "20240611055237",
+     "last_seen": "20240611055237",
+     "gpx": "cardiff/v1.gpx",
+     "gpx_bytes": 2936,
+     "sha256": "40669cdd2d54017012a3ca66fbaf767ee8d86637f2b1f6601ac12ef75d84d73a"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/cardiff/course/",
    "captures": 30,
    "observations": [
@@ -1625,11 +1687,8 @@
      "error": "no Google My Maps mid on archived course page"
     },
     {
-     "ok": false,
-     "reason": "drawn line 3157 m x 1 laps = 3157 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20240611055237",
-     "mid": "1nlmyCzb5vB3HHEbT8sBIFx7xRzc",
+     "ok": true,
+     "length_m": 4689.4,
      "raw_length_m": 3157.1,
      "laps": 1,
      "laps_source": "single-line",
@@ -1637,10 +1696,19 @@
       "laps": null,
       "distance_km": 5.0
      },
+     "signature": "e56005748200c937",
+     "mid": "1nlmyCzb5vB3HHEbT8sBIFx7xRzc",
+     "capture": "20240611055237",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1nlmyCzb5vB3HHEbT8sBIFx7xRzc&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20240611055237id_/https://www.parkrun.org.uk/cardiff/course/",
+     "page_url": "https://www.parkrun.org.uk/cardiff/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1nlmyCzb5vB3HHEbT8sBIFx7xRzc",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "delftsehout": {
    "slug": "delftsehout",
@@ -1660,10 +1728,39 @@
    "country": "Australia",
    "lat": -33.766483,
    "lon": 151.282339,
-   "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5025.2,
+     "points": 110,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20210921150617",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20210921150617id_/https://www.parkrun.com.au/curlcurl/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=146TMx26GCkKOKyGy9mD9D6bQ9X8&forcekml=1",
+       "mid": "146TMx26GCkKOKyGy9mD9D6bQ9X8",
+       "raw_length_m": 4441.6,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "a6719f0821b6ccb7"
+      }
+     ],
+     "first_seen": "20210921150617",
+     "last_seen": "20210921150617",
+     "gpx": "curlcurl/v1.gpx",
+     "gpx_bytes": 6442,
+     "sha256": "bbbe6855c2dc6d9f3db90de0aa9932e520cb78686de3cc6eb5b24dbc2ecf3424"
+    }
+   ],
    "course_page": "https://www.parkrun.com.au/curlcurl/course/",
    "captures": 30,
    "observations": [
@@ -1675,11 +1772,8 @@
      "error": "no Google My Maps mid on archived course page"
     },
     {
-     "ok": false,
-     "reason": "drawn line 4442 m x 1 laps = 4442 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20210921150617",
-     "mid": "146TMx26GCkKOKyGy9mD9D6bQ9X8",
+     "ok": true,
+     "length_m": 5025.2,
      "raw_length_m": 4441.6,
      "laps": 1,
      "laps_source": "single-line",
@@ -1687,6 +1781,13 @@
       "laps": null,
       "distance_km": 5.0
      },
+     "signature": "a6719f0821b6ccb7",
+     "mid": "146TMx26GCkKOKyGy9mD9D6bQ9X8",
+     "capture": "20210921150617",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=146TMx26GCkKOKyGy9mD9D6bQ9X8&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20210921150617id_/https://www.parkrun.com.au/curlcurl/course/",
+     "page_url": "https://www.parkrun.com.au/curlcurl/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=146TMx26GCkKOKyGy9mD9D6bQ9X8",
      "map_kind": "google-my-maps"
     },
@@ -1695,7 +1796,9 @@
      "source": "wayback",
      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "dalby": {
    "slug": "dalby",
@@ -1779,7 +1882,7 @@
    "lat": 51.475453,
    "lon": -2.554304,
    "status": "error",
-   "reason": "drawn line 3334 m x 1 laps = 3334 m, outside acceptance band",
+   "reason": "published line 3560 m over 1 lap(s), drawn as 3334 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/eastville/course/",
@@ -1787,7 +1890,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 3334 m x 1 laps = 3334 m, outside acceptance band",
+     "reason": "published line 3560 m over 1 lap(s), drawn as 3334 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20171124101232",
      "mid": "17eX06hzsOr6nurXkfRAjuYdE4Qk",
@@ -1803,7 +1906,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 3334 m x 1 laps = 3334 m, outside acceptance band",
+     "reason": "published line 3560 m over 1 lap(s), drawn as 3334 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20190714191032",
      "mid": "17eX06hzsOr6nurXkfRAjuYdE4Qk",
@@ -2046,11 +2149,70 @@
    "country": "Netherlands",
    "lat": 51.82902,
    "lon": 5.833825,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.co.nl",
-   "versions": [],
-   "course_page": "https://www.parkrun.co.nl/goffert/course/"
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5320.9,
+     "points": 145,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20211128085722",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20211128085722id_/https://www.parkrun.co.nl/goffert/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1BzTOydplvhagrvq69K1v27ilPzepbFic&forcekml=1",
+       "mid": "1BzTOydplvhagrvq69K1v27ilPzepbFic",
+       "raw_length_m": 2660.5,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "a33399150b941da6"
+      }
+     ],
+     "first_seen": "20211128085722",
+     "last_seen": "20211128085722",
+     "gpx": "goffert/v1.gpx",
+     "gpx_bytes": 7798,
+     "sha256": "d1ac87e25de097004efbdb7bed146f5857410738e5ccef80c7c222e67519f2ef"
+    }
+   ],
+   "course_page": "https://www.parkrun.co.nl/goffert/course/",
+   "captures": 2,
+   "observations": [
+    {
+     "ok": true,
+     "length_m": 5320.9,
+     "raw_length_m": 2660.5,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "signature": "a33399150b941da6",
+     "mid": "1BzTOydplvhagrvq69K1v27ilPzepbFic",
+     "capture": "20211128085722",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1BzTOydplvhagrvq69K1v27ilPzepbFic&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20211128085722id_/https://www.parkrun.co.nl/goffert/course/",
+     "page_url": "https://www.parkrun.co.nl/goffert/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1BzTOydplvhagrvq69K1v27ilPzepbFic",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20251206122635",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "greenock": {
    "slug": "greenock",
@@ -2139,10 +2301,39 @@
    "lat": 53.894133,
    "lon": -1.665858,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "published line 2787 m over 1 lap(s), drawn as 2611 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/chevinforest/course/"
+   "course_page": "https://www.parkrun.org.uk/chevinforest/course/",
+   "captures": 5,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 2787 m over 1 lap(s), drawn as 2611 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20210426201803",
+     "mid": "1eHpEhM7XxeudjBWjYL1L0VY5jbUjweiR",
+     "raw_length_m": 2610.6,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1eHpEhM7XxeudjBWjYL1L0VY5jbUjweiR",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20231225023047",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "capture": "20250124114552",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ]
   },
   "houghtonhall": {
    "slug": "houghtonhall",
@@ -2151,10 +2342,39 @@
    "lat": 51.90155,
    "lon": -0.510046,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "published line 2066 m over 1 lap(s), drawn as 1983 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/houghtonhall/course/"
+   "course_page": "https://www.parkrun.org.uk/houghtonhall/course/",
+   "captures": 8,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 2066 m over 1 lap(s), drawn as 1983 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20181214115845",
+     "mid": "19VrA82-WVbNw1ojoZuqUeYf_gGykrDwq",
+     "raw_length_m": 1982.8,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=19VrA82-WVbNw1ojoZuqUeYf_gGykrDwq",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20190719203357",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "capture": "20260421203120",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ]
   },
   "hyde": {
    "slug": "hyde",
@@ -2321,7 +2541,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 1479 m x 1 laps = 1479 m, outside acceptance band",
+     "reason": "published line 2744 m over 1 lap(s), drawn as 1479 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20231013125723",
      "mid": "1wY2StWx0SuLwsiuzuoXDxhL55Bk",
@@ -2450,7 +2670,7 @@
    "lat": 54.977078,
    "lon": -1.625633,
    "status": "no-map",
-   "reason": "drawn line 1852 m x 1 laps = 1852 m, outside acceptance band",
+   "reason": "published line 1852 m over 1 lap(s), drawn as 1852 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/leazes/course/",
@@ -2458,7 +2678,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 1852 m x 1 laps = 1852 m, outside acceptance band",
+     "reason": "published line 1852 m over 1 lap(s), drawn as 1852 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20210118050519",
      "mid": "1EdY2ZX5C1i1bku358rlR0qGTWahOyOH3",
@@ -2474,7 +2694,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 1852 m x 1 laps = 1852 m, outside acceptance band",
+     "reason": "published line 1852 m over 1 lap(s), drawn as 1852 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20250414024427",
      "mid": "1EdY2ZX5C1i1bku358rlR0qGTWahOyOH3",
@@ -2490,7 +2710,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 1852 m x 1 laps = 1852 m, outside acceptance band",
+     "reason": "published line 1852 m over 1 lap(s), drawn as 1852 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20250414040011",
      "mid": "1EdY2ZX5C1i1bku358rlR0qGTWahOyOH3",
@@ -2525,25 +2745,14 @@
      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
-     "ok": false,
-     "reason": "published line 2833 m over 1 lap(s), drawn as 2502 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20200323113946",
-     "mid": "1RhzQ1sh-7OQUABoK2v285OQGMKA",
-     "raw_length_m": 2501.6,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1RhzQ1sh-7OQUABoK2v285OQGMKA",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20251130091210",
      "source": "wayback",
-     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     }
    ]
   },
@@ -2554,10 +2763,36 @@
    "lat": 51.356926,
    "lon": -0.231078,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "no Google My Maps mid on archived course page",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/nonsuch/course/"
+   "course_page": "https://www.parkrun.org.uk/nonsuch/course/",
+   "captures": 30,
+   "observations": [
+    {
+     "capture": "20170625093658",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20170625093658id_/https://www.parkrun.org.uk/nonsuch/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "capture": "20191211203245",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20191211203245id_/https://www.parkrun.org.uk/nonsuch/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "ok": false,
+     "reason": "KML has no line geometry",
+     "source": "archived-course-page",
+     "capture": "20250413205129",
+     "mid": "1IlIwdIoGJcYv9kRfvAdtPOKe6K7q87U",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1IlIwdIoGJcYv9kRfvAdtPOKe6K7q87U",
+     "map_kind": "google-my-maps"
+    }
+   ]
   },
   "orebro": {
    "slug": "orebro",
@@ -2565,19 +2800,80 @@
    "country": "Sweden",
    "lat": 59.278841,
    "lon": 15.260544,
-   "status": "no-map",
-   "reason": "drawn line 4156 m x 1 laps = 4156 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.se",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4773.0,
+     "points": 44,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20170419032349",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20170419032349id_/https://www.parkrun.se/orebro/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E&forcekml=1",
+       "mid": "18C_dVIuotfzufy5Ocs4j1Q7O80E",
+       "raw_length_m": 4156.2,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "a1fbafcd72b9dffe"
+      },
+      {
+       "capture": "20180204142447",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20180204142447id_/https://www.parkrun.se/orebro/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E&forcekml=1",
+       "mid": "18C_dVIuotfzufy5Ocs4j1Q7O80E",
+       "raw_length_m": 4156.2,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "a1fbafcd72b9dffe"
+      }
+     ],
+     "first_seen": "20170419032349",
+     "last_seen": "20180204142447",
+     "gpx": "orebro/v1.gpx",
+     "gpx_bytes": 2978,
+     "sha256": "b94690c28330c2134a352ab228b4e1ef0a5a4d7d18bf3f55a741213ee476cc95"
+    }
+   ],
    "course_page": "https://www.parkrun.se/orebro/course/",
    "captures": 11,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 4156 m x 1 laps = 4156 m, outside acceptance band",
-     "source": "archived-course-page",
+     "ok": true,
+     "length_m": 4773.0,
+     "raw_length_m": 4156.2,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "a1fbafcd72b9dffe",
+     "mid": "18C_dVIuotfzufy5Ocs4j1Q7O80E",
      "capture": "20170419032349",
-     "mid": "18C_dVIuotfzufy5Ocs4j1Q7O80E",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20170419032349id_/https://www.parkrun.se/orebro/course/",
+     "page_url": "https://www.parkrun.se/orebro/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 4773.0,
      "raw_length_m": 4156.2,
      "laps": 1,
      "laps_source": "single-line",
@@ -2585,42 +2881,24 @@
       "laps": null,
       "distance_km": 5.0
      },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E",
-     "map_kind": "google-my-maps"
-    },
-    {
-     "ok": false,
-     "reason": "drawn line 4156 m x 1 laps = 4156 m, outside acceptance band",
-     "source": "archived-course-page",
+     "signature": "a1fbafcd72b9dffe",
+     "mid": "18C_dVIuotfzufy5Ocs4j1Q7O80E",
      "capture": "20180204142447",
-     "mid": "18C_dVIuotfzufy5Ocs4j1Q7O80E",
-     "raw_length_m": 4156.2,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20180204142447id_/https://www.parkrun.se/orebro/course/",
+     "page_url": "https://www.parkrun.se/orebro/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 4156 m x 1 laps = 4156 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20211204070602",
-     "mid": "18C_dVIuotfzufy5Ocs4j1Q7O80E",
-     "raw_length_m": 4156.2,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "nosehill": {
    "slug": "nosehill",
@@ -2628,11 +2906,62 @@
    "country": "Canada",
    "lat": 51.12534,
    "lon": -114.129961,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "no-map",
+   "reason": "published line 6323 m over 2 lap(s), drawn as 2528 m, outside acceptance band",
    "domain": "www.parkrun.ca",
    "versions": [],
-   "course_page": "https://www.parkrun.ca/nosehill/course/"
+   "course_page": "https://www.parkrun.ca/nosehill/course/",
+   "captures": 22,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 6323 m over 2 lap(s), drawn as 2528 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20170502200226",
+     "mid": "1moHSLnAehbGTItmUrsGge5fnEi4",
+     "raw_length_m": 2527.6,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1moHSLnAehbGTItmUrsGge5fnEi4",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 6323 m over 2 lap(s), drawn as 2528 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20170922172342",
+     "mid": "1moHSLnAehbGTItmUrsGge5fnEi4",
+     "raw_length_m": 2527.6,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1moHSLnAehbGTItmUrsGge5fnEi4",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 6323 m over 2 lap(s), drawn as 2528 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20250819011506",
+     "mid": "1vjGsimd8eBVIzruPepIW3TzSPLepHKY",
+     "raw_length_m": 2527.6,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1vjGsimd8eBVIzruPepIW3TzSPLepHKY",
+     "map_kind": "google-my-maps"
+    }
+   ]
   },
   "perth": {
    "slug": "perth",
@@ -2640,33 +2969,55 @@
    "country": "United Kingdom",
    "lat": 56.40515,
    "lon": -3.435422,
-   "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4667.6,
+     "points": 32,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20210517111418",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20210517111418id_/https://www.parkrun.org.uk/perth/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1ZTyGGcpeM1rnf0LVFq-SxB0mf_s&forcekml=1",
+       "mid": "1ZTyGGcpeM1rnf0LVFq-SxB0mf_s",
+       "raw_length_m": 3632.9,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "197c8d0cbb551937"
+      }
+     ],
+     "first_seen": "20210517111418",
+     "last_seen": "20210517111418",
+     "gpx": "perth/v1.gpx",
+     "gpx_bytes": 2391,
+     "sha256": "a14829045c590efae3eecdaaeb29c6d029042546b534b41d8c2b135014f770b3"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/perth/course/",
    "captures": 20,
    "observations": [
     {
      "capture": "20131217150737",
      "source": "wayback",
-     "archive_url": "https://web.archive.org/web/20131217150737id_/https://www.parkrun.org.uk/perth/course/",
-     "mid": null,
-     "error": "no Google My Maps mid on archived course page"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20180124142746",
      "source": "wayback",
-     "archive_url": "https://web.archive.org/web/20180124142746id_/https://www.parkrun.org.uk/perth/course/",
-     "mid": null,
-     "error": "no Google My Maps mid on archived course page"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
-     "ok": false,
-     "reason": "drawn line 3633 m x 1 laps = 3633 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20210517111418",
-     "mid": "1ZTyGGcpeM1rnf0LVFq-SxB0mf_s",
+     "ok": true,
+     "length_m": 4667.6,
      "raw_length_m": 3632.9,
      "laps": 1,
      "laps_source": "single-line",
@@ -2674,10 +3025,19 @@
       "laps": null,
       "distance_km": 5.0
      },
+     "signature": "197c8d0cbb551937",
+     "mid": "1ZTyGGcpeM1rnf0LVFq-SxB0mf_s",
+     "capture": "20210517111418",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1ZTyGGcpeM1rnf0LVFq-SxB0mf_s&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20210517111418id_/https://www.parkrun.org.uk/perth/course/",
+     "page_url": "https://www.parkrun.org.uk/perth/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1ZTyGGcpeM1rnf0LVFq-SxB0mf_s",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "pakapakanthi": {
    "slug": "pakapakanthi",
@@ -2709,20 +3069,9 @@
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "published line 3655 m over 1 lap(s), drawn as 2600 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20210404155941",
-     "mid": "1f1JpZKFR51orHthXdcUZgHzt6rQ_nsdm",
-     "raw_length_m": 2599.8,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1f1JpZKFR51orHthXdcUZgHzt6rQ_nsdm",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20250322012105",
@@ -2953,10 +3302,50 @@
    "lat": 53.818446,
    "lon": -1.526274,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "published line 2146 m over 1 lap(s), drawn as 2146 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/potternewton/course/"
+   "course_page": "https://www.parkrun.org.uk/potternewton/course/",
+   "captures": 10,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 2146 m over 1 lap(s), drawn as 2146 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20190323212806",
+     "mid": "1CCHr45fJnfLZWelUqX-6qll_D61WIGC_",
+     "raw_length_m": 2146.0,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1CCHr45fJnfLZWelUqX-6qll_D61WIGC_",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 2146 m over 1 lap(s), drawn as 2146 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20190825093114",
+     "mid": "1CCHr45fJnfLZWelUqX-6qll_D61WIGC_",
+     "raw_length_m": 2146.0,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1CCHr45fJnfLZWelUqX-6qll_D61WIGC_",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20260218163530",
+     "source": "wayback",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+   ]
   },
   "penrith": {
    "slug": "penrith",
@@ -3045,7 +3434,7 @@
    "lat": 47.684137,
    "lon": -122.080892,
    "status": "error",
-   "reason": "drawn line 2406 m x 5 laps = 12029 m, outside acceptance band",
+   "reason": "published line 18308 m over 5 lap(s), drawn as 2406 m, outside acceptance band",
    "domain": "www.parkrun.us",
    "versions": [],
    "course_page": "https://www.parkrun.us/perrigo/course/",
@@ -3053,7 +3442,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2406 m x 5 laps = 12029 m, outside acceptance band",
+     "reason": "published line 18308 m over 5 lap(s), drawn as 2406 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20191209042237",
      "mid": "1APnI3g2mfZEJFzeNWD003AEYQH4_KJku",
@@ -3068,20 +3457,9 @@
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 2406 m x 5 laps = 12029 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20220725062250",
-     "mid": "1APnI3g2mfZEJFzeNWD003AEYQH4_KJku",
-     "raw_length_m": 2405.7,
-     "laps": 5,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 5,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1APnI3g2mfZEJFzeNWD003AEYQH4_KJku",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20250808102850",
@@ -3096,19 +3474,45 @@
    "country": "United Kingdom",
    "lat": 52.696067,
    "lon": -1.408816,
-   "status": "no-map",
-   "reason": "drawn line 4548 m x 1 laps = 4548 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4868.4,
+     "points": 41,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20231029185247",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20231029185247id_/https://www.parkrun.org.uk/sencevalleyforestpark/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1V5QJUBhLMhumiIbfMKDW0StyJ611kO0&forcekml=1",
+       "mid": "1V5QJUBhLMhumiIbfMKDW0StyJ611kO0",
+       "raw_length_m": 4547.7,
+       "laps": 1,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 1,
+        "distance_km": 5.0
+       },
+       "signature": "d81c2e3cc7297b27"
+      }
+     ],
+     "first_seen": "20231029185247",
+     "last_seen": "20231029185247",
+     "gpx": "sencevalleyforestpark/v1.gpx",
+     "gpx_bytes": 2888,
+     "sha256": "84265d5db618a8a0f5d7c64a1d981ddf5d447c9eb5e4445f1273322b8c32aa4b"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/sencevalleyforestpark/course/",
    "captures": 1,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 4548 m x 1 laps = 4548 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20231029185247",
-     "mid": "1V5QJUBhLMhumiIbfMKDW0StyJ611kO0",
+     "ok": true,
+     "length_m": 4868.4,
      "raw_length_m": 4547.7,
      "laps": 1,
      "laps_source": "event-page",
@@ -3116,10 +3520,19 @@
       "laps": 1,
       "distance_km": 5.0
      },
+     "signature": "d81c2e3cc7297b27",
+     "mid": "1V5QJUBhLMhumiIbfMKDW0StyJ611kO0",
+     "capture": "20231029185247",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1V5QJUBhLMhumiIbfMKDW0StyJ611kO0&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20231029185247id_/https://www.parkrun.org.uk/sencevalleyforestpark/course/",
+     "page_url": "https://www.parkrun.org.uk/sencevalleyforestpark/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1V5QJUBhLMhumiIbfMKDW0StyJ611kO0",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "sizewell": {
    "slug": "sizewell",
@@ -3253,19 +3666,95 @@
    "country": "Australia",
    "lat": -31.910271,
    "lon": 152.468625,
-   "status": "no-map",
-   "reason": "drawn line 1245 m x 2 laps = 2489 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4976.2,
+     "points": 11,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20160208224430",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20160208224430id_/https://www.parkrun.com.au/taree/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kHi1qR5MpbjM&forcekml=1",
+       "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
+       "raw_length_m": 1244.7,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "eed2ae53b7ccd0dc"
+      },
+      {
+       "capture": "20170911104000",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20170911104000id_/https://www.parkrun.com.au/taree/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kHi1qR5MpbjM&forcekml=1",
+       "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
+       "raw_length_m": 1244.7,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "eed2ae53b7ccd0dc"
+      },
+      {
+       "capture": "20230320173213",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20230320173213id_/https://www.parkrun.com.au/taree/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kHi1qR5MpbjM&forcekml=1",
+       "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
+       "raw_length_m": 1244.7,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "eed2ae53b7ccd0dc"
+      }
+     ],
+     "first_seen": "20160208224430",
+     "last_seen": "20230320173213",
+     "gpx": "taree/v1.gpx",
+     "gpx_bytes": 1378,
+     "sha256": "125bf1dc89deb116a5eab3c5971ed3635b5e21cc7a385e49cc50a4a5206aa77b"
+    }
+   ],
    "course_page": "https://www.parkrun.com.au/taree/course/",
    "captures": 16,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 1245 m x 2 laps = 2489 m, outside acceptance band",
-     "source": "archived-course-page",
+     "ok": true,
+     "length_m": 4976.2,
+     "raw_length_m": 1244.7,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "signature": "eed2ae53b7ccd0dc",
+     "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
      "capture": "20160208224430",
-     "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kHi1qR5MpbjM&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20160208224430id_/https://www.parkrun.com.au/taree/course/",
+     "page_url": "https://www.parkrun.com.au/taree/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.kHi1qR5MpbjM",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 4976.2,
      "raw_length_m": 1244.7,
      "laps": 2,
      "laps_source": "event-page",
@@ -3273,31 +3762,19 @@
       "laps": 2,
       "distance_km": 5.0
      },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.kHi1qR5MpbjM",
-     "map_kind": "google-my-maps"
-    },
-    {
-     "ok": false,
-     "reason": "drawn line 1245 m x 2 laps = 2489 m, outside acceptance band",
-     "source": "archived-course-page",
+     "signature": "eed2ae53b7ccd0dc",
+     "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
      "capture": "20170911104000",
-     "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
-     "raw_length_m": 1244.7,
-     "laps": 2,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 2,
-      "distance_km": 5.0
-     },
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kHi1qR5MpbjM&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20170911104000id_/https://www.parkrun.com.au/taree/course/",
+     "page_url": "https://www.parkrun.com.au/taree/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.kHi1qR5MpbjM",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 1245 m x 2 laps = 2489 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20230320173213",
-     "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
+     "ok": true,
+     "length_m": 4976.2,
      "raw_length_m": 1244.7,
      "laps": 2,
      "laps_source": "event-page",
@@ -3305,10 +3782,19 @@
       "laps": 2,
       "distance_km": 5.0
      },
+     "signature": "eed2ae53b7ccd0dc",
+     "mid": "z1IWCRFkMAYk.kHi1qR5MpbjM",
+     "capture": "20230320173213",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kHi1qR5MpbjM&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20230320173213id_/https://www.parkrun.com.au/taree/course/",
+     "page_url": "https://www.parkrun.com.au/taree/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.kHi1qR5MpbjM",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "abbeypark": {
    "slug": "abbeypark",
@@ -3316,19 +3802,60 @@
    "country": "United Kingdom",
    "lat": 52.645191,
    "lon": -1.132222,
-   "status": "error",
-   "reason": "drawn line 4474 m x 1 laps = 4474 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4790.4,
+     "points": 108,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20230620034105",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20230620034105id_/https://www.parkrun.org.uk/abbeypark/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js&forcekml=1",
+       "mid": "1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js",
+       "raw_length_m": 4473.6,
+       "laps": 1,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 1,
+        "distance_km": 5.0
+       },
+       "signature": "75307516e2485f40"
+      },
+      {
+       "capture": "20250716100952",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20250716100952id_/https://www.parkrun.org.uk/abbeypark/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js&forcekml=1",
+       "mid": "1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js",
+       "raw_length_m": 4473.6,
+       "laps": 1,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 1,
+        "distance_km": 5.0
+       },
+       "signature": "75307516e2485f40"
+      }
+     ],
+     "first_seen": "20230620034105",
+     "last_seen": "20250716100952",
+     "gpx": "abbeypark/v1.gpx",
+     "gpx_bytes": 6135,
+     "sha256": "b6fbadb763a7d9f88b19adc2660224434d901aa6d6f2c7dfcb46053316a05357"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/abbeypark/course/",
    "captures": 3,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 4474 m x 1 laps = 4474 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20230620034105",
-     "mid": "1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js",
+     "ok": true,
+     "length_m": 4790.4,
      "raw_length_m": 4473.6,
      "laps": 1,
      "laps_source": "event-page",
@@ -3336,20 +3863,24 @@
       "laps": 1,
       "distance_km": 5.0
      },
+     "signature": "75307516e2485f40",
+     "mid": "1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js",
+     "capture": "20230620034105",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20230620034105id_/https://www.parkrun.org.uk/abbeypark/course/",
+     "page_url": "https://www.parkrun.org.uk/abbeypark/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js",
      "map_kind": "google-my-maps"
     },
     {
      "capture": "20241001174608",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
-     "ok": false,
-     "reason": "drawn line 4474 m x 1 laps = 4474 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20250716100952",
-     "mid": "1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js",
+     "ok": true,
+     "length_m": 4790.4,
      "raw_length_m": 4473.6,
      "laps": 1,
      "laps_source": "event-page",
@@ -3357,10 +3888,19 @@
       "laps": 1,
       "distance_km": 5.0
      },
+     "signature": "75307516e2485f40",
+     "mid": "1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js",
+     "capture": "20250716100952",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20250716100952id_/https://www.parkrun.org.uk/abbeypark/course/",
+     "page_url": "https://www.parkrun.org.uk/abbeypark/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1bpGATY3XRrxnPGwiT_bJNhK7MXhd1Js",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "aberbeeg": {
    "slug": "aberbeeg",
@@ -3369,7 +3909,7 @@
    "lat": 51.711165,
    "lon": -3.144286,
    "status": "error",
-   "reason": "drawn line 2290 m x 1 laps = 2290 m, outside acceptance band",
+   "reason": "published line 4195 m over 1 lap(s), drawn as 2290 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/aberbeeg/course/",
@@ -3377,7 +3917,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2290 m x 1 laps = 2290 m, outside acceptance band",
+     "reason": "published line 4195 m over 1 lap(s), drawn as 2290 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20190108065911",
      "mid": "12p_WZJtS7L8i-FMZAMTFTdnxfQmR6nQd",
@@ -3392,25 +3932,14 @@
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 2290 m x 1 laps = 2290 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20190801213736",
-     "mid": "12p_WZJtS7L8i-FMZAMTFTdnxfQmR6nQd",
-     "raw_length_m": 2290.3,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=12p_WZJtS7L8i-FMZAMTFTdnxfQmR6nQd",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20250910045542",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -3421,10 +3950,41 @@
    "lat": 51.667957,
    "lon": -1.277429,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/abingdon/course/"
+   "course_page": "https://www.parkrun.org.uk/abingdon/course/",
+   "captures": 30,
+   "observations": [
+    {
+     "capture": "20151105002922",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "capture": "20180118142003",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20180118142003id_/https://www.parkrun.org.uk/abingdon/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "ok": false,
+     "reason": "published line 2713 m over 1 lap(s), drawn as 2423 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20250216204916",
+     "mid": "1KhIif2fXYh3XaOO9xrpzqQeRny4",
+     "raw_length_m": 2423.2,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1KhIif2fXYh3XaOO9xrpzqQeRny4",
+     "map_kind": "google-my-maps"
+    }
+   ]
   },
   "agnew": {
    "slug": "agnew",
@@ -3504,7 +4064,7 @@
    "lat": -37.712795,
    "lon": 144.673619,
    "status": "no-map",
-   "reason": "drawn line 2936 m x 1 laps = 2936 m, outside acceptance band",
+   "reason": "published line 4519 m over 1 lap(s), drawn as 2936 m, outside acceptance band",
    "domain": "www.parkrun.com.au",
    "versions": [],
    "course_page": "https://www.parkrun.com.au/aintreereserve/course/",
@@ -3512,7 +4072,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2936 m x 1 laps = 2936 m, outside acceptance band",
+     "reason": "published line 4519 m over 1 lap(s), drawn as 2936 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20250402213656",
      "mid": "1PWS1P4lEzijKkdLRVwPV3WS4rXScuzY",
@@ -3534,19 +4094,45 @@
    "country": "United Kingdom",
    "lat": 53.2793,
    "lon": -2.231854,
-   "status": "error",
-   "reason": "drawn line 4845 m x 2 laps = 9690 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4845.0,
+     "points": 298,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20230409140445",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20230409140445id_/https://www.parkrun.org.uk/alderleypark/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1RWQRyRpovUiGZ7jllyPaMyC-lcgWG2c&forcekml=1",
+       "mid": "1RWQRyRpovUiGZ7jllyPaMyC-lcgWG2c",
+       "raw_length_m": 4845.0,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "1c5d25a893f574f7"
+      }
+     ],
+     "first_seen": "20230409140445",
+     "last_seen": "20230409140445",
+     "gpx": "alderleypark/v1.gpx",
+     "gpx_bytes": 15454,
+     "sha256": "84905833c58433656bc0c75a5154ddc46be096d409bf834b6e06a59f7c339988"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/alderleypark/course/",
    "captures": 2,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 4845 m x 2 laps = 9690 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20230409140445",
-     "mid": "1RWQRyRpovUiGZ7jllyPaMyC-lcgWG2c",
+     "ok": true,
+     "length_m": 4845.0,
      "raw_length_m": 4845.0,
      "laps": 2,
      "laps_source": "event-page",
@@ -3554,6 +4140,13 @@
       "laps": 2,
       "distance_km": 5.0
      },
+     "signature": "1c5d25a893f574f7",
+     "mid": "1RWQRyRpovUiGZ7jllyPaMyC-lcgWG2c",
+     "capture": "20230409140445",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1RWQRyRpovUiGZ7jllyPaMyC-lcgWG2c&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20230409140445id_/https://www.parkrun.org.uk/alderleypark/course/",
+     "page_url": "https://www.parkrun.org.uk/alderleypark/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1RWQRyRpovUiGZ7jllyPaMyC-lcgWG2c",
      "map_kind": "google-my-maps"
     },
@@ -3562,7 +4155,9 @@
      "source": "wayback",
      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "aliceholt": {
    "slug": "aliceholt",
@@ -3570,19 +4165,60 @@
    "country": "United Kingdom",
    "lat": 51.16858,
    "lon": -0.836903,
-   "status": "error",
-   "reason": "drawn line 5073 m x 2 laps = 10146 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5175.2,
+     "points": 142,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20150209030618",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20150209030618id_/https://www.parkrun.org.uk/aliceholt/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kiG_NbHUmx5A&forcekml=1",
+       "mid": "zj7h2Fr7knm4.kiG_NbHUmx5A",
+       "raw_length_m": 5073.2,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "e986c0d5b40e9304"
+      },
+      {
+       "capture": "20170316065402",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20170316065402id_/https://www.parkrun.org.uk/aliceholt/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kiG_NbHUmx5A&forcekml=1",
+       "mid": "zj7h2Fr7knm4.kiG_NbHUmx5A",
+       "raw_length_m": 5073.2,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "e986c0d5b40e9304"
+      }
+     ],
+     "first_seen": "20150209030618",
+     "last_seen": "20170316065402",
+     "gpx": "aliceholt/v1.gpx",
+     "gpx_bytes": 7787,
+     "sha256": "cb4a8b1d000bb12198e998a9ff9df6bd75990c2944ef13bdf2b760b769ef30d4"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/aliceholt/course/",
    "captures": 30,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 5073 m x 2 laps = 10146 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20150209030618",
-     "mid": "zj7h2Fr7knm4.kiG_NbHUmx5A",
+     "ok": true,
+     "length_m": 5175.2,
      "raw_length_m": 5073.2,
      "laps": 2,
      "laps_source": "event-page",
@@ -3590,15 +4226,19 @@
       "laps": 2,
       "distance_km": 5.0
      },
+     "signature": "e986c0d5b40e9304",
+     "mid": "zj7h2Fr7knm4.kiG_NbHUmx5A",
+     "capture": "20150209030618",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kiG_NbHUmx5A&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20150209030618id_/https://www.parkrun.org.uk/aliceholt/course/",
+     "page_url": "https://www.parkrun.org.uk/aliceholt/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=zj7h2Fr7knm4.kiG_NbHUmx5A",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 5073 m x 2 laps = 10146 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20170316065402",
-     "mid": "zj7h2Fr7knm4.kiG_NbHUmx5A",
+     "ok": true,
+     "length_m": 5175.2,
      "raw_length_m": 5073.2,
      "laps": 2,
      "laps_source": "event-page",
@@ -3606,6 +4246,13 @@
       "laps": 2,
       "distance_km": 5.0
      },
+     "signature": "e986c0d5b40e9304",
+     "mid": "zj7h2Fr7knm4.kiG_NbHUmx5A",
+     "capture": "20170316065402",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kiG_NbHUmx5A&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20170316065402id_/https://www.parkrun.org.uk/aliceholt/course/",
+     "page_url": "https://www.parkrun.org.uk/aliceholt/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=zj7h2Fr7knm4.kiG_NbHUmx5A",
      "map_kind": "google-my-maps"
     },
@@ -3614,7 +4261,9 @@
      "source": "wayback",
      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "altonabeach": {
    "slug": "altonabeach",
@@ -3622,11 +4271,135 @@
    "country": "Australia",
    "lat": -37.875236,
    "lon": 144.811911,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
-   "course_page": "https://www.parkrun.com.au/altonabeach/course/"
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5149.5,
+     "points": 114,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20150810080111",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20150810080111id_/https://www.parkrun.com.au/altonabeach/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kUGeng5YMrNg&forcekml=1",
+       "mid": "z1IWCRFkMAYk.kUGeng5YMrNg",
+       "raw_length_m": 5020.6,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "967713f11341444e"
+      },
+      {
+       "capture": "20190919180709",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20190919180709id_/https://www.parkrun.com.au/altonabeach/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kUGeng5YMrNg&forcekml=1",
+       "mid": "z1IWCRFkMAYk.kUGeng5YMrNg",
+       "raw_length_m": 5020.6,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "967713f11341444e"
+      },
+      {
+       "capture": "20230320014433",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20230320014433id_/https://www.parkrun.com.au/altonabeach/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kUGeng5YMrNg&forcekml=1",
+       "mid": "z1IWCRFkMAYk.kUGeng5YMrNg",
+       "raw_length_m": 5020.6,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "967713f11341444e"
+      }
+     ],
+     "first_seen": "20150810080111",
+     "last_seen": "20230320014433",
+     "gpx": "altonabeach/v1.gpx",
+     "gpx_bytes": 6649,
+     "sha256": "c149fc8f3a2a24adbc4a0e7e608f7265814c5bc71282c738190b2f2d4d1f2dd3"
+    }
+   ],
+   "course_page": "https://www.parkrun.com.au/altonabeach/course/",
+   "captures": 19,
+   "observations": [
+    {
+     "ok": true,
+     "length_m": 5149.5,
+     "raw_length_m": 5020.6,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "967713f11341444e",
+     "mid": "z1IWCRFkMAYk.kUGeng5YMrNg",
+     "capture": "20150810080111",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kUGeng5YMrNg&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20150810080111id_/https://www.parkrun.com.au/altonabeach/course/",
+     "page_url": "https://www.parkrun.com.au/altonabeach/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.kUGeng5YMrNg",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 5149.5,
+     "raw_length_m": 5020.6,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "967713f11341444e",
+     "mid": "z1IWCRFkMAYk.kUGeng5YMrNg",
+     "capture": "20190919180709",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kUGeng5YMrNg&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20190919180709id_/https://www.parkrun.com.au/altonabeach/course/",
+     "page_url": "https://www.parkrun.com.au/altonabeach/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.kUGeng5YMrNg",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 5149.5,
+     "raw_length_m": 5020.6,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "967713f11341444e",
+     "mid": "z1IWCRFkMAYk.kUGeng5YMrNg",
+     "capture": "20230320014433",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kUGeng5YMrNg&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20230320014433id_/https://www.parkrun.com.au/altonabeach/course/",
+     "page_url": "https://www.parkrun.com.au/altonabeach/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.kUGeng5YMrNg",
+     "map_kind": "google-my-maps"
+    }
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "araharakeke": {
    "slug": "araharakeke",
@@ -3635,10 +4408,18 @@
    "lat": -41.075446,
    "lon": 174.874347,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "HTTPError: HTTP Error 403: Forbidden",
    "domain": "www.parkrun.co.nz",
    "versions": [],
-   "course_page": "https://www.parkrun.co.nz/araharakeke/course/"
+   "course_page": "https://www.parkrun.co.nz/araharakeke/course/",
+   "captures": 1,
+   "observations": [
+    {
+     "capture": "20250124104300",
+     "source": "wayback",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+   ]
   },
   "aubotanicgardenmountannan": {
    "slug": "aubotanicgardenmountannan",
@@ -3647,7 +4428,7 @@
    "lat": -34.066408,
    "lon": 150.766217,
    "status": "error",
-   "reason": "HTTPError: HTTP Error 403: Forbidden",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.com.au",
    "versions": [],
    "course_page": "https://www.parkrun.com.au/aubotanicgardenmountannan/course/",
@@ -3656,7 +4437,7 @@
     {
      "capture": "20250316230951",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -3667,10 +4448,50 @@
    "lat": -17.275414,
    "lon": 145.471686,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "published line 3250 m over 1 lap(s), drawn as 1690 m, outside acceptance band",
    "domain": "www.parkrun.com.au",
    "versions": [],
-   "course_page": "https://www.parkrun.com.au/atherton/course/"
+   "course_page": "https://www.parkrun.com.au/atherton/course/",
+   "captures": 16,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 3250 m over 1 lap(s), drawn as 1690 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20161107070237",
+     "mid": "1DnZKlkvW2nMcFLxSZmVJYOTjpAg",
+     "raw_length_m": 1689.8,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1DnZKlkvW2nMcFLxSZmVJYOTjpAg",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20210927045623",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "ok": false,
+     "reason": "published line 6500 m over 2 lap(s), drawn as 1690 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20230325133422",
+     "mid": "1DnZKlkvW2nMcFLxSZmVJYOTjpAg",
+     "raw_length_m": 1689.8,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1DnZKlkvW2nMcFLxSZmVJYOTjpAg",
+     "map_kind": "google-my-maps"
+    }
+   ]
   },
   "armley": {
    "slug": "armley",
@@ -3796,28 +4617,17 @@
    "country": "Poland",
    "lat": 53.827144,
    "lon": 22.999649,
-   "status": "no-map",
-   "reason": "drawn line 2237 m x 1 laps = 2237 m, outside acceptance band",
+   "status": "error",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.pl",
    "versions": [],
    "course_page": "https://www.parkrun.pl/augustow/course/",
    "captures": 1,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 2237 m x 1 laps = 2237 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20210115182150",
-     "mid": "12lPLcLAP62fmOyTQuonjGF78-74",
-     "raw_length_m": 2237.0,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=12lPLcLAP62fmOyTQuonjGF78-74",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -3851,7 +4661,7 @@
     {
      "capture": "20241001174608",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -3862,7 +4672,7 @@
    "lat": 55.963327,
    "lon": -3.477658,
    "status": "no-map",
-   "reason": "drawn line 2763 m x 2 laps = 5525 m, outside acceptance band",
+   "reason": "published line 5985 m over 2 lap(s), drawn as 2763 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/auldcathiedistrict/course/",
@@ -3870,7 +4680,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2763 m x 2 laps = 5525 m, outside acceptance band",
+     "reason": "published line 5985 m over 2 lap(s), drawn as 2763 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20230115204918",
      "mid": "1aoqxvl0wbIoX9e4cfTEd1PvNf2ZiRac",
@@ -3886,7 +4696,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2763 m x 2 laps = 5525 m, outside acceptance band",
+     "reason": "published line 5985 m over 2 lap(s), drawn as 2763 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20230213033438",
      "mid": "1aoqxvl0wbIoX9e4cfTEd1PvNf2ZiRac",
@@ -3902,7 +4712,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2763 m x 2 laps = 5525 m, outside acceptance band",
+     "reason": "published line 5985 m over 2 lap(s), drawn as 2763 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20230213033439",
      "mid": "1aoqxvl0wbIoX9e4cfTEd1PvNf2ZiRac",
@@ -3925,7 +4735,7 @@
    "lat": -29.741602,
    "lon": 151.752481,
    "status": "error",
-   "reason": "drawn line 1629 m x 2 laps = 3257 m, outside acceptance band",
+   "reason": "published line 4040 m over 2 lap(s), drawn as 1629 m, outside acceptance band",
    "domain": "www.parkrun.com.au",
    "versions": [],
    "course_page": "https://www.parkrun.com.au/australianstandingstones/course/",
@@ -3933,7 +4743,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 1629 m x 2 laps = 3257 m, outside acceptance band",
+     "reason": "published line 4040 m over 2 lap(s), drawn as 1629 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20230319102502",
      "mid": "1Ztrb2ovXJMl40nzKTraqbsNrQAgJvvM",
@@ -3949,7 +4759,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 1629 m x 2 laps = 3257 m, outside acceptance band",
+     "reason": "published line 4040 m over 2 lap(s), drawn as 1629 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20230325133707",
      "mid": "1Ztrb2ovXJMl40nzKTraqbsNrQAgJvvM",
@@ -4159,7 +4969,7 @@
    "lat": 52.908152,
    "lon": -6.225626,
    "status": "no-map",
-   "reason": "drawn line 3840 m x 1 laps = 3840 m, outside acceptance band",
+   "reason": "published line 4009 m over 1 lap(s), drawn as 3840 m, outside acceptance band",
    "domain": "www.parkrun.ie",
    "versions": [],
    "course_page": "https://www.parkrun.ie/avondaleforest/course/",
@@ -4167,7 +4977,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 3840 m x 1 laps = 3840 m, outside acceptance band",
+     "reason": "published line 4009 m over 1 lap(s), drawn as 3840 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20180429114137",
      "mid": "1c42Fstm1tkjBa9QIlEbBT8MzXEdrM-Tn",
@@ -4183,7 +4993,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 3840 m x 1 laps = 3840 m, outside acceptance band",
+     "reason": "published line 4009 m over 1 lap(s), drawn as 3840 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20190127052532",
      "mid": "1c42Fstm1tkjBa9QIlEbBT8MzXEdrM-Tn",
@@ -4199,7 +5009,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 3840 m x 1 laps = 3840 m, outside acceptance band",
+     "reason": "published line 4009 m over 1 lap(s), drawn as 3840 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20231025105932",
      "mid": "1c42Fstm1tkjBa9QIlEbBT8MzXEdrM-Tn",
@@ -4328,10 +5138,50 @@
    "lat": 51.759056,
    "lon": -0.019442,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "published line 1944 m over 1 lap(s), drawn as 1759 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/barclay/course/"
+   "course_page": "https://www.parkrun.org.uk/barclay/course/",
+   "captures": 18,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 1944 m over 1 lap(s), drawn as 1759 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20150626081016",
+     "mid": "z1IWCRFkMAYk.ksKim8wGNa4E",
+     "raw_length_m": 1759.2,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.ksKim8wGNa4E",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 1944 m over 1 lap(s), drawn as 1759 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20180814235743",
+     "mid": "z1IWCRFkMAYk.ksKim8wGNa4E",
+     "raw_length_m": 1759.2,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.ksKim8wGNa4E",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20260102105944",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ]
   },
   "batemansbay": {
    "slug": "batemansbay",
@@ -4339,51 +5189,75 @@
    "country": "Australia",
    "lat": -35.712112,
    "lon": 150.185995,
-   "status": "error",
-   "reason": "drawn line 1873 m x 1 laps = 1873 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4805.6,
+     "points": 33,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20160908225414",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20160908225414id_/https://www.parkrun.com.au/batemansbay/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1aN5uDCYXLcFI7lx5uD0bw7CQxE0&forcekml=1",
+       "mid": "1aN5uDCYXLcFI7lx5uD0bw7CQxE0",
+       "raw_length_m": 1873.1,
+       "laps": 2,
+       "laps_source": "inferred-from-drawn-length",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "8c62e3f83dafab4c"
+      }
+     ],
+     "first_seen": "20160908225414",
+     "last_seen": "20160908225414",
+     "gpx": "batemansbay/v1.gpx",
+     "gpx_bytes": 2524,
+     "sha256": "36c5ad48e1c586a49424821ad35a61339ae5b4c3c26d8ed7ae2b0ed54e5e5221"
+    }
+   ],
    "course_page": "https://www.parkrun.com.au/batemansbay/course/",
    "captures": 15,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 1873 m x 1 laps = 1873 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20160908225414",
-     "mid": "1aN5uDCYXLcFI7lx5uD0bw7CQxE0",
+     "ok": true,
+     "length_m": 4805.6,
      "raw_length_m": 1873.1,
-     "laps": 1,
-     "laps_source": "single-line",
+     "laps": 2,
+     "laps_source": "inferred-from-drawn-length",
      "facts": {
       "laps": null,
       "distance_km": 5.0
      },
+     "signature": "8c62e3f83dafab4c",
+     "mid": "1aN5uDCYXLcFI7lx5uD0bw7CQxE0",
+     "capture": "20160908225414",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1aN5uDCYXLcFI7lx5uD0bw7CQxE0&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20160908225414id_/https://www.parkrun.com.au/batemansbay/course/",
+     "page_url": "https://www.parkrun.com.au/batemansbay/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1aN5uDCYXLcFI7lx5uD0bw7CQxE0",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 1873 m x 1 laps = 1873 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20190919190407",
-     "mid": "1aN5uDCYXLcFI7lx5uD0bw7CQxE0",
-     "raw_length_m": 1873.1,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1aN5uDCYXLcFI7lx5uD0bw7CQxE0",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20240322104023",
      "source": "wayback",
      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "battersea": {
    "slug": "battersea",
@@ -4458,18 +5332,10 @@
    "lat": 1.294155,
    "lon": 103.866771,
    "status": "error",
-   "reason": "HTTPError: HTTP Error 403: Forbidden",
+   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.sg",
    "versions": [],
-   "course_page": "https://www.parkrun.sg/bayeastgarden/course/",
-   "captures": 1,
-   "observations": [
-    {
-     "capture": "20241001174608",
-     "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
-    }
-   ]
+   "course_page": "https://www.parkrun.sg/bayeastgarden/course/"
   },
   "beachstrip": {
    "slug": "beachstrip",
@@ -4648,18 +5514,10 @@
    "lat": 52.376801,
    "lon": 5.199276,
    "status": "error",
-   "reason": "HTTPError: HTTP Error 403: Forbidden",
+   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.co.nl",
    "versions": [],
-   "course_page": "https://www.parkrun.co.nl/beatrixpark/course/",
-   "captures": 1,
-   "observations": [
-    {
-     "capture": "20250422202307",
-     "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
-    }
-   ]
+   "course_page": "https://www.parkrun.co.nl/beatrixpark/course/"
   },
   "bedworth": {
    "slug": "bedworth",
@@ -4902,10 +5760,32 @@
    "lat": 52.913592,
    "lon": -1.201737,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "no Google My Maps mid on archived course page",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/beeston/course/"
+   "course_page": "https://www.parkrun.org.uk/beeston/course/",
+   "captures": 30,
+   "observations": [
+    {
+     "capture": "20170414144242",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20170414144242id_/https://www.parkrun.org.uk/beeston/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "capture": "20190325074523",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20190325074523id_/https://www.parkrun.org.uk/beeston/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "capture": "20260429215350",
+     "source": "wayback",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+   ]
   },
   "belvedere": {
    "slug": "belvedere",
@@ -4913,11 +5793,105 @@
    "country": "Australia",
    "lat": -38.105426,
    "lon": 145.155851,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
-   "course_page": "https://www.parkrun.com.au/belvedere/course/"
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4992.6,
+     "points": 314,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20251111094311",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20251111094311id_/https://www.parkrun.com.au/belvedere/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg&forcekml=1",
+       "mid": "1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg",
+       "raw_length_m": 4992.6,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "db1f2d173fd26a10"
+      },
+      {
+       "capture": "20251111113141",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20251111113141id_/https://www.parkrun.com.au/belvedere/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg&forcekml=1",
+       "mid": "1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg",
+       "raw_length_m": 4992.6,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "db1f2d173fd26a10"
+      }
+     ],
+     "first_seen": "20251111094311",
+     "last_seen": "20251111113141",
+     "gpx": "belvedere/v1.gpx",
+     "gpx_bytes": 16857,
+     "sha256": "02d1126270389b02918d36800457fdfa16db3cfff55f6b731ddf24c3c5fbc2c1"
+    }
+   ],
+   "course_page": "https://www.parkrun.com.au/belvedere/course/",
+   "captures": 3,
+   "observations": [
+    {
+     "ok": true,
+     "length_m": 4992.6,
+     "raw_length_m": 4992.6,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "db1f2d173fd26a10",
+     "mid": "1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg",
+     "capture": "20251111094311",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20251111094311id_/https://www.parkrun.com.au/belvedere/course/",
+     "page_url": "https://www.parkrun.com.au/belvedere/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 4992.6,
+     "raw_length_m": 4992.6,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "db1f2d173fd26a10",
+     "mid": "1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg",
+     "capture": "20251111113141",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20251111113141id_/https://www.parkrun.com.au/belvedere/course/",
+     "page_url": "https://www.parkrun.com.au/belvedere/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1oc7DWWdOk9Qq6DPImZGVpInVfJaxJlg",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20251115141110",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "belfastvictoria": {
    "slug": "belfastvictoria",
@@ -5079,11 +6053,30 @@
    "country": "United Kingdom",
    "lat": 52.375707,
    "lon": 0.291723,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "no-map",
+   "reason": "published line 5810 m over 2 lap(s), drawn as 2651 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/bensyardely/course/"
+   "course_page": "https://www.parkrun.org.uk/bensyardely/course/",
+   "captures": 1,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 5810 m over 2 lap(s), drawn as 2651 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20260402070203",
+     "mid": "1ohJAQA8o3zPJJ2mFs7PBUjDUrJOX0ZY",
+     "raw_length_m": 2650.5,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": null
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1ohJAQA8o3zPJJ2mFs7PBUjDUrJOX0ZY",
+     "map_kind": "google-my-maps"
+    }
+   ]
   },
   "bedgeburypinetum": {
    "slug": "bedgeburypinetum",
@@ -5168,7 +6161,7 @@
    "lat": -27.665606,
    "lon": 153.077193,
    "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.com.au",
    "versions": [],
    "course_page": "https://www.parkrun.com.au/berrinba/course/",
@@ -5177,9 +6170,7 @@
     {
      "capture": "20170702024002",
      "source": "wayback",
-     "archive_url": "https://web.archive.org/web/20170702024002id_/https://www.parkrun.com.au/berrinba/course/",
-     "mid": null,
-     "error": "no Google My Maps mid on archived course page"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20190124170828",
@@ -5341,10 +6332,39 @@
    "country": "United Kingdom",
    "lat": 51.455132,
    "lon": 0.113254,
-   "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5246.2,
+     "points": 40,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20250613040437",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20250613040437id_/https://www.parkrun.org.uk/bexley/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1XpU7SR6zQuS3DFi2SedvQ_EPrHE&forcekml=1",
+       "mid": "1XpU7SR6zQuS3DFi2SedvQ_EPrHE",
+       "raw_length_m": 5246.2,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "f95ae3f7ae08f1ca"
+      }
+     ],
+     "first_seen": "20250613040437",
+     "last_seen": "20250613040437",
+     "gpx": "bexley/v1.gpx",
+     "gpx_bytes": 2746,
+     "sha256": "9d543c9387240ab2d4f81d0d63a2f32b5ca179724d827aabb370b5905d0864a6"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/bexley/course/",
    "captures": 30,
    "observations": [
@@ -5363,11 +6383,8 @@
      "error": "no Google My Maps mid on archived course page"
     },
     {
-     "ok": false,
-     "reason": "drawn line 5246 m x 2 laps = 10492 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20250613040437",
-     "mid": "1XpU7SR6zQuS3DFi2SedvQ_EPrHE",
+     "ok": true,
+     "length_m": 5246.2,
      "raw_length_m": 5246.2,
      "laps": 2,
      "laps_source": "event-page",
@@ -5375,10 +6392,19 @@
       "laps": 2,
       "distance_km": 5.0
      },
+     "signature": "f95ae3f7ae08f1ca",
+     "mid": "1XpU7SR6zQuS3DFi2SedvQ_EPrHE",
+     "capture": "20250613040437",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1XpU7SR6zQuS3DFi2SedvQ_EPrHE&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20250613040437id_/https://www.parkrun.org.uk/bexley/course/",
+     "page_url": "https://www.parkrun.org.uk/bexley/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1XpU7SR6zQuS3DFi2SedvQ_EPrHE",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "bigbay": {
    "slug": "bigbay",
@@ -5386,11 +6412,135 @@
    "country": "South Africa",
    "lat": -33.792113,
    "lon": 18.456388,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.co.za",
-   "versions": [],
-   "course_page": "https://www.parkrun.co.za/bigbay/course/"
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4916.0,
+     "points": 28,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20170817222159",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20170817222159id_/https://www.parkrun.co.za/bigbay/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ&forcekml=1",
+       "mid": "zj7h2Fr7knm4.kpq5aNn-TqKQ",
+       "raw_length_m": 2701.8,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "81d05964b80154b8"
+      },
+      {
+       "capture": "20181214060559",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20181214060559id_/https://www.parkrun.co.za/bigbay/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ&forcekml=1",
+       "mid": "zj7h2Fr7knm4.kpq5aNn-TqKQ",
+       "raw_length_m": 2701.8,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "81d05964b80154b8"
+      },
+      {
+       "capture": "20230325212722",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20230325212722id_/https://www.parkrun.co.za/bigbay/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ&forcekml=1",
+       "mid": "zj7h2Fr7knm4.kpq5aNn-TqKQ",
+       "raw_length_m": 2701.8,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "81d05964b80154b8"
+      }
+     ],
+     "first_seen": "20170817222159",
+     "last_seen": "20230325212722",
+     "gpx": "bigbay/v1.gpx",
+     "gpx_bytes": 2219,
+     "sha256": "04c99b7f7268af8bbaf0052bc8a4679abe46111c2ffecd985905386e347025ef"
+    }
+   ],
+   "course_page": "https://www.parkrun.co.za/bigbay/course/",
+   "captures": 30,
+   "observations": [
+    {
+     "ok": true,
+     "length_m": 4916.0,
+     "raw_length_m": 2701.8,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "81d05964b80154b8",
+     "mid": "zj7h2Fr7knm4.kpq5aNn-TqKQ",
+     "capture": "20170817222159",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20170817222159id_/https://www.parkrun.co.za/bigbay/course/",
+     "page_url": "https://www.parkrun.co.za/bigbay/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 4916.0,
+     "raw_length_m": 2701.8,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "81d05964b80154b8",
+     "mid": "zj7h2Fr7knm4.kpq5aNn-TqKQ",
+     "capture": "20181214060559",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20181214060559id_/https://www.parkrun.co.za/bigbay/course/",
+     "page_url": "https://www.parkrun.co.za/bigbay/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 4916.0,
+     "raw_length_m": 2701.8,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "81d05964b80154b8",
+     "mid": "zj7h2Fr7knm4.kpq5aNn-TqKQ",
+     "capture": "20230325212722",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20230325212722id_/https://www.parkrun.co.za/bigbay/course/",
+     "page_url": "https://www.parkrun.co.za/bigbay/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ",
+     "map_kind": "google-my-maps"
+    }
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "billdalsparken": {
    "slug": "billdalsparken",
@@ -5413,7 +6563,7 @@
     {
      "capture": "20260330214406",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -5423,11 +6573,75 @@
    "country": "Australia",
    "lat": -32.054009,
    "lon": 150.856114,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
-   "course_page": "https://www.parkrun.com.au/billrosesportscomplex/course/"
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5098.7,
+     "points": 75,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20221017213628",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20221017213628id_/https://www.parkrun.com.au/billrosesportscomplex/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1BasMwW_ILqyOkN0VrBc2hIkdrYqSTniW&forcekml=1",
+       "mid": "1BasMwW_ILqyOkN0VrBc2hIkdrYqSTniW",
+       "raw_length_m": 2514.3,
+       "laps": 2,
+       "laps_source": "inferred-from-drawn-length",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "5213feaf8540e6a1"
+      }
+     ],
+     "first_seen": "20221017213628",
+     "last_seen": "20221017213628",
+     "gpx": "billrosesportscomplex/v1.gpx",
+     "gpx_bytes": 4706,
+     "sha256": "9ea01fd63115ae449c5204a7b6130a7dc4368dd99b1b399134df3003ddc94208"
+    }
+   ],
+   "course_page": "https://www.parkrun.com.au/billrosesportscomplex/course/",
+   "captures": 6,
+   "observations": [
+    {
+     "ok": true,
+     "length_m": 5098.7,
+     "raw_length_m": 2514.3,
+     "laps": 2,
+     "laps_source": "inferred-from-drawn-length",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "5213feaf8540e6a1",
+     "mid": "1BasMwW_ILqyOkN0VrBc2hIkdrYqSTniW",
+     "capture": "20221017213628",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1BasMwW_ILqyOkN0VrBc2hIkdrYqSTniW&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20221017213628id_/https://www.parkrun.com.au/billrosesportscomplex/course/",
+     "page_url": "https://www.parkrun.com.au/billrosesportscomplex/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1BasMwW_ILqyOkN0VrBc2hIkdrYqSTniW",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20230319141436",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "capture": "20240927071119",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "birchallplayingfields": {
    "slug": "birchallplayingfields",
@@ -5447,19 +6661,60 @@
    "country": "United Kingdom",
    "lat": 53.394807,
    "lon": -3.051658,
-   "status": "error",
-   "reason": "drawn line 5122 m x 3 laps = 15367 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5361.0,
+     "points": 216,
+     "laps": 3,
+     "observations": [
+      {
+       "capture": "20151101124728",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20151101124728id_/https://www.parkrun.org.uk/birkenhead/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.k3ltDuuC_fzM&forcekml=1",
+       "mid": "z1IWCRFkMAYk.k3ltDuuC_fzM",
+       "raw_length_m": 5122.2,
+       "laps": 3,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 3,
+        "distance_km": 5.0
+       },
+       "signature": "1ecdb7c82e95e280"
+      },
+      {
+       "capture": "20180624010336",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20180624010336id_/https://www.parkrun.org.uk/birkenhead/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.k3ltDuuC_fzM&forcekml=1",
+       "mid": "z1IWCRFkMAYk.k3ltDuuC_fzM",
+       "raw_length_m": 5122.2,
+       "laps": 3,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 3,
+        "distance_km": 5.0
+       },
+       "signature": "1ecdb7c82e95e280"
+      }
+     ],
+     "first_seen": "20151101124728",
+     "last_seen": "20180624010336",
+     "gpx": "birkenhead/v1.gpx",
+     "gpx_bytes": 11416,
+     "sha256": "2a2c91e78a91e193411d5586fb0b820988370aed7a2dc68e39aa1b9e5f203841"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/birkenhead/course/",
    "captures": 30,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 5122 m x 3 laps = 15367 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20151101124728",
-     "mid": "z1IWCRFkMAYk.k3ltDuuC_fzM",
+     "ok": true,
+     "length_m": 5361.0,
      "raw_length_m": 5122.2,
      "laps": 3,
      "laps_source": "event-page",
@@ -5467,15 +6722,19 @@
       "laps": 3,
       "distance_km": 5.0
      },
+     "signature": "1ecdb7c82e95e280",
+     "mid": "z1IWCRFkMAYk.k3ltDuuC_fzM",
+     "capture": "20151101124728",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.k3ltDuuC_fzM&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20151101124728id_/https://www.parkrun.org.uk/birkenhead/course/",
+     "page_url": "https://www.parkrun.org.uk/birkenhead/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.k3ltDuuC_fzM",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 5122 m x 3 laps = 15367 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20180624010336",
-     "mid": "z1IWCRFkMAYk.k3ltDuuC_fzM",
+     "ok": true,
+     "length_m": 5361.0,
      "raw_length_m": 5122.2,
      "laps": 3,
      "laps_source": "event-page",
@@ -5483,6 +6742,13 @@
       "laps": 3,
       "distance_km": 5.0
      },
+     "signature": "1ecdb7c82e95e280",
+     "mid": "z1IWCRFkMAYk.k3ltDuuC_fzM",
+     "capture": "20180624010336",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.k3ltDuuC_fzM&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20180624010336id_/https://www.parkrun.org.uk/birkenhead/course/",
+     "page_url": "https://www.parkrun.org.uk/birkenhead/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.k3ltDuuC_fzM",
      "map_kind": "google-my-maps"
     },
@@ -5491,7 +6757,9 @@
      "source": "wayback",
      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "birtinyaisland": {
    "slug": "birtinyaisland",
@@ -5532,7 +6800,7 @@
    "lat": 51.505672,
    "lon": -2.632932,
    "status": "error",
-   "reason": "HTTPError: HTTP Error 403: Forbidden",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/blaisecastle/course/",
@@ -5541,7 +6809,7 @@
     {
      "capture": "20241001174608",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -5568,9 +6836,7 @@
     {
      "capture": "20180503004805",
      "source": "wayback",
-     "archive_url": "https://web.archive.org/web/20180503004805id_/https://www.parkrun.org.uk/blandford/course/",
-     "mid": null,
-     "error": "no Google My Maps mid on archived course page"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "ok": false,
@@ -5689,7 +6955,7 @@
    "lat": 52.626129,
    "lon": -1.178681,
    "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/braunstone/course/",
@@ -5698,13 +6964,11 @@
     {
      "capture": "20160422153833",
      "source": "wayback",
-     "archive_url": "https://web.archive.org/web/20160422153833id_/https://www.parkrun.org.uk/braunstone/course/",
-     "mid": null,
-     "error": "no Google My Maps mid on archived course page"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "ok": false,
-     "reason": "drawn line 3426 m x 1 laps = 3426 m, outside acceptance band",
+     "reason": "published line 3773 m over 1 lap(s), drawn as 3426 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20180616030251",
      "mid": "1Eg9ApPEWhSEuV-iVIIeLIA5zlHs",
@@ -5732,7 +6996,7 @@
    "lat": 53.811412,
    "lon": -1.638083,
    "status": "error",
-   "reason": "drawn line 1870 m x 4 laps = 7480 m, outside acceptance band",
+   "reason": "published line 8642 m over 4 lap(s), drawn as 1870 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/bramley/course/",
@@ -5740,7 +7004,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 1870 m x 4 laps = 7480 m, outside acceptance band",
+     "reason": "published line 8642 m over 4 lap(s), drawn as 1870 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20170609164327",
      "mid": "z1IWCRFkMAYk.krE9_0bcCgiY",
@@ -5756,7 +7020,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 1870 m x 4 laps = 7480 m, outside acceptance band",
+     "reason": "published line 8642 m over 4 lap(s), drawn as 1870 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20180304185755",
      "mid": "z1IWCRFkMAYk.krE9_0bcCgiY",
@@ -5784,7 +7048,7 @@
    "lat": 51.390248,
    "lon": -0.776844,
    "status": "error",
-   "reason": "drawn line 2654 m x 3 laps = 7963 m, outside acceptance band",
+   "reason": "published line 7963 m over 3 lap(s), drawn as 2654 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/bracknell/course/",
@@ -5792,7 +7056,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2654 m x 3 laps = 7963 m, outside acceptance band",
+     "reason": "published line 7963 m over 3 lap(s), drawn as 2654 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20150923220354",
      "mid": "z2a-pe2Ma-zQ.kBlVILbChmHc",
@@ -5808,7 +7072,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2654 m x 1 laps = 2654 m, outside acceptance band",
+     "reason": "published line 2654 m over 1 lap(s), drawn as 2654 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20170717084324",
      "mid": "z2a-pe2Ma-zQ.kBlVILbChmHc",
@@ -5825,7 +7089,7 @@
     {
      "capture": "20241001174608",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -5946,7 +7210,7 @@
     {
      "capture": "20260421195344",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -5957,7 +7221,7 @@
    "lat": 55.106922,
    "lon": -1.499456,
    "status": "error",
-   "reason": "drawn line 2066 m x 1 laps = 2066 m, outside acceptance band",
+   "reason": "published line 2066 m over 1 lap(s), drawn as 2066 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/blythlinks/course/",
@@ -5965,7 +7229,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2066 m x 1 laps = 2066 m, outside acceptance band",
+     "reason": "published line 2066 m over 1 lap(s), drawn as 2066 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20200814051410",
      "mid": "1QzuK8S1V0RI1Xtq_p8YIXeweZKOrCbe4",
@@ -5981,7 +7245,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2066 m x 1 laps = 2066 m, outside acceptance band",
+     "reason": "published line 2066 m over 1 lap(s), drawn as 2066 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20211024122414",
      "mid": "1QzuK8S1V0RI1Xtq_p8YIXeweZKOrCbe4",
@@ -6009,10 +7273,50 @@
    "lat": 50.80824,
    "lon": -1.642299,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "published line 5657 m over 4 lap(s), drawn as 1355 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/brockenhurst/course/"
+   "course_page": "https://www.parkrun.org.uk/brockenhurst/course/",
+   "captures": 30,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 5657 m over 4 lap(s), drawn as 1355 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20160522021517",
+     "mid": "1oK4kEVFHC9lXx2XMPJozoWxh2f8",
+     "raw_length_m": 1355.3,
+     "laps": 4,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 4,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1oK4kEVFHC9lXx2XMPJozoWxh2f8",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 5657 m over 4 lap(s), drawn as 1355 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20180602134527",
+     "mid": "1oK4kEVFHC9lXx2XMPJozoWxh2f8",
+     "raw_length_m": 1355.3,
+     "laps": 4,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 4,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1oK4kEVFHC9lXx2XMPJozoWxh2f8",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20250821161524",
+     "source": "wayback",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+   ]
   },
   "brueton": {
    "slug": "brueton",
@@ -6020,10 +7324,39 @@
    "country": "United Kingdom",
    "lat": 52.406754,
    "lon": -1.764593,
-   "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5213.3,
+     "points": 261,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20251217190043",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20251217190043id_/https://www.parkrun.org.uk/brueton/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1dclT-dSEwNwrOrRxjglJLRmvxRM&forcekml=1",
+       "mid": "1dclT-dSEwNwrOrRxjglJLRmvxRM",
+       "raw_length_m": 5081.7,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "742373802d2369b8"
+      }
+     ],
+     "first_seen": "20251217190043",
+     "last_seen": "20251217190043",
+     "gpx": "brueton/v1.gpx",
+     "gpx_bytes": 13618,
+     "sha256": "c56457cac83b9805bc605fddd9ea312c79fa07d80b39eecc97a11914bfe8cfb6"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/brueton/course/",
    "captures": 30,
    "observations": [
@@ -6042,11 +7375,8 @@
      "error": "no Google My Maps mid on archived course page"
     },
     {
-     "ok": false,
-     "reason": "drawn line 5082 m x 2 laps = 10163 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20251217190043",
-     "mid": "1dclT-dSEwNwrOrRxjglJLRmvxRM",
+     "ok": true,
+     "length_m": 5213.3,
      "raw_length_m": 5081.7,
      "laps": 2,
      "laps_source": "event-page",
@@ -6054,10 +7384,19 @@
       "laps": 2,
       "distance_km": 5.0
      },
+     "signature": "742373802d2369b8",
+     "mid": "1dclT-dSEwNwrOrRxjglJLRmvxRM",
+     "capture": "20251217190043",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1dclT-dSEwNwrOrRxjglJLRmvxRM&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20251217190043id_/https://www.parkrun.org.uk/brueton/course/",
+     "page_url": "https://www.parkrun.org.uk/brueton/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1dclT-dSEwNwrOrRxjglJLRmvxRM",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "budapestpark": {
    "slug": "budapestpark",
@@ -6065,8 +7404,8 @@
    "country": "Canada",
    "lat": 43.636743,
    "lon": -79.44766,
-   "status": "no-archive",
-   "reason": "no archived course page",
+   "status": "error",
+   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.ca",
    "versions": [],
    "course_page": "https://www.parkrun.ca/budapestpark/course/"
@@ -6101,7 +7440,7 @@
     {
      "capture": "20250722233654",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -6112,7 +7451,7 @@
    "lat": 51.226679,
    "lon": -2.990243,
    "status": "error",
-   "reason": "drawn line 3675 m x 1 laps = 3675 m, outside acceptance band",
+   "reason": "published line 4571 m over 1 lap(s), drawn as 3675 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/burnhamandhighbridge/course/",
@@ -6120,7 +7459,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 3675 m x 1 laps = 3675 m, outside acceptance band",
+     "reason": "published line 4571 m over 1 lap(s), drawn as 3675 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20150909134655",
      "mid": "z1IWCRFkMAYk.kCWp89wn9D3A",
@@ -6135,20 +7474,9 @@
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 3675 m x 1 laps = 3675 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20180726120803",
-     "mid": "z1IWCRFkMAYk.kCWp89wn9D3A",
-     "raw_length_m": 3675.5,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.kCWp89wn9D3A",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20260429221124",
@@ -6235,7 +7563,7 @@
    "lat": 53.148115,
    "lon": 18.03339,
    "status": "no-map",
-   "reason": "drawn line 4469 m x 1 laps = 4469 m, outside acceptance band",
+   "reason": "published line 4537 m over 1 lap(s), drawn as 4469 m, outside acceptance band",
    "domain": "www.parkrun.pl",
    "versions": [],
    "course_page": "https://www.parkrun.pl/bydgoszcz/course/",
@@ -6243,7 +7571,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 4469 m x 1 laps = 4469 m, outside acceptance band",
+     "reason": "published line 4537 m over 1 lap(s), drawn as 4469 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20200805012943",
      "mid": "18l0a-w63CiQ27aMYlu6y3KLhTKw",
@@ -6259,7 +7587,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 4469 m x 1 laps = 4469 m, outside acceptance band",
+     "reason": "published line 4537 m over 1 lap(s), drawn as 4469 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20210922053207",
      "mid": "18l0a-w63CiQ27aMYlu6y3KLhTKw",
@@ -6275,7 +7603,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 4469 m x 1 laps = 4469 m, outside acceptance band",
+     "reason": "published line 4537 m over 1 lap(s), drawn as 4469 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20240405172820",
      "mid": "18l0a-w63CiQ27aMYlu6y3KLhTKw",
@@ -6297,11 +7625,105 @@
    "country": "United Kingdom",
    "lat": -51.683211,
    "lon": -57.757716,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
-   "course_page": "https://www.parkrun.org.uk/capepembrokelighthouse/course/"
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5215.7,
+     "points": 15,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20200916175850",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20200916175850id_/https://www.parkrun.org.uk/capepembrokelighthouse/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO&forcekml=1",
+       "mid": "1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO",
+       "raw_length_m": 2634.0,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "174a86aee5177508"
+      },
+      {
+       "capture": "20210517193441",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20210517193441id_/https://www.parkrun.org.uk/capepembrokelighthouse/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO&forcekml=1",
+       "mid": "1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO",
+       "raw_length_m": 2634.0,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "174a86aee5177508"
+      }
+     ],
+     "first_seen": "20200916175850",
+     "last_seen": "20210517193441",
+     "gpx": "capepembrokelighthouse/v1.gpx",
+     "gpx_bytes": 1649,
+     "sha256": "db61623189857790f3e7da62860a57567ab7915fa654cec95002f0ecae963436"
+    }
+   ],
+   "course_page": "https://www.parkrun.org.uk/capepembrokelighthouse/course/",
+   "captures": 8,
+   "observations": [
+    {
+     "ok": true,
+     "length_m": 5215.7,
+     "raw_length_m": 2634.0,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "174a86aee5177508",
+     "mid": "1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO",
+     "capture": "20200916175850",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20200916175850id_/https://www.parkrun.org.uk/capepembrokelighthouse/course/",
+     "page_url": "https://www.parkrun.org.uk/capepembrokelighthouse/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 5215.7,
+     "raw_length_m": 2634.0,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "174a86aee5177508",
+     "mid": "1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO",
+     "capture": "20210517193441",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20210517193441id_/https://www.parkrun.org.uk/capepembrokelighthouse/course/",
+     "page_url": "https://www.parkrun.org.uk/capepembrokelighthouse/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20260708143725",
+     "source": "wayback",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "carlislepark": {
    "slug": "carlislepark",
@@ -6329,11 +7751,62 @@
    "country": "Ireland",
    "lat": 51.551575,
    "lon": -9.170294,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "no-map",
+   "reason": "published line 5688 m over 2 lap(s), drawn as 2844 m, outside acceptance band",
    "domain": "www.parkrun.ie",
    "versions": [],
-   "course_page": "https://www.parkrun.ie/castlehaven/course/"
+   "course_page": "https://www.parkrun.ie/castlehaven/course/",
+   "captures": 4,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 5688 m over 2 lap(s), drawn as 2844 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20160801123503",
+     "mid": "z1IWCRFkMAYk.k0-RmY91PPx8",
+     "raw_length_m": 2844.2,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.k0-RmY91PPx8",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 5688 m over 2 lap(s), drawn as 2844 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20180402081906",
+     "mid": "z1IWCRFkMAYk.k0-RmY91PPx8",
+     "raw_length_m": 2844.2,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.k0-RmY91PPx8",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 5688 m over 2 lap(s), drawn as 2844 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20181016082158",
+     "mid": "z1IWCRFkMAYk.k0-RmY91PPx8",
+     "raw_length_m": 2844.2,
+     "laps": 2,
+     "laps_source": "event-page",
+     "facts": {
+      "laps": 2,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=z1IWCRFkMAYk.k0-RmY91PPx8",
+     "map_kind": "google-my-maps"
+    }
+   ]
   },
   "castlepark": {
    "slug": "castlepark",
@@ -6341,19 +7814,65 @@
    "country": "United Kingdom",
    "lat": 51.87167,
    "lon": 0.164165,
-   "status": "no-map",
-   "reason": "drawn line 5016 m x 2 laps = 10032 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5015.9,
+     "points": 125,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20181228052432",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20181228052432id_/https://www.parkrun.org.uk/castlepark/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1hhUdznspDVBLA10vHGNKYH3_QCw&forcekml=1",
+       "mid": "1hhUdznspDVBLA10vHGNKYH3_QCw",
+       "raw_length_m": 5015.9,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "6bb07dc9c445d0c8"
+      },
+      {
+       "capture": "20210307084045",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20210307084045id_/https://www.parkrun.org.uk/castlepark/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1hhUdznspDVBLA10vHGNKYH3_QCw&forcekml=1",
+       "mid": "1hhUdznspDVBLA10vHGNKYH3_QCw",
+       "raw_length_m": 5015.9,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "6bb07dc9c445d0c8"
+      }
+     ],
+     "first_seen": "20181228052432",
+     "last_seen": "20210307084045",
+     "gpx": "castlepark/v1.gpx",
+     "gpx_bytes": 6838,
+     "sha256": "406f57bb9df0bf2c484def78d4904c40d7e36521ab90d1ab96b75794b3c07e57"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/castlepark/course/",
    "captures": 20,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 5016 m x 2 laps = 10032 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20180203033220",
-     "mid": "1hhUdznspDVBLA10vHGNKYH3_QCw",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "ok": true,
+     "length_m": 5015.9,
      "raw_length_m": 5015.9,
      "laps": 2,
      "laps_source": "event-page",
@@ -6361,31 +7880,19 @@
       "laps": 2,
       "distance_km": 5.0
      },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1hhUdznspDVBLA10vHGNKYH3_QCw",
-     "map_kind": "google-my-maps"
-    },
-    {
-     "ok": false,
-     "reason": "drawn line 5016 m x 2 laps = 10032 m, outside acceptance band",
-     "source": "archived-course-page",
+     "signature": "6bb07dc9c445d0c8",
+     "mid": "1hhUdznspDVBLA10vHGNKYH3_QCw",
      "capture": "20181228052432",
-     "mid": "1hhUdznspDVBLA10vHGNKYH3_QCw",
-     "raw_length_m": 5015.9,
-     "laps": 2,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 2,
-      "distance_km": 5.0
-     },
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1hhUdznspDVBLA10vHGNKYH3_QCw&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20181228052432id_/https://www.parkrun.org.uk/castlepark/course/",
+     "page_url": "https://www.parkrun.org.uk/castlepark/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1hhUdznspDVBLA10vHGNKYH3_QCw",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 5016 m x 2 laps = 10032 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20210307084045",
-     "mid": "1hhUdznspDVBLA10vHGNKYH3_QCw",
+     "ok": true,
+     "length_m": 5015.9,
      "raw_length_m": 5015.9,
      "laps": 2,
      "laps_source": "event-page",
@@ -6393,10 +7900,19 @@
       "laps": 2,
       "distance_km": 5.0
      },
+     "signature": "6bb07dc9c445d0c8",
+     "mid": "1hhUdznspDVBLA10vHGNKYH3_QCw",
+     "capture": "20210307084045",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1hhUdznspDVBLA10vHGNKYH3_QCw&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20210307084045id_/https://www.parkrun.org.uk/castlepark/course/",
+     "page_url": "https://www.parkrun.org.uk/castlepark/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1hhUdznspDVBLA10vHGNKYH3_QCw",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "christie": {
    "slug": "christie",
@@ -6405,7 +7921,7 @@
    "lat": 55.123837,
    "lon": -6.671908,
    "status": "no-map",
-   "reason": "drawn line 1910 m x 1 laps = 1910 m, outside acceptance band",
+   "reason": "published line 3803 m over 1 lap(s), drawn as 1910 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/christie/course/",
@@ -6413,7 +7929,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 1910 m x 1 laps = 1910 m, outside acceptance band",
+     "reason": "published line 3803 m over 1 lap(s), drawn as 1910 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20260414103141",
      "mid": "1QdVXc_Ya8tLLJWJbfLek42RQStsZUJI",
@@ -6435,19 +7951,60 @@
    "country": "Australia",
    "lat": -33.909244,
    "lon": 150.964108,
-   "status": "error",
-   "reason": "drawn line 3431 m x 1 laps = 3431 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4605.8,
+     "points": 68,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20180508040940",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20180508040940id_/https://www.parkrun.com.au/chippingnorton/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR&forcekml=1",
+       "mid": "1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR",
+       "raw_length_m": 3431.0,
+       "laps": 1,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 1,
+        "distance_km": 5.0
+       },
+       "signature": "7ae152cde2492bcf"
+      },
+      {
+       "capture": "20190324201904",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20190324201904id_/https://www.parkrun.com.au/chippingnorton/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR&forcekml=1",
+       "mid": "1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR",
+       "raw_length_m": 3431.0,
+       "laps": 1,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 1,
+        "distance_km": 5.0
+       },
+       "signature": "7ae152cde2492bcf"
+      }
+     ],
+     "first_seen": "20180508040940",
+     "last_seen": "20190324201904",
+     "gpx": "chippingnorton/v1.gpx",
+     "gpx_bytes": 4328,
+     "sha256": "8afcc7e172410e66f208ff1eeb17ab5c3d3d51cd545d562b54eba499cf29d66d"
+    }
+   ],
    "course_page": "https://www.parkrun.com.au/chippingnorton/course/",
    "captures": 28,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 3431 m x 1 laps = 3431 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20180508040940",
-     "mid": "1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR",
+     "ok": true,
+     "length_m": 4605.8,
      "raw_length_m": 3431.0,
      "laps": 1,
      "laps_source": "event-page",
@@ -6455,15 +8012,19 @@
       "laps": 1,
       "distance_km": 5.0
      },
+     "signature": "7ae152cde2492bcf",
+     "mid": "1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR",
+     "capture": "20180508040940",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20180508040940id_/https://www.parkrun.com.au/chippingnorton/course/",
+     "page_url": "https://www.parkrun.com.au/chippingnorton/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 3431 m x 1 laps = 3431 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20190324201904",
-     "mid": "1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR",
+     "ok": true,
+     "length_m": 4605.8,
      "raw_length_m": 3431.0,
      "laps": 1,
      "laps_source": "event-page",
@@ -6471,15 +8032,24 @@
       "laps": 1,
       "distance_km": 5.0
      },
+     "signature": "7ae152cde2492bcf",
+     "mid": "1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR",
+     "capture": "20190324201904",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20190324201904id_/https://www.parkrun.com.au/chippingnorton/course/",
+     "page_url": "https://www.parkrun.com.au/chippingnorton/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1Y4rHxORaCp_cD8v7gYzwSUoMpJmPfmCR",
      "map_kind": "google-my-maps"
     },
     {
      "capture": "20250316231346",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "centrevale": {
    "slug": "centrevale",
@@ -6488,7 +8058,7 @@
    "lat": 53.718272,
    "lon": -2.102438,
    "status": "error",
-   "reason": "drawn line 1943 m x 1 laps = 1943 m, outside acceptance band",
+   "reason": "published line 2143 m over 1 lap(s), drawn as 1943 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/centrevale/course/",
@@ -6496,7 +8066,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 1943 m x 1 laps = 1943 m, outside acceptance band",
+     "reason": "published line 2143 m over 1 lap(s), drawn as 1943 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20190310073132",
      "mid": "1W-bnGtuHpkZz_25LjG1cjoF5A3xJKhz-",
@@ -6512,7 +8082,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 1943 m x 1 laps = 1943 m, outside acceptance band",
+     "reason": "published line 2143 m over 1 lap(s), drawn as 1943 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20191209071627",
      "mid": "1W-bnGtuHpkZz_25LjG1cjoF5A3xJKhz-",
@@ -6529,7 +8099,7 @@
     {
      "capture": "20250722234307",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -6581,7 +8151,7 @@
     {
      "capture": "20251027202636",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -6624,7 +8194,7 @@
     {
      "capture": "20250124114341",
      "source": "wayback",
-     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     }
    ]
   },
@@ -6634,19 +8204,95 @@
    "country": "Poland",
    "lat": 49.741202,
    "lon": 18.629197,
-   "status": "no-map",
-   "reason": "drawn line 3282 m x 1 laps = 3282 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.pl",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4707.9,
+     "points": 40,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20200927100906",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20200927100906id_/https://www.parkrun.pl/cieszyn/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs&forcekml=1",
+       "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
+       "raw_length_m": 3282.2,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "785254bd0f36e577"
+      },
+      {
+       "capture": "20240813150409",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20240813150409id_/https://www.parkrun.pl/cieszyn/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs&forcekml=1",
+       "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
+       "raw_length_m": 3282.2,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "785254bd0f36e577"
+      },
+      {
+       "capture": "20250504065324",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20250504065324id_/https://www.parkrun.pl/cieszyn/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs&forcekml=1",
+       "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
+       "raw_length_m": 3282.2,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "785254bd0f36e577"
+      }
+     ],
+     "first_seen": "20200927100906",
+     "last_seen": "20250504065324",
+     "gpx": "cieszyn/v1.gpx",
+     "gpx_bytes": 2785,
+     "sha256": "01e1ddaf65a79a4bbb80b5ece28592d967b7dc61937ddcb7ad446c323deb81c5"
+    }
+   ],
    "course_page": "https://www.parkrun.pl/cieszyn/course/",
    "captures": 8,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 3282 m x 1 laps = 3282 m, outside acceptance band",
-     "source": "archived-course-page",
+     "ok": true,
+     "length_m": 4707.9,
+     "raw_length_m": 3282.2,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "785254bd0f36e577",
+     "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
      "capture": "20200927100906",
-     "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20200927100906id_/https://www.parkrun.pl/cieszyn/course/",
+     "page_url": "https://www.parkrun.pl/cieszyn/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": true,
+     "length_m": 4707.9,
      "raw_length_m": 3282.2,
      "laps": 1,
      "laps_source": "single-line",
@@ -6654,31 +8300,19 @@
       "laps": null,
       "distance_km": 5.0
      },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs",
-     "map_kind": "google-my-maps"
-    },
-    {
-     "ok": false,
-     "reason": "drawn line 3282 m x 1 laps = 3282 m, outside acceptance band",
-     "source": "archived-course-page",
+     "signature": "785254bd0f36e577",
+     "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
      "capture": "20240813150409",
-     "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
-     "raw_length_m": 3282.2,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20240813150409id_/https://www.parkrun.pl/cieszyn/course/",
+     "page_url": "https://www.parkrun.pl/cieszyn/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 3282 m x 1 laps = 3282 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20250504065324",
-     "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
+     "ok": true,
+     "length_m": 4707.9,
      "raw_length_m": 3282.2,
      "laps": 1,
      "laps_source": "single-line",
@@ -6686,10 +8320,19 @@
       "laps": null,
       "distance_km": 5.0
      },
+     "signature": "785254bd0f36e577",
+     "mid": "1m4rDKSNnQW-muQXOKZFLqXHOCVs",
+     "capture": "20250504065324",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20250504065324id_/https://www.parkrun.pl/cieszyn/course/",
+     "page_url": "https://www.parkrun.pl/cieszyn/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1m4rDKSNnQW-muQXOKZFLqXHOCVs",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "coburg": {
    "slug": "coburg",
@@ -6773,10 +8416,54 @@
    "country": "United Kingdom",
    "lat": 51.89167,
    "lon": 0.902724,
-   "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5234.4,
+     "points": 137,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20180714201318",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20180714201318id_/https://www.parkrun.org.uk/colchestercastle/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1HoT5UvqQ-_tJEBlHOnsekrdjtkQ&forcekml=1",
+       "mid": "1HoT5UvqQ-_tJEBlHOnsekrdjtkQ",
+       "raw_length_m": 2280.2,
+       "laps": 2,
+       "laps_source": "inferred-from-drawn-length",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "4ada949ac1f802f1"
+      },
+      {
+       "capture": "20210925001342",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20210925001342id_/https://www.parkrun.org.uk/colchestercastle/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1HoT5UvqQ-_tJEBlHOnsekrdjtkQ&forcekml=1",
+       "mid": "1HoT5UvqQ-_tJEBlHOnsekrdjtkQ",
+       "raw_length_m": 2280.2,
+       "laps": 2,
+       "laps_source": "event-page",
+       "facts": {
+        "laps": 2,
+        "distance_km": 5.0
+       },
+       "signature": "4ada949ac1f802f1"
+      }
+     ],
+     "first_seen": "20180714201318",
+     "last_seen": "20210925001342",
+     "gpx": "colchestercastle/v1.gpx",
+     "gpx_bytes": 7432,
+     "sha256": "a4969bf9ba2e85a9ef34e045b264b44f59400f8f64c828a37859a2d4ac445b03"
+    }
+   ],
    "course_page": "https://www.parkrun.org.uk/colchestercastle/course/",
    "captures": 25,
    "observations": [
@@ -6788,27 +8475,28 @@
      "error": "no Google My Maps mid on archived course page"
     },
     {
-     "ok": false,
-     "reason": "drawn line 2280 m x 1 laps = 2280 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20180714201318",
-     "mid": "1HoT5UvqQ-_tJEBlHOnsekrdjtkQ",
+     "ok": true,
+     "length_m": 5234.4,
      "raw_length_m": 2280.2,
-     "laps": 1,
-     "laps_source": "single-line",
+     "laps": 2,
+     "laps_source": "inferred-from-drawn-length",
      "facts": {
       "laps": null,
       "distance_km": 5.0
      },
+     "signature": "4ada949ac1f802f1",
+     "mid": "1HoT5UvqQ-_tJEBlHOnsekrdjtkQ",
+     "capture": "20180714201318",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1HoT5UvqQ-_tJEBlHOnsekrdjtkQ&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20180714201318id_/https://www.parkrun.org.uk/colchestercastle/course/",
+     "page_url": "https://www.parkrun.org.uk/colchestercastle/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1HoT5UvqQ-_tJEBlHOnsekrdjtkQ",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 2280 m x 2 laps = 4560 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20210925001342",
-     "mid": "1HoT5UvqQ-_tJEBlHOnsekrdjtkQ",
+     "ok": true,
+     "length_m": 5234.4,
      "raw_length_m": 2280.2,
      "laps": 2,
      "laps_source": "event-page",
@@ -6816,10 +8504,19 @@
       "laps": 2,
       "distance_km": 5.0
      },
+     "signature": "4ada949ac1f802f1",
+     "mid": "1HoT5UvqQ-_tJEBlHOnsekrdjtkQ",
+     "capture": "20210925001342",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1HoT5UvqQ-_tJEBlHOnsekrdjtkQ&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20210925001342id_/https://www.parkrun.org.uk/colchestercastle/course/",
+     "page_url": "https://www.parkrun.org.uk/colchestercastle/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=1HoT5UvqQ-_tJEBlHOnsekrdjtkQ",
      "map_kind": "google-my-maps"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "coldhamscommon": {
    "slug": "coldhamscommon",
@@ -6827,62 +8524,11 @@
    "country": "United Kingdom",
    "lat": 52.206705,
    "lon": 0.158881,
-   "status": "no-map",
-   "reason": "drawn line 5002 m x 2 laps = 10004 m, outside acceptance band",
+   "status": "error",
+   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/coldhamscommon/course/",
-   "captures": 6,
-   "observations": [
-    {
-     "ok": false,
-     "reason": "drawn line 5002 m x 2 laps = 10004 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20181105053200",
-     "mid": "1XF-Yn0eDc58x9jYjG539e_rlBXJBUGgl",
-     "raw_length_m": 5001.8,
-     "laps": 2,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 2,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1XF-Yn0eDc58x9jYjG539e_rlBXJBUGgl",
-     "map_kind": "google-my-maps"
-    },
-    {
-     "ok": false,
-     "reason": "drawn line 5002 m x 2 laps = 10004 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20190917084803",
-     "mid": "1XF-Yn0eDc58x9jYjG539e_rlBXJBUGgl",
-     "raw_length_m": 5001.8,
-     "laps": 2,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 2,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1XF-Yn0eDc58x9jYjG539e_rlBXJBUGgl",
-     "map_kind": "google-my-maps"
-    },
-    {
-     "ok": false,
-     "reason": "drawn line 5002 m x 2 laps = 10004 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20230701055339",
-     "mid": "1cccm6Kp_dMkmlCvCFxGOWbmFCdvAsKc",
-     "raw_length_m": 5001.8,
-     "laps": 2,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 2,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1cccm6Kp_dMkmlCvCFxGOWbmFCdvAsKc",
-     "map_kind": "google-my-maps"
-    }
-   ]
+   "course_page": "https://www.parkrun.org.uk/coldhamscommon/course/"
   },
   "cooksriver": {
    "slug": "cooksriver",
@@ -6890,51 +8536,105 @@
    "country": "Australia",
    "lat": -33.913708,
    "lon": 151.116857,
-   "status": "error",
-   "reason": "drawn line 1392 m x 1 laps = 1392 m, outside acceptance band",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4931.0,
+     "points": 69,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20180529021059",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20180529021059id_/https://www.parkrun.com.au/cooksriver/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kp-YwENvT1Qo&forcekml=1",
+       "mid": "zj7h2Fr7knm4.kp-YwENvT1Qo",
+       "raw_length_m": 1392.2,
+       "laps": 2,
+       "laps_source": "inferred-from-drawn-length",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "935423cdfaa998e1"
+      },
+      {
+       "capture": "20190305204155",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20190305204155id_/https://www.parkrun.com.au/cooksriver/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kp-YwENvT1Qo&forcekml=1",
+       "mid": "zj7h2Fr7knm4.kp-YwENvT1Qo",
+       "raw_length_m": 1392.2,
+       "laps": 2,
+       "laps_source": "inferred-from-drawn-length",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "935423cdfaa998e1"
+      }
+     ],
+     "first_seen": "20180529021059",
+     "last_seen": "20190305204155",
+     "gpx": "cooksriver/v1.gpx",
+     "gpx_bytes": 4351,
+     "sha256": "5ad505a5de7ad86451e8ce3f0fb94052d09977c95304d1ef203fffd55760844c"
+    }
+   ],
    "course_page": "https://www.parkrun.com.au/cooksriver/course/",
    "captures": 30,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 1392 m x 1 laps = 1392 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20180529021059",
-     "mid": "zj7h2Fr7knm4.kp-YwENvT1Qo",
+     "ok": true,
+     "length_m": 4931.0,
      "raw_length_m": 1392.2,
-     "laps": 1,
-     "laps_source": "single-line",
+     "laps": 2,
+     "laps_source": "inferred-from-drawn-length",
      "facts": {
       "laps": null,
       "distance_km": 5.0
      },
+     "signature": "935423cdfaa998e1",
+     "mid": "zj7h2Fr7knm4.kp-YwENvT1Qo",
+     "capture": "20180529021059",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kp-YwENvT1Qo&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20180529021059id_/https://www.parkrun.com.au/cooksriver/course/",
+     "page_url": "https://www.parkrun.com.au/cooksriver/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=zj7h2Fr7knm4.kp-YwENvT1Qo",
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "drawn line 1392 m x 1 laps = 1392 m, outside acceptance band",
-     "source": "archived-course-page",
-     "capture": "20190305204155",
-     "mid": "zj7h2Fr7knm4.kp-YwENvT1Qo",
+     "ok": true,
+     "length_m": 4931.0,
      "raw_length_m": 1392.2,
-     "laps": 1,
-     "laps_source": "single-line",
+     "laps": 2,
+     "laps_source": "inferred-from-drawn-length",
      "facts": {
       "laps": null,
       "distance_km": 5.0
      },
+     "signature": "935423cdfaa998e1",
+     "mid": "zj7h2Fr7knm4.kp-YwENvT1Qo",
+     "capture": "20190305204155",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kp-YwENvT1Qo&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20190305204155id_/https://www.parkrun.com.au/cooksriver/course/",
+     "page_url": "https://www.parkrun.com.au/cooksriver/course/",
      "embed_url": "https://www.google.com/maps/d/embed?mid=zj7h2Fr7knm4.kp-YwENvT1Qo",
      "map_kind": "google-my-maps"
     },
     {
      "capture": "20250416123603",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
-   ]
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "coombs": {
    "slug": "coombs",
@@ -7019,7 +8719,7 @@
    "lat": 51.418047,
    "lon": -3.185615,
    "status": "no-map",
-   "reason": "drawn line 4260 m x 1 laps = 4260 m, outside acceptance band",
+   "reason": "published line 4260 m over 1 lap(s), drawn as 4260 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/cosmestonlakes/course/",
@@ -7027,7 +8727,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 4260 m x 1 laps = 4260 m, outside acceptance band",
+     "reason": "published line 4260 m over 1 lap(s), drawn as 4260 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20211206090802",
      "mid": "10Gimfog9g1SNhFQpTuRoh8oyJALbT-HR",
@@ -7043,7 +8743,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 4260 m x 1 laps = 4260 m, outside acceptance band",
+     "reason": "published line 4260 m over 1 lap(s), drawn as 4260 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20220209171715",
      "mid": "10Gimfog9g1SNhFQpTuRoh8oyJALbT-HR",
@@ -7059,7 +8759,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 4260 m x 1 laps = 4260 m, outside acceptance band",
+     "reason": "published line 4260 m over 1 lap(s), drawn as 4260 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20260330201601",
      "mid": "10Gimfog9g1SNhFQpTuRoh8oyJALbT-HR",
@@ -7157,11 +8857,105 @@
    "country": "United Kingdom",
    "lat": 51.419402,
    "lon": 0.354337,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.org.uk",
-   "versions": [],
-   "course_page": "https://www.parkrun.org.uk/cyclopark/course/"
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 5108.2,
+     "points": 185,
+     "laps": 2,
+     "observations": [
+      {
+       "capture": "20191206195209",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20191206195209id_/https://www.parkrun.org.uk/cyclopark/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4&forcekml=1",
+       "mid": "1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4",
+       "raw_length_m": 2539.9,
+       "laps": 2,
+       "laps_source": "inferred-from-drawn-length",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "5ad3c99ff5e04c6a"
+      },
+      {
+       "capture": "20251127151654",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20251127151654id_/https://www.parkrun.org.uk/cyclopark/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4&forcekml=1",
+       "mid": "1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4",
+       "raw_length_m": 2539.9,
+       "laps": 2,
+       "laps_source": "inferred-from-drawn-length",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "5ad3c99ff5e04c6a"
+      }
+     ],
+     "first_seen": "20191206195209",
+     "last_seen": "20251127151654",
+     "gpx": "cyclopark/v1.gpx",
+     "gpx_bytes": 9725,
+     "sha256": "6ebd037d3666eefd3660abb9c7246a600a4d2112ee91b83f4a0b5911885ba281"
+    }
+   ],
+   "course_page": "https://www.parkrun.org.uk/cyclopark/course/",
+   "captures": 5,
+   "observations": [
+    {
+     "ok": true,
+     "length_m": 5108.2,
+     "raw_length_m": 2539.9,
+     "laps": 2,
+     "laps_source": "inferred-from-drawn-length",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "5ad3c99ff5e04c6a",
+     "mid": "1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4",
+     "capture": "20191206195209",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20191206195209id_/https://www.parkrun.org.uk/cyclopark/course/",
+     "page_url": "https://www.parkrun.org.uk/cyclopark/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20250527181259",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "ok": true,
+     "length_m": 5108.2,
+     "raw_length_m": 2539.9,
+     "laps": 2,
+     "laps_source": "inferred-from-drawn-length",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "5ad3c99ff5e04c6a",
+     "mid": "1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4",
+     "capture": "20251127151654",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20251127151654id_/https://www.parkrun.org.uk/cyclopark/course/",
+     "page_url": "https://www.parkrun.org.uk/cyclopark/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1XbC0AOTdfa5T6xalbIifasIZRRCtoQT4",
+     "map_kind": "google-my-maps"
+    }
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "clumberpark": {
    "slug": "clumberpark",
@@ -7170,10 +8964,43 @@
    "lat": 53.268022,
    "lon": -1.065717,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "no Google My Maps mid on archived course page",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/clumberpark/course/"
+   "course_page": "https://www.parkrun.org.uk/clumberpark/course/",
+   "captures": 30,
+   "observations": [
+    {
+     "capture": "20160611180341",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20160611180341id_/https://www.parkrun.org.uk/clumberpark/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "capture": "20190314150759",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20190314150759id_/https://www.parkrun.org.uk/clumberpark/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "ok": false,
+     "reason": "published line 3254 m over 1 lap(s), drawn as 2528 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20260118120247",
+     "mid": "1i_kThXDXPg6w95Wzge0VE_m04Io8E2U",
+     "raw_length_m": 2527.9,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": null
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1i_kThXDXPg6w95Wzge0VE_m04Io8E2U",
+     "map_kind": "google-my-maps"
+    }
+   ]
   },
   "dartford": {
    "slug": "dartford",
@@ -7283,7 +9110,7 @@
     {
      "capture": "20240927063419",
      "source": "wayback",
-     "error": "HTTPError: HTTP Error 403: Forbidden"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -7294,10 +9121,50 @@
    "lat": 47.40419,
    "lon": -122.329949,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "published line 4498 m over 1 lap(s), drawn as 2477 m, outside acceptance band",
    "domain": "www.parkrun.us",
    "versions": [],
-   "course_page": "https://www.parkrun.us/desmoinescreek/course/"
+   "course_page": "https://www.parkrun.us/desmoinescreek/course/",
+   "captures": 9,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 4498 m over 1 lap(s), drawn as 2477 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20190324161102",
+     "mid": "1kPgERB0sIRYNQlJh_YRVa5SyPnjohDpd",
+     "raw_length_m": 2476.9,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1kPgERB0sIRYNQlJh_YRVa5SyPnjohDpd",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 4498 m over 1 lap(s), drawn as 2477 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20221201232710",
+     "mid": "1kPgERB0sIRYNQlJh_YRVa5SyPnjohDpd",
+     "raw_length_m": 2476.9,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1kPgERB0sIRYNQlJh_YRVa5SyPnjohDpd",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20250808102024",
+     "source": "wayback",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+   ]
   },
   "devonport": {
    "slug": "devonport",
@@ -7306,7 +9173,7 @@
    "lat": -41.162847,
    "lon": 146.356321,
    "status": "no-map",
-   "reason": "drawn line 2524 m x 1 laps = 2524 m, outside acceptance band",
+   "reason": "published line 4501 m over 1 lap(s), drawn as 2524 m, outside acceptance band",
    "domain": "www.parkrun.com.au",
    "versions": [],
    "course_page": "https://www.parkrun.com.au/devonport/course/",
@@ -7314,7 +9181,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2524 m x 1 laps = 2524 m, outside acceptance band",
+     "reason": "published line 4501 m over 1 lap(s), drawn as 2524 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20170409024916",
      "mid": "z1IWCRFkMAYk.kh51-Qw_KQR0",
@@ -7330,7 +9197,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2524 m x 1 laps = 2524 m, outside acceptance band",
+     "reason": "published line 4501 m over 1 lap(s), drawn as 2524 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20190311045320",
      "mid": "z1IWCRFkMAYk.kh51-Qw_KQR0",
@@ -7346,7 +9213,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2524 m x 1 laps = 2524 m, outside acceptance band",
+     "reason": "published line 4501 m over 1 lap(s), drawn as 2524 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20230319105623",
      "mid": "z1IWCRFkMAYk.kh51-Qw_KQR0",
@@ -7444,32 +9311,21 @@
    "country": "United Kingdom",
    "lat": 52.490027,
    "lon": -2.134568,
-   "status": "no-map",
-   "reason": "drawn line 3620 m x 2 laps = 7240 m, outside acceptance band",
+   "status": "error",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/dudley/course/",
    "captures": 22,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 3620 m x 2 laps = 7240 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20170523053058",
-     "mid": "1AmulfYLkuYpi2mZZb4EfZCiXDpE",
-     "raw_length_m": 3619.8,
-     "laps": 2,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 2,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1AmulfYLkuYpi2mZZb4EfZCiXDpE",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "ok": false,
-     "reason": "drawn line 3620 m x 2 laps = 7240 m, outside acceptance band",
+     "reason": "published line 7656 m over 2 lap(s), drawn as 3620 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20180317070954",
      "mid": "1AmulfYLkuYpi2mZZb4EfZCiXDpE",
@@ -7485,7 +9341,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 3620 m x 2 laps = 7240 m, outside acceptance band",
+     "reason": "published line 7656 m over 2 lap(s), drawn as 3620 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20260313205854",
      "mid": "1AmulfYLkuYpi2mZZb4EfZCiXDpE",
@@ -7613,11 +9469,62 @@
    "country": "Germany",
    "lat": 47.586611,
    "lon": 7.610583,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "no-map",
+   "reason": "published line 2816 m over 1 lap(s), drawn as 2816 m, outside acceptance band",
    "domain": "www.parkrun.com.de",
    "versions": [],
-   "course_page": "https://www.parkrun.com.de/dreilaendergarten/course/"
+   "course_page": "https://www.parkrun.com.de/dreilaendergarten/course/",
+   "captures": 3,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 2816 m over 1 lap(s), drawn as 2816 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20210719082657",
+     "mid": "1Rv0TpX0w3N8cwVdcG4WJcHFAFdVZ7WY6",
+     "raw_length_m": 2815.5,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1Rv0TpX0w3N8cwVdcG4WJcHFAFdVZ7WY6",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 2816 m over 1 lap(s), drawn as 2816 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20210719084627",
+     "mid": "1Rv0TpX0w3N8cwVdcG4WJcHFAFdVZ7WY6",
+     "raw_length_m": 2815.5,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1Rv0TpX0w3N8cwVdcG4WJcHFAFdVZ7WY6",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 2816 m over 1 lap(s), drawn as 2816 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20210720142920",
+     "mid": "1Rv0TpX0w3N8cwVdcG4WJcHFAFdVZ7WY6",
+     "raw_length_m": 2815.5,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1Rv0TpX0w3N8cwVdcG4WJcHFAFdVZ7WY6",
+     "map_kind": "google-my-maps"
+    }
+   ]
   },
   "eastleigh": {
    "slug": "eastleigh",
@@ -7626,7 +9533,7 @@
    "lat": 50.971433,
    "lon": -1.374032,
    "status": "error",
-   "reason": "no Google My Maps mid on archived course page",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/eastleigh/course/",
@@ -7635,29 +9542,16 @@
     {
      "capture": "20160216203430",
      "source": "wayback",
-     "archive_url": "https://web.archive.org/web/20160216203430id_/https://www.parkrun.org.uk/eastleigh/course/",
-     "mid": null,
-     "error": "no Google My Maps mid on archived course page"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
-     "ok": false,
-     "reason": "drawn line 1703 m x 2 laps = 3406 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20180419023340",
-     "mid": "1aqGTzPLrSUkATtXYsFkqk_55jj8",
-     "raw_length_m": 1702.9,
-     "laps": 2,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 2,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1aqGTzPLrSUkATtXYsFkqk_55jj8",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "ok": false,
-     "reason": "drawn line 1703 m x 2 laps = 3406 m, outside acceptance band",
+     "reason": "published line 3406 m over 2 lap(s), drawn as 1703 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20220604121818",
      "mid": "1aqGTzPLrSUkATtXYsFkqk_55jj8",
@@ -7898,7 +9792,7 @@
    "lat": 50.818691,
    "lon": -0.099373,
    "status": "no-map",
-   "reason": "drawn line 2118 m x 1 laps = 2118 m, outside acceptance band",
+   "reason": "published line 2317 m over 1 lap(s), drawn as 2118 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/eastbrighton/course/",
@@ -7906,7 +9800,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2118 m x 1 laps = 2118 m, outside acceptance band",
+     "reason": "published line 2317 m over 1 lap(s), drawn as 2118 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20181216221827",
      "mid": "1BN6IJdTCWnUHOVsWFHVjpeDs_wVGY5tr",
@@ -7922,7 +9816,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2118 m x 1 laps = 2118 m, outside acceptance band",
+     "reason": "published line 2317 m over 1 lap(s), drawn as 2118 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20190718024518",
      "mid": "1BN6IJdTCWnUHOVsWFHVjpeDs_wVGY5tr",
@@ -7938,7 +9832,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2118 m x 1 laps = 2118 m, outside acceptance band",
+     "reason": "published line 2317 m over 1 lap(s), drawn as 2118 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20210726225630",
      "mid": "1BN6IJdTCWnUHOVsWFHVjpeDs_wVGY5tr",
@@ -8195,7 +10089,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2093 m x 1 laps = 2093 m, outside acceptance band",
+     "reason": "published line 2158 m over 1 lap(s), drawn as 2093 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20240418103633",
      "mid": "1HnBp05DqUzUF24oxFVSpuntDuDk",
@@ -8218,7 +10112,7 @@
    "lat": 50.595211,
    "lon": -1.954023,
    "status": "no-map",
-   "reason": "drawn line 2684 m x 1 laps = 2684 m, outside acceptance band",
+   "reason": "published line 3432 m over 1 lap(s), drawn as 2684 m, outside acceptance band",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/durlstoncountrypark/course/",
@@ -8226,7 +10120,7 @@
    "observations": [
     {
      "ok": false,
-     "reason": "drawn line 2684 m x 1 laps = 2684 m, outside acceptance band",
+     "reason": "published line 3432 m over 1 lap(s), drawn as 2684 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20220818095607",
      "mid": "1ni5QYOhv0vBN0tuPZ8l0772XJID0ZG9r",
@@ -8242,7 +10136,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2684 m x 1 laps = 2684 m, outside acceptance band",
+     "reason": "published line 3432 m over 1 lap(s), drawn as 2684 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20240714141458",
      "mid": "1ni5QYOhv0vBN0tuPZ8l0772XJID0ZG9r",
@@ -8258,7 +10152,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2684 m x 1 laps = 2684 m, outside acceptance band",
+     "reason": "published line 3432 m over 1 lap(s), drawn as 2684 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20240714165548",
      "mid": "1ni5QYOhv0vBN0tuPZ8l0772XJID0ZG9r",
@@ -8280,11 +10174,75 @@
    "country": "Australia",
    "lat": -33.604814,
    "lon": 150.774321,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "route",
+   "reason": null,
    "domain": "www.parkrun.com.au",
-   "versions": [],
-   "course_page": "https://www.parkrun.com.au/eastrichmond/course/"
+   "versions": [
+    {
+     "id": "v1",
+     "length_m": 4667.6,
+     "points": 90,
+     "laps": 1,
+     "observations": [
+      {
+       "capture": "20220304225210",
+       "source": "archived-course-page",
+       "archive_url": "https://web.archive.org/web/20220304225210id_/https://www.parkrun.com.au/eastrichmond/course/",
+       "source_url": "https://www.google.com/maps/d/kml?mid=1NKBZGszuU2BNhj4-MgbFcU7EYyI&forcekml=1",
+       "mid": "1NKBZGszuU2BNhj4-MgbFcU7EYyI",
+       "raw_length_m": 4667.6,
+       "laps": 1,
+       "laps_source": "single-line",
+       "facts": {
+        "laps": null,
+        "distance_km": 5.0
+       },
+       "signature": "52544ebdf62addd1"
+      }
+     ],
+     "first_seen": "20220304225210",
+     "last_seen": "20220304225210",
+     "gpx": "eastrichmond/v1.gpx",
+     "gpx_bytes": 5434,
+     "sha256": "9043c33ca835f144819cf7d643c4c1fe88ed052e5fbf711aea13ac550f696208"
+    }
+   ],
+   "course_page": "https://www.parkrun.com.au/eastrichmond/course/",
+   "captures": 21,
+   "observations": [
+    {
+     "capture": "20180126121553",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "ok": true,
+     "length_m": 4667.6,
+     "raw_length_m": 4667.6,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "signature": "52544ebdf62addd1",
+     "mid": "1NKBZGszuU2BNhj4-MgbFcU7EYyI",
+     "capture": "20220304225210",
+     "source": "archived-course-page",
+     "source_url": "https://www.google.com/maps/d/kml?mid=1NKBZGszuU2BNhj4-MgbFcU7EYyI&forcekml=1",
+     "archive_url": "https://web.archive.org/web/20220304225210id_/https://www.parkrun.com.au/eastrichmond/course/",
+     "page_url": "https://www.parkrun.com.au/eastrichmond/course/",
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1NKBZGszuU2BNhj4-MgbFcU7EYyI",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20240926154237",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ],
+   "approximate": true,
+   "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   },
   "favorita": {
    "slug": "favorita",
@@ -8335,27 +10293,16 @@
    "lat": 56.7118,
    "lon": -3.767296,
    "status": "error",
-   "reason": "drawn line 2036 m x 3 laps = 6108 m, outside acceptance band",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/faskallyforest/course/",
    "captures": 4,
    "observations": [
     {
-     "ok": false,
-     "reason": "drawn line 2036 m x 3 laps = 6108 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20210730220429",
-     "mid": "1lFdRv7ZajGgg2E_jTKBt-85K6wuy9gpY",
-     "raw_length_m": 2036.0,
-     "laps": 3,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 3,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1lFdRv7ZajGgg2E_jTKBt-85K6wuy9gpY",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20240626070638",
@@ -8364,7 +10311,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 2036 m x 3 laps = 6108 m, outside acceptance band",
+     "reason": "published line 7382 m over 3 lap(s), drawn as 2036 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20250726001529",
      "mid": "1lFdRv7ZajGgg2E_jTKBt-85K6wuy9gpY",
@@ -8567,7 +10514,7 @@
     },
     {
      "ok": false,
-     "reason": "drawn line 1870 m x 1 laps = 1870 m, outside acceptance band",
+     "reason": "published line 3632 m over 1 lap(s), drawn as 1870 m, outside acceptance band",
      "source": "archived-course-page",
      "capture": "20230321133359",
      "mid": "1gI0OOpLxaSKqv15nWir7sxE7yVE",
@@ -8660,7 +10607,7 @@
    "source_licence": "Course line drawn by the event on Google My Maps; reused as a factual route record. Not an open-data licence."
   }
  },
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "source": "Archived parkrun course pages and their Google My Maps KML",
  "acceptance": "drawn line x stated laps within 4600-5400 m"
 }

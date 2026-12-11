@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>sencevalleyforestpark parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20231029185247; map id 1V5QJUBhLMhumiIbfMKDW0StyJ611kO0. Measured 4868 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1V5QJUBhLMhumiIbfMKDW0StyJ611kO0. Source: https://web.archive.org/web/20231029185247id_/https://www.parkrun.org.uk/sencevalleyforestpark/course/</desc>
+    <time>2026-12-10T19:43:06Z</time>
+  </metadata>
+  <trk>
+    <name>sencevalleyforestpark v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="52.6961180" lon="-1.4088670"/>
+      <trkpt lat="52.6948560" lon="-1.4090390"/>
+      <trkpt lat="52.6944660" lon="-1.4098110"/>
+      <trkpt lat="52.6945180" lon="-1.4114850"/>
+      <trkpt lat="52.6950120" lon="-1.4131590"/>
+      <trkpt lat="52.6952460" lon="-1.4134380"/>
+      <trkpt lat="52.6958450" lon="-1.4112280"/>
+      <trkpt lat="52.6971060" lon="-1.4109060"/>
+      <trkpt lat="52.6980810" lon="-1.4119570"/>
+      <trkpt lat="52.6990300" lon="-1.4136520"/>
+      <trkpt lat="52.6999020" lon="-1.4118710"/>
+      <trkpt lat="52.7005780" lon="-1.4127720"/>
+      <trkpt lat="52.7008250" lon="-1.4141240"/>
+      <trkpt lat="52.7013970" lon="-1.4152190"/>
+      <trkpt lat="52.7024110" lon="-1.4163340"/>
+      <trkpt lat="52.7031130" lon="-1.4141890"/>
+      <trkpt lat="52.7007860" lon="-1.4126010"/>
+      <trkpt lat="52.7008640" lon="-1.4124080"/>
+      <trkpt lat="52.7032170" lon="-1.4138020"/>
+      <trkpt lat="52.7036980" lon="-1.4112490"/>
+      <trkpt lat="52.7025670" lon="-1.4100470"/>
+      <trkpt lat="52.7013060" lon="-1.4104340"/>
+      <trkpt lat="52.7006560" lon="-1.4110990"/>
+      <trkpt lat="52.7001230" lon="-1.4118710"/>
+      <trkpt lat="52.7000060" lon="-1.4115490"/>
+      <trkpt lat="52.7009290" lon="-1.4095110"/>
+      <trkpt lat="52.7008120" lon="-1.4087170"/>
+      <trkpt lat="52.7004090" lon="-1.4080090"/>
+      <trkpt lat="52.6998240" lon="-1.4076230"/>
+      <trkpt lat="52.6991480" lon="-1.4075370"/>
+      <trkpt lat="52.6984190" lon="-1.4080090"/>
+      <trkpt lat="52.6981460" lon="-1.4088240"/>
+      <trkpt lat="52.6975350" lon="-1.4106480"/>
+      <trkpt lat="52.6969500" lon="-1.4113350"/>
+      <trkpt lat="52.6959880" lon="-1.4114640"/>
+      <trkpt lat="52.6951420" lon="-1.4138240"/>
+      <trkpt lat="52.6942450" lon="-1.4158190"/>
+      <trkpt lat="52.6941150" lon="-1.4150260"/>
+      <trkpt lat="52.6945960" lon="-1.4138020"/>
+      <trkpt lat="52.6952720" lon="-1.4134160"/>
+      <trkpt lat="52.6961180" lon="-1.4088670"/>
+    </trkseg>
+  </trk>
+</gpx>

@@ -77,6 +77,31 @@ from Nomis once and then read locally.
 - The Australian layer is the 2022 estimated resident population; the British
   and Dutch values are 2021 and 2023 census counts. The years differ.
 
+## First look at the field size
+
+`tools/build-demography-analysis.py` ranks the 290 joined events by mean
+finishers per week and by each census value inside its own country. Pooled
+values centre each measure on its country mean.
+
+| Measure | Pooled rank correlation | UK | Australia |
+|---|---:|---:|---:|
+| Median age of the area | -0.26 | -0.25 | -0.27 |
+| Share aged 65+ | -0.21 | -0.24 | -0.19 |
+| Share aged 0-17 | -0.10 | -0.06 | -0.24 |
+| Share female | +0.05 | -0.12 | +0.33 |
+| Population (log) | +0.05 | +0.09 | +0.05 |
+
+An older local population goes with a smaller field, and area population size
+almost does not matter. The female share points in opposite directions in
+Britain and Australia, so treat the pooled value as an average of two different
+stories, not one finding. These are rank correlations, not causal effects: the
+area, the course and the event are confounded, and the panel is 290 events
+with mostly one captured week each.
+
+Australian under-18 comes from five-year bands with the 15-19 band split 3/5,
+because the ABS does not publish single years in this layer. That is an
+estimate, not a count.
+
 ## Licences
 
 - ONS Census 2021: Open Government Licence v3.0.

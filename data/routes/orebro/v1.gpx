@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>orebro parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20170419032349; map id 18C_dVIuotfzufy5Ocs4j1Q7O80E. Measured 4773 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=18C_dVIuotfzufy5Ocs4j1Q7O80E. Source: https://web.archive.org/web/20170419032349id_/https://www.parkrun.se/orebro/course/</desc>
+    <time>2026-12-11T10:17:35Z</time>
+  </metadata>
+  <trk>
+    <name>orebro v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="59.2842640" lon="15.2581850"/>
+      <trkpt lat="59.2846980" lon="15.2588020"/>
+      <trkpt lat="59.2853660" lon="15.2606520"/>
+      <trkpt lat="59.2860900" lon="15.2620080"/>
+      <trkpt lat="59.2872849" lon="15.2631402"/>
+      <trkpt lat="59.2880700" lon="15.2628170"/>
+      <trkpt lat="59.2885490" lon="15.2628420"/>
+      <trkpt lat="59.2891530" lon="15.2623240"/>
+      <trkpt lat="59.2896320" lon="15.2622990"/>
+      <trkpt lat="59.2903500" lon="15.2602520"/>
+      <trkpt lat="59.2906140" lon="15.2582300"/>
+      <trkpt lat="59.2910170" lon="15.2574900"/>
+      <trkpt lat="59.2914080" lon="15.2564540"/>
+      <trkpt lat="59.2919490" lon="15.2553930"/>
+      <trkpt lat="59.2925310" lon="15.2512250"/>
+      <trkpt lat="59.2914730" lon="15.2508060"/>
+      <trkpt lat="59.2900500" lon="15.2490550"/>
+      <trkpt lat="59.2841040" lon="15.2465880"/>
+      <trkpt lat="59.2839020" lon="15.2472540"/>
+      <trkpt lat="59.2838390" lon="15.2481920"/>
+      <trkpt lat="59.2833230" lon="15.2494000"/>
+      <trkpt lat="59.2835240" lon="15.2500660"/>
+      <trkpt lat="59.2834610" lon="15.2507570"/>
+      <trkpt lat="59.2839650" lon="15.2513980"/>
+      <trkpt lat="59.2839900" lon="15.2520640"/>
+      <trkpt lat="59.2841420" lon="15.2527540"/>
+      <trkpt lat="59.2842640" lon="15.2581850"/>
+      <trkpt lat="59.2833320" lon="15.2595420"/>
+      <trkpt lat="59.2827630" lon="15.2597020"/>
+      <trkpt lat="59.2821660" lon="15.2605900"/>
+      <trkpt lat="59.2818500" lon="15.2614660"/>
+      <trkpt lat="59.2817180" lon="15.2615760"/>
+      <trkpt lat="59.2812200" lon="15.2609350"/>
+      <trkpt lat="59.2809060" lon="15.2612680"/>
+      <trkpt lat="59.2806910" lon="15.2613180"/>
+      <trkpt lat="59.2803650" lon="15.2610460"/>
+      <trkpt lat="59.2798990" lon="15.2623160"/>
+      <trkpt lat="59.2791180" lon="15.2644990"/>
+      <trkpt lat="59.2789980" lon="15.2642770"/>
+      <trkpt lat="59.2787340" lon="15.2631060"/>
+      <trkpt lat="59.2787280" lon="15.2612880"/>
+      <trkpt lat="59.2788220" lon="15.2611200"/>
+      <trkpt lat="59.2788470" lon="15.2605280"/>
+      <trkpt lat="59.2842640" lon="15.2581850"/>
+    </trkseg>
+  </trk>
+</gpx>

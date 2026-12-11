@@ -1,0 +1,42 @@
+{
+ "events": 290,
+ "by_country": {
+  "Australia": {
+   "events": 96,
+   "median_field": 185.5,
+   "population": 0.052,
+   "median_age": -0.269,
+   "share_0_17": -0.244,
+   "share_65_plus": -0.19,
+   "share_female": 0.329,
+   "log_field_vs_log_population": 0.052
+  },
+  "Netherlands": {
+   "events": 12,
+   "median_field": 72.0,
+   "population": -0.252,
+   "share_0_17": 0.206,
+   "share_65_plus": 0.032,
+   "share_female": 0.088,
+   "log_field_vs_log_population": -0.252
+  },
+  "United Kingdom": {
+   "events": 182,
+   "median_field": 263.8,
+   "population": 0.094,
+   "median_age": -0.249,
+   "share_0_17": -0.058,
+   "share_65_plus": -0.242,
+   "share_female": -0.12,
+   "log_field_vs_log_population": 0.094
+  }
+ },
+ "pooled": {
+  "population": 0.048,
+  "median_age": -0.255,
+  "share_0_17": -0.104,
+  "share_65_plus": -0.214,
+  "share_female": 0.049,
+  "events": 290
+ }
+}

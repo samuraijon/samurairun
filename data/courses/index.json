@@ -330,9 +330,31 @@
    "join_gap_m": 0.0,
    "matched_by": "name-match",
    "offset_m": null
+  },
+  {
+   "slug": "delftsehout",
+   "status": "rejected",
+   "reason": "loop of 2659 m; nearest lap count 2 gives 5318 m, outside 4900-5100 m",
+   "rung": 2,
+   "relation_id": 16904647,
+   "length_m": 2659.2,
+   "loop_length_m": 2659.2,
+   "closure_m": 0.0,
+   "laps": null,
+   "points": 107,
+   "method": "osm-relation-or-running-route",
+   "source_terms": "ODbL 1.0 (OpenStreetMap contributors) \u2014 redistributable with attribution",
+   "course_page": null,
+   "retrieved": "2026-12-10",
+   "licence": "ODbL 1.0 (OpenStreetMap contributors)",
+   "review": "needs-review",
+   "name_match": true,
+   "join_gap_m": 0.0,
+   "matched_by": "parkrun-tag",
+   "offset_m": 6.5
   }
  ],
- "generated": "2026-12-08",
+ "generated": "2026-12-10",
  "source": "OpenStreetMap route relations (ODbL 1.0)",
  "acceptance": "length 4900-5100 m, or k laps of a closed loop (k<=4) within the same band"
 }

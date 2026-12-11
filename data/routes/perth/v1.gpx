@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>perth parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20210517111418; map id 1ZTyGGcpeM1rnf0LVFq-SxB0mf_s. Measured 4668 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1ZTyGGcpeM1rnf0LVFq-SxB0mf_s. Source: https://web.archive.org/web/20210517111418id_/https://www.parkrun.org.uk/perth/course/</desc>
+    <time>2026-12-10T19:42:51Z</time>
+  </metadata>
+  <trk>
+    <name>perth v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="56.4142220" lon="-3.4386350"/>
+      <trkpt lat="56.4149700" lon="-3.4396970"/>
+      <trkpt lat="56.4151600" lon="-3.4398470"/>
+      <trkpt lat="56.4159900" lon="-3.4415320"/>
+      <trkpt lat="56.4164830" lon="-3.4427550"/>
+      <trkpt lat="56.4175900" lon="-3.4460100"/>
+      <trkpt lat="56.4186000" lon="-3.4498300"/>
+      <trkpt lat="56.4193200" lon="-3.4516600"/>
+      <trkpt lat="56.4199600" lon="-3.4530300"/>
+      <trkpt lat="56.4195800" lon="-3.4540600"/>
+      <trkpt lat="56.4180700" lon="-3.4503700"/>
+      <trkpt lat="56.4171400" lon="-3.4468700"/>
+      <trkpt lat="56.4157800" lon="-3.4430300"/>
+      <trkpt lat="56.4155570" lon="-3.4425190"/>
+      <trkpt lat="56.4155690" lon="-3.4418750"/>
+      <trkpt lat="56.4155100" lon="-3.4412100"/>
+      <trkpt lat="56.4152960" lon="-3.4404800"/>
+      <trkpt lat="56.4149900" lon="-3.4398500"/>
+      <trkpt lat="56.4134500" lon="-3.4374500"/>
+      <trkpt lat="56.4114800" lon="-3.4347510"/>
+      <trkpt lat="56.4113910" lon="-3.4346870"/>
+      <trkpt lat="56.4113370" lon="-3.4347300"/>
+      <trkpt lat="56.4114800" lon="-3.4370300"/>
+      <trkpt lat="56.4113600" lon="-3.4372800"/>
+      <trkpt lat="56.4107200" lon="-3.4363000"/>
+      <trkpt lat="56.4096200" lon="-3.4353300"/>
+      <trkpt lat="56.4091100" lon="-3.4352200"/>
+      <trkpt lat="56.4085240" lon="-3.4349870"/>
+      <trkpt lat="56.4064340" lon="-3.4359420"/>
+      <trkpt lat="56.4060480" lon="-3.4358450"/>
+      <trkpt lat="56.4050900" lon="-3.4354000"/>
+      <trkpt lat="56.4142220" lon="-3.4386350"/>
+    </trkseg>
+  </trk>
+</gpx>

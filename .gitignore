@@ -35,3 +35,6 @@ data/census/notheld-*/
 
 # Census bulk downloads stay local; the join output carries the values.
 data/demography/raw/
+
+# Overpass/OSM map responses are reproducible and large; the index carries the values.
+data/places/raw/batch-0*.json

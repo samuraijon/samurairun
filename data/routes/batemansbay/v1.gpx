@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>batemansbay parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20160908225414; map id 1aN5uDCYXLcFI7lx5uD0bw7CQxE0. Measured 4806 m over 2 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1aN5uDCYXLcFI7lx5uD0bw7CQxE0. Source: https://web.archive.org/web/20160908225414id_/https://www.parkrun.com.au/batemansbay/course/</desc>
+    <time>2026-12-10T20:31:49Z</time>
+  </metadata>
+  <trk>
+    <name>batemansbay v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="-35.7080860" lon="150.1792940"/>
+      <trkpt lat="-35.7087970" lon="150.1797120"/>
+      <trkpt lat="-35.7093420" lon="150.1807680"/>
+      <trkpt lat="-35.7104110" lon="150.1821291"/>
+      <trkpt lat="-35.7110382" lon="150.1829982"/>
+      <trkpt lat="-35.7117260" lon="150.1841330"/>
+      <trkpt lat="-35.7115200" lon="150.1847770"/>
+      <trkpt lat="-35.7117100" lon="150.1852800"/>
+      <trkpt lat="-35.7120790" lon="150.1859180"/>
+      <trkpt lat="-35.7142760" lon="150.1895990"/>
+      <trkpt lat="-35.7123040" lon="150.1862140"/>
+      <trkpt lat="-35.7121250" lon="150.1857770"/>
+      <trkpt lat="-35.7117351" lon="150.1851332"/>
+      <trkpt lat="-35.7115700" lon="150.1847600"/>
+      <trkpt lat="-35.7118730" lon="150.1842910"/>
+      <trkpt lat="-35.7113692" lon="150.1835454"/>
+      <trkpt lat="-35.7080860" lon="150.1792940"/>
+      <trkpt lat="-35.7087970" lon="150.1797120"/>
+      <trkpt lat="-35.7093420" lon="150.1807680"/>
+      <trkpt lat="-35.7104110" lon="150.1821291"/>
+      <trkpt lat="-35.7110382" lon="150.1829982"/>
+      <trkpt lat="-35.7117260" lon="150.1841330"/>
+      <trkpt lat="-35.7115200" lon="150.1847770"/>
+      <trkpt lat="-35.7117100" lon="150.1852800"/>
+      <trkpt lat="-35.7120790" lon="150.1859180"/>
+      <trkpt lat="-35.7142760" lon="150.1895990"/>
+      <trkpt lat="-35.7123040" lon="150.1862140"/>
+      <trkpt lat="-35.7121250" lon="150.1857770"/>
+      <trkpt lat="-35.7117351" lon="150.1851332"/>
+      <trkpt lat="-35.7115700" lon="150.1847600"/>
+      <trkpt lat="-35.7118730" lon="150.1842910"/>
+      <trkpt lat="-35.7113692" lon="150.1835454"/>
+      <trkpt lat="-35.7080860" lon="150.1792940"/>
+    </trkseg>
+  </trk>
+</gpx>

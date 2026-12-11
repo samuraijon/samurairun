@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>bigbay parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20170817222159; map id zj7h2Fr7knm4.kpq5aNn-TqKQ. Measured 4916 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=zj7h2Fr7knm4.kpq5aNn-TqKQ. Source: https://web.archive.org/web/20170817222159id_/https://www.parkrun.co.za/bigbay/course/</desc>
+    <time>2026-12-10T20:33:21Z</time>
+  </metadata>
+  <trk>
+    <name>bigbay v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="-33.7746530" lon="18.4462170"/>
+      <trkpt lat="-33.7781643" lon="18.4479386"/>
+      <trkpt lat="-33.7793570" lon="18.4482440"/>
+      <trkpt lat="-33.7807028" lon="18.4488901"/>
+      <trkpt lat="-33.7874347" lon="18.4530127"/>
+      <trkpt lat="-33.7907040" lon="18.4541990"/>
+      <trkpt lat="-33.7920150" lon="18.4557060"/>
+      <trkpt lat="-33.7933723" lon="18.4568379"/>
+      <trkpt lat="-33.7932940" lon="18.4570820"/>
+      <trkpt lat="-33.7931220" lon="18.4571060"/>
+      <trkpt lat="-33.7931220" lon="18.4572320"/>
+      <trkpt lat="-33.7930600" lon="18.4577420"/>
+      <trkpt lat="-33.7928550" lon="18.4574930"/>
+      <trkpt lat="-33.7927280" lon="18.4574600"/>
+      <trkpt lat="-33.7925700" lon="18.4573290"/>
+      <trkpt lat="-33.7924600" lon="18.4572220"/>
+      <trkpt lat="-33.7924140" lon="18.4571630"/>
+      <trkpt lat="-33.7922690" lon="18.4571140"/>
+      <trkpt lat="-33.7921170" lon="18.4570120"/>
+      <trkpt lat="-33.7920060" lon="18.4568940"/>
+      <trkpt lat="-33.7919250" lon="18.4567230"/>
+      <trkpt lat="-33.7918900" lon="18.4566450"/>
+      <trkpt lat="-33.7919160" lon="18.4564790"/>
+      <trkpt lat="-33.7919120" lon="18.4563740"/>
+      <trkpt lat="-33.7920240" lon="18.4563550"/>
+      <trkpt lat="-33.7921550" lon="18.4564520"/>
+      <trkpt lat="-33.7925410" lon="18.4567420"/>
+      <trkpt lat="-33.7746530" lon="18.4462170"/>
+    </trkseg>
+  </trk>
+</gpx>

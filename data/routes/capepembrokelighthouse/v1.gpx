@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>capepembrokelighthouse parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20200916175850; map id 1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO. Measured 5216 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1OOIV28lj3ut7U_SzGTOc9Uagdk3BgFfO. Source: https://web.archive.org/web/20200916175850id_/https://www.parkrun.org.uk/capepembrokelighthouse/course/</desc>
+    <time>2026-12-11T10:27:02Z</time>
+  </metadata>
+  <trk>
+    <name>capepembrokelighthouse v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="-51.6829390" lon="-57.7575450"/>
+      <trkpt lat="-51.6823940" lon="-57.7549010"/>
+      <trkpt lat="-51.6815960" lon="-57.7493000"/>
+      <trkpt lat="-51.6813300" lon="-57.7471760"/>
+      <trkpt lat="-51.6812100" lon="-57.7451590"/>
+      <trkpt lat="-51.6817820" lon="-57.7423700"/>
+      <trkpt lat="-51.6824470" lon="-57.7388720"/>
+      <trkpt lat="-51.6825140" lon="-57.7361040"/>
+      <trkpt lat="-51.6826200" lon="-57.7332930"/>
+      <trkpt lat="-51.6823010" lon="-57.7312540"/>
+      <trkpt lat="-51.6820080" lon="-57.7294300"/>
+      <trkpt lat="-51.6821150" lon="-57.7268560"/>
+      <trkpt lat="-51.6819680" lon="-57.7230790"/>
+      <trkpt lat="-51.6818620" lon="-57.7201390"/>
+      <trkpt lat="-51.6829390" lon="-57.7575450"/>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>taree parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20160208224430; map id z1IWCRFkMAYk.kHi1qR5MpbjM. Measured 4976 m over 2 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=z1IWCRFkMAYk.kHi1qR5MpbjM. Source: https://web.archive.org/web/20160208224430id_/https://www.parkrun.com.au/taree/course/</desc>
+    <time>2026-12-10T19:43:22Z</time>
+  </metadata>
+  <trk>
+    <name>taree v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="-31.9102590" lon="152.4686690"/>
+      <trkpt lat="-31.9123900" lon="152.4647640"/>
+      <trkpt lat="-31.9137560" lon="152.4625320"/>
+      <trkpt lat="-31.9157050" lon="152.4596570"/>
+      <trkpt lat="-31.9166710" lon="152.4578760"/>
+      <trkpt lat="-31.9102590" lon="152.4686690"/>
+      <trkpt lat="-31.9123900" lon="152.4647640"/>
+      <trkpt lat="-31.9137560" lon="152.4625320"/>
+      <trkpt lat="-31.9157050" lon="152.4596570"/>
+      <trkpt lat="-31.9166710" lon="152.4578760"/>
+      <trkpt lat="-31.9102590" lon="152.4686690"/>
+    </trkseg>
+  </trk>
+</gpx>

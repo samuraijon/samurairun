@@ -1,10 +1,10 @@
 # Place context: cafes, car parks, transport and local demographics
 
-**Status:** exploratory pilot, 8 December 2026  
+**Status:** OSM layer complete for 389 of 398 captured events, 11 December 2026  
 **Unit:** parkrun event-week, aggregated finishers only  
-**Pilot coverage:** 126 of 360 usable events, 185 of 419 event-weeks  
-**Data:** `data/places/index.json`, `data/census/place-model.json`  
-**Code:** `pipeline/src/place.py`, `pipeline/src/place_model.py`
+**Coverage:** 389 events with amenities; 182 British, 12 Dutch and 96 Australian events also carry a census profile  
+**Data:** `data/places/index.json`, `data/census/place-model.json`, `data/demography/index.json`  
+**Code:** `pipeline/src/place.py`, `pipeline/src/place_model.py`, `pipeline/src/demography.py`
 
 ## 1. What we can measure now
 
@@ -27,19 +27,21 @@ We record the nearest distance, the name of the nearest place, counts within
 500 m, 1 km and 1.5 km, and the first eight names. Distances are straight-line
 metres, not walking routes. OSM data are ODbL 1.0.
 
-In the 126-event pilot:
+Across the 389 events with an answer:
 
-- 111 events have a mapped cafe within 1.5 km; median nearest cafe 322 m.
-- 71 have a cafe within 500 m.
-- 125 have a car park within 1.5 km; median nearest car park 153 m.
-- 121 have a car park within 500 m.
-- 119 have a bus or rail stop within 1.5 km; median 307 m.
-- 89 have public transport within 500 m.
+- 348 have a mapped cafe within 1.5 km; median nearest cafe 323 m.
+- 224 have a cafe within 500 m (58%).
+- 388 have a car park within 1.5 km; median nearest car park 132 m.
+- 376 have a car park within 500 m (97%).
+- 370 have a bus or rail stop within 1.5 km; median 290 m.
+- 282 have public transport within 500 m (72%).
+- 77 events have a known opening time for the nearest cafe; 53 of those cafes
+  open before 09:00.
+- 8 events name a cafe that is also mapped by OSM within 1.5 km.
 
-The pilot covers 64 UK, 28 Australian and 34 other-country events. OSM coverage
-is not the same as real-world coverage: a missing cafe may be unmapped, not
-absent. The full 360-event query is resumable but the public Overpass mirrors
-timed out during this run, so the table is partial and marked as a pilot.
+OSM coverage is not the same as real-world coverage: a missing cafe may be
+unmapped, not absent. The 11 events without an answer sit in dense city centres
+where one map call returns too many objects. They are retried on a later run.
 
 Delftse Hout is a useful local example. Within 1.5 km OSM has 43 cafes, 44 bus
 stops, 390 car parks (the IKEA and park car parks dominate) and 91 parks or
@@ -62,16 +64,17 @@ differ, which is the useful comparison.
 
 ## 3. Cafes named by the event
 
-The current table measures *all* nearby cafes and the nearest cafe. It does not
-yet know which cafe the event names on its course page. The next step is:
+Each record now carries `named_cafe`: the cafe the archived course page names,
+matched to an OSM cafe within 1.5 km. The match is a plain text match of the OSM
+name against the cached page, so it only fires when the page spells the name.
 
-1. read the archived course page;
-2. extract the cafe or coffee name near “coffee”, “cafe”, “café” or “post-run”;
-3. match that name to an OSM `name` within 1.5 km;
-4. store `named_cafe`, `named_cafe_distance_m` and `named_cafe_matched`.
+Result: 8 of 389 events name a cafe that OSM also maps. The other pages either
+say “the cafe” without a name, or were not captured. This is enough to test the
+idea, not enough to model it.
 
-That turns “a cafe is near” into “the cafe the event tells people to use is
-near”. It is a better measure of the social side of attendance.
+The nearest cafe also carries its OSM `opening_hours`, the parsed opening time
+and `opens_before_0900`. That answers the “how late does it open” question for
+the 77 events where OSM has the tag. 53 open before 09:00.
 
 ## 4. What the pilot model says
 
@@ -123,19 +126,19 @@ derived, but coverage and meaning differ by country.
 | Ireland | 12 | CSO Census 2022 | Small Area, ED | CC BY 4.0 |
 | Other countries | 26 | national statistical offices; Eurostat Urban Audit for EU cities | city / municipality | varies |
 
-The UK is the easiest case: `postcodes.io` reverse geocodes a coordinate to a
-postcode, LSOA, MSOA and local authority in one request. ONS Census 2021 tables
-then give age, sex, household composition, occupancy, qualifications and
-employment. Income is not in the main census; ONS small-area income estimates
-are a separate MSOA product.
+The join is now built for the three largest countries; see `docs/demography.md`
+for the method and the exact numbers.
 
-Australia is the next easiest: ABS 2021 DataPacks are available by SA2, and
-the Digital Atlas of Australia exposes G01 (sex and age), G17 (income by age and
-sex) and G33 (household income by household composition) as open feature layers.
+- **England and Wales:** 182 events. `postcodes.io` reverse geocodes the start
+  point to an MSOA. ONS Census 2021 tables TS007, TS008 and TS041 give age, sex
+  and households. Median age is computed from the single-year table.
+- **Netherlands:** 12 events. PDOK gives the buurt; CBS 85984NED gives
+  population, age, sex, households and income.
+- **Australia:** 96 events. The ABS Data by Region SA2 layer answers a point
+  query with population, single-year age, sex and median age.
 
-The Netherlands already has the Delft-style example: CBS `Kerncijfers wijken en
-buurten` gives age, sex, households, income and proximity statistics at buurt
-and wijk level. That is exactly the local profile the question asks for.
+Scotland and Northern Ireland use Data Zones, not MSOAs, and are not joined yet.
+Australia has no household or income value yet.
 
 There is no single global census table with comparable local age, sex, income
 and household definitions. A pooled model must not treat “median age in a UK
@@ -198,9 +201,9 @@ descriptive.
 
 ## 7. First conclusions
 
-- Parking is almost universal: 97% of pilot events have a car park within 500 m.
+- Parking is almost universal: 97% of events have a car park within 500 m.
   It is unlikely to explain much variation in attendance.
-- Cafes are common but not universal: 64% within 500 m. The raw cafe-attendance
+- Cafes are common but not universal: 58% within 500 m. The raw cafe-attendance
   correlation is strong; the within-country association is weak. City size is
   the confounder.
 - Parks and playgrounds are the most consistent positive correlate of a larger
@@ -212,11 +215,13 @@ descriptive.
 
 ## 8. Next steps
 
-1. Finish the OSM extraction for all 360 events with a slower, resumable queue.
-2. Extract named cafes and start times from archived event pages.
-3. Join UK ONS, NL CBS and AU ABS local profiles first; these cover 321 of 419
-   weeks. Add US ACS, Canada, NZ and the rest in a second pass.
-4. Fit the multilevel model and publish country-specific and pooled estimates.
+1. Retry the 11 dense-city events with an Overpass instance that accepts large
+   boxes.
+2. Extract start times from archived event home pages; the field is still empty.
+3. Join Scottish Data Zones and the smaller countries (US ACS, Ireland, NZ,
+   Poland, Germany).
+4. Fit the multilevel model with the census values, country-centred as
+   `docs/demography.md` describes.
 5. Add a place-context section and download to the Data page.
 
 ## Sources

@@ -1,13 +1,13 @@
 {
  "meta": {
-  "weeks": 419,
-  "events": 360,
-  "with_places": 185,
+  "weeks": 464,
+  "events": 398,
+  "with_places": 455,
   "countries": 18,
-  "one_week_events": 314,
-  "age_35_49": 365,
-  "age_20_34": 297,
-  "weather": 164
+  "one_week_events": 345,
+  "age_35_49": 407,
+  "age_20_34": 332,
+  "weather": 464
  },
  "features": {
   "cafe_1000": "cafes within 1 km",
@@ -20,792 +20,792 @@
  },
  "models": {
   "log_finishers": {
-   "n": 185,
-   "events": 126,
-   "countries": 14,
-   "r2": 0.516,
+   "n": 455,
+   "events": 389,
+   "countries": 18,
+   "r2": 0.483,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": 0.044,
-     "se": 0.094,
-     "ci_lo": -0.141,
-     "ci_hi": 0.229,
-     "p": 0.6398
+     "beta_per_sd": 0.045,
+     "se": 0.05,
+     "ci_lo": -0.053,
+     "ci_hi": 0.143,
+     "p": 0.3632
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.087,
-     "se": 0.062,
-     "ci_lo": -0.209,
-     "ci_hi": 0.035,
-     "p": 0.1617
+     "beta_per_sd": -0.027,
+     "se": 0.04,
+     "ci_lo": -0.107,
+     "ci_hi": 0.052,
+     "p": 0.4973
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": -0.064,
-     "se": 0.091,
-     "ci_lo": -0.242,
-     "ci_hi": 0.115,
-     "p": 0.4836
+     "beta_per_sd": 0.022,
+     "se": 0.05,
+     "ci_lo": -0.076,
+     "ci_hi": 0.121,
+     "p": 0.656
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": 0.169,
-     "se": 0.091,
-     "ci_lo": -0.009,
-     "ci_hi": 0.347,
-     "p": 0.0632
+     "beta_per_sd": 0.135,
+     "se": 0.053,
+     "ci_lo": 0.031,
+     "ci_hi": 0.24,
+     "p": 0.0108
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": -0.178,
-     "se": 0.068,
-     "ci_lo": -0.312,
-     "ci_hi": -0.044,
-     "p": 0.0091
+     "beta_per_sd": -0.138,
+     "se": 0.037,
+     "ci_lo": -0.211,
+     "ci_hi": -0.065,
+     "p": 0.0002
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": 0.038,
-     "se": 0.13,
-     "ci_lo": -0.218,
-     "ci_hi": 0.293,
-     "p": 0.7732
+     "beta_per_sd": -0.004,
+     "se": 0.068,
+     "ci_lo": -0.137,
+     "ci_hi": 0.129,
+     "p": 0.9528
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": -0.154,
-     "se": 0.085,
-     "ci_lo": -0.321,
-     "ci_hi": 0.013,
-     "p": 0.0709
+     "beta_per_sd": -0.091,
+     "se": 0.04,
+     "ci_lo": -0.169,
+     "ci_hi": -0.013,
+     "p": 0.023
     }
    },
    "outcome": "log finishers",
    "group": null
   },
   "share_35_49": {
-   "n": 161,
-   "events": 108,
-   "countries": 14,
-   "r2": 0.657,
+   "n": 399,
+   "events": 339,
+   "countries": 17,
+   "r2": 0.618,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": -0.0,
-     "se": 0.007,
-     "ci_lo": -0.013,
-     "ci_hi": 0.013,
-     "p": 0.9654
+     "beta_per_sd": -0.006,
+     "se": 0.003,
+     "ci_lo": -0.012,
+     "ci_hi": -0.001,
+     "p": 0.0308
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.013,
-     "se": 0.007,
-     "ci_lo": -0.027,
-     "ci_hi": 0.001,
-     "p": 0.074
+     "beta_per_sd": -0.005,
+     "se": 0.002,
+     "ci_lo": -0.01,
+     "ci_hi": -0.001,
+     "p": 0.017
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": 0.005,
-     "se": 0.006,
-     "ci_lo": -0.008,
-     "ci_hi": 0.018,
-     "p": 0.4282
+     "beta_per_sd": 0.008,
+     "se": 0.003,
+     "ci_lo": 0.002,
+     "ci_hi": 0.014,
+     "p": 0.0049
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": 0.015,
-     "se": 0.005,
-     "ci_lo": 0.005,
-     "ci_hi": 0.025,
-     "p": 0.0029
+     "beta_per_sd": 0.009,
+     "se": 0.003,
+     "ci_lo": 0.003,
+     "ci_hi": 0.016,
+     "p": 0.0051
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": 0.008,
-     "se": 0.005,
-     "ci_lo": -0.001,
-     "ci_hi": 0.017,
-     "p": 0.0816
+     "beta_per_sd": 0.005,
+     "se": 0.003,
+     "ci_lo": 0.0,
+     "ci_hi": 0.01,
+     "p": 0.0361
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": 0.007,
-     "se": 0.007,
-     "ci_lo": -0.006,
-     "ci_hi": 0.02,
-     "p": 0.2954
+     "beta_per_sd": 0.004,
+     "se": 0.003,
+     "ci_lo": -0.001,
+     "ci_hi": 0.01,
+     "p": 0.1395
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": -0.01,
-     "se": 0.004,
-     "ci_lo": -0.018,
-     "ci_hi": -0.001,
-     "p": 0.0286
+     "beta_per_sd": -0.001,
+     "se": 0.002,
+     "ci_lo": -0.006,
+     "ci_hi": 0.003,
+     "p": 0.5719
     }
    },
    "outcome": "share aged 35-49",
    "group": null
   },
   "share_20_34": {
-   "n": 134,
-   "events": 93,
-   "countries": 11,
-   "r2": 0.492,
+   "n": 324,
+   "events": 278,
+   "countries": 14,
+   "r2": 0.384,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": 0.004,
-     "se": 0.007,
-     "ci_lo": -0.009,
-     "ci_hi": 0.017,
-     "p": 0.5541
+     "beta_per_sd": 0.002,
+     "se": 0.004,
+     "ci_lo": -0.006,
+     "ci_hi": 0.01,
+     "p": 0.6076
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": 0.0,
-     "se": 0.006,
-     "ci_lo": -0.011,
-     "ci_hi": 0.011,
-     "p": 0.9678
+     "beta_per_sd": 0.004,
+     "se": 0.002,
+     "ci_lo": -0.0,
+     "ci_hi": 0.008,
+     "p": 0.0741
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": 0.004,
-     "se": 0.008,
-     "ci_lo": -0.01,
-     "ci_hi": 0.019,
-     "p": 0.5609
+     "beta_per_sd": 0.011,
+     "se": 0.006,
+     "ci_lo": 0.0,
+     "ci_hi": 0.022,
+     "p": 0.0451
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": 0.013,
-     "se": 0.007,
-     "ci_lo": -0.001,
-     "ci_hi": 0.027,
-     "p": 0.0668
+     "beta_per_sd": 0.012,
+     "se": 0.005,
+     "ci_lo": 0.003,
+     "ci_hi": 0.021,
+     "p": 0.0115
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
      "beta_per_sd": 0.001,
-     "se": 0.004,
-     "ci_lo": -0.007,
-     "ci_hi": 0.01,
-     "p": 0.7365
+     "se": 0.003,
+     "ci_lo": -0.004,
+     "ci_hi": 0.006,
+     "p": 0.7482
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": 0.001,
-     "se": 0.004,
-     "ci_lo": -0.006,
-     "ci_hi": 0.008,
-     "p": 0.7649
+     "beta_per_sd": 0.002,
+     "se": 0.002,
+     "ci_lo": -0.003,
+     "ci_hi": 0.006,
+     "p": 0.5391
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": -0.006,
-     "se": 0.004,
-     "ci_lo": -0.014,
-     "ci_hi": 0.002,
-     "p": 0.1142
+     "beta_per_sd": -0.001,
+     "se": 0.003,
+     "ci_lo": -0.006,
+     "ci_hi": 0.004,
+     "p": 0.7836
     }
    },
    "outcome": "share aged 20-34",
    "group": null
   },
   "female_share": {
-   "n": 185,
-   "events": 126,
-   "countries": 14,
-   "r2": 0.909,
+   "n": 455,
+   "events": 389,
+   "countries": 18,
+   "r2": 0.911,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": -0.003,
-     "se": 0.006,
-     "ci_lo": -0.015,
-     "ci_hi": 0.009,
-     "p": 0.5948
+     "beta_per_sd": 0.006,
+     "se": 0.003,
+     "ci_lo": -0.0,
+     "ci_hi": 0.011,
+     "p": 0.0553
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": 0.008,
-     "se": 0.004,
-     "ci_lo": -0.0,
-     "ci_hi": 0.016,
-     "p": 0.0583
+     "beta_per_sd": -0.001,
+     "se": 0.002,
+     "ci_lo": -0.005,
+     "ci_hi": 0.004,
+     "p": 0.7558
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": 0.0,
-     "se": 0.007,
-     "ci_lo": -0.012,
-     "ci_hi": 0.013,
-     "p": 0.9516
+     "beta_per_sd": -0.005,
+     "se": 0.003,
+     "ci_lo": -0.011,
+     "ci_hi": 0.002,
+     "p": 0.1535
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": -0.016,
-     "se": 0.007,
-     "ci_lo": -0.028,
-     "ci_hi": -0.003,
-     "p": 0.0175
+     "beta_per_sd": -0.01,
+     "se": 0.004,
+     "ci_lo": -0.018,
+     "ci_hi": -0.002,
+     "p": 0.0093
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": -0.012,
-     "se": 0.005,
-     "ci_lo": -0.021,
-     "ci_hi": -0.003,
-     "p": 0.0068
+     "beta_per_sd": -0.007,
+     "se": 0.003,
+     "ci_lo": -0.012,
+     "ci_hi": -0.001,
+     "p": 0.0216
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": -0.001,
-     "se": 0.006,
-     "ci_lo": -0.013,
-     "ci_hi": 0.011,
-     "p": 0.8471
+     "beta_per_sd": 0.001,
+     "se": 0.004,
+     "ci_lo": -0.007,
+     "ci_hi": 0.009,
+     "p": 0.8068
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": 0.019,
-     "se": 0.006,
-     "ci_lo": 0.008,
-     "ci_hi": 0.031,
-     "p": 0.0013
+     "beta_per_sd": 0.008,
+     "se": 0.004,
+     "ci_lo": 0.001,
+     "ci_hi": 0.015,
+     "p": 0.0274
     }
    },
    "outcome": "female share",
    "group": null
   },
   "median_min": {
-   "n": 185,
-   "events": 126,
-   "countries": 14,
-   "r2": 0.542,
+   "n": 455,
+   "events": 389,
+   "countries": 18,
+   "r2": 0.48,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": -0.1,
-     "se": 0.214,
-     "ci_lo": -0.518,
-     "ci_hi": 0.319,
-     "p": 0.6408
+     "beta_per_sd": -0.111,
+     "se": 0.108,
+     "ci_lo": -0.322,
+     "ci_hi": 0.099,
+     "p": 0.3003
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.104,
-     "se": 0.25,
-     "ci_lo": -0.594,
-     "ci_hi": 0.386,
-     "p": 0.6782
+     "beta_per_sd": 0.075,
+     "se": 0.08,
+     "ci_lo": -0.081,
+     "ci_hi": 0.231,
+     "p": 0.3434
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": -0.198,
-     "se": 0.246,
-     "ci_lo": -0.68,
-     "ci_hi": 0.283,
-     "p": 0.42
+     "beta_per_sd": -0.244,
+     "se": 0.132,
+     "ci_lo": -0.503,
+     "ci_hi": 0.016,
+     "p": 0.0655
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": -0.185,
-     "se": 0.262,
-     "ci_lo": -0.699,
-     "ci_hi": 0.329,
-     "p": 0.4813
+     "beta_per_sd": -0.381,
+     "se": 0.138,
+     "ci_lo": -0.651,
+     "ci_hi": -0.112,
+     "p": 0.0056
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": -0.152,
-     "se": 0.246,
-     "ci_lo": -0.635,
-     "ci_hi": 0.331,
-     "p": 0.5369
+     "beta_per_sd": -0.037,
+     "se": 0.121,
+     "ci_lo": -0.275,
+     "ci_hi": 0.2,
+     "p": 0.7585
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": 0.141,
-     "se": 0.226,
-     "ci_lo": -0.302,
-     "ci_hi": 0.584,
-     "p": 0.5331
+     "beta_per_sd": 0.17,
+     "se": 0.139,
+     "ci_lo": -0.102,
+     "ci_hi": 0.442,
+     "p": 0.2199
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": 0.379,
-     "se": 0.297,
-     "ci_lo": -0.202,
-     "ci_hi": 0.96,
-     "p": 0.2011
+     "beta_per_sd": 0.284,
+     "se": 0.157,
+     "ci_lo": -0.024,
+     "ci_hi": 0.592,
+     "p": 0.0708
     }
    },
    "outcome": "median finish time (min)",
    "group": null
   },
   "temperature_c": {
-   "n": 108,
-   "events": 85,
-   "countries": 13,
-   "r2": 0.693,
+   "n": 455,
+   "events": 389,
+   "countries": 18,
+   "r2": 0.608,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": 0.896,
-     "se": 0.717,
-     "ci_lo": -0.51,
-     "ci_hi": 2.303,
-     "p": 0.2115
+     "beta_per_sd": 0.15,
+     "se": 0.342,
+     "ci_lo": -0.519,
+     "ci_hi": 0.82,
+     "p": 0.6604
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.05,
-     "se": 1.006,
-     "ci_lo": -2.022,
-     "ci_hi": 1.922,
-     "p": 0.9602
+     "beta_per_sd": -0.101,
+     "se": 0.339,
+     "ci_lo": -0.765,
+     "ci_hi": 0.562,
+     "p": 0.7645
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": 0.845,
-     "se": 0.733,
-     "ci_lo": -0.591,
-     "ci_hi": 2.281,
-     "p": 0.2488
+     "beta_per_sd": 0.1,
+     "se": 0.331,
+     "ci_lo": -0.549,
+     "ci_hi": 0.75,
+     "p": 0.7621
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": -1.233,
-     "se": 0.895,
-     "ci_lo": -2.987,
-     "ci_hi": 0.521,
-     "p": 0.1684
+     "beta_per_sd": 0.183,
+     "se": 0.327,
+     "ci_lo": -0.458,
+     "ci_hi": 0.824,
+     "p": 0.5756
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": 0.582,
-     "se": 0.709,
-     "ci_lo": -0.809,
-     "ci_hi": 1.972,
-     "p": 0.4123
+     "beta_per_sd": -0.42,
+     "se": 0.292,
+     "ci_lo": -0.993,
+     "ci_hi": 0.154,
+     "p": 0.1513
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": -0.367,
-     "se": 0.932,
-     "ci_lo": -2.193,
-     "ci_hi": 1.459,
-     "p": 0.6937
+     "beta_per_sd": -0.105,
+     "se": 0.322,
+     "ci_lo": -0.736,
+     "ci_hi": 0.527,
+     "p": 0.7452
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": -0.25,
-     "se": 0.966,
-     "ci_lo": -2.144,
-     "ci_hi": 1.643,
-     "p": 0.7954
+     "beta_per_sd": 0.156,
+     "se": 0.295,
+     "ci_lo": -0.422,
+     "ci_hi": 0.734,
+     "p": 0.5978
     }
    },
    "outcome": "temperature (placebo)",
    "group": null
   },
   "log_finishers_event": {
-   "n": 126,
-   "events": 126,
-   "countries": 14,
-   "r2": 0.497,
+   "n": 389,
+   "events": 389,
+   "countries": 18,
+   "r2": 0.485,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": 0.085,
-     "se": 0.105,
-     "ci_lo": -0.122,
-     "ci_hi": 0.291,
-     "p": 0.4217
+     "beta_per_sd": 0.071,
+     "se": 0.048,
+     "ci_lo": -0.023,
+     "ci_hi": 0.165,
+     "p": 0.1397
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.034,
-     "se": 0.086,
-     "ci_lo": -0.203,
-     "ci_hi": 0.135,
-     "p": 0.694
+     "beta_per_sd": -0.036,
+     "se": 0.043,
+     "ci_lo": -0.119,
+     "ci_hi": 0.048,
+     "p": 0.4007
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": -0.02,
-     "se": 0.107,
-     "ci_lo": -0.229,
-     "ci_hi": 0.189,
-     "p": 0.8518
+     "beta_per_sd": 0.056,
+     "se": 0.054,
+     "ci_lo": -0.05,
+     "ci_hi": 0.162,
+     "p": 0.2993
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": 0.086,
-     "se": 0.104,
-     "ci_lo": -0.118,
-     "ci_hi": 0.291,
-     "p": 0.4088
+     "beta_per_sd": 0.122,
+     "se": 0.057,
+     "ci_lo": 0.011,
+     "ci_hi": 0.232,
+     "p": 0.0317
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": -0.156,
-     "se": 0.081,
-     "ci_lo": -0.315,
-     "ci_hi": 0.003,
-     "p": 0.0551
+     "beta_per_sd": -0.123,
+     "se": 0.04,
+     "ci_lo": -0.201,
+     "ci_hi": -0.045,
+     "p": 0.0021
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": 0.025,
-     "se": 0.176,
-     "ci_lo": -0.32,
-     "ci_hi": 0.37,
-     "p": 0.8849
+     "beta_per_sd": -0.02,
+     "se": 0.076,
+     "ci_lo": -0.17,
+     "ci_hi": 0.129,
+     "p": 0.7908
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": -0.094,
-     "se": 0.11,
-     "ci_lo": -0.309,
-     "ci_hi": 0.122,
-     "p": 0.3955
+     "beta_per_sd": -0.062,
+     "se": 0.045,
+     "ci_lo": -0.149,
+     "ci_hi": 0.025,
+     "p": 0.165
     }
    },
    "outcome": "log finishers",
    "group": "event-average"
   },
   "share_35_49_event": {
-   "n": 108,
-   "events": 108,
-   "countries": 14,
-   "r2": 0.691,
+   "n": 339,
+   "events": 339,
+   "countries": 17,
+   "r2": 0.657,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": -0.006,
-     "se": 0.007,
-     "ci_lo": -0.02,
-     "ci_hi": 0.008,
-     "p": 0.4074
+     "beta_per_sd": -0.007,
+     "se": 0.003,
+     "ci_lo": -0.013,
+     "ci_hi": -0.002,
+     "p": 0.0109
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.012,
-     "se": 0.011,
-     "ci_lo": -0.033,
-     "ci_hi": 0.009,
-     "p": 0.2562
+     "beta_per_sd": -0.007,
+     "se": 0.002,
+     "ci_lo": -0.012,
+     "ci_hi": -0.002,
+     "p": 0.0032
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
      "beta_per_sd": 0.007,
-     "se": 0.008,
-     "ci_lo": -0.009,
-     "ci_hi": 0.023,
-     "p": 0.4006
+     "se": 0.003,
+     "ci_lo": 0.002,
+     "ci_hi": 0.013,
+     "p": 0.0136
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": 0.014,
-     "se": 0.007,
-     "ci_lo": 0.001,
-     "ci_hi": 0.027,
-     "p": 0.0331
+     "beta_per_sd": 0.009,
+     "se": 0.004,
+     "ci_lo": 0.002,
+     "ci_hi": 0.016,
+     "p": 0.0127
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": 0.006,
-     "se": 0.005,
-     "ci_lo": -0.005,
-     "ci_hi": 0.016,
-     "p": 0.2873
+     "beta_per_sd": 0.004,
+     "se": 0.003,
+     "ci_lo": -0.002,
+     "ci_hi": 0.009,
+     "p": 0.1735
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": 0.011,
-     "se": 0.007,
-     "ci_lo": -0.004,
-     "ci_hi": 0.025,
-     "p": 0.1531
+     "beta_per_sd": 0.005,
+     "se": 0.003,
+     "ci_lo": -0.001,
+     "ci_hi": 0.011,
+     "p": 0.0734
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": -0.013,
-     "se": 0.006,
-     "ci_lo": -0.023,
-     "ci_hi": -0.002,
-     "p": 0.0242
+     "beta_per_sd": -0.002,
+     "se": 0.003,
+     "ci_lo": -0.007,
+     "ci_hi": 0.003,
+     "p": 0.4441
     }
    },
    "outcome": "share aged 35-49",
    "group": "event-average"
   },
   "share_20_34_event": {
-   "n": 93,
-   "events": 93,
-   "countries": 11,
-   "r2": 0.541,
+   "n": 278,
+   "events": 278,
+   "countries": 14,
+   "r2": 0.387,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": 0.0,
-     "se": 0.008,
-     "ci_lo": -0.016,
-     "ci_hi": 0.017,
-     "p": 0.9904
+     "beta_per_sd": 0.002,
+     "se": 0.004,
+     "ci_lo": -0.006,
+     "ci_hi": 0.01,
+     "p": 0.6733
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.002,
-     "se": 0.005,
-     "ci_lo": -0.013,
+     "beta_per_sd": 0.003,
+     "se": 0.003,
+     "ci_lo": -0.003,
      "ci_hi": 0.008,
-     "p": 0.6694
+     "p": 0.3204
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": 0.011,
-     "se": 0.009,
-     "ci_lo": -0.006,
-     "ci_hi": 0.028,
-     "p": 0.2147
+     "beta_per_sd": 0.013,
+     "se": 0.006,
+     "ci_lo": 0.001,
+     "ci_hi": 0.025,
+     "p": 0.0269
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
      "beta_per_sd": 0.013,
-     "se": 0.008,
-     "ci_lo": -0.002,
-     "ci_hi": 0.028,
-     "p": 0.0966
+     "se": 0.005,
+     "ci_lo": 0.003,
+     "ci_hi": 0.022,
+     "p": 0.0108
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": 0.006,
-     "se": 0.006,
-     "ci_lo": -0.005,
-     "ci_hi": 0.017,
-     "p": 0.3086
+     "beta_per_sd": 0.003,
+     "se": 0.003,
+     "ci_lo": -0.003,
+     "ci_hi": 0.008,
+     "p": 0.3536
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
      "beta_per_sd": 0.001,
-     "se": 0.005,
-     "ci_lo": -0.01,
-     "ci_hi": 0.011,
-     "p": 0.9108
+     "se": 0.003,
+     "ci_lo": -0.004,
+     "ci_hi": 0.007,
+     "p": 0.6937
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": -0.01,
-     "se": 0.006,
-     "ci_lo": -0.021,
-     "ci_hi": 0.001,
-     "p": 0.0866
+     "beta_per_sd": -0.002,
+     "se": 0.003,
+     "ci_lo": -0.007,
+     "ci_hi": 0.004,
+     "p": 0.544
     }
    },
    "outcome": "share aged 20-34",
    "group": "event-average"
   },
   "female_share_event": {
-   "n": 126,
-   "events": 126,
-   "countries": 14,
-   "r2": 0.923,
+   "n": 389,
+   "events": 389,
+   "countries": 18,
+   "r2": 0.918,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": -0.003,
-     "se": 0.006,
-     "ci_lo": -0.016,
-     "ci_hi": 0.01,
-     "p": 0.6482
+     "beta_per_sd": 0.006,
+     "se": 0.003,
+     "ci_lo": -0.0,
+     "ci_hi": 0.011,
+     "p": 0.058
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": 0.004,
-     "se": 0.005,
-     "ci_lo": -0.006,
-     "ci_hi": 0.014,
-     "p": 0.4246
+     "beta_per_sd": -0.0,
+     "se": 0.002,
+     "ci_lo": -0.005,
+     "ci_hi": 0.004,
+     "p": 0.8334
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": -0.002,
-     "se": 0.007,
-     "ci_lo": -0.016,
-     "ci_hi": 0.012,
-     "p": 0.7391
+     "beta_per_sd": -0.005,
+     "se": 0.003,
+     "ci_lo": -0.012,
+     "ci_hi": 0.001,
+     "p": 0.0986
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": -0.014,
-     "se": 0.008,
-     "ci_lo": -0.03,
-     "ci_hi": 0.003,
-     "p": 0.1088
+     "beta_per_sd": -0.01,
+     "se": 0.004,
+     "ci_lo": -0.019,
+     "ci_hi": -0.001,
+     "p": 0.0255
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": -0.013,
-     "se": 0.006,
-     "ci_lo": -0.024,
+     "beta_per_sd": -0.007,
+     "se": 0.003,
+     "ci_lo": -0.013,
      "ci_hi": -0.001,
-     "p": 0.0263
+     "p": 0.0308
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": -0.003,
-     "se": 0.009,
-     "ci_lo": -0.02,
-     "ci_hi": 0.014,
-     "p": 0.7195
+     "beta_per_sd": 0.001,
+     "se": 0.004,
+     "ci_lo": -0.008,
+     "ci_hi": 0.009,
+     "p": 0.8664
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": 0.022,
-     "se": 0.008,
-     "ci_lo": 0.007,
-     "ci_hi": 0.037,
-     "p": 0.0043
+     "beta_per_sd": 0.009,
+     "se": 0.004,
+     "ci_lo": 0.002,
+     "ci_hi": 0.017,
+     "p": 0.0127
     }
    },
    "outcome": "female share",
    "group": "event-average"
   },
   "median_min_event": {
-   "n": 126,
-   "events": 126,
-   "countries": 14,
-   "r2": 0.597,
+   "n": 389,
+   "events": 389,
+   "countries": 18,
+   "r2": 0.496,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": -0.026,
-     "se": 0.309,
-     "ci_lo": -0.632,
-     "ci_hi": 0.581,
-     "p": 0.9341
+     "beta_per_sd": -0.103,
+     "se": 0.122,
+     "ci_lo": -0.341,
+     "ci_hi": 0.135,
+     "p": 0.3965
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.034,
-     "se": 0.31,
-     "ci_lo": -0.642,
-     "ci_hi": 0.573,
-     "p": 0.9115
+     "beta_per_sd": 0.116,
+     "se": 0.091,
+     "ci_lo": -0.061,
+     "ci_hi": 0.294,
+     "p": 0.2
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": -0.42,
-     "se": 0.328,
-     "ci_lo": -1.064,
-     "ci_hi": 0.223,
-     "p": 0.2004
+     "beta_per_sd": -0.314,
+     "se": 0.145,
+     "ci_lo": -0.597,
+     "ci_hi": -0.03,
+     "p": 0.03
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": -0.174,
-     "se": 0.349,
-     "ci_lo": -0.858,
-     "ci_hi": 0.509,
-     "p": 0.6167
+     "beta_per_sd": -0.389,
+     "se": 0.15,
+     "ci_lo": -0.683,
+     "ci_hi": -0.094,
+     "p": 0.0096
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": -0.242,
-     "se": 0.345,
-     "ci_lo": -0.918,
-     "ci_hi": 0.434,
-     "p": 0.4823
+     "beta_per_sd": -0.06,
+     "se": 0.137,
+     "ci_lo": -0.329,
+     "ci_hi": 0.208,
+     "p": 0.6601
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": 0.201,
-     "se": 0.356,
-     "ci_lo": -0.496,
-     "ci_hi": 0.899,
-     "p": 0.5717
+     "beta_per_sd": 0.156,
+     "se": 0.155,
+     "ci_lo": -0.149,
+     "ci_hi": 0.46,
+     "p": 0.3169
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": 0.248,
-     "se": 0.407,
-     "ci_lo": -0.55,
-     "ci_hi": 1.046,
-     "p": 0.5423
+     "beta_per_sd": 0.311,
+     "se": 0.178,
+     "ci_lo": -0.038,
+     "ci_hi": 0.659,
+     "p": 0.0807
     }
    },
    "outcome": "median finish time (min)",
    "group": "event-average"
   },
   "temperature_c_event": {
-   "n": 85,
-   "events": 85,
-   "countries": 13,
-   "r2": 0.749,
+   "n": 389,
+   "events": 389,
+   "countries": 18,
+   "r2": 0.63,
    "terms": {
     "cafe_1000": {
      "label": "cafes within 1 km",
-     "beta_per_sd": 0.364,
-     "se": 0.836,
-     "ci_lo": -1.275,
-     "ci_hi": 2.003,
-     "p": 0.6632
+     "beta_per_sd": 0.274,
+     "se": 0.328,
+     "ci_lo": -0.369,
+     "ci_hi": 0.917,
+     "p": 0.4034
     },
     "parking_1000": {
      "label": "car parks within 1 km",
-     "beta_per_sd": -0.466,
-     "se": 1.069,
-     "ci_lo": -2.562,
-     "ci_hi": 1.629,
-     "p": 0.6626
+     "beta_per_sd": -0.406,
+     "se": 0.238,
+     "ci_lo": -0.873,
+     "ci_hi": 0.06,
+     "p": 0.0877
     },
     "transit_1000": {
      "label": "bus/rail stops within 1 km",
-     "beta_per_sd": 0.607,
-     "se": 0.741,
-     "ci_lo": -0.845,
-     "ci_hi": 2.059,
-     "p": 0.4127
+     "beta_per_sd": 0.205,
+     "se": 0.334,
+     "ci_lo": -0.45,
+     "ci_hi": 0.86,
+     "p": 0.5389
     },
     "park_1000": {
      "label": "parks/playgrounds within 1 km",
-     "beta_per_sd": -0.481,
-     "se": 0.836,
-     "ci_lo": -2.12,
-     "ci_hi": 1.158,
-     "p": 0.565
+     "beta_per_sd": 0.353,
+     "se": 0.331,
+     "ci_lo": -0.296,
+     "ci_hi": 1.002,
+     "p": 0.2861
     },
     "cafe_nearest": {
      "label": "distance to nearest cafe (m)",
-     "beta_per_sd": 0.155,
-     "se": 0.768,
-     "ci_lo": -1.351,
-     "ci_hi": 1.661,
-     "p": 0.8405
+     "beta_per_sd": -0.509,
+     "se": 0.308,
+     "ci_lo": -1.113,
+     "ci_hi": 0.095,
+     "p": 0.0989
     },
     "parking_nearest": {
      "label": "distance to nearest car park (m)",
-     "beta_per_sd": -0.737,
-     "se": 1.098,
-     "ci_lo": -2.888,
-     "ci_hi": 1.415,
-     "p": 0.502
+     "beta_per_sd": -0.079,
+     "se": 0.361,
+     "ci_lo": -0.787,
+     "ci_hi": 0.63,
+     "p": 0.828
     },
     "transit_nearest": {
      "label": "distance to nearest bus/rail stop (m)",
-     "beta_per_sd": 0.403,
-     "se": 0.945,
-     "ci_lo": -1.449,
-     "ci_hi": 2.255,
-     "p": 0.6696
+     "beta_per_sd": 0.36,
+     "se": 0.303,
+     "ci_lo": -0.234,
+     "ci_hi": 0.954,
+     "p": 0.2353
     }
    },
    "outcome": "temperature (placebo)",
@@ -816,265 +816,265 @@
   "log_finishers": {
    "cafe_1000": {
     "label": "cafes within 1 km",
-    "rho": 0.37,
+    "rho": 0.364,
     "p": 0.0,
-    "n": 185
+    "n": 455
    },
    "parking_1000": {
     "label": "car parks within 1 km",
-    "rho": 0.053,
-    "p": 0.4748,
-    "n": 185
+    "rho": 0.081,
+    "p": 0.0844,
+    "n": 455
    },
    "transit_1000": {
     "label": "bus/rail stops within 1 km",
-    "rho": 0.172,
-    "p": 0.0194,
-    "n": 185
+    "rho": 0.263,
+    "p": 0.0,
+    "n": 455
    },
    "park_1000": {
     "label": "parks/playgrounds within 1 km",
-    "rho": 0.006,
-    "p": 0.9368,
-    "n": 185
+    "rho": 0.074,
+    "p": 0.1136,
+    "n": 455
    },
    "cafe_nearest": {
     "label": "distance to nearest cafe (m)",
-    "rho": -0.359,
+    "rho": -0.337,
     "p": 0.0,
-    "n": 185
+    "n": 455
    },
    "parking_nearest": {
     "label": "distance to nearest car park (m)",
-    "rho": 0.022,
-    "p": 0.7703,
-    "n": 185
+    "rho": 0.016,
+    "p": 0.7319,
+    "n": 455
    },
    "transit_nearest": {
     "label": "distance to nearest bus/rail stop (m)",
-    "rho": -0.105,
-    "p": 0.1541,
-    "n": 185
+    "rho": -0.159,
+    "p": 0.0007,
+    "n": 455
    }
   },
   "share_35_49": {
    "cafe_1000": {
     "label": "cafes within 1 km",
-    "rho": -0.133,
-    "p": 0.0925,
-    "n": 161
+    "rho": -0.087,
+    "p": 0.0827,
+    "n": 399
    },
    "parking_1000": {
     "label": "car parks within 1 km",
-    "rho": 0.024,
-    "p": 0.7616,
-    "n": 161
+    "rho": 0.121,
+    "p": 0.0157,
+    "n": 399
    },
    "transit_1000": {
     "label": "bus/rail stops within 1 km",
-    "rho": 0.11,
-    "p": 0.1661,
-    "n": 161
+    "rho": 0.149,
+    "p": 0.0029,
+    "n": 399
    },
    "park_1000": {
     "label": "parks/playgrounds within 1 km",
-    "rho": 0.273,
-    "p": 0.0005,
-    "n": 161
+    "rho": 0.232,
+    "p": 0.0,
+    "n": 399
    },
    "cafe_nearest": {
     "label": "distance to nearest cafe (m)",
-    "rho": 0.139,
-    "p": 0.0791,
-    "n": 161
+    "rho": 0.125,
+    "p": 0.0126,
+    "n": 399
    },
    "parking_nearest": {
     "label": "distance to nearest car park (m)",
-    "rho": 0.195,
-    "p": 0.0134,
-    "n": 161
+    "rho": 0.16,
+    "p": 0.0014,
+    "n": 399
    },
    "transit_nearest": {
     "label": "distance to nearest bus/rail stop (m)",
     "rho": -0.045,
-    "p": 0.5744,
-    "n": 161
+    "p": 0.3733,
+    "n": 399
    }
   },
   "share_20_34": {
    "cafe_1000": {
     "label": "cafes within 1 km",
-    "rho": 0.283,
-    "p": 0.0009,
-    "n": 134
+    "rho": 0.28,
+    "p": 0.0,
+    "n": 324
    },
    "parking_1000": {
     "label": "car parks within 1 km",
-    "rho": 0.286,
-    "p": 0.0008,
-    "n": 134
+    "rho": 0.299,
+    "p": 0.0,
+    "n": 324
    },
    "transit_1000": {
     "label": "bus/rail stops within 1 km",
-    "rho": 0.304,
-    "p": 0.0003,
-    "n": 134
+    "rho": 0.35,
+    "p": 0.0,
+    "n": 324
    },
    "park_1000": {
     "label": "parks/playgrounds within 1 km",
-    "rho": 0.36,
+    "rho": 0.337,
     "p": 0.0,
-    "n": 134
+    "n": 324
    },
    "cafe_nearest": {
     "label": "distance to nearest cafe (m)",
-    "rho": -0.044,
-    "p": 0.6174,
-    "n": 134
+    "rho": -0.091,
+    "p": 0.1011,
+    "n": 324
    },
    "parking_nearest": {
     "label": "distance to nearest car park (m)",
-    "rho": 0.032,
-    "p": 0.7119,
-    "n": 134
+    "rho": 0.059,
+    "p": 0.2931,
+    "n": 324
    },
    "transit_nearest": {
     "label": "distance to nearest bus/rail stop (m)",
-    "rho": -0.148,
-    "p": 0.0881,
-    "n": 134
+    "rho": -0.138,
+    "p": 0.0127,
+    "n": 324
    }
   },
   "female_share": {
    "cafe_1000": {
     "label": "cafes within 1 km",
-    "rho": 0.021,
-    "p": 0.7784,
-    "n": 185
+    "rho": -0.029,
+    "p": 0.541,
+    "n": 455
    },
    "parking_1000": {
     "label": "car parks within 1 km",
-    "rho": -0.175,
-    "p": 0.017,
-    "n": 185
+    "rho": -0.262,
+    "p": 0.0,
+    "n": 455
    },
    "transit_1000": {
     "label": "bus/rail stops within 1 km",
-    "rho": -0.15,
-    "p": 0.0421,
-    "n": 185
+    "rho": -0.193,
+    "p": 0.0,
+    "n": 455
    },
    "park_1000": {
     "label": "parks/playgrounds within 1 km",
-    "rho": -0.264,
-    "p": 0.0003,
-    "n": 185
+    "rho": -0.258,
+    "p": 0.0,
+    "n": 455
    },
    "cafe_nearest": {
     "label": "distance to nearest cafe (m)",
-    "rho": -0.05,
-    "p": 0.5021,
-    "n": 185
+    "rho": 0.003,
+    "p": 0.951,
+    "n": 455
    },
    "parking_nearest": {
     "label": "distance to nearest car park (m)",
-    "rho": -0.249,
-    "p": 0.0006,
-    "n": 185
+    "rho": -0.161,
+    "p": 0.0005,
+    "n": 455
    },
    "transit_nearest": {
     "label": "distance to nearest bus/rail stop (m)",
-    "rho": 0.052,
-    "p": 0.4782,
-    "n": 185
+    "rho": 0.082,
+    "p": 0.0804,
+    "n": 455
    }
   },
   "median_min": {
    "cafe_1000": {
     "label": "cafes within 1 km",
-    "rho": -0.321,
+    "rho": -0.297,
     "p": 0.0,
-    "n": 185
+    "n": 455
    },
    "parking_1000": {
     "label": "car parks within 1 km",
-    "rho": -0.38,
+    "rho": -0.342,
     "p": 0.0,
-    "n": 185
+    "n": 455
    },
    "transit_1000": {
     "label": "bus/rail stops within 1 km",
-    "rho": -0.29,
-    "p": 0.0001,
-    "n": 185
+    "rho": -0.332,
+    "p": 0.0,
+    "n": 455
    },
    "park_1000": {
     "label": "parks/playgrounds within 1 km",
-    "rho": -0.182,
-    "p": 0.0134,
-    "n": 185
+    "rho": -0.233,
+    "p": 0.0,
+    "n": 455
    },
    "cafe_nearest": {
     "label": "distance to nearest cafe (m)",
-    "rho": 0.228,
-    "p": 0.0018,
-    "n": 185
+    "rho": 0.21,
+    "p": 0.0,
+    "n": 455
    },
    "parking_nearest": {
     "label": "distance to nearest car park (m)",
-    "rho": -0.107,
-    "p": 0.1485,
-    "n": 185
+    "rho": -0.069,
+    "p": 0.1416,
+    "n": 455
    },
    "transit_nearest": {
     "label": "distance to nearest bus/rail stop (m)",
-    "rho": 0.186,
-    "p": 0.0111,
-    "n": 185
+    "rho": 0.191,
+    "p": 0.0,
+    "n": 455
    }
   },
   "temperature_c": {
    "cafe_1000": {
     "label": "cafes within 1 km",
-    "rho": 0.041,
-    "p": 0.6752,
-    "n": 108
+    "rho": 0.034,
+    "p": 0.4708,
+    "n": 455
    },
    "parking_1000": {
     "label": "car parks within 1 km",
-    "rho": -0.092,
-    "p": 0.3423,
-    "n": 108
+    "rho": -0.115,
+    "p": 0.0138,
+    "n": 455
    },
    "transit_1000": {
     "label": "bus/rail stops within 1 km",
-    "rho": 0.032,
-    "p": 0.7386,
-    "n": 108
+    "rho": -0.036,
+    "p": 0.4428,
+    "n": 455
    },
    "park_1000": {
     "label": "parks/playgrounds within 1 km",
-    "rho": -0.011,
-    "p": 0.9077,
-    "n": 108
+    "rho": -0.015,
+    "p": 0.7491,
+    "n": 455
    },
    "cafe_nearest": {
     "label": "distance to nearest cafe (m)",
-    "rho": -0.017,
-    "p": 0.8594,
-    "n": 108
+    "rho": 0.003,
+    "p": 0.9492,
+    "n": 455
    },
    "parking_nearest": {
     "label": "distance to nearest car park (m)",
-    "rho": -0.101,
-    "p": 0.2988,
-    "n": 108
+    "rho": -0.069,
+    "p": 0.1442,
+    "n": 455
    },
    "transit_nearest": {
     "label": "distance to nearest bus/rail stop (m)",
-    "rho": 0.071,
-    "p": 0.4641,
-    "n": 108
+    "rho": 0.062,
+    "p": 0.189,
+    "n": 455
    }
   }
  },
