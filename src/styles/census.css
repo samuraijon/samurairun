@@ -135,84 +135,18 @@
   margin-top: 30px;
 }
 
-/* The first cell is a button: it opens the spread of captured Saturdays. */
-.census-stat-toggle {
-  display: block;
-  margin: 0;
-  background: transparent;
-  font: inherit;
-  color: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-
-.census-stat-toggle:hover strong,
-.census-stat-toggle:focus-visible strong {
-  color: var(--accent);
-}
-
-.census-stat-toggle span::after {
-  content: " ⌄";
-  color: var(--muted);
-}
-
-.census-stat-toggle[aria-expanded="true"] span::after {
-  content: " ⌃";
-}
-
-.census-stats > div,
-.census-stats > .census-stat-toggle {
+.census-stats > div {
   padding: 13px 14px;
   border-right: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
 
-.census-stats > :nth-child(3n) {
+.census-stats > div:nth-child(3n) {
   border-right: 0;
 }
 
-.census-stats > :nth-last-child(-n + 3) {
+.census-stats > div:nth-last-child(-n + 3) {
   border-bottom: 0;
-}
-
-.census-stat-panel {
-  margin-top: 10px;
-  padding: 12px 14px;
-  border: 1px solid var(--line);
-  background: var(--white);
-  font-size: 12px;
-  color: var(--ink-soft);
-}
-
-.census-stat-panel p {
-  margin: 0 0 8px;
-  max-width: 68ch;
-}
-
-.census-stat-panel p:last-child {
-  margin: 8px 0 0;
-  color: var(--muted);
-}
-
-.census-stat-panel__rows {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 8px;
-  font-family: var(--mono);
-  font-size: 11px;
-}
-
-.census-stat-panel__rows span {
-  display: flex;
-  gap: 6px;
-  align-items: baseline;
-  padding: 2px 8px;
-  border: 1px solid var(--line);
-}
-
-.census-stat-panel__rows i {
-  font-style: normal;
-  color: var(--muted);
 }
 
 .census-stats strong {
@@ -1210,8 +1144,7 @@
   }
 
   .census-stats > div,
-  .census-stats > .census-stat-toggle,
-  .census-stats > :nth-child(3n) {
+  .census-stats > div:nth-child(3n) {
     border-right: 0;
     border-bottom: 1px solid var(--line);
   }

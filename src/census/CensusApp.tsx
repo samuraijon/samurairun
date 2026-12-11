@@ -3432,23 +3432,21 @@ export function Paper({
 }) {
   const c = figures.coverage.totals;
   const [pair, setPair] = useState({ a: "median_min", b: "temperature_c" });
-  const [spreadOpen, setSpreadOpen] = useState(false);
-  // How many usable Saturdays each captured location gave, so the 398 block can
-  // say "345 gave one, 45 gave two" instead of printing the whole list.
+  // Saturdays per captured event, for the coverage paragraph.
   const spread = useMemo(() => {
     const buckets = new Map<number, number>();
     for (const event of events) {
       if (event.weeks > 0) buckets.set(event.weeks, (buckets.get(event.weeks) ?? 0) + 1);
     }
-    const rows = [...buckets.entries()].sort((a, b) => a[0] - b[0]);
-    const captured = rows.reduce((sum, [, n]) => sum + n, 0);
-    return { rows, captured, none: Math.max(0, c.events_frame - captured) };
-  }, [events, c.events_frame]);
+    return { rows: [...buckets.entries()].sort((a, b) => a[0] - b[0]) };
+  }, [events]);
   const word = (n: number) => ["", "one", "two", "three", "four", "five", "six", "seven"][n] ?? String(n);
-  const spreadParts = spread.rows.map(([count, n]) => `${int(n)} with ${word(count)}`);
-  const spreadSentence = `${int(spread.captured)} captured locations: ${
-    spreadParts.length > 1 ? `${spreadParts.slice(0, -1).join(", ")} and ${spreadParts[spreadParts.length - 1]}` : spreadParts[0] ?? "none"
-  }.`;
+  const manyWeeks = spread.rows.filter(([count]) => count > 1);
+  const multiText = manyWeeks
+    .map(([count, n], index) =>
+      `${index > 0 ? (index === manyWeeks.length - 1 ? " and " : ", ") : ""}${int(n)} hold ${word(count)}`,
+    )
+    .join("");
   const countries = Object.keys(c.weeks_by_country).length;
   const rowsPerWeek = c.event_weeks ? c.rows / c.event_weeks : 0;
   const multi = figures.environment.multi_week_events;
@@ -3541,36 +3539,14 @@ export function Paper({
             a free, volunteer-run activity should release its results as open, de-identified data.
           </p>
           <div className="census-stats">
-            <button
-              type="button"
-              className="census-stat-toggle"
-              aria-expanded={spreadOpen}
-              aria-controls="capture-spread"
-              onClick={() => setSpreadOpen((open) => !open)}
-            >
-              <strong>{int(c.events_with_captures)}</strong>
-              <span>of {int(c.events_frame)} events captured · {spreadOpen ? "hide the spread" : "how many Saturdays"}</span>
-            </button>
+            <div><strong>{int(c.events_with_captures)}</strong><span>events with a capture, of {int(c.events_frame)} in the frame</span></div>
             <div><strong>{int(c.event_weeks)}</strong><span>usable event-weeks</span></div>
             <div><strong>{int(c.rows)}</strong><span>de-identified finishers</span></div>
             <div><strong>{countries}</strong><span>countries represented</span></div>
             <div><strong>{pct(c.share_of_possible, 2)}</strong><span>of possible event-weeks</span></div>
             <div><strong>{int(c.weather_joined)}</strong><span>weather-joined weeks</span></div>
           </div>
-          {spreadOpen ? (
-            <div className="census-stat-panel" id="capture-spread">
-              <p>{spreadSentence}</p>
-              <div className="census-stat-panel__rows">
-                {spread.rows.map(([count, n]) => (
-                  <span key={count}>
-                    <i>{count === 1 ? "1 Saturday" : `${count} Saturdays`}</i>
-                    <b>{int(n)}</b>
-                  </span>
-                ))}
-              </div>
-              <p>{int(spread.none)} events in the frame have no usable capture.</p>
-            </div>
-          ) : null}
+
         </div>
       </header>
 
@@ -3636,8 +3612,8 @@ export function Paper({
           <p>
             The archive preserves a thin and uneven slice of Parkrun. It supports description of
             fields, times and capture selection, but it does not yet separate a weather effect from
-            the event and the week. Two of the four hypotheses were supported, and the prediction
-            hypothesis only weakly. The limit is coverage, not modelling. The case for release does
+            the event and the week. Two of the five hypotheses were supported, the prediction one
+            only weakly, and the place hypothesis could not be tested on income. The limit is coverage, not modelling. The case for release does
             not depend on the weather result: the table is useful as it stands, and it belongs to the
             people who produce it.
           </p>
@@ -3803,7 +3779,7 @@ export function Paper({
             <li>to test whether the panel can identify a within-event weather effect;</li>
             <li>to benchmark a grouped predictive model and publish it as an interactive panel.</li>
           </ol>
-          <p>Four hypotheses follow from the gap and the objectives.</p>
+          <p>Five hypotheses follow from the gap and the objectives.</p>
           <ol
             className="census-objectives"
             style={{ "--sub": "1.4", "--start": "6" } as React.CSSProperties}
@@ -3823,6 +3799,12 @@ export function Paper({
             <li>
               <strong>Prediction.</strong> A grouped linear model predicts a weekly median better
               than the training mean, but by less than 10%, and a tree model does not beat it.
+            </li>
+            <li>
+              <strong>Place gradient.</strong> Field size does not vary with the social make-up of
+              the area around the start: Parkrun draws from every kind of place. The archive holds
+              no income measure for almost every event, so the test is limited to age, household
+              and sex shares.
             </li>
           </ol>
         </Sub>
@@ -4148,9 +4130,8 @@ export function Paper({
             captured events,{" "}
             {
               int(c.events_with_captures - figures.repeats.events_with_multiple_weeks)
-            }{" "}
-            hold a single usable week and {int(figures.repeats.events_with_multiple_weeks)} hold two
-            or more; no event holds more than five. A bar chart of that count would be one tall bar
+            }{" "            }
+            hold a single usable week; {multiText}. A bar chart of that count would be one tall bar
             and a short tail, so the count stays in the text. The median captured week holds{" "}
             {int(c.median_week_rows)} finishers and the mean is {one(rowsPerWeek, 1)}. The largest
             event supplies {pct(c.top_event_share)} of all rows.
@@ -4923,7 +4904,8 @@ export function Paper({
 
         <Sub id="disc-hypotheses" number="4.6" title="The hypotheses, and what their outcomes mean">
           <p>
-            The four hypotheses were written before the analysis. Their outcomes belong here, not in
+            The first four hypotheses were written before the analysis, and the fifth was added when
+            the census join made the question testable. Their outcomes belong here, not in
             Results, because a verdict is an interpretation of a measurement. Each paragraph gives
             the measured value, the verdict, and what the verdict does and does not license.
           </p>
@@ -4959,6 +4941,19 @@ export function Paper({
             mean, and a tree model is worse than a line. The panel carries a little signal, so treat
             the benchmark as a check on data quality, not as evidence that Parkrun finishing times
             are predictable from the weather.
+          </p>
+          <p>
+            <strong>The fifth hypothesis, that a field does not vary with the social make-up of the
+            place, is only partly testable, and where it can be tested it fails.</strong> The archive
+            carries no income, occupation or deprivation value for 303 of the 305 census-joined
+            events, so the income question stays open. The age, household and sex shares give a
+            small but present gradient: field size falls by about 27 runners for every ten years of
+            local median age (ρ {rho("finishers", "area_median_age")} over{" "}
+            {int(corr("finishers", "area_median_age").n)} weeks), while the share aged 65 and over,
+            the share aged 0 to 17 and the share of women do not clear the test (q 0.27, 0.37 and
+            0.42). Local population is the clearest term (ρ{" "}
+            {rho("finishers", "area_population_log")}, q 0.006). The archive therefore shows a
+            small place gradient, not equality, and it cannot yet speak to income.
           </p>
         </Sub>
 
@@ -5096,8 +5091,8 @@ export function Paper({
           its prediction.
         </p>
         <p>
-          Two of the four hypotheses held, and the prediction hypothesis only weakly. That is a
-          modest result, and the paper says so. The value is in the boundary: a secondary analysis of
+          Two of the five hypotheses held, the prediction one only weakly, and the place
+          hypothesis could not be tested on income. That is a modest result, and the paper says so. The value is in the boundary: a secondary analysis of
           published records can describe a movement, price its missing data, and refuse a causal
           claim it cannot support. That refusal is more useful to the next researcher than a
           confident curve would have been.
@@ -5186,6 +5181,19 @@ export function Paper({
           </p>
         </Sub>
 
+        <Sub id="data-licence" title="Data source licence">
+          <p>
+            Each source keeps its own licence. Natural Earth vectors are public domain. ERA5,
+            served through Open-Meteo, is CC BY 4.0. NASA POWER is public domain. The census tables
+            come from ONS, CBS, ABS and the US Census Bureau under their open licences. Course
+            lines come from archived event pages, so the archive's terms apply to them. Internet
+            Archive captures are used under the archive's terms and are not redistributed here.
+            Photographs are credited with their licences on the image credits page. The paper text,
+            figures and tables are CC BY-NC-ND 4.0: attribution is required, and commercial use and
+            derivative works are not permitted.
+          </p>
+        </Sub>
+
         <Sub id="conflict" title="Conflict of interest">
           <p>
             None. The author does not work for Parkrun and does not run it. He attends Parkrun and
@@ -5210,13 +5218,8 @@ export function Paper({
             Photographs are credited individually on the <a href="#/credits">image credits</a> page.
           </p>
           <p>
-            Every source keeps its own licence. Natural Earth vectors are public domain. ERA5,
-            served through Open-Meteo, is CC BY 4.0. NASA POWER is public domain. Internet Archive
-            captures are used under the archive's terms and are not redistributed here. Each
-            photograph is credited with its licence on the image credits page. The paper text,
-            figures and tables are CC BY-NC-ND 4.0: attribution is required, and commercial use and
-            derivative works are not permitted. The analysis, the site and the writing were built
-            with Freebuff, which provided the agent and the compute for this project at no cost.
+            The analysis, the site and the writing were built with Freebuff, which provided the
+            agent and the compute for this project at no cost.
           </p>
         </Sub>
 
