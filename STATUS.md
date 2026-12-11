@@ -9,7 +9,9 @@ Updated: 11 December 2026.
   - Command: `setsid env PYTHONPATH=pipeline HISTORY_RATE=2 python3 -m src.history --workers 8`
   - Log: `data/history/crawl.log`. Cache: `data/history/cache/*.json`. PID: `data/history/crawl.pid`.
   - Progress: see the last line of the log. The frame is 2,430 events.
-- Phase 1c: course geometry code is the next unblocked step. It does not need the history crawl.
+- Phase 1c: course crawler exists (`pipeline/src/routes.py`, 92 routes from 159 events). It is paused on purpose: two crawlers at once get connection refusals from web.archive.org. Restart it when the history crawl ends:
+  `setsid env PYTHONPATH=pipeline python3 -m src.routes --workers 2 > data/routes/crawl.log 2>&1 &`
+- Archive limit: one crawler at a time. Above about two requests a second the archive refuses connections.
 
 ## Checklist
 
