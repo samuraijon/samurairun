@@ -4,165 +4,34 @@
  "routes": [
   "/",
   "/appendix",
-  "/credits",
-  "ref-1",
-  "ref-2",
-  "ref-3",
-  "ref-10",
-  "ref-15",
-  "ref-16",
-  "ref-4",
-  "ref-5",
-  "ref-19",
-  "ref-17",
-  "ref-18",
-  "ref-6",
-  "ref-7",
-  "ref-8",
-  "ref-9",
-  "ref-20"
+  "/credits"
  ],
  "routeResults": [
   {
    "route": "#/",
-   "found": false
+   "textLength": 95524,
+   "hasMain": true
   },
   {
    "route": "#/appendix",
-   "found": false
+   "textLength": 8883,
+   "hasMain": true
   },
   {
    "route": "#/credits",
-   "found": false
-  },
-  {
-   "route": "#ref-1",
-   "found": true,
-   "height": 49,
-   "textLength": 175
-  },
-  {
-   "route": "#ref-2",
-   "found": true,
-   "height": 49,
-   "textLength": 149
-  },
-  {
-   "route": "#ref-3",
-   "found": true,
-   "height": 49,
-   "textLength": 164
-  },
-  {
-   "route": "#ref-10",
-   "found": true,
-   "height": 49,
-   "textLength": 232
-  },
-  {
-   "route": "#ref-15",
-   "found": true,
-   "height": 49,
-   "textLength": 217
-  },
-  {
-   "route": "#ref-16",
-   "found": true,
-   "height": 49,
-   "textLength": 237
-  },
-  {
-   "route": "#ref-4",
-   "found": true,
-   "height": 49,
-   "textLength": 191
-  },
-  {
-   "route": "#ref-5",
-   "found": true,
-   "height": 49,
-   "textLength": 158
-  },
-  {
-   "route": "#ref-19",
-   "found": true,
-   "height": 49,
-   "textLength": 249
-  },
-  {
-   "route": "#ref-17",
-   "found": true,
-   "height": 49,
-   "textLength": 249
-  },
-  {
-   "route": "#ref-18",
-   "found": true,
-   "height": 49,
-   "textLength": 255
-  },
-  {
-   "route": "#ref-6",
-   "found": true,
-   "height": 49,
-   "textLength": 211
-  },
-  {
-   "route": "#ref-7",
-   "found": true,
-   "height": 49,
-   "textLength": 183
-  },
-  {
-   "route": "#ref-8",
-   "found": true,
-   "height": 49,
-   "textLength": 175
-  },
-  {
-   "route": "#ref-9",
-   "found": true,
-   "height": 49,
-   "textLength": 170
-  },
-  {
-   "route": "#ref-20",
-   "found": true,
-   "height": 24,
-   "textLength": 115
+   "textLength": 2706,
+   "hasMain": true
   }
  ],
- "missingTargets": [
-  "/",
-  "/appendix",
-  "/credits"
- ],
- "emptySections": [
-  "ref-20"
- ],
  "content": {
-  "harvest count 14 events": false,
-  "harvest weeks 24": false,
-  "harvest rows 12,688": false,
-  "cross-section not a panel": false,
-  "nothing published": false,
-  "stpeters loss disclosed": false,
-  "no published-panel claim": true
+  "archive source named": true,
+  "no live Parkrun host": true,
+  "k >= 10 release gate": true,
+  "revision date": true,
+  "aggregates, not runners": true
  },
+ "nan": [],
  "consoleErrors": [],
  "failedRequests": [],
- "failures": [
-  "links without target: /, /appendix, /credits",
-  "sections with no height: ref-20",
-  "route #/ did not render",
-  "route #/appendix did not render",
-  "route #/credits did not render",
-  "route #ref-20 did not render",
-  "content check failed: harvest count 14 events",
-  "content check failed: harvest weeks 24",
-  "content check failed: harvest rows 12,688",
-  "content check failed: cross-section not a panel",
-  "content check failed: nothing published",
-  "content check failed: stpeters loss disclosed"
- ]
+ "failures": []
 }

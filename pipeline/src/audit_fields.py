@@ -92,6 +92,21 @@ GROUPS: dict[str, tuple[str, str, str]] = {
     "sun_elevation_deg": ("solar", "computed", "degrees"),
     "sun_azimuth_deg": ("solar", "computed", "degrees"),
     "spread": ("derived", "derived", "minutes"),
+    "sunrise_gap_min": ("solar", "computed", "minutes"),
+    "area_population_log": ("census", "ONS / CBS / ABS / Census Bureau", "log people"),
+    "area_median_age": ("census", "ONS / CBS / ABS / Census Bureau", "years"),
+    "area_share_0_17": ("census", "ONS / CBS / ABS / Census Bureau", "share"),
+    "area_share_65": ("census", "ONS / CBS / ABS / Census Bureau", "share"),
+    "area_share_female": ("census", "ONS / CBS / ABS / Census Bureau", "share"),
+    "course_score": ("course", "course lab", "score 0-100"),
+    "course_corners": ("course", "course lab", "corners per km"),
+    "course_climb": ("course", "course lab", "m climb per km"),
+    "route_gpx": ("course", "course crawl", "file"),
+    "route_status": ("course", "course crawl", "status"),
+    "route_version": ("course", "course crawl", "version"),
+    "route_approximate": ("course", "course crawl", "boolean"),
+    "route_basis": ("course", "course crawl", "method"),
+    "route_first_seen": ("course", "course crawl", "date"),
 }
 
 LABELS: dict[str, str] = {
@@ -156,11 +171,33 @@ LABELS: dict[str, str] = {
     "sun_elevation_deg": "sun elevation",
     "sun_azimuth_deg": "sun azimuth",
     "spread": "p10-p90 spread",
+    "sunrise_gap_min": "gap after sunrise",
+    "area_population_log": "local population (log)",
+    "area_median_age": "local median age",
+    "area_share_0_17": "local share aged 0-17",
+    "area_share_65": "local share aged 65+",
+    "area_share_female": "local share female",
+    "course_score": "course score",
+    "course_corners": "corners per kilometre",
+    "course_climb": "climb per kilometre",
+    "route_gpx": "route file",
+    "route_status": "route status",
+    "route_version": "route capture",
 }
 
 FLAGS = {"complete", "weather_missing"}
 IDENTIFIERS = {"event", "name", "country", "country_code", "capture"}
-TEXTS = IDENTIFIERS | {"date", "sunrise", "sunset"}
+TEXTS = IDENTIFIERS | {
+    "date",
+    "sunrise",
+    "sunset",
+    "route_gpx",
+    "route_status",
+    "route_version",
+    "route_approximate",
+    "route_basis",
+    "route_first_seen",
+}
 
 
 def r(value: Any, digits: int = 4) -> float | None:
@@ -232,7 +269,7 @@ def main() -> None:
             entry["distinct"] = int(sample.nunique())
         fields.append(entry)
 
-    order = {"results": 0, "weather": 1, "solar": 2, "volunteers": 3, "derived": 4, "frame": 5, "flag": 6, "unknown": 7}
+    order = {"results": 0, "weather": 1, "solar": 2, "volunteers": 3, "census": 4, "course": 5, "derived": 6, "frame": 7, "flag": 8, "unknown": 9}
     fields.sort(key=lambda f: (order.get(f["group"], 8), f["key"]))
 
     counts: dict[str, int] = {}
@@ -247,9 +284,10 @@ def main() -> None:
         "fields": fields,
         "note": (
             "Every column in data/census/event-weeks.json, plus the frame and time "
-            "identifiers. n is the number of captured weeks with a value; the "
-            "weather and solar columns are joined for 164 of 419 weeks. No name, "
-            "barcode or individual row is published."
+            "identifiers. n is the number of captured weeks with a value. The weather "
+            "and solar columns cover every captured week; the five local census columns "
+            "are joined for 342 weeks from 305 events, and the three course columns for "
+            "136 weeks from 92 traced events. No name, barcode or individual row is published."
         ),
     }
     OUT.write_text(json.dumps(payload, indent=1) + "\n")

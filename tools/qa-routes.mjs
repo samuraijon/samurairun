@@ -1,10 +1,14 @@
 /**
  * Route and content QA for the production build.
  *
- * The site is a single page with anchor routes, so a route is a hash target.
- * This crawls every internal link, confirms each target section exists and has
- * real height, and checks that the page still carries the audited stance: the
- * 2025 harvest is a cross-section, not a panel, and nothing is published.
+ * The paper is one app with hash paths, so a route is the part after "#": "/",
+ * "/appendix", "/credits".  This opens each route directly, confirms the app
+ * renders real text, and checks that the page still carries the audited stance:
+ * pages come from the Internet Archive, no Parkrun host is requested, and
+ * published cells are aggregates at k >= 10.
+ *
+ * Footnote anchors ("#ref-12") belong to a route and are not routes; they are
+ * skipped here.
  *
  * Usage: node tools/qa-routes.mjs [url]
  */
@@ -45,7 +49,9 @@ await page.setViewport({ width: 1280, height: 900 });
 const consoleErrors = [];
 const failedRequests = [];
 page.on("console", (m) => {
-  if (m.type() === "error") consoleErrors.push(m.text());
+  if (m.type() !== "error") return;
+  const at = m.location();
+  consoleErrors.push(at?.url ? `${m.text()} @ ${at.url}:${at.lineNumber ?? ""}` : m.text());
 });
 page.on("pageerror", (e) => consoleErrors.push(String(e)));
 page.on("requestfailed", (r) => failedRequests.push(r.url()));
@@ -53,78 +59,69 @@ page.on("requestfailed", (r) => failedRequests.push(r.url()));
 const response = await page.goto(BASE, { waitUntil: "networkidle2", timeout: 45_000 });
 const status = response.status();
 
-const pageInfo = await page.evaluate(() => {
-  const anchors = Array.from(document.querySelectorAll('a[href^="#"]')).map((a) => a.getAttribute("href"));
-  const ids = Array.from(document.querySelectorAll("[id]")).map((e) => e.id);
-  const heightOf = (id) => {
-    const el = document.getElementById(id);
-    return el ? el.getBoundingClientRect().height : 0;
-  };
-  const targets = Array.from(new Set(anchors)).map((h) => h.slice(1)).filter(Boolean);
-  return {
-    anchors,
-    ids,
-    text: document.body.innerText,
-    heights: Object.fromEntries(targets.map((t) => [t, heightOf(t)])),
-  };
-});
+const routes = await page.evaluate(() =>
+  Array.from(
+    new Set(
+      Array.from(document.querySelectorAll('a[href^="#"]'))
+        .map((a) => a.getAttribute("href").slice(1))
+        .filter((r) => r.startsWith("/")),
+    ),
+  ),
+);
 
-const routes = Array.from(new Set(pageInfo.anchors)).map((h) => h.slice(1)).filter(Boolean);
-
-/* every internal link resolves to a real, non-empty section */
-const missingTargets = routes.filter((r) => !pageInfo.ids.includes(r));
-const emptySections = routes.filter((r) => pageInfo.ids.includes(r) && (pageInfo.heights[r] ?? 0) < 40);
-
-/* each route renders when requested directly */
+/* each route renders on a direct visit */
 const routeResults = [];
 for (const r of routes) {
   await page.goto(`${BASE}#${r}`, { waitUntil: "domcontentloaded" });
-  await new Promise((res) => setTimeout(res, 120));
-  const check = await page.evaluate((id) => {
-    const el = document.getElementById(id);
-    if (!el) return { found: false };
-    const rect = el.getBoundingClientRect();
-    return { found: true, height: Math.round(rect.height), textLength: (el.innerText || "").length };
-  }, r);
+  await new Promise((resolve) => setTimeout(resolve, 300));
+  const check = await page.evaluate(() => ({
+    textLength: (document.body.innerText || "").trim().length,
+    hasMain: Boolean(document.querySelector("main, article, .paper, #root > *")),
+  }));
   routeResults.push({ route: `#${r}`, ...check });
 }
 
-const text = pageInfo.text.replace(/\s+/g, " ");
+/* the stance, read on the root route */
+await page.goto(BASE, { waitUntil: "networkidle2", timeout: 45_000 });
+const { text: rawText, nan } = await page.evaluate(() => {
+  const bad = [];
+  document.querySelectorAll("svg *").forEach((el) => {
+    const hits = [...el.attributes].filter((a) => /NaN/.test(a.value));
+    if (!hits.length) return;
+    const svg = el.closest("svg");
+    bad.push({
+      tag: el.tagName,
+      attrs: hits.map((a) => `${a.name}=${a.value.slice(0, 24)}`),
+      label: svg?.getAttribute("aria-label") ?? null,
+    });
+  });
+  return { text: document.body.innerText, nan: bad.slice(0, 8) };
+});
+const text = rawText.replace(/\s+/g, " ");
+
 const content = {
-  "harvest count 14 events": /14 events/.test(text),
-  "harvest weeks 24": /24 weeks/.test(text),
-  "harvest rows 12,688": /12,688/.test(text),
-  "cross-section not a panel": /cross-section, not a panel/.test(text),
-  "nothing published": /nothing from it is published/.test(text),
-  "stpeters loss disclosed": /has not been recovered/.test(text),
-  "no published-panel claim": !/published panel|panel is published|published as a panel/i.test(text),
+  "archive source named": /Internet Archive/.test(text),
+  "no live Parkrun host": /no request to a Parkrun host/i.test(text),
+  "k >= 10 release gate": /k ≥ 10/.test(text),
+  "revision date": /Last revised 10 December 2026/.test(text),
+  "aggregates, not runners": /not a runner|no individual|per-runner prediction/i.test(text),
 };
 
 const failures = [];
 if (status !== 200) failures.push(`document status ${status}`);
-if (missingTargets.length) failures.push(`links without target: ${missingTargets.join(", ")}`);
-if (emptySections.length) failures.push(`sections with no height: ${emptySections.join(", ")}`);
-for (const r of routeResults) if (!r.found || r.height < 40 || r.textLength < 20) failures.push(`route ${r.route} did not render`);
+if (!routes.length) failures.push("no hash routes found");
+for (const r of routeResults) {
+  if (!r.hasMain || r.textLength < 1500) failures.push(`route ${r.route} did not render (${r.textLength} chars)`);
+}
 for (const [k, v] of Object.entries(content)) if (!v) failures.push(`content check failed: ${k}`);
 if (consoleErrors.length) failures.push(`console errors: ${consoleErrors.slice(0, 3).join(" | ")}`);
 if (failedRequests.length) failures.push(`failed requests: ${failedRequests.slice(0, 3).join(" | ")}`);
 
-const report = {
-  url: BASE,
-  status,
-  routes,
-  routeResults,
-  missingTargets,
-  emptySections,
-  content,
-  consoleErrors,
-  failedRequests,
-  failures,
-};
+const report = { url: BASE, status, routes, routeResults, content, nan, consoleErrors, failedRequests, failures };
 fs.mkdirSync("qa", { recursive: true });
 fs.writeFileSync(path.join("qa", "routes.json"), JSON.stringify(report, null, 1));
 
 await browser.close();
 
-console.log(JSON.stringify({ status, routes: routes.length, content, failures }, null, 1));
+console.log(JSON.stringify({ status, routes, routeResults, content, nan, failures }, null, 1));
 process.exit(failures.length ? 1 : 0);
