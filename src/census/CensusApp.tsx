@@ -385,7 +385,7 @@ type Model = {
   features?: string[];
   grouping?: string;
   folds?: number;
-  wide?: { mae?: Record<string, number>; features?: number };
+  wide?: { mae?: Record<string, number>; features?: number; rows?: number };
   playground?: Playground;
 };
 
@@ -3432,6 +3432,23 @@ export function Paper({
 }) {
   const c = figures.coverage.totals;
   const [pair, setPair] = useState({ a: "median_min", b: "temperature_c" });
+  const [spreadOpen, setSpreadOpen] = useState(false);
+  // How many usable Saturdays each captured location gave, so the 398 block can
+  // say "345 gave one, 45 gave two" instead of printing the whole list.
+  const spread = useMemo(() => {
+    const buckets = new Map<number, number>();
+    for (const event of events) {
+      if (event.weeks > 0) buckets.set(event.weeks, (buckets.get(event.weeks) ?? 0) + 1);
+    }
+    const rows = [...buckets.entries()].sort((a, b) => a[0] - b[0]);
+    const captured = rows.reduce((sum, [, n]) => sum + n, 0);
+    return { rows, captured, none: Math.max(0, c.events_frame - captured) };
+  }, [events, c.events_frame]);
+  const word = (n: number) => ["", "one", "two", "three", "four", "five", "six", "seven"][n] ?? String(n);
+  const spreadParts = spread.rows.map(([count, n]) => `${int(n)} with ${word(count)}`);
+  const spreadSentence = `${int(spread.captured)} captured locations: ${
+    spreadParts.length > 1 ? `${spreadParts.slice(0, -1).join(", ")} and ${spreadParts[spreadParts.length - 1]}` : spreadParts[0] ?? "none"
+  }.`;
   const countries = Object.keys(c.weeks_by_country).length;
   const rowsPerWeek = c.event_weeks ? c.rows / c.event_weeks : 0;
   const multi = figures.environment.multi_week_events;
@@ -3482,6 +3499,7 @@ export function Paper({
   const medianPanel =
     model?.playground && typeof model.playground.median_min === "object" ? model.playground.median_min : null;
   const tempFeature = medianPanel?.features.find((feature) => feature.key === "temperature_c") ?? null;
+  const snowFeature = medianPanel?.features.find((feature) => feature.key === "snow_depth_m") ?? null;
   const tempMove = (from: number, to: number) =>
     tempFeature && tempFeature.sd ? (tempFeature.beta * (to - from)) / tempFeature.sd : null;
   const qLabel = (q: number | null) =>
@@ -3523,27 +3541,36 @@ export function Paper({
             a free, volunteer-run activity should release its results as open, de-identified data.
           </p>
           <div className="census-stats">
-            <div><strong>{int(c.events_with_captures)}</strong><span>of {int(c.events_frame)} events captured</span></div>
+            <button
+              type="button"
+              className="census-stat-toggle"
+              aria-expanded={spreadOpen}
+              aria-controls="capture-spread"
+              onClick={() => setSpreadOpen((open) => !open)}
+            >
+              <strong>{int(c.events_with_captures)}</strong>
+              <span>of {int(c.events_frame)} events captured · {spreadOpen ? "hide the spread" : "how many Saturdays"}</span>
+            </button>
             <div><strong>{int(c.event_weeks)}</strong><span>usable event-weeks</span></div>
             <div><strong>{int(c.rows)}</strong><span>de-identified finishers</span></div>
             <div><strong>{countries}</strong><span>countries represented</span></div>
             <div><strong>{pct(c.share_of_possible, 2)}</strong><span>of possible event-weeks</span></div>
             <div><strong>{int(c.weather_joined)}</strong><span>weather-joined weeks</span></div>
           </div>
-          <details className="census-hero__locations">
-            <summary>{`${int(c.events_with_captures)} captured locations · full list`}</summary>
-            <div className="census-hero__locations-grid">
-              {events
-                .filter((event) => event.weeks > 0)
-                .sort((a, b) => a.country.localeCompare(b.country) || a.name.localeCompare(b.name))
-                .map((event) => (
-                  <span key={event.slug}>
-                    {event.name}
-                    <i>{event.country}</i>
+          {spreadOpen ? (
+            <div className="census-stat-panel" id="capture-spread">
+              <p>{spreadSentence}</p>
+              <div className="census-stat-panel__rows">
+                {spread.rows.map(([count, n]) => (
+                  <span key={count}>
+                    <i>{count === 1 ? "1 Saturday" : `${count} Saturdays`}</i>
+                    <b>{int(n)}</b>
                   </span>
                 ))}
+              </div>
+              <p>{int(spread.none)} events in the frame have no usable capture.</p>
             </div>
-          </details>
+          ) : null}
         </div>
       </header>
 
@@ -3576,8 +3603,10 @@ export function Paper({
             replayed every usable capture, and parsed position, sex, age category, age grade and
             time, removing names, clubs and barcodes. A week was usable at ten or more timed
             finishers. I joined every usable week to ERA5 weather and computed solar geometry
-            locally. I then ran descriptive analyses, a Spearman rank matrix, and a grouped
-            cross-validated benchmark of four model classes.
+            locally. I joined each event to the census area around its start, and each traced course
+            to the line it published and to an open elevation model. I then ran descriptive
+            analyses, a Spearman rank matrix, and a grouped cross-validated benchmark of four model
+            classes.
           </p>
         </div>
         <div>
@@ -3595,7 +3624,11 @@ export function Paper({
             weather-joined weeks, so the pre-registered within-event weather model was not
             estimable. In grouped cross-validation the linear model missed a weekly median by{" "}
             {one(model?.mae?.linear, 2)} minutes against {one(model?.mae?.constant, 2)} for the
-            training mean, a gain of {one(model?.skill_vs_constant_pct, 1)}%.
+            training mean, a gain of {one(model?.skill_vs_constant_pct, 1)}%. The local census joined
+            305 of the {int(c.events_with_captures)} captured events, and older areas held slightly
+            smaller fields (ρ {rho("finishers", "area_median_age")}); {int(figures.courses.traced)}
+            courses were traced, and corners did not separate a slow field from a fast one (ρ{" "}
+            {one(courseCorr.turns_vs_median, 2)} over {int(courseCorr.n)} events).
           </p>
         </div>
         <div>
@@ -4024,16 +4057,17 @@ export function Paper({
 
         <Sub id="model-method" number="2.8" title="Predictive models and the interactive panel">
           <p>
-            Four targets were considered: weekly median finish time (minutes), field size
-            (finishers), male share of the field, and the share of returning runners. The first
-            three have enough complete rows for a grouped test; returning runners does not, because
-            it exists only where an event was captured twice.
+            Five outcomes are fitted: weekly median finish time (minutes), field size (finishers),
+            male share, first-timer share and personal-best share. Each uses the same 464 captured
+            weeks. The returning share is not fitted, because it exists only where an event was
+            captured twice; it stays in the correlation matrix as a description of those weeks.
           </p>
           <p>
             The finish-time benchmark predicts the weekly median from eight measures: field size,
             temperature, humidity, rain in the race window, wind, cloud, snow depth and daylight
             hours. A wide variant adds latitude, longitude, male share, first-timer share,
-            personal-best share, sunrise and sunset. Inputs are standardised on the training fold and
+            personal-best share, sunrise, sunset, sunset the day before, the gap after sunrise, and
+            the five local census fields. Inputs are standardised on the training fold and
             validated by five-fold cross-validation grouped by event, so no event appears in both
             training and test. The baselines are the training-fold mean and ordinary least squares;
             the challengers are ridge regression and histogram gradient boosting. The metric is mean
@@ -4295,15 +4329,16 @@ export function Paper({
             table used here, so that country stays out of the age row.
           </p>
           <p>
-            These pairs are event-level: 342 of the 464 captured weeks carry a profile, from 305
-            events, so an event with several weeks repeats in the pair. That is why Figure 20 plots
-            one point per event instead.
+            These pairs are event-level: 358 of the 464 captured weeks carry a profile, from 305
+            events, and the median-age pair is narrower still (342 weeks from 293 events), so an
+            event with several weeks repeats in the pair. That is why Figure 20 plots one point per
+            event, over the 293 events with a median age.
           </p>
         </Sub>
 
         <Figure number={6}
           title="Rank correlations across the captured weeks"
-          caption={`Every pairwise Spearman ρ at once, in one triangle because ρ(a, b) equals ρ(b, a); click a cell to open that pair as a scatter. It is descriptive and does not control for event identity. Daylight hours is the time between sunrise and sunset; the start gap is the minutes from sunrise to the recorded start, which is negative when the run began before sunrise. The three course rows carry the score, the corners per kilometre and the climb per kilometre from the course lab. They cover the ${int(figures.courses.traced)} traced courses and their ${int(figures.courses.weeks_in_traced)} captured weeks, so they are hatched and read as a description of those courses, not as a tested pair. The last five rows come from the local census profile of the start area, so they describe the place, not the week; their pairs cover the 342 weeks from the 305 events that carry a profile.`}
+          caption={`Every pairwise Spearman ρ at once, in one triangle because ρ(a, b) equals ρ(b, a); click a cell to open that pair as a scatter. It is descriptive and does not control for event identity. Daylight hours is the time between sunrise and sunset; the start gap is the minutes from sunrise to the recorded start, which is negative when the run began before sunrise. The three course rows carry the score, the corners per kilometre and the climb per kilometre from the course lab. They cover the ${int(figures.courses.traced)} traced courses and their ${int(figures.courses.weeks_in_traced)} captured weeks, so they are hatched and read as a description of those courses, not as a tested pair. The last five rows come from the local census profile of the start area, so they describe the place, not the week; their pairs cover the 358 weeks from the 305 events that carry a profile; the median-age pair is narrower, at 342 weeks from 293 events.`}
           source={`${int(figures.correlations.weeks)} weeks · ${int(figures.correlations.pairs_tested)} pairs tested · Benjamini-Hochberg q`}
         >
           <CorrelationFigure data={figures.correlations} selected={pair} onSelect={(a, b) => setPair({ a, b })} />
@@ -4573,14 +4608,24 @@ export function Paper({
             {int(corr("course_score", "median_min").n)} weeks of the traced events; pooled over
             weeks the same pairs read ρ {one(corr("course_corners", "median_min").rho, 2)} for
             corners and {one(corr("course_climb", "median_min").rho, 2)} for climb, because an event
-            with many weeks pulls the pooled value toward its own. At {" "}
-            {int(courseCorr.n ?? figures.courses.traced)} events the score line is the strongest of
-            the five, and it stays descriptive: the courses differ in field, weather and size as
-            well as shape, and nothing here separates those. The
-            drawings differ in resolution, from about 10 m to 120 m between vertices,
-            so a sparse line undercounts corners, and the climb comes from a model of the ground at
-            40 m spacing, not from a barometer. The course measures stay in the workbook and in the
-            hatched rows, and carry no weight in any finding.
+            with many weeks pulls the pooled value toward its own.             At {" "}
+            {int(courseCorr.n ?? figures.courses.traced)} events corners carry the strongest line
+            (ρ {one(courseCorr.turns_vs_median, 2)}), the score the second (ρ{" "}
+            {one(courseCorr.score_vs_median, 2)}), and length the weakest (ρ{" "}
+            {one(courseCorr.length_vs_median, 2)}). The measures stay descriptive: the courses
+            differ in field, weather and size as well as shape, and nothing here separates those.
+            The drawings differ in resolution, from 3 m to 347 m between vertices with a median of
+            33 m, so a sparse line undercounts corners, and the climb comes from a model of the ground at
+            40 m spacing, not from a barometer. The course measures stay in the workbook and in             the hatched rows, and carry no weight in any finding.
+          </p>
+          <p>
+            The drawing is not a survey. Its length has a median of 5,012 m against the nominal
+            5,000: 43 of the 92 lines are within 100 m of 5 km, 65 are within 2%, and the rest are
+            further off, so the 4.6–5.4 km band admits a line that is about 400 m short. The drawn
+            start sits a median of 9.7 m from the start point of the event, with a 90th percentile
+            of 78 m and a worst case of 370 m at Blandford. Sixteen events have no archived course
+            page at all. Corners therefore measure the drawing as much as the course, and the climb
+            measures an elevation model, not the ground under a runner's feet.
           </p>
         </Sub>
 
@@ -4596,7 +4641,7 @@ export function Paper({
         <Figure
           number={16}
           title="The course lab"
-          caption={`Every archived course page the crawl reached, one at a time. Pick a course and the panel gives its traced line, its score, its corners and climb per kilometre, its total climb, its captured weeks and its weekly median. A corner is a heading change of 45 degrees or more; the climb is the sum of height gains above ${one(figures.courses.climb_step_m, 1)} m, read from the open elevation model at 40 m spacing. The score is the mean of a course's rank on corners and on climb, from 0 to 1. The three bars place the course among the traced courses, and the scatter puts the score against the median for every traced course. The courses without a line stay in the list with the reason the crawl could not draw them.`}
+          caption={`Every archived course page with a drawn line or a reason, one at a time. Pick a course and the panel gives its traced line, its score, its corners and climb per kilometre, its total climb, its captured weeks and its weekly median. A corner is a heading change of 45 degrees or more; the climb is the sum of height gains above ${one(figures.courses.climb_step_m, 1)} m, read from the open elevation model at 40 m spacing. The score is the mean of a course's rank on corners and on climb, from 0 to 1. The three bars place the course among the traced courses, and the scatter puts the score against the median for every traced course. The courses without a line stay in the list with the reason the crawl could not draw them.`}
           source={`${int(figures.courses.traced)} traced courses · ${int(figures.courses.weeks_in_traced)} captured weeks · climb from the open elevation model`}
         >
           <CourseLab data={figures.courses} routes={routes} events={events} />
@@ -4607,21 +4652,34 @@ export function Paper({
             Table 2 gives the mean absolute error of each model. The training mean misses by{" "}
             {one(model?.mae?.constant, 2)} minutes, the linear model by{" "}
             {one(model?.mae?.linear, 2)}, ridge by {one(model?.mae?.ridge, 2)} and gradient
-            boosting by {one(model?.mae?.gbm, 2)}. Adding geography and runner composition lowers
-            the miss to {one(model?.wide?.mae?.linear, 2)}. The gain over the mean is{" "}
-            {one(model?.skill_vs_constant_pct, 1)}%.
+            boosting by {one(model?.mae?.gbm, 2)}. The wide model uses the {int(model?.wide?.rows ?? 0)}{
+              " "
+            }weeks that also carry a census profile and runner composition, so its miss of{" "}
+            {one(model?.wide?.mae?.linear, 2)} minutes is not comparable with the 464-week rows
+            above; on its own sample it beats the training mean by more. The gain over the mean on
+            the full panel is {one(model?.skill_vs_constant_pct, 1)}%.
           </p>
           <p>
             The ranking matters more than the size. A tree model does no better than a line, which
             is what a thin, mostly cross-sectional panel should give. The model is a check that the
             table carries a little signal, not a forecast. Figure 17 turns the same coefficients into a panel a reader can move.
           </p>
+          <p>
+            I checked the extraction against the pages. All 464 stored finisher counts match the
+            number printed on the archived results page. For Delftse Hout, the one event whose own
+            site publishes season totals, the mean finish time agrees: 1,784 s published against
+            1,751.6 s from the two captured weeks, a gap of 32 s inside one standard deviation
+            (485 s). The personal-best share agrees within 0.05 as well. Mean attendance does not:
+            the site reports 53.4 runners a week against 95.5 in the two captured weeks, 79% higher.
+            The two weeks are recent and large, so the gap comes from which Saturdays the archive
+            kept, not from the parse.
+          </p>
         </Sub>
 
         <TableBlock
           number={2}
           title="Grouped prediction benchmark"
-          caption={`Mean absolute error in minutes for predicting a week's median finish time, with five folds grouped by event so no event is in both training and test. The constant row predicts the training-fold mean. The wide model adds latitude, longitude, male share, first-timer share, personal-best share, sunrise and sunset. Lower is better.`}
+          caption={`Mean absolute error in minutes for predicting a week's median finish time, with five folds grouped by event so no event is in both training and test. The constant row predicts the training-fold mean. The wide model adds latitude, longitude, male share, first-timer share, personal-best share, sunrise, sunset, sunset the day before, the gap after sunrise and the five local census fields (median age, share 65+, share 0-17, share female, log population); it is fitted on the 342 weeks that carry those columns. Lower is better.`}
         >
           <thead>
             <tr>
@@ -4746,8 +4804,9 @@ export function Paper({
             {one(tempMove(tempFeature?.p10 ?? 0, tempFeature?.p90 ?? 0), 1)} minutes. The whole
             observed range, from {one(tempFeature?.min, 0)} °C to {one(tempFeature?.max, 0)} °C,
             moves the fitted median by about{" "}
-            {one(tempMove(tempFeature?.min ?? 0, tempFeature?.max ?? 0), 1)} minutes. Every other
-            weather input moves it by less than half that for a one standard-deviation change.
+            {one(tempMove(tempFeature?.min ?? 0, tempFeature?.max ?? 0), 1)} minutes. Snow depth
+            comes next, at {one(snowFeature?.beta, 2)} minutes per standard deviation, and the other
+            weather terms move it by less than half the temperature term.
           </p>
           <p>
             Attendance moves more than the clock. Section 3.10 shows the median field rising from{" "}
@@ -4765,10 +4824,11 @@ export function Paper({
           <p>
             Two checks limit the claim further. The association is a cross-section of places: with{" "}
             {pct(figures.variance.event_share)} of the variance between events, an event fixed effect
-            absorbs most of it. And the temperature coefficient cannot be told apart from daylight,
-            because warm weeks are long weeks (ρ {rho("temperature_c", "daylight_hours")}). A
-            within-event design would answer the question properly, and this archive does not support
-            one.
+            absorbs most of it. And daylight is left out of the panel as a near copy of temperature
+            (ρ {rho("temperature_c", "daylight_hours")}), so the fitted temperature term still
+            carries part of the season; the gap after sunrise stays in and sits at ρ{" "}
+            {rho("temperature_c", "sunrise_gap_min")} with temperature. A within-event design would
+            answer the question properly, and this archive does not support one.
           </p>
         </Sub>
 
@@ -4872,7 +4932,7 @@ export function Paper({
             Of the {int(paired.n)} events with two or more captured weeks and a span of at least{" "}
             {one(paired.span_c, 0)} °C, the median field in the warmer half is{" "}
             {one(paired.median_ratio, 2)} times the cooler half, and {pct(paired.share_bigger, 0)} of
-            the events are bigger in the warmer half. The pooled rise in Figure 14 is a difference
+            the events are bigger in the warmer half. The pooled rise in Figure 15 is a difference
             between events, not a change a field makes when the day warms.
           </p>
           <p>
@@ -4885,11 +4945,11 @@ export function Paper({
           </p>
           <p>
             <strong>The third hypothesis, a twistier or hillier course holds a slower field, is not supported.</strong>{" "}
-            Across the {int(figures.courses.traced)} traced courses the rank correlation with the
-            weekly median is ρ {one(figures.courses.correlations.turns_vs_median, 2)} for corners,{" "}
+            Across the {int(courseCorr.n)} courses with a captured weekly median, the rank
+            correlation is ρ {one(figures.courses.correlations.turns_vs_median, 2)} for corners,{" "}
             {one(figures.courses.correlations.climb_vs_median, 2)} for climb and{" "}
             {one(figures.courses.correlations.score_vs_median, 2)} for the combined score.{" "}
-            {int(figures.courses.traced)} courses cannot settle the question, and the drawings differ
+            {int(courseCorr.n)} courses cannot settle the question, and the drawings differ
             in resolution, so this panel
             does not show the effect; it does not show the effect is absent.
           </p>
@@ -5694,7 +5754,7 @@ export function AppendixPage({
         </Figure>
         <Figure number={20}
           title="The field against the age of the local area"
-          caption={`One dot is one event: the mean captured field against the median age of the small census area around its start point, from ONS, CBS, ABS and the US Census Bureau. Colour is the country, and a larger dot marks an event with more than one captured week. The Netherlands is not drawn because the CBS table used here carries no median age; its age shares sit in Figure 6. The trend is downward but weak: older areas tend to have smaller fields, and the spread inside each country is wide. The census value belongs to the area, not to the runners, so this is a description of places, not of the people who turn up.`}
+          caption={`One dot is one event: the mean captured field against the median age of the small census area around its start point, from ONS, ABS and the US Census Bureau. Colour is the country, and a larger dot marks an event with more than one captured week. The Netherlands is not drawn because the CBS table used here carries no median age; its age shares sit in Figure 6. The trend is downward but weak: older areas tend to have smaller fields, and the spread inside each country is wide. The census value belongs to the area, not to the runners, so this is a description of places, not of the people who turn up.`}
           source={`${int(figures.census_links.points.length)} events with a field and a census profile · local median age`}
         >
           <CensusFieldFigure data={figures.census_links} />
