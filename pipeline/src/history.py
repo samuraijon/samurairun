@@ -154,7 +154,7 @@ def key(name: str | None, pepper: str) -> str | None:
     return hashlib.sha256(f"{pepper}:{clean}".encode()).hexdigest()[:16] if clean else None
 
 
-def get(url: str, tries: int = 6) -> tuple[int, bytes]:
+def get(url: str, tries: int = 3) -> tuple[int, bytes]:
     last = 0
     for attempt in range(tries):
         request = urllib.request.Request(url, headers={"User-Agent": UA})
