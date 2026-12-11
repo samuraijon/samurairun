@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:34:18.943Z",
+ "generated": "2026-12-11T14:08:58.613Z",
  "passed": true,
  "checks": [
   {
@@ -95,7 +95,7 @@
   {
    "ok": true,
    "label": "the benchmark carries every model row",
-   "detail": "ridge 1.682, wide 1.552"
+   "detail": "ridge 1.682, wide 1.468"
   },
   {
    "ok": true,

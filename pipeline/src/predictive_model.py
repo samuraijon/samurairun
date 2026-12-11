@@ -249,8 +249,9 @@ def playground(weeks: pd.DataFrame) -> dict[str, object]:
     for target, (label, unit) in PLAYGROUND.items():
         banned = set(PLAYGROUND_BANNED) | (set(PLAYGROUND) - {target}) | {target}
         scored: list[tuple[float, float, str]] = []
+        rho_any: dict[str, float] = {}
         for name in weeks.columns:
-            if name in banned or not pd.api.types.is_numeric_dtype(weeks[name]):
+            if not pd.api.types.is_numeric_dtype(weeks[name]):
                 continue
             pair = weeks[[target, name]].dropna()
             if len(pair) < 300:
@@ -261,6 +262,13 @@ def playground(weeks: pd.DataFrame) -> dict[str, object]:
                 else float("nan")
             )
             if not math.isfinite(value):
+                continue
+            # Keep the correlation of every numeric column, even one that may
+            # not enter this model: the panel shows each input's rank
+            # correlation, and a zero shown for a banned name reads as "no
+            # association" when the association is simply not measured here.
+            rho_any[name] = value
+            if name in banned:
                 continue
             scored.append((abs(value), value, name))
         scored.sort(reverse=True)
@@ -289,7 +297,7 @@ def playground(weeks: pd.DataFrame) -> dict[str, object]:
         for train, test in GroupKFold(n_splits=FOLDS).split(Z, y, groups):
             b, *_ = np.linalg.lstsq(design[train], y[train], rcond=None)
             cv_mae.append(float(np.mean(np.abs(y[test] - design[test] @ b))))
-        rho_by_name = {name: value for _, value, name in scored}
+        rho_by_name = {**rho_any, **{name: value for _, value, name in scored}}
         features = []
         for name, mean, sd, coef in zip(names, mu, sigma, beta[1:]):
             column = data[name]

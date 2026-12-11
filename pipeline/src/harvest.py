@@ -94,6 +94,45 @@ def decode_body(body: bytes) -> str:
     return body.decode("utf-8", "replace")
 
 
+#: The achievement column is localised.  A Dutch page says "Nieuwe loper!"
+#: and "Nieuw PR!", a Danish page "Første gang!", a Japanese page "初参加!" and
+#: "自己ベスト!".  Reading only the English words left 25 event-weeks with no
+#: personal best and no first timer at all, which is impossible.
+FIRST_TIMER_MARKERS = (
+    "first timer",
+    "first time",
+    "nieuwe loper",
+    "nieuw lid",
+    "første gang",
+    "första gång",
+    "初参加",
+    "erste mal",
+    "neuling",
+    "debiut",
+    "ensimmäinen",
+    "première",
+    "primer",
+)
+PB_MARKERS = (
+    "pb",
+    " pr",
+    "personal best",
+    "record",
+    "rekord",
+    "bestzeit",
+    "best",
+    "ベスト",
+)
+
+
+def _is_first_timer(achievement: str) -> bool:
+    return any(marker in achievement for marker in FIRST_TIMER_MARKERS)
+
+
+def _is_pb(achievement: str) -> bool:
+    return any(marker in achievement for marker in PB_MARKERS)
+
+
 def parse_page(body: str) -> tuple[str | None, int | None, list[dict[str, Any]]]:
     """Return (event_date, event_number, rows) for one results page."""
     date_match = DATE_RE.search(body)
@@ -127,8 +166,8 @@ def parse_page(body: str) -> tuple[str | None, int | None, list[dict[str, Any]]]
                 "grade": float(attrs["agegrade"]) if attrs.get("agegrade") else None,
                 "runs": int(attrs["runs"]) if attrs.get("runs", "").isdigit() else None,
                 "secs": secs,
-                "first_timer": 1 if "first timer" in achievement else 0,
-                "pb": 1 if "pb" in achievement else 0,
+                "first_timer": 1 if _is_first_timer(achievement) else 0,
+                "pb": 0 if _is_first_timer(achievement) else int(_is_pb(achievement)),
             }
         )
     return event_date, number, rows
