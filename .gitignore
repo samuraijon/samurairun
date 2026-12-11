@@ -26,6 +26,7 @@ public/census/
 public/routes/
 public/geo/
 qa/shots/
+qa/design/
 /shots/
 /*.png
 /freebuff-sites-build/

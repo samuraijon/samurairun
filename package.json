@@ -25,7 +25,8 @@
     "qa:paper": "node tools/qa-paper.mjs",
     "qa:census": "node tools/qa-census.mjs",
     "qa:fields": "node tools/qa-fields.mjs",
-    "qa:images": "node tools/qa-images.mjs"
+    "qa:images": "node tools/qa-images.mjs",
+    "qa:design": "node tools/qa-design.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

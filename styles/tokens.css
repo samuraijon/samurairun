@@ -1,0 +1,137 @@
+/* ==================================================================
+   Paper design tokens — the only file that defines a colour, font,
+   font size, space, radius or frame width for the paper system.
+
+   Source of every value: docs/design-system.md.
+   House style 3.2 (samuraijon.com/house-style) first; the design
+   brief default only where the house style is silent.
+   ================================================================== */
+
+/* DINish (SIL OFL 1.1), self-hosted from the house style.
+   Files: public/fonts/dinish, licence in OFL.txt. */
+@font-face {
+  font-family: "DINish";
+  src: url("/fonts/dinish/DINish-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DINish";
+  src: url("/fonts/dinish/DINish-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DINish";
+  src: url("/fonts/dinish/DINish-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DINish";
+  src: url("/fonts/dinish/DINish-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DINish";
+  src: url("/fonts/dinish/DINish-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DINish";
+  src: url("/fonts/dinish/DINish-Heavy.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+.p3 {
+  /* ---- Colour: house palette ---------------------------------- */
+  --p3-ground: #ffffff;            /* house: white ground */
+  --p3-panel: #eaf3fc;             /* house: Soft blue, alternate ground */
+  --p3-ink: #0e1d33;               /* house: Ink, text */
+  --p3-ink-2: #4a5a70;             /* derived: 65% ink on white, 7.1:1 */
+  --p3-rule: #d3e2f3;              /* house: Frame, rules and gridlines */
+  --p3-accent: #418fde;            /* house: Baby blue, marks and fills */
+  --p3-accent-text: #163f75;       /* house: Delft blue, accent text, 9.2:1 */
+  --p3-deep: #163f75;              /* house: Delft blue, footer band */
+  --p3-on-deep: #ffffff;           /* house: white on Delft blue */
+  --p3-on-deep-2: #b9cfe8;         /* derived: 4.6:1 on Delft blue */
+
+  /* ---- Colour: variable families, fixed order ----------------- */
+  --p3-fam-weather: #0072b2;       /* Okabe-Ito blue */
+  --p3-fam-course: #009e73;        /* Okabe-Ito bluish green */
+  --p3-fam-place: #e69f00;         /* Okabe-Ito orange */
+  --p3-fam-light: #56b4e9;         /* Okabe-Ito sky blue */
+  --p3-fam-people: #cc79a7;        /* Okabe-Ito reddish purple */
+  --p3-fam-programme: #d55e00;     /* Okabe-Ito vermilion */
+  --p3-fam-other: #8a97a6;         /* neutral grey for context */
+
+  /* ---- Colour: scales ----------------------------------------- */
+  --p3-seq-1: #eaf3fc;
+  --p3-seq-2: #b9d6f2;
+  --p3-seq-3: #77b0e7;
+  --p3-seq-4: #418fde;
+  --p3-seq-5: #163f75;
+  --p3-div-neg: #163f75;           /* below zero */
+  --p3-div-mid: #f1f4f7;           /* exactly zero */
+  --p3-div-pos: #b23a2e;           /* above zero */
+
+  /* ---- Type --------------------------------------------------- */
+  --p3-font: "DINish", "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  --p3-weight-body: 300;
+  --p3-weight-label: 500;
+  --p3-weight-head: 700;
+  --p3-weight-title: 800;
+
+  --p3-text-xs: 14px;              /* caption, axis labels, footer */
+  --p3-text-sm: 16px;              /* small UI, table body */
+  --p3-text: 18px;                 /* body */
+  --p3-text-h3: 22px;
+  --p3-text-h2: 28px;
+  --p3-text-h1: 36px;
+  --p3-text-title: 48px;
+
+  --p3-lh-body: 1.6;
+  --p3-lh-tight: 1.15;
+  --p3-lh-label: 1.35;
+
+  --p3-track-kicker: 0.08em;       /* 12 px kicker labels only */
+  --p3-text-kicker: 12px;
+
+  /* ---- Space: base 8, allowed 4 8 16 24 32 48 64 96 ------------ */
+  --p3-1: 4px;
+  --p3-2: 8px;
+  --p3-3: 16px;
+  --p3-4: 24px;
+  --p3-5: 32px;
+  --p3-6: 48px;
+  --p3-7: 64px;
+  --p3-8: 96px;
+
+  /* ---- Frame, radius ------------------------------------------ */
+  --p3-hair: 1px;
+  --p3-frame: 2px;
+  --p3-mark: 3px;
+  --p3-radius-card: 16px;
+  --p3-radius-pill: 999px;
+
+  /* ---- Grid --------------------------------------------------- */
+  --p3-max: 1200px;
+  --p3-gutter: 24px;
+  --p3-measure: 66ch;              /* 65-75 characters at 18 px */
+  --p3-figure-text: 662px;         /* columns 3-9 */
+  --p3-rail-width: 160px;
+  --p3-margin-width: 240px;
+
+  /* ---- Motion ------------------------------------------------- */
+  --p3-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --p3-fast: 160ms;
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "name": "parkrun census paper — figure theme",
+    "version": "1.0",
+    "source": "styles/tokens.css, mirrored by hand; tools/qa-design.mjs fails the build if the two disagree",
+    "sources": "house style 3.2 (samuraijon.com/house-style) first; design brief defaults where the house style is silent"
+  },
+  "colour": {
+    "ground": "#ffffff",
+    "panel": "#eaf3fc",
+    "ink": "#0e1d33",
+    "ink2": "#4a5a70",
+    "rule": "#d3e2f3",
+    "accent": "#418fde",
+    "accentText": "#163f75",
+    "deep": "#163f75",
+    "onDeep": "#ffffff",
+    "onDeep2": "#b9cfe8"
+  },
+  "families": {
+    "weather": "#0072b2",
+    "course": "#009e73",
+    "place": "#e69f00",
+    "light": "#56b4e9",
+    "people": "#cc79a7",
+    "programme": "#d55e00",
+    "other": "#8a97a6"
+  },
+  "scales": {
+    "sequential": ["#eaf3fc", "#b9d6f2", "#77b0e7", "#418fde", "#163f75"],
+    "diverging": { "negative": "#163f75", "mid": "#f1f4f7", "positive": "#b23a2e" }
+  },
+  "figure": {
+    "width": 640,
+    "lineWidth": 2,
+    "hairline": 1,
+    "dotRadius": 3.2,
+    "dotOpacity": 0.65,
+    "gridOpacity": 1,
+    "axisFontSize": 14,
+    "labelFontSize": 14,
+    "panelLetterSize": 16,
+    "bandOpacity": 0.2
+  },
+  "type": {
+    "family": "DINish",
+    "body": 18,
+    "h3": 22,
+    "h2": 28,
+    "h1": 36,
+    "title": 48,
+    "small": 14
+  }
+}

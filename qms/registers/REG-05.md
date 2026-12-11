@@ -1,7 +1,7 @@
 ---
 id: REG-05
 title: Document register
-version: 1.1
+version: 1.2
 status: approved
 owner: Project owner
 approver: Project owner
@@ -136,6 +136,7 @@ two directions.
 | D-009 | Expanded 2025 archive programme, secondary analyses and tiered open data | `qms/records/decisions/D-009.md` |
 | AUD-2026-01 | Internal audit 1/2026 | `qms/records/audits/AUD-2026-01.md` |
 | AUD-2026-02 | Phase 1 audit plan (v3 brief) | `qms/records/audits/AUD-2026-02.md` |
+| AUD-2026-03 | Design system audit (v3 brief, design brief v1) | `qms/records/audits/AUD-2026-03-design.md` |
 | NCR-001 | Individual-record guard inspected only five items | `qms/records/ncr/NCR-001.md` |
 | NCR-002 | Provenance chain not implemented | `qms/records/ncr/NCR-002.md` |
 | CAPA-001 | Recursive allowlist guard | `qms/records/ncr/CAPA-001.md` |
@@ -152,3 +153,4 @@ two directions.
 |---|---|---|---|
 | 1.0 | 2026-12-07 | Project owner | Register created with 2 manual documents, 18 procedures, 18 work instructions, 12 registers, 25 forms |
 | 1.1 | 2026-12-11 | Project owner | Added QP-19 to QP-21 for the v3 brief (variable audit; figures and tables; writing and numbers) and the AUD-2026-02 plan |
+| 1.2 | 2026-12-11 | Project owner | Added the AUD-2026-03 design system audit record |

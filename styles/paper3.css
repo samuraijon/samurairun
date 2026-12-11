@@ -1,0 +1,719 @@
+/* ==================================================================
+   Paper layout and components, v3. Scoped to `.p3` so it cannot touch
+   the older pages. Every value comes from styles/tokens.css.
+   Grid: 12 columns, text 3-9, margin 10-12, rail 1-2.
+   ================================================================== */
+
+.p3 {
+  background: var(--p3-ground);
+  color: var(--p3-ink);
+  font-family: var(--p3-font);
+  font-size: var(--p3-text);
+  font-weight: var(--p3-weight-body);
+  line-height: var(--p3-lh-body);
+  max-width: var(--p3-max);
+  margin-inline: auto;
+  padding-inline: var(--p3-4);
+}
+
+.p3 *,
+.p3 *::before,
+.p3 *::after {
+  box-sizing: border-box;
+}
+
+.p3 h1,
+.p3 h2,
+.p3 h3,
+.p3 p,
+.p3 figure,
+.p3 table {
+  margin: 0;
+}
+
+.p3 a {
+  color: var(--p3-accent-text);
+  text-decoration: none;
+}
+
+.p3 a:hover,
+.p3 a:focus-visible {
+  text-decoration: underline;
+}
+
+.p3 :focus-visible {
+  outline: var(--p3-frame) solid var(--p3-accent);
+  outline-offset: var(--p3-1);
+}
+
+/* ---- Grid ------------------------------------------------------- */
+
+.p3-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--p3-gutter);
+}
+
+.p3-main {
+  grid-column: 3 / 10;
+}
+
+.p3-wide {
+  grid-column: 3 / 13;
+}
+
+.p3-bleed {
+  grid-column: 1 / 13;
+}
+
+.p3-margin {
+  grid-column: 10 / 13;
+}
+
+.p3-rail {
+  grid-column: 1 / 3;
+}
+
+.p3-row {
+  grid-column: 1 / 13;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--p3-gutter);
+}
+
+.p3-row > .p3-main {
+  grid-column: 3 / 10;
+}
+
+.p3-row > .p3-margin {
+  grid-column: 10 / 13;
+}
+
+.p3-full {
+  grid-column: 1 / 13;
+}
+
+/* ---- Title block ------------------------------------------------ */
+
+.p3-masthead {
+  padding-block: var(--p3-6) var(--p3-5);
+  border-bottom: var(--p3-hair) solid var(--p3-rule);
+}
+
+.p3-kicker {
+  font-size: var(--p3-text-kicker);
+  letter-spacing: var(--p3-track-kicker);
+  text-transform: uppercase;
+  font-weight: var(--p3-weight-label);
+  color: var(--p3-ink-2);
+  line-height: var(--p3-lh-label);
+}
+
+.p3-title {
+  font-size: var(--p3-text-title);
+  line-height: var(--p3-lh-tight);
+  font-weight: var(--p3-weight-title);
+  letter-spacing: -0.01em;
+  margin-block: var(--p3-3) 0;
+  max-width: var(--p3-measure);
+}
+
+.p3-standfirst {
+  font-size: var(--p3-text-h3);
+  line-height: var(--p3-lh-label);
+  font-weight: var(--p3-weight-body);
+  color: var(--p3-ink-2);
+  margin-top: var(--p3-3);
+  max-width: var(--p3-measure);
+}
+
+.p3-byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--p3-2) var(--p3-3);
+  font-size: var(--p3-text-xs);
+  color: var(--p3-ink-2);
+  margin-top: var(--p3-4);
+}
+
+.p3-byline strong {
+  color: var(--p3-ink);
+  font-weight: var(--p3-weight-label);
+}
+
+/* ---- Key findings strip ---------------------------------------- */
+
+.p3-findings {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--p3-4);
+  border-block: var(--p3-hair) solid var(--p3-rule);
+  padding-block: var(--p3-4);
+  margin-top: var(--p3-5);
+}
+
+.p3-findings > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--p3-1);
+}
+
+.p3-findings strong {
+  font-size: var(--p3-text-h1);
+  line-height: 1;
+  font-weight: var(--p3-weight-head);
+  font-variant-numeric: tabular-nums;
+}
+
+.p3-findings span {
+  font-size: var(--p3-text-xs);
+  line-height: var(--p3-lh-label);
+  color: var(--p3-ink-2);
+}
+
+/* ---- Abstract --------------------------------------------------- */
+
+.p3-abstract {
+  background: var(--p3-panel);
+  padding: var(--p3-5);
+  margin-top: var(--p3-6);
+}
+
+.p3-abstract > h2 {
+  font-size: var(--p3-text-xs);
+  letter-spacing: var(--p3-track-kicker);
+  text-transform: uppercase;
+  font-weight: var(--p3-weight-label);
+  color: var(--p3-ink-2);
+  margin-bottom: var(--p3-3);
+}
+
+.p3-abstract__body {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--p3-4) var(--p3-5);
+}
+
+.p3-abstract h3 {
+  font-size: var(--p3-text-kicker);
+  letter-spacing: var(--p3-track-kicker);
+  text-transform: uppercase;
+  font-weight: var(--p3-weight-label);
+  color: var(--p3-accent-text);
+  margin-bottom: var(--p3-1);
+}
+
+.p3-abstract p {
+  font-size: var(--p3-text-sm);
+  line-height: 1.5;
+}
+
+/* ---- Table of contents ----------------------------------------- */
+
+.p3-toc {
+  position: sticky;
+  top: var(--p3-4);
+  padding-top: var(--p3-2);
+  font-size: var(--p3-text-xs);
+  line-height: var(--p3-lh-label);
+}
+
+.p3-toc ol {
+  list-style: none;
+  margin: var(--p3-2) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--p3-2);
+}
+
+.p3-toc a {
+  color: var(--p3-ink-2);
+}
+
+.p3-toc a[aria-current="true"] {
+  color: var(--p3-accent-text);
+  font-weight: var(--p3-weight-label);
+}
+
+.p3-toc__progress {
+  height: var(--p3-hair);
+  background: var(--p3-rule);
+  margin-top: var(--p3-3);
+}
+
+.p3-toc__progress span {
+  display: block;
+  height: 100%;
+  background: var(--p3-accent);
+}
+
+/* ---- Sections and text ----------------------------------------- */
+
+.p3-section {
+  padding-top: var(--p3-7);
+}
+
+.p3-h2 {
+  font-size: var(--p3-text-h2);
+  line-height: var(--p3-lh-tight);
+  font-weight: var(--p3-weight-head);
+  margin-bottom: var(--p3-3);
+  max-width: var(--p3-measure);
+}
+
+.p3-h2 span {
+  color: var(--p3-accent-text);
+  font-weight: var(--p3-weight-label);
+  margin-right: var(--p3-3);
+}
+
+.p3-h3 {
+  font-size: var(--p3-text-h3);
+  line-height: var(--p3-lh-label);
+  font-weight: var(--p3-weight-head);
+  margin-top: var(--p3-5);
+  margin-bottom: var(--p3-2);
+}
+
+.p3-p {
+  max-width: var(--p3-measure);
+  margin-bottom: var(--p3-3);
+}
+
+.p3-p:last-child {
+  margin-bottom: 0;
+}
+
+.p3-p--lede {
+  font-size: var(--p3-text-h3);
+  line-height: var(--p3-lh-label);
+}
+
+.p3-note {
+  font-size: var(--p3-text-xs);
+  line-height: var(--p3-lh-label);
+  color: var(--p3-ink-2);
+  max-width: var(--p3-margin-width);
+  grid-column: 10 / 13;
+}
+
+.p3-note strong {
+  color: var(--p3-ink);
+  font-weight: var(--p3-weight-label);
+}
+
+.p3-callout {
+  background: var(--p3-panel);
+  border-left: var(--p3-mark) solid var(--p3-ink-2);
+  padding: var(--p3-3) var(--p3-4);
+  margin-block: var(--p3-4);
+  max-width: var(--p3-measure);
+}
+
+.p3-callout p {
+  font-size: var(--p3-text-sm);
+  line-height: 1.5;
+}
+
+.p3-callout__label {
+  font-size: var(--p3-text-kicker);
+  letter-spacing: var(--p3-track-kicker);
+  text-transform: uppercase;
+  font-weight: var(--p3-weight-label);
+  color: var(--p3-ink-2);
+  margin-bottom: var(--p3-1);
+}
+
+.p3-stat {
+  border-top: var(--p3-frame) solid var(--p3-accent);
+  padding-top: var(--p3-2);
+}
+
+.p3-stat strong {
+  display: block;
+  font-size: var(--p3-text-h1);
+  line-height: 1;
+  font-weight: var(--p3-weight-head);
+  font-variant-numeric: tabular-nums;
+}
+
+.p3-stat span {
+  display: block;
+  font-size: var(--p3-text-xs);
+  line-height: var(--p3-lh-label);
+  color: var(--p3-ink-2);
+  margin-top: var(--p3-1);
+}
+
+/* ---- Figures ---------------------------------------------------- */
+
+.p3-figure {
+  margin-block: var(--p3-6);
+  min-width: 0;
+}
+
+.p3-figure__title {
+  font-size: var(--p3-text-h3);
+  line-height: var(--p3-lh-label);
+  font-weight: var(--p3-weight-head);
+  max-width: var(--p3-measure);
+  margin-block: var(--p3-1) var(--p3-3);
+}
+
+.p3-figure__body {
+  min-width: 0;
+}
+
+.p3-caption {
+  font-size: var(--p3-text-xs);
+  line-height: 1.5;
+  max-width: var(--p3-measure);
+  margin-top: var(--p3-2);
+  color: var(--p3-ink);
+}
+
+.p3-caption__foot {
+  color: var(--p3-ink-2);
+  margin-top: var(--p3-1);
+}
+
+.p3-figure__links {
+  display: flex;
+  gap: var(--p3-3);
+  font-size: var(--p3-text-xs);
+  color: var(--p3-ink-2);
+  margin-top: var(--p3-2);
+}
+
+.p3-plot {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.p3-gridline {
+  stroke: var(--p3-rule);
+  stroke-width: var(--p3-hair);
+}
+
+.p3-axis-line,
+.p3-axis-tick {
+  stroke: var(--p3-ink-2);
+  stroke-width: var(--p3-hair);
+}
+
+.p3-tick {
+  font-family: var(--p3-font);
+  font-size: var(--p3-text-xs);
+  font-weight: var(--p3-weight-body);
+  fill: var(--p3-ink-2);
+}
+
+.p3-axis-title {
+  font-family: var(--p3-font);
+  font-size: var(--p3-text-xs);
+  font-weight: var(--p3-weight-label);
+  fill: var(--p3-ink-2);
+}
+
+.p3-direct-label {
+  font-family: var(--p3-font);
+  font-size: var(--p3-text-xs);
+  font-weight: var(--p3-weight-label);
+}
+
+.p3-panel-letter {
+  font-family: var(--p3-font);
+  font-size: var(--p3-text-sm);
+  font-weight: var(--p3-weight-head);
+  fill: var(--p3-ink);
+}
+
+.p3-reference {
+  stroke: var(--p3-ink-2);
+  stroke-width: var(--p3-hair);
+  stroke-dasharray: var(--p3-1) var(--p3-1);
+  opacity: 0.6;
+}
+
+/* ---- Tables ----------------------------------------------------- */
+
+.p3-table__wrap {
+  overflow-x: auto;
+  margin-block: var(--p3-4);
+}
+
+.p3-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--p3-text-sm);
+  line-height: var(--p3-lh-label);
+}
+
+.p3-table thead th {
+  text-align: left;
+  font-size: var(--p3-text-xs);
+  font-weight: var(--p3-weight-label);
+  color: var(--p3-ink-2);
+  padding: var(--p3-1) var(--p3-3) var(--p3-1) 0;
+  border-top: var(--p3-frame) solid var(--p3-ink);
+  border-bottom: var(--p3-hair) solid var(--p3-ink);
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+.p3-table td {
+  padding: var(--p3-2) var(--p3-3) var(--p3-2) 0;
+  border-bottom: var(--p3-hair) solid var(--p3-rule);
+  vertical-align: top;
+}
+
+.p3-table tbody tr:last-child td {
+  border-bottom: var(--p3-frame) solid var(--p3-ink);
+}
+
+.p3-table .p3-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.p3-table tr > :last-child {
+  padding-right: 0;
+}
+
+.p3-table caption {
+  text-align: left;
+  font-size: var(--p3-text-xs);
+  color: var(--p3-ink-2);
+  padding-bottom: var(--p3-2);
+}
+
+/* ---- Controls and interactive card ----------------------------- */
+
+.p3-card {
+  border: var(--p3-frame) solid var(--p3-rule);
+  border-radius: var(--p3-radius-card);
+  padding: var(--p3-4);
+  background: var(--p3-ground);
+}
+
+.p3-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--p3-2);
+  align-items: center;
+  margin-bottom: var(--p3-3);
+}
+
+.p3-pill {
+  font-family: var(--p3-font);
+  font-size: var(--p3-text-sm);
+  font-weight: var(--p3-weight-label);
+  line-height: 1;
+  padding: var(--p3-2) var(--p3-3);
+  border: var(--p3-hair) solid var(--p3-rule);
+  border-radius: var(--p3-radius-pill);
+  background: var(--p3-ground);
+  color: var(--p3-accent-text);
+  cursor: pointer;
+}
+
+.p3-pill[aria-pressed="true"] {
+  /* Delft, not the glow fill: white on baby blue is 3.4:1 and fails WCAG AA. */
+  background: var(--p3-accent-text);
+  border-color: var(--p3-accent-text);
+  color: var(--p3-on-deep);
+}
+
+.p3-controls__reset {
+  font-family: var(--p3-font);
+  font-size: var(--p3-text-xs);
+  color: var(--p3-ink-2);
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* ---- Footer ----------------------------------------------------- */
+
+.p3-footer {
+  background: var(--p3-deep);
+  color: var(--p3-on-deep);
+  margin-top: var(--p3-8);
+  padding-block: var(--p3-6);
+}
+
+.p3-footer .p3-grid {
+  row-gap: var(--p3-4);
+}
+
+.p3-footer a {
+  color: var(--p3-on-deep);
+  text-decoration: underline;
+}
+
+.p3-footer p,
+.p3-footer li {
+  font-size: var(--p3-text-xs);
+  line-height: 1.5;
+  color: var(--p3-on-deep-2);
+}
+
+.p3-footer strong {
+  color: var(--p3-on-deep);
+  font-weight: var(--p3-weight-label);
+}
+
+.p3-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--p3-1);
+}
+
+/* ---- Style sheet page ------------------------------------------ */
+
+.p3-swatch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--p3-1);
+  font-size: var(--p3-text-xs);
+  color: var(--p3-ink-2);
+}
+
+.p3-swatch__chip {
+  height: var(--p3-7);
+  border: var(--p3-hair) solid var(--p3-rule);
+}
+
+.p3-specimen {
+  font-size: var(--p3-text-title);
+  line-height: var(--p3-lh-tight);
+  font-weight: var(--p3-weight-title);
+}
+
+.p3-scale {
+  display: flex;
+  flex-direction: column;
+  gap: var(--p3-2);
+}
+
+.p3-scale > div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--p3-3);
+  border-bottom: var(--p3-hair) solid var(--p3-rule);
+  padding-bottom: var(--p3-1);
+}
+
+.p3-scale em {
+  font-style: normal;
+  font-size: var(--p3-text-xs);
+  color: var(--p3-ink-2);
+  min-width: var(--p3-7);
+}
+
+/* ---- Responsive ------------------------------------------------- */
+
+@media (max-width: 1199px) {
+  .p3-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 720px;
+  }
+
+  .p3-main,
+  .p3-wide,
+  .p3-bleed,
+  .p3-margin,
+  .p3-rail {
+    grid-column: 1 / -1;
+  }
+
+  .p3-row {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .p3-row > .p3-main,
+  .p3-row > .p3-margin {
+    grid-column: 1 / -1;
+  }
+
+  .p3-rail,
+  .p3-margin {
+    display: none;
+  }
+
+  .p3-note {
+    max-width: var(--p3-measure);
+  }
+
+  /* The footer keeps its links: they are navigation, not a side note. */
+  .p3-footer .p3-margin {
+    display: block;
+    grid-column: 1 / -1;
+  }
+
+  .p3-title {
+    font-size: var(--p3-text-h1);
+  }
+}
+
+@media (max-width: 767px) {
+  .p3 {
+    padding-inline: var(--p3-3);
+  }
+
+  .p3-masthead {
+    padding-block: var(--p3-5) var(--p3-4);
+  }
+
+  .p3-title {
+    font-size: var(--p3-text-h2);
+  }
+
+  .p3-standfirst {
+    font-size: var(--p3-text);
+  }
+
+  .p3-findings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--p3-3);
+  }
+
+  .p3-findings strong {
+    font-size: var(--p3-text-h2);
+  }
+
+  .p3-abstract {
+    padding: var(--p3-4) var(--p3-3);
+  }
+
+  .p3-abstract__body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .p3-section {
+    padding-top: var(--p3-6);
+  }
+
+  .p3-card {
+    padding: var(--p3-3);
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .p3 *,
+  .p3 *::before,
+  .p3 *::after {
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+  }
+}

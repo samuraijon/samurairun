@@ -8,7 +8,8 @@ Updated: 11 December 2026.
 - Phase 1a: history crawl running in the background.
   - Command: `setsid env PYTHONPATH=pipeline HISTORY_RATE=2 python3 -m src.history --workers 8`
   - Log: `data/history/crawl.log`. Cache: `data/history/cache/*.json`. PID: `data/history/crawl.pid`.
-  - Progress: see the last line of the log. The frame is 2,430 events.
+  - Progress: see the last line of the log. The frame is 2,430 events; 1,462
+    processed at 23:10.
 - Phase 1c: course crawler exists (`pipeline/src/routes.py`, 92 routes from 159 events). It is paused on purpose: two crawlers at once get connection refusals from web.archive.org. Restart it when the history crawl ends:
   `setsid env PYTHONPATH=pipeline python3 -m src.routes --workers 2 > data/routes/crawl.log 2>&1 &`
 - Archive limit: one crawler at a time. Above about two requests a second the archive refuses connections.
@@ -87,6 +88,20 @@ Updated: 11 December 2026.
 - [ ] `research_board_request.md`
 - [ ] `CHANGES.md`
 
+### Design system (v3 paper)
+
+- [x] Tokens: `styles/tokens.css` (house style 3.2 first), mirrored as
+      `figures/theme.json`; theme parity is checked
+- [x] Layout and components: `styles/paper3.css`, 12-column grid, text 3–9,
+      margin 10–12, rail 1–2
+- [x] One plotting module: `figures/style.tsx`
+- [x] Draft paper rebuilt on the grid: `src/paper/PaperV3.tsx` (route `#/v2`)
+- [x] One-page design sheet: `src/paper/StyleSheet.tsx` (route `#/style`)
+- [x] Design QA: `npm run qa:design` passes (token, theme, spacing, type,
+      alignment, contrast, figure lint, four widths)
+- [ ] Author sign-off on the design sheet
+- [ ] Migrate the v1 pages to the token file (NCR-004)
+
 ### Quality system (v3)
 
 - Requirements register: `qms/requirements-v3.csv`, 96 rows (`DAT-`, `SRC-`,
@@ -108,11 +123,16 @@ Updated: 11 December 2026.
 
 ## Last acceptance check
 
-None yet. Phase 1 is open.
+Design system, 11 December 2026: `npm run qa:design` exits 0 with 0 majors and
+0 minors. `npx tsc --noEmit` exits 0. Zero contrast, spacing, type and alignment
+failures on `#/v2` and `#/style`. The crawl does not affect this check.
+
+Phase 1 is still open.
 
 ## Next action
 
-1. When the history crawl ends: write `history.parquet`, run the event-number
-   continuity check, then restart the course crawler.
-2. At the end of Phase 1, run the AUD-2026-02 audit in a separate session and
+1. When the history crawl ends: run `--retry-failed`, write `history.parquet`,
+   run the event-number continuity check, then restart the course crawler.
+2. Wait for the author's sign-off on the design sheet at `#/style`.
+3. At the end of Phase 1, run the AUD-2026-02 audit in a separate session and
    close every major before Phase 2.

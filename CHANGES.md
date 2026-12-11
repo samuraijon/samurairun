@@ -4,6 +4,26 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 ## 11 December 2026
 
+### Design system applied to the draft paper
+
+- One token file, `styles/tokens.css`, scoped to `.p3`, takes the house style 3.2
+  first (DINish, Ink, Baby blue, Delft blue, Soft blue, Frame) and the design
+  brief's scales where the house style is silent (4–96 px spacing, 14–48 px type,
+  12-column 1200 px grid). Mirror: `figures/theme.json`.
+- DINish Light to Heavy self-hosted from `public/fonts/dinish/` with `OFL.txt`.
+- `styles/paper3.css`: text columns 3–9, margin notes 10–12, sticky rail 1–2,
+  booktabs tables, callouts, interactive card, footer band.
+- `figures/style.tsx`: one plotting module (plot frame, axes, gridlines, marks,
+  diverging and sequential scales, panel letters, direct labels).
+- Draft paper rebuilt on the grid at `#/v2`; new one-page design sheet at
+  `#/style` with sample figures from the current v1 build, labelled as samples.
+- `tools/qa-design.mjs` (npm run qa:design): token lint, theme parity, spacing,
+  type, alignment, contrast, figure lint and screenshots at 375, 768, 1280 and
+  1600 px. Passes with 0 majors and 0 minors on both routes.
+- Quality system: 11 `WEB-` requirements added (WEB-08 to WEB-18), audit
+  `AUD-2026-03-design.md` opened with four minor NCRs (004 to 007), design record
+  `docs/design-system.md` with the source of every token.
+
 ### Phase 1a started: event history backbone
 
 - New module `pipeline/src/history.py`. It reads the frame (`data/census/events.json`), asks the Internet Archive CDX index for each event's history page, replays the newest captures, parses every row (run number, date, finishers, volunteers, first male and female with time) and merges captures by date.

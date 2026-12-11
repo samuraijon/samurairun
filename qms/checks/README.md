@@ -1,6 +1,6 @@
 # qms/checks — automated checks for the v3 build
 
-Four checks, each mapped to requirement ids in `qms/requirements-v3.csv`. Run
+Five checks, each mapped to requirement ids in `qms/requirements-v3.csv`. Run
 them before every phase audit and before every release.
 
 ```bash
@@ -8,6 +8,7 @@ python3 qms/checks/licence_check.py
 python3 qms/checks/privacy_scan.py
 python3 qms/checks/numbers.py
 python3 qms/checks/traceability.py
+node tools/qa-design.mjs
 ```
 
 | Check | Requirements | What it does |
@@ -16,6 +17,7 @@ python3 qms/checks/traceability.py
 | `privacy_scan.py` | PRV-01, PRV-05, PRV-08 | No identifier field name, no barcode-shaped token, no cell below 10 in released files |
 | `numbers.py` | TXT-01, TXT-02, TXT-07 | Every number in the text resolves to `results.json`; DOI list resolves |
 | `traceability.py` | FIG-03, FIG-06, REP-08 | Every figure, table and download has a traceability row with n and level |
+| `tools/qa-design.mjs` | WEB-08 to WEB-16 | Token lint, theme parity, spacing, type, alignment, contrast, figure lint and screenshots at 375, 768, 1280 and 1600 px. Scoped to the paper system (`styles/`, `src/paper/`, `figures/`) until the older pages are rebuilt (NCR-004) |
 
 ## Lifecycle rule
 
