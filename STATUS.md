@@ -9,7 +9,8 @@ Updated: 11 December 2026.
 
 - Title, fixed 11 December 2026: "How weather, daylight, terrain and neighbourhood shape
   attendance and performance at parkrun worldwide across two decades: a secondary
-  open-data analysis" (20 words). Café source: Google Places when a key is supplied.
+  open-data analysis" (20 words). Café: the event page names the official café; Google
+  Places locates it when a key is supplied.
 
 - Phase 1a: history crawl running in the background.
   - Command: `setsid env PYTHONPATH=pipeline HISTORY_RATE=2 python3 -m src.history --workers 8`

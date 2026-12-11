@@ -181,10 +181,17 @@ ISO/IEC 29100, ISO/IEC 20889 and FAIR. Say "aligned with", never "certified to".
   `src/paper/PaperV3.tsx`. A shorter fallback, if a journal is strict, is "Weather,
   daylight, terrain and neighbourhood in parkrun worldwide: a two-decade analysis of
   attendance and performance from open data" (18 words).
-- **Café source (S37):** use the official Google Places API when a key is supplied, in
-  tier 4 of S37 and inside its terms: store `place_id` and the derived values only, never
-  bulk-copy Google data, never scrape Google Maps pages. Without a key, use the event
-  page, OSM, Overture and Foursquare.
+- **Café source (S37), confirmed by the author:** the event page names the official café
+  for that event, and that is **the** café. Order of work:
+  1. parse the named café from the event page (post-run coffee section);
+  2. find that named café in the official Google Places API when a key is supplied, to
+     get its coordinates and opening hours, and check by name and distance; store
+     `place_id` and the derived values only, never bulk-copy Google data, never scrape
+     Google Maps pages;
+  3. for events with no named café, and for "nearest café of any kind", use OSM, then
+     Overture and Foursquare, then Google Places by distance.
+
+  Record which source supplied each event's café, and report hours coverage by source.
 - **Photos (Y):** the tier order is confirmed as written: event Flickr account or group,
   Wikimedia Commons, Geograph, any other openly licensed Flickr photo near the start,
   other open sources such as Openverse, then the course map. Licence checked per photo;
