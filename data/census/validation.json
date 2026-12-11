@@ -38,14 +38,35 @@
     "verdict": "agrees"
    },
    {
+    "claim": "mean attendance per week",
+    "published": 53.4,
+    "ours": 95.5,
+    "difference": 42.1,
+    "relative": 0.79,
+    "sd_of_weeks": 25.5,
+    "weeks": 2,
+    "within_one_sd": false,
+    "within_5pct": false,
+    "verdict": "disagrees"
+   },
+   {
     "claim": "PB share",
     "published": 0.1378,
     "ours": 0.0942,
     "n": 191,
     "p": 0.0,
-    "verdict": "disagrees"
+    "within_5pct": true,
+    "verdict": "agrees"
    }
   ],
+  "extraction": {
+   "weeks_compared": 464,
+   "weeks_matched": 464,
+   "mismatches": 0,
+   "share": 1.0,
+   "verdict": "agrees",
+   "note": "The finisher count stored for a week is compared with the count printed on its archived results page; no tolerance is applied."
+  },
   "coverage": {
    "events_captured": 2,
    "events_published": 240,

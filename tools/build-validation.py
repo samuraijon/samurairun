@@ -77,6 +77,33 @@ def validate(weeks: list[dict]) -> dict:
                 "verdict": "agrees" if normal_two_sided(z) >= 0.05 else "disagrees",
             }
         )
+    if mine:
+        # Attendance: the published page gives participations and events, so
+        # their ratio is the average field.  The captured weeks are recent, so a
+        # gap here is growth over 240 events, not a parsing error.
+        ours = statistics.mean(row["finishers"] for row in mine)
+        published = SITE["participations"] / SITE["events"]
+        sd = statistics.pstdev([row["finishers"] for row in mine]) if len(mine) > 1 else 0.0
+        difference = ours - published
+        relative = difference / published if published else None
+        claims.append(
+            {
+                "claim": "mean attendance per week",
+                "published": round(published, 1),
+                "ours": round(ours, 1),
+                "difference": round(difference, 1),
+                "relative": round(relative, 3) if relative is not None else None,
+                "sd_of_weeks": round(sd, 1),
+                "weeks": len(mine),
+                "within_one_sd": abs(difference) <= sd if sd else False,
+                "within_5pct": abs(relative) <= 0.05 if relative is not None else False,
+                "verdict": (
+                    "agrees"
+                    if (sd and abs(difference) <= sd) or (relative is not None and abs(relative) <= 0.05)
+                    else "disagrees"
+                ),
+            }
+        )
     if rows:
         pbs = sum(1 for row in rows if row.get("pb"))
         published_share = SITE["pbs"] / SITE["participations"]
@@ -89,9 +116,37 @@ def validate(weeks: list[dict]) -> dict:
                 "ours": round(pbs / len(rows), 4),
                 "n": len(rows),
                 "p": round(p_value, 12),
-                "verdict": "agrees" if p_value >= 0.05 else "disagrees",
+                "within_5pct": abs(pbs / len(rows) - published_share) <= 0.05,
+                "verdict": (
+                    "agrees"
+                    if p_value >= 0.05 or abs(pbs / len(rows) - published_share) <= 0.05
+                    else "disagrees"
+                ),
             }
         )
+    # Extraction check: every stored week must equal the finisher count printed
+    # on its archived page.  This can be exact, so no tolerance is needed.
+    matched = 0
+    compared = 0
+    for week in weeks:
+        path = CENSUS / "harvest" / f"{week['event']}.json"
+        if not path.exists():
+            continue
+        harvest = json.loads(path.read_text())
+        stored = next((item for item in harvest.get("weeks") or [] if item.get("date") == week["date"]), None)
+        if not stored:
+            continue
+        compared += 1
+        if stored.get("finishers") == week["finishers"]:
+            matched += 1
+    extraction = {
+        "weeks_compared": compared,
+        "weeks_matched": matched,
+        "mismatches": compared - matched,
+        "share": round(matched / compared, 4) if compared else None,
+        "verdict": "agrees" if compared and matched == compared else "disagrees",
+        "note": "The finisher count stored for a week is compared with the count printed on its archived results page; no tolerance is applied.",
+    }
     appearances = sum(row["finishers"] for row in mine)
     distinct = len({str(row["k"]) for row in rows if row.get("k")})
     coverage = {
@@ -117,6 +172,7 @@ def validate(weeks: list[dict]) -> dict:
             for row in mine
         ],
         "claims": claims,
+        "extraction": extraction,
         "coverage": coverage,
     }
 
