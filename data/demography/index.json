@@ -28,27 +28,40 @@
     ],
     "licence": "CC BY 4.0",
     "url": "https://geo.abs.gov.au/arcgis/rest/services/Hosted/ABS_Population_and_people_by_2021_SA2_Nov_2023/FeatureServer/1"
+   },
+   "US": {
+    "name": "US Census ACS 5-year 2023, tract",
+    "tables": [
+     "B01003 population",
+     "B01002 median age",
+     "B01001 age and sex",
+     "B11001 households"
+    ],
+    "licence": "Public domain (US Census Bureau)",
+    "url": "https://api.census.gov/data/2023/acs/acs5"
    }
   },
   "pending": "Scotland and Northern Ireland use different census geographies. Australian households and income are not joined yet."
  },
  "coverage": {
   "events": 398,
-  "with_demography": 290,
+  "with_demography": 305,
   "gb_events": 207,
   "gb_joined": 182,
   "nl_events": 13,
   "nl_joined": 12,
   "au_events": 96,
   "au_joined": 96,
+  "us_events": 15,
+  "us_joined": 15,
   "by_field": {
-   "population": 290,
-   "median_age": 278,
-   "share_0_17": 290,
-   "share_65_plus": 290,
-   "share_female": 290,
-   "households": 194,
-   "mean_household_size": 194
+   "population": 305,
+   "median_age": 293,
+   "share_0_17": 305,
+   "share_65_plus": 305,
+   "share_female": 305,
+   "households": 209,
+   "mean_household_size": 209
   }
  },
  "events": {
@@ -251,6 +264,24 @@
    "low_income_40pc_share": null,
    "source": "CBS StatLine 85984NED",
    "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "anacostia": {
+   "country": "United States",
+   "population": 2023,
+   "median_age": 51.8,
+   "share_0_17": 0.1157,
+   "share_65_plus": 0.2165,
+   "share_female": 0.5764,
+   "households": 1112,
+   "mean_household_size": 1.8192,
+   "geography": {
+    "level": "tract",
+    "code": "11001007709",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
    "retrieved": "2026-12-11"
   },
   "armley": {
@@ -1225,6 +1256,24 @@
    "licence": "CC BY 4.0",
    "retrieved": "2026-12-11"
   },
+  "clermontwaterfront": {
+   "country": "United States",
+   "population": 15729,
+   "median_age": 37.1,
+   "share_0_17": 0.2659,
+   "share_65_plus": 0.1068,
+   "share_female": 0.5286,
+   "households": 5316,
+   "mean_household_size": 2.9588,
+   "geography": {
+    "level": "tract",
+    "code": "12069031309",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
+   "retrieved": "2026-12-11"
+  },
   "clumberpark": {
    "country": "United Kingdom",
    "geography": {
@@ -1295,6 +1344,24 @@
    "mean_household_size": 2.4548,
    "source": "ONS Census 2021 (TS007, TS008, TS041)",
    "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "collegepark": {
+   "country": "United States",
+   "population": 3781,
+   "median_age": 32.5,
+   "share_0_17": 0.2013,
+   "share_65_plus": 0.0902,
+   "share_female": 0.4758,
+   "households": 1401,
+   "mean_household_size": 2.6988,
+   "geography": {
+    "level": "tract",
+    "code": "24033807301",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
    "retrieved": "2026-12-11"
   },
   "cooksriver": {
@@ -1514,6 +1581,24 @@
    "low_income_40pc_share": null,
    "source": "CBS StatLine 85984NED",
    "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "desmoinescreek": {
+   "country": "United States",
+   "population": 3687,
+   "median_age": 44.2,
+   "share_0_17": 0.2059,
+   "share_65_plus": 0.2712,
+   "share_female": 0.5796,
+   "households": 1682,
+   "mean_household_size": 2.192,
+   "geography": {
+    "level": "tract",
+    "code": "53033028901",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
    "retrieved": "2026-12-11"
   },
   "devonport": {
@@ -3034,6 +3119,24 @@
    "licence": "Open Government Licence v3.0",
    "retrieved": "2026-12-11"
   },
+  "marysyoung": {
+   "country": "United States",
+   "population": 3016,
+   "median_age": 58.3,
+   "share_0_17": 0.1648,
+   "share_65_plus": 0.3936,
+   "share_female": 0.5554,
+   "households": 1293,
+   "mean_household_size": 2.3326,
+   "geography": {
+    "level": "tract",
+    "code": "41005020505",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
+   "retrieved": "2026-12-11"
+  },
   "mawsonlakes": {
    "country": "Australia",
    "population": 14284,
@@ -3397,6 +3500,24 @@
    "licence": "CC BY 4.0",
    "retrieved": "2026-12-11"
   },
+  "northsidebeltline": {
+   "country": "United States",
+   "population": 2938,
+   "median_age": 35.1,
+   "share_0_17": 0.3091,
+   "share_65_plus": 0.1007,
+   "share_female": 0.4888,
+   "households": 1031,
+   "mean_household_size": 2.8497,
+   "geography": {
+    "level": "tract",
+    "code": "13121009002",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
+   "retrieved": "2026-12-11"
+  },
   "northsydney": {
    "country": "Australia",
    "population": 12651,
@@ -3413,6 +3534,24 @@
    },
    "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
    "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "oldtownhousepark": {
+   "country": "United States",
+   "population": 6216,
+   "median_age": 55.7,
+   "share_0_17": 0.0837,
+   "share_65_plus": 0.3938,
+   "share_female": 0.5198,
+   "households": 2847,
+   "mean_household_size": 2.1834,
+   "geography": {
+    "level": "tract",
+    "code": "25001012001",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
    "retrieved": "2026-12-11"
   },
   "orpington": {
@@ -3652,6 +3791,24 @@
    "licence": "Open Government Licence v3.0",
    "retrieved": "2026-12-11"
   },
+  "perrigo": {
+   "country": "United States",
+   "population": 7404,
+   "median_age": 32.7,
+   "share_0_17": 0.2582,
+   "share_65_plus": 0.0677,
+   "share_female": 0.487,
+   "households": 2996,
+   "mean_household_size": 2.4713,
+   "geography": {
+    "level": "tract",
+    "code": "53033032313",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
+   "retrieved": "2026-12-11"
+  },
   "peterpan": {
    "country": "United Kingdom",
    "geography": {
@@ -3868,6 +4025,24 @@
    "licence": "Open Government Licence v3.0",
    "retrieved": "2026-12-11"
   },
+  "renton": {
+   "country": "United States",
+   "population": 3999,
+   "median_age": 32.8,
+   "share_0_17": 0.3458,
+   "share_65_plus": 0.1345,
+   "share_female": 0.4879,
+   "households": 1365,
+   "mean_household_size": 2.9297,
+   "geography": {
+    "level": "tract",
+    "code": "53033025704",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
+   "retrieved": "2026-12-11"
+  },
   "rexjacksonoval": {
    "country": "Australia",
    "population": 9088,
@@ -3938,6 +4113,42 @@
    },
    "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
    "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "rockcreektrail": {
+   "country": "United States",
+   "population": 6549,
+   "median_age": 43.2,
+   "share_0_17": 0.1987,
+   "share_65_plus": 0.1913,
+   "share_female": 0.5153,
+   "households": 2943,
+   "mean_household_size": 2.2253,
+   "geography": {
+    "level": "tract",
+    "code": "41067031514",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
+   "retrieved": "2026-12-11"
+  },
+  "rooseveltislanddc": {
+   "country": "United States",
+   "population": 2981,
+   "median_age": 55.9,
+   "share_0_17": 0.0892,
+   "share_65_plus": 0.3056,
+   "share_female": 0.5398,
+   "households": 1845,
+   "mean_household_size": 1.6157,
+   "geography": {
+    "level": "tract",
+    "code": "11001000102",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
    "retrieved": "2026-12-11"
   },
   "rootyhill": {
@@ -4066,6 +4277,24 @@
    "licence": "Open Government Licence v3.0",
    "retrieved": "2026-12-11"
   },
+  "ryanbonaminio": {
+   "country": "United States",
+   "population": 7297,
+   "median_age": 38.1,
+   "share_0_17": 0.2561,
+   "share_65_plus": 0.1163,
+   "share_female": 0.4406,
+   "households": 2306,
+   "mean_household_size": 3.1644,
+   "geography": {
+    "level": "tract",
+    "code": "06065030800",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
+   "retrieved": "2026-12-11"
+  },
   "salceyforest": {
    "country": "United Kingdom",
    "geography": {
@@ -4082,6 +4311,24 @@
    "mean_household_size": 2.5489,
    "source": "ONS Census 2021 (TS007, TS008, TS041)",
    "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "salmoncreektrail": {
+   "country": "United States",
+   "population": 6173,
+   "median_age": 39.9,
+   "share_0_17": 0.1939,
+   "share_65_plus": 0.1712,
+   "share_female": 0.5139,
+   "households": 2359,
+   "mean_household_size": 2.6168,
+   "geography": {
+    "level": "tract",
+    "code": "53011040904",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
    "retrieved": "2026-12-11"
   },
   "samfordparklands": {
@@ -4759,6 +5006,24 @@
    "licence": "CC BY 4.0",
    "retrieved": "2026-12-11"
   },
+  "threeriversheritagetrail": {
+   "country": "United States",
+   "population": 3766,
+   "median_age": 36.0,
+   "share_0_17": 0.1275,
+   "share_65_plus": 0.1471,
+   "share_female": 0.4734,
+   "households": 1888,
+   "mean_household_size": 1.9947,
+   "geography": {
+    "level": "tract",
+    "code": "42003241300",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
+   "retrieved": "2026-12-11"
+  },
   "tilgate": {
    "country": "United Kingdom",
    "geography": {
@@ -5033,6 +5298,24 @@
    "mean_household_size": 2.3736,
    "source": "ONS Census 2021 (TS007, TS008, TS041)",
    "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "whitelickcreek": {
+   "country": "United States",
+   "population": 8184,
+   "median_age": 40.4,
+   "share_0_17": 0.1113,
+   "share_65_plus": 0.1034,
+   "share_female": 0.2551,
+   "households": 1575,
+   "mean_household_size": 5.1962,
+   "geography": {
+    "level": "tract",
+    "code": "18063210701",
+    "name": null
+   },
+   "source": "US Census ACS 5-year 2023, tract",
+   "licence": "Public domain (US Census Bureau)",
    "retrieved": "2026-12-11"
   },
   "whitleybay": {

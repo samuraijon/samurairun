@@ -67238,6 +67238,1611 @@
     "note": "no cached course page"
    },
    "source": "OpenStreetMap Overpass (ODbL 1.0)"
+  },
+  "northsydney": {
+   "event": "northsydney",
+   "name": "North Sydney",
+   "country": "Australia",
+   "lat": -33.830396,
+   "lon": 151.211772,
+   "radius_m": 1500,
+   "counts": {
+    "cafe": 86,
+    "restaurant": 138,
+    "parking": 201,
+    "toilets": 41,
+    "drinking_water": 33,
+    "pub": 19,
+    "bus_stop": 142,
+    "bus_station": 2,
+    "rail": 11,
+    "supermarket": 24,
+    "park": 75,
+    "public_transport": 155
+   },
+   "within_500": {
+    "cafe": 4,
+    "restaurant": 4,
+    "parking": 42,
+    "toilets": 2,
+    "drinking_water": 8,
+    "pub": 1,
+    "bus_stop": 13,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 2,
+    "park": 9,
+    "public_transport": 13
+   },
+   "within_1000": {
+    "cafe": 45,
+    "restaurant": 73,
+    "parking": 110,
+    "toilets": 21,
+    "drinking_water": 17,
+    "pub": 8,
+    "bus_stop": 57,
+    "bus_station": 1,
+    "rail": 4,
+    "supermarket": 15,
+    "park": 26,
+    "public_transport": 62
+   },
+   "nearest_m": {
+    "cafe": 434.9,
+    "restaurant": 195.6,
+    "parking": 178.9,
+    "toilets": 89.7,
+    "drinking_water": 62.5,
+    "pub": 331.6,
+    "bus_stop": 139.3,
+    "bus_station": 596.3,
+    "rail": 596.4,
+    "supermarket": 337.6,
+    "park": 113.6,
+    "public_transport": 139.3
+   },
+   "nearest_name": {
+    "cafe": "Venn Cafe",
+    "restaurant": "The Greens",
+    "parking": null,
+    "toilets": null,
+    "drinking_water": null,
+    "pub": "North Sydney Hotel",
+    "bus_stop": "Falcon St at Moodie St",
+    "bus_station": "Watson Street Interchange",
+    "rail": "Miller Street North Entrance",
+    "supermarket": "Kathmandu Convenience Store",
+    "park": "St Leonards Park"
+   },
+   "names": {
+    "cafe": [
+     "Eighty Ate",
+     "Vento Espresso",
+     "Ambi's Chai",
+     "La Tazzina",
+     "jb cafe",
+     "The Foliage Cafe",
+     "Cafe Mia",
+     "Cafe La Luche"
+    ],
+    "restaurant": [
+     "Soho on miller",
+     "Antica",
+     "La Tazzina",
+     "Jingogae Korean",
+     "Yakiniku Rengaya Japanese Restaurant",
+     "The Treehouse Hotel",
+     "Bon Pollo",
+     "The Living Room"
+    ],
+    "parking": [
+     "Kiss and Ride",
+     "Wilson Parking",
+     "Boarders' Terrace",
+     "Mail Zone",
+     "Hume Street car park, Crows Nest",
+     "Holtermann Street Car Park"
+    ],
+    "toilets": [
+     "Public Toilet North Sydney Train Station",
+     "Public Toilet Hume Street Park, Crows Nest",
+     "Public Toilet The Albany \u2013 Crows Nest",
+     "Public Toilet North Sydney Playground - St Leonards Park"
+    ],
+    "drinking_water": [],
+    "pub": [
+     "Greenwood Hotel",
+     "The Terrace",
+     "The Firehouse Hotel",
+     "Billy Barry's",
+     "Mary's",
+     "Crows Nest Hotel",
+     "The Foxtrot",
+     "Pide on Pizzeria"
+    ],
+    "bus_stop": [
+     "Miller St at McLaren St",
+     "Marist Catholic College North Shore, Miller St",
+     "Miller St after McLaren St",
+     "Miller St opp Marist Catholic College North Shore",
+     "Miller St opp North Sydney Oval",
+     "North Sydney Oval, Miller St",
+     "Victoria Cross Station, Miller St, Stand C",
+     "Victoria Cross Station, Miller St, Stand E"
+    ],
+    "bus_station": [
+     "Burlington Street",
+     "Watson Street Interchange"
+    ],
+    "rail": [
+     "North Sydney",
+     "Miller Street North Entrance",
+     "Miller St (South) entrance",
+     "Dension St Entrance",
+     "Pacific Hwy Entrance",
+     "Clarke St Entrance",
+     "Victoria Cross",
+     "Crows Nest"
+    ],
+    "supermarket": [
+     "Harmony",
+     "Aldi",
+     "Coles",
+     "IGA Romeo's Food Hall",
+     "Woolworths Metro",
+     "Bay mini mart",
+     "Berry Mini Mart",
+     "Greenwood Grocer"
+    ],
+    "park": [
+     "Brennan Park",
+     "St Leonards Park",
+     "Ted Mack Civic Park",
+     "Alfred Street North Park",
+     "St Peter's Park",
+     "Doris Fitton Park",
+     "Lord Street Road Reserve",
+     "Tye Park"
+    ]
+   },
+   "cafes": [
+    {
+     "name": "Venn Cafe",
+     "distance_m": 434.9,
+     "opening_hours": "Mo-Su 07:00-15:00"
+    },
+    {
+     "name": "The Library Caf\u00e9",
+     "distance_m": 470.6,
+     "opening_hours": null
+    },
+    {
+     "name": "63 Degrees",
+     "distance_m": 473.9,
+     "opening_hours": "Mo-Fr 07:00-15:30; Sa,Su 07:00-14:00"
+    },
+    {
+     "name": "Good Thing",
+     "distance_m": 496.7,
+     "opening_hours": "Mo-Fr 06:30-16:00; Sa,Su 07:30-13:00"
+    },
+    {
+     "name": "Stanton Library Cafe",
+     "distance_m": 515.7,
+     "opening_hours": null
+    },
+    {
+     "name": "La Tazzina",
+     "distance_m": 523.1,
+     "opening_hours": "Mo-Fr 07:00-15:30; Sa 07:30-13:30; Su off"
+    },
+    {
+     "name": "Ambi's Chai",
+     "distance_m": 541.8,
+     "opening_hours": "Tu-Fr 10:00-14:00, 17:00-21:00; Sa-Su 09:00-21:00"
+    },
+    {
+     "name": "Eighty Ate",
+     "distance_m": 548.9,
+     "opening_hours": null
+    },
+    {
+     "name": "Loulou",
+     "distance_m": 556.0,
+     "opening_hours": null
+    },
+    {
+     "name": "Una Providore",
+     "distance_m": 563.4,
+     "opening_hours": null
+    },
+    {
+     "name": "Vento Espresso",
+     "distance_m": 568.2,
+     "opening_hours": "Mo-Fr 07:00-16:00; Sa 08:00-14:00; Su off"
+    },
+    {
+     "name": "Ken's Kissa",
+     "distance_m": 638.9,
+     "opening_hours": "Mo-Sa 08:00-15:00"
+    }
+   ],
+   "nearest_cafe": {
+    "name": "Venn Cafe",
+    "distance_m": 434.9,
+    "opening_hours": "Mo-Su 07:00-15:00",
+    "open": "07:00",
+    "close": "15:00",
+    "opens_before_0900": true
+   },
+   "named_cafe": {
+    "name": null,
+    "distance_m": null,
+    "matched": null,
+    "note": "no cached course page"
+   },
+   "source": "OpenStreetMap Overpass (ODbL 1.0)"
+  },
+  "oudewarande": {
+   "event": "oudewarande",
+   "name": "Oude Warande",
+   "country": "Netherlands",
+   "lat": 51.565259,
+   "lon": 5.037521,
+   "radius_m": 1500,
+   "counts": {
+    "cafe": 2,
+    "restaurant": 2,
+    "parking": 129,
+    "toilets": 0,
+    "drinking_water": 0,
+    "pub": 0,
+    "bus_stop": 9,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 0,
+    "park": 10,
+    "public_transport": 9
+   },
+   "within_500": {
+    "cafe": 2,
+    "restaurant": 0,
+    "parking": 0,
+    "toilets": 0,
+    "drinking_water": 0,
+    "pub": 0,
+    "bus_stop": 0,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 0,
+    "park": 1,
+    "public_transport": 0
+   },
+   "within_1000": {
+    "cafe": 2,
+    "restaurant": 1,
+    "parking": 63,
+    "toilets": 0,
+    "drinking_water": 0,
+    "pub": 0,
+    "bus_stop": 0,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 0,
+    "park": 4,
+    "public_transport": 0
+   },
+   "nearest_m": {
+    "cafe": 370.3,
+    "restaurant": 639.7,
+    "parking": 649.9,
+    "toilets": null,
+    "drinking_water": null,
+    "pub": null,
+    "bus_stop": 1026.5,
+    "bus_station": null,
+    "rail": null,
+    "supermarket": null,
+    "park": 441.0,
+    "public_transport": 1026.5
+   },
+   "nearest_name": {
+    "cafe": "Grotto",
+    "restaurant": "La Nouvelle Auberge",
+    "parking": null,
+    "toilets": null,
+    "drinking_water": null,
+    "pub": null,
+    "bus_stop": "Zwartvenseweg",
+    "bus_station": null,
+    "rail": null,
+    "supermarket": null,
+    "park": "Oude Warande"
+   },
+   "names": {
+    "cafe": [
+     "Grotto",
+     "De Zeven Geitjes"
+    ],
+    "restaurant": [
+     "Moeke",
+     "La Nouvelle Auberge"
+    ],
+    "parking": [],
+    "toilets": [],
+    "drinking_water": [],
+    "pub": [],
+    "bus_stop": [
+     "Zwartvenseweg",
+     "Zwartvenseweg",
+     "Gossaertdreef",
+     "Paletplein",
+     "Gossaertdreef",
+     "Paletplein",
+     "Hoflaan",
+     "Gossaertdreef"
+    ],
+    "bus_station": [],
+    "rail": [],
+    "supermarket": [],
+    "park": [
+     "Oude Warande",
+     "HC Tilburg",
+     "Wandelbos",
+     "Speelbos",
+     "Drijflanen"
+    ]
+   },
+   "cafes": [
+    {
+     "name": "Grotto",
+     "distance_m": 370.3,
+     "opening_hours": null
+    },
+    {
+     "name": "De Zeven Geitjes",
+     "distance_m": 413.6,
+     "opening_hours": "Mo-Tu off; We-Fr 11:00-18:00; Sa-Su 10:00-20:00"
+    }
+   ],
+   "nearest_cafe": {
+    "name": "Grotto",
+    "distance_m": 370.3,
+    "opening_hours": null,
+    "open": null,
+    "close": null,
+    "opens_before_0900": null
+   },
+   "named_cafe": {
+    "name": null,
+    "distance_m": null,
+    "matched": null,
+    "note": "no cached course page"
+   },
+   "source": "OpenStreetMap Overpass (ODbL 1.0)"
+  },
+  "westpark": {
+   "event": "westpark",
+   "name": "Westpark",
+   "country": "Germany",
+   "lat": 48.122967,
+   "lon": 11.531027,
+   "radius_m": 1500,
+   "counts": {
+    "cafe": 10,
+    "restaurant": 28,
+    "parking": 89,
+    "toilets": 17,
+    "drinking_water": 2,
+    "pub": 3,
+    "bus_stop": 29,
+    "bus_station": 0,
+    "rail": 21,
+    "supermarket": 13,
+    "park": 85,
+    "public_transport": 50
+   },
+   "within_500": {
+    "cafe": 1,
+    "restaurant": 1,
+    "parking": 14,
+    "toilets": 5,
+    "drinking_water": 0,
+    "pub": 1,
+    "bus_stop": 0,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 1,
+    "park": 17,
+    "public_transport": 0
+   },
+   "within_1000": {
+    "cafe": 5,
+    "restaurant": 10,
+    "parking": 36,
+    "toilets": 9,
+    "drinking_water": 1,
+    "pub": 3,
+    "bus_stop": 10,
+    "bus_station": 0,
+    "rail": 3,
+    "supermarket": 7,
+    "park": 45,
+    "public_transport": 13
+   },
+   "nearest_m": {
+    "cafe": 221.9,
+    "restaurant": 423.1,
+    "parking": 256.3,
+    "toilets": 234.5,
+    "drinking_water": 769.4,
+    "pub": 499.6,
+    "bus_stop": 732.9,
+    "bus_station": null,
+    "rail": 736.5,
+    "supermarket": 344.9,
+    "park": 217.5,
+    "public_transport": 732.9
+   },
+   "nearest_name": {
+    "cafe": "Caf\u00e9 Gans am Wasser",
+    "restaurant": "Oliver Longline",
+    "parking": null,
+    "toilets": null,
+    "drinking_water": null,
+    "pub": "Gastst\u00e4tte HLC Rot-Weiss",
+    "bus_stop": "Siegenburger Stra\u00dfe",
+    "bus_station": null,
+    "rail": null,
+    "supermarket": "Nicky's Market",
+    "park": null
+   },
+   "names": {
+    "cafe": [
+     "Z\u00f6ttl",
+     "Cremagelato da Giacomo",
+     "Caf\u00e9 Hanoi",
+     "Dolce e Salato",
+     "Cafe Backsteinchen",
+     "PetitBistro",
+     "mybistro",
+     "Caf\u00e9 Gans am Wasser"
+    ],
+    "restaurant": [
+     "Ruffino",
+     "Wirtshaus in Sendling",
+     "American Fried Chicken",
+     "Irodion",
+     "Lea",
+     "Akse D\u00f6ner Imbiss",
+     "Ristorante-Pizzeria Amalfi",
+     "W\u00f6llinger Wirtshaus"
+    ],
+    "parking": [
+     "Kundenparkplatz",
+     "Orterer Kundenparkplatz",
+     "Alphahaus",
+     "Parkhaus am BMW Park",
+     "Zulassungsstelle-S\u00fcd",
+     "Winkelst\u00fcberl",
+     "City Parkplatz am Audi Dome"
+    ],
+    "toilets": [],
+    "drinking_water": [],
+    "pub": [
+     "Toros",
+     "Gastst\u00e4tte HLC Rot-Weiss",
+     "Gastst\u00e4tte SC Armin"
+    ],
+    "bus_stop": [
+     "Westendstra\u00dfe",
+     "Westpark",
+     "Friedrich-Hebbel-Stra\u00dfe",
+     "Friedrich-Hebbel-Stra\u00dfe",
+     "Gr\u00fcnstra\u00dfe",
+     "Gr\u00fcnstra\u00dfe",
+     "Fernpa\u00dfstra\u00dfe",
+     "Fernpa\u00dfstra\u00dfe"
+    ],
+    "bus_station": [],
+    "rail": [
+     "Partnachplatz",
+     "Westpark",
+     "Fachnerstra\u00dfe",
+     "S\u00e4ulingstra\u00dfe",
+     "Westendstra\u00dfe"
+    ],
+    "supermarket": [
+     "Penny",
+     "Norma",
+     "Norma",
+     "Penny",
+     "Rewe",
+     "Rewe City",
+     "Thai-Markt",
+     "Nicky's Market"
+    ],
+    "park": [
+     "Fit im Park",
+     "Westpark West, am Clematish\u00fcgel (Hartplatz West)",
+     "Eichendorffplatz",
+     "Spielplatz am Regenbogen",
+     "Wasserspielplatz",
+     "Japanischer Garten",
+     "Heckenstallerpark",
+     "Spielplatz f\u00fcr Kleinkinder"
+    ]
+   },
+   "cafes": [
+    {
+     "name": "Caf\u00e9 Gans am Wasser",
+     "distance_m": 221.9,
+     "opening_hours": "Jun-Aug Mo-Sa 10:00-00:00; Jun-Aug Su,PH 10:00-22:00; Nov-Dec 10:00-18:00; May,Sep Mo-Sa 10:00-22:00; May,Sep Su,PH 10:00-21:00; Jan-Feb 10:00-18:00; Apr,Oct Mo-Sa 10:00-20:00; Apr,Oct Su,PH 10:00-19:00; Mar 10:00-19:00"
+    },
+    {
+     "name": "Caf\u00e9 Hanoi",
+     "distance_m": 698.3,
+     "opening_hours": "Mo-Fr,Su 11:00-20:00"
+    },
+    {
+     "name": "PetitBistro",
+     "distance_m": 801.4,
+     "opening_hours": null
+    },
+    {
+     "name": "Dolce e Salato",
+     "distance_m": 895.1,
+     "opening_hours": null
+    },
+    {
+     "name": "Cremagelato da Giacomo",
+     "distance_m": 896.5,
+     "opening_hours": "Tu-Su,PH 11:00-21:00"
+    },
+    {
+     "name": "mybistro",
+     "distance_m": 1195.4,
+     "opening_hours": "Mo,We-Fr 07:00-16:00; Tu 07:00-18:00"
+    },
+    {
+     "name": "Backstube W\u00fcnsche",
+     "distance_m": 1290.2,
+     "opening_hours": "Mo-Sa 07:00-20:00"
+    },
+    {
+     "name": "Newtonic Barista Bar",
+     "distance_m": 1308.4,
+     "opening_hours": "Mo-Fr 07:30-15:30"
+    },
+    {
+     "name": "Z\u00f6ttl",
+     "distance_m": 1322.6,
+     "opening_hours": "Mo-Sa 06:30-19:00; Su 07:30-17:00"
+    },
+    {
+     "name": "Cafe Backsteinchen",
+     "distance_m": 1475.7,
+     "opening_hours": "Mo-Tu 14:00-21:30; We-Fr 14:00-22:30; Sa 09:00-18:00; Su 11:00-21:30; Dec 24 off; Dec 25 off; Dec 26 off; Dec 31 off"
+    }
+   ],
+   "nearest_cafe": {
+    "name": "Caf\u00e9 Gans am Wasser",
+    "distance_m": 221.9,
+    "opening_hours": "Jun-Aug Mo-Sa 10:00-00:00; Jun-Aug Su,PH 10:00-22:00; Nov-Dec 10:00-18:00; May,Sep Mo-Sa 10:00-22:00; May,Sep Su,PH 10:00-21:00; Jan-Feb 10:00-18:00; Apr,Oct Mo-Sa 10:00-20:00; Apr,Oct Su,PH 10:00-19:00; Mar 10:00-19:00",
+    "open": "10:00",
+    "close": "00:00",
+    "opens_before_0900": false
+   },
+   "named_cafe": {
+    "name": null,
+    "distance_m": null,
+    "matched": null,
+    "note": "no cached course page"
+   },
+   "source": "OpenStreetMap Overpass (ODbL 1.0)"
+  },
+  "woodhousemoor": {
+   "event": "woodhousemoor",
+   "name": "Woodhouse Moor",
+   "country": "United Kingdom",
+   "lat": 53.808582,
+   "lon": -1.560059,
+   "radius_m": 1500,
+   "counts": {
+    "cafe": 81,
+    "restaurant": 170,
+    "parking": 139,
+    "toilets": 3,
+    "drinking_water": 8,
+    "pub": 63,
+    "bus_stop": 155,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 56,
+    "park": 52,
+    "public_transport": 155
+   },
+   "within_500": {
+    "cafe": 11,
+    "restaurant": 14,
+    "parking": 10,
+    "toilets": 0,
+    "drinking_water": 6,
+    "pub": 6,
+    "bus_stop": 11,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 7,
+    "park": 9,
+    "public_transport": 11
+   },
+   "within_1000": {
+    "cafe": 38,
+    "restaurant": 55,
+    "parking": 58,
+    "toilets": 0,
+    "drinking_water": 8,
+    "pub": 16,
+    "bus_stop": 64,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 35,
+    "park": 28,
+    "public_transport": 64
+   },
+   "nearest_m": {
+    "cafe": 82.0,
+    "restaurant": 276.8,
+    "parking": 82.6,
+    "toilets": 1122.1,
+    "drinking_water": 242.6,
+    "pub": 321.6,
+    "bus_stop": 58.0,
+    "bus_station": null,
+    "rail": null,
+    "supermarket": 270.0,
+    "park": 217.1,
+    "public_transport": 58.0
+   },
+   "nearest_name": {
+    "cafe": "Business School Cafe",
+    "restaurant": "La Besi Restaurant",
+    "parking": null,
+    "toilets": null,
+    "drinking_water": null,
+    "pub": "The Library",
+    "bus_stop": "Moorland Road Clarendon Road",
+    "bus_station": null,
+    "rail": null,
+    "supermarket": "Best-one",
+    "park": "Woodhouse Moor Park"
+   },
+   "names": {
+    "cafe": [
+     "Namaste Lunch Club",
+     "Foodcycle",
+     "Burley 2000+",
+     "3 Cs",
+     "Deli Chez",
+     "Rainbow Junktion",
+     "The Food Cabin",
+     "Archive"
+    ],
+    "restaurant": [
+     "OWT",
+     "Woodsley Fisheries",
+     "Sullys",
+     "Zak's",
+     "Angelos Pizza",
+     "Dewan Cafe Restaurant",
+     "Double Dragon",
+     "Subway"
+    ],
+    "parking": [
+     "St Johns Centre",
+     "Rose Bowl",
+     "Q-Park The Light",
+     "Kirkstall Road Car Park",
+     "Burley Road Car Park",
+     "West Street Car Park",
+     "Pulse 1 & Greatest Hits Radio",
+     "ITV Yorkshire"
+    ],
+    "toilets": [],
+    "drinking_water": [],
+    "pub": [
+     "The Highland Laddie",
+     "Kirkstall Brewery Taproom & Kitchen",
+     "The Leeds Rifleman",
+     "Playroom",
+     "Beckett's Bank",
+     "Nation Of Shopkeepers",
+     "Electric Shuffle",
+     "The Merchant"
+    ],
+    "bus_stop": [
+     "Burley Road / Hollis Place",
+     "Kirkstall Road Willow Road",
+     "Armley Road Albion Way",
+     "Hyde Park Road Alexandra Grove",
+     "Hyde Park Road Alexandra Grove",
+     "Kirkstall Road Burley Place",
+     "Kirkstall Road Wolseley Road",
+     "Kirkstall Road Yorkshire TV"
+    ],
+    "bus_station": [],
+    "rail": [],
+    "supermarket": [
+     "Londis",
+     "M.G. Foods",
+     "Noshi Foods",
+     "Darband Food Market",
+     "Premier",
+     "Nisa Local",
+     "Morrisons Daily",
+     "Co-op Food"
+    ],
+    "park": [
+     "Leeds Play Network",
+     "Woodhouse Moor Park",
+     "Burley Lawn",
+     "Hanover Square",
+     "Burley Park",
+     "Leeds University Gryphon Sports Centre",
+     "Riverside Walk",
+     "Burley Green"
+    ]
+   },
+   "cafes": [
+    {
+     "name": "Business School Cafe",
+     "distance_m": 82.0,
+     "opening_hours": null
+    },
+    {
+     "name": "Business School Cafe Pure Express",
+     "distance_m": 82.3,
+     "opening_hours": null
+    },
+    {
+     "name": "RendezVu Cafe & Grill",
+     "distance_m": 250.7,
+     "opening_hours": null
+    },
+    {
+     "name": "Cafe Maia",
+     "distance_m": 294.9,
+     "opening_hours": null
+    },
+    {
+     "name": "Balcony",
+     "distance_m": 315.3,
+     "opening_hours": "Mo-Fr 08:00-17:00"
+    },
+    {
+     "name": "Common Ground",
+     "distance_m": 324.8,
+     "opening_hours": "Mo-Fr 08:00-18:00"
+    },
+    {
+     "name": "Baines Caf\u00e9",
+     "distance_m": 411.9,
+     "opening_hours": null
+    },
+    {
+     "name": "1915",
+     "distance_m": 413.4,
+     "opening_hours": null
+    },
+    {
+     "name": "The Edit Room",
+     "distance_m": 458.5,
+     "opening_hours": "Oct-Jun: Mo-Fr 08:30-17:00; Jul-Sep: Mo-Fr 08:30-15:00"
+    },
+    {
+     "name": "Costa",
+     "distance_m": 488.0,
+     "opening_hours": null
+    },
+    {
+     "name": "No. 1 Grill",
+     "distance_m": 495.2,
+     "opening_hours": null
+    },
+    {
+     "name": "3 Cs",
+     "distance_m": 512.5,
+     "opening_hours": null
+    }
+   ],
+   "nearest_cafe": {
+    "name": "Business School Cafe",
+    "distance_m": 82.0,
+    "opening_hours": null,
+    "open": null,
+    "close": null,
+    "opens_before_0900": null
+   },
+   "named_cafe": {
+    "name": null,
+    "distance_m": null,
+    "matched": null,
+    "note": "no cached course page"
+   },
+   "source": "OpenStreetMap Overpass (ODbL 1.0)"
+  },
+  "worcesterpitchcroft": {
+   "event": "worcesterpitchcroft",
+   "name": "Worcester Pitchcroft",
+   "country": "United Kingdom",
+   "lat": 52.201513,
+   "lon": -2.231964,
+   "radius_m": 1500,
+   "counts": {
+    "cafe": 41,
+    "restaurant": 47,
+    "parking": 73,
+    "toilets": 9,
+    "drinking_water": 0,
+    "pub": 47,
+    "bus_stop": 109,
+    "bus_station": 1,
+    "rail": 1,
+    "supermarket": 15,
+    "park": 24,
+    "public_transport": 111
+   },
+   "within_500": {
+    "cafe": 0,
+    "restaurant": 3,
+    "parking": 5,
+    "toilets": 1,
+    "drinking_water": 0,
+    "pub": 4,
+    "bus_stop": 3,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 1,
+    "park": 1,
+    "public_transport": 3
+   },
+   "within_1000": {
+    "cafe": 7,
+    "restaurant": 14,
+    "parking": 38,
+    "toilets": 3,
+    "drinking_water": 0,
+    "pub": 17,
+    "bus_stop": 42,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 5,
+    "park": 11,
+    "public_transport": 42
+   },
+   "nearest_m": {
+    "cafe": 596.5,
+    "restaurant": 442.2,
+    "parking": 312.7,
+    "toilets": 124.3,
+    "drinking_water": null,
+    "pub": 460.7,
+    "bus_stop": 421.4,
+    "bus_station": 1049.2,
+    "rail": 1027.9,
+    "supermarket": 471.0,
+    "park": 328.8,
+    "public_transport": 421.4
+   },
+   "nearest_name": {
+    "cafe": "Kyndfolk",
+    "restaurant": "Indi - Go",
+    "parking": null,
+    "toilets": null,
+    "drinking_water": null,
+    "pub": "The Coach and Horses",
+    "bus_stop": "St George's Square",
+    "bus_station": "Crowngate Bus Station",
+    "rail": "Worcester Foregate Street",
+    "supermarket": "Sainsbury's Local",
+    "park": "Pitchcroft"
+   },
+   "names": {
+    "cafe": [
+     "Boston Tea Party",
+     "Mooboo",
+     "Muffin Break",
+     "Costa",
+     "Coffee Dough",
+     "Caf\u00e9 Loco",
+     "The Green Room",
+     "Caff\u00e8 Nero"
+    ],
+    "restaurant": [
+     "Browns At The Quay",
+     "Angel Chef",
+     "C\u00f4te Brasserie",
+     "Greggs",
+     "Pasta Di Piazza",
+     "The Mexi Co",
+     "Ashleys",
+     "Golden Gourmet"
+    ],
+    "parking": [
+     "Copenhagen Street",
+     "Saint Martin's Gate",
+     "Tybridge Street Car Park",
+     "Cornmarket",
+     "Pitch Croft Car Park",
+     "Crowngate Car Park (Multistorey)",
+     "Silver Street",
+     "The Moors Car Park"
+    ],
+    "toilets": [],
+    "drinking_water": [],
+    "pub": [
+     "Crown & Anchor",
+     "The Wheatsheaf",
+     "The Saracens Head",
+     "The Eagle Vaults",
+     "The Old Rectifying House",
+     "Marrs Bar",
+     "Tramps",
+     "The Plough"
+    ],
+    "bus_stop": [
+     "Bull Ring",
+     "St. David's Church",
+     "Nelson Road",
+     "Hampton Close",
+     "Fern Road",
+     "St Davids Church",
+     "Fern Road",
+     "Bull Ring"
+    ],
+    "bus_station": [
+     "Crowngate Bus Station"
+    ],
+    "rail": [
+     "Worcester Foregate Street"
+    ],
+    "supermarket": [
+     "M&S Foodhall",
+     "Premier",
+     "King Convenience Store",
+     "Tesco Express",
+     "Sainsbury's Local",
+     "The Co-operative Food",
+     "Aldi",
+     "Tesco Express"
+    ],
+    "park": [
+     "Pitchcroft",
+     "Cripplegate Park",
+     "Cripplegate Park Play Area",
+     "St Andrew's Gardens",
+     "The Quad",
+     "Gheluvelt Park",
+     "School Playing Fields"
+    ]
+   },
+   "cafes": [
+    {
+     "name": "Kyndfolk",
+     "distance_m": 596.5,
+     "opening_hours": null
+    },
+    {
+     "name": "The Splash Pad",
+     "distance_m": 686.3,
+     "opening_hours": null
+    },
+    {
+     "name": "Balcony Cafe",
+     "distance_m": 868.2,
+     "opening_hours": null
+    },
+    {
+     "name": "Method Coffee Bar",
+     "distance_m": 940.5,
+     "opening_hours": "Th-Su 10:00-16:00"
+    },
+    {
+     "name": "Cafe Viaduct",
+     "distance_m": 942.9,
+     "opening_hours": "Mo-Su 10:00-16:00"
+    },
+    {
+     "name": "Costa",
+     "distance_m": 948.1,
+     "opening_hours": null
+    },
+    {
+     "name": "The Junction",
+     "distance_m": 977.6,
+     "opening_hours": null
+    },
+    {
+     "name": "Caf\u00e9 Loco",
+     "distance_m": 1002.2,
+     "opening_hours": null
+    },
+    {
+     "name": "Francini Caf\u00e9 De Colombia",
+     "distance_m": 1026.0,
+     "opening_hours": "Mo-Fr 08:00-16:00; Sa 09:00-17:00; Su 10:00-16:00"
+    },
+    {
+     "name": "Wayland's Yard",
+     "distance_m": 1038.1,
+     "opening_hours": "Mo-Fr 07:00-17:00; Sa,Su 08:00-17:00"
+    },
+    {
+     "name": "Poppins",
+     "distance_m": 1098.3,
+     "opening_hours": null
+    },
+    {
+     "name": "Our Taste Of Portugal",
+     "distance_m": 1098.5,
+     "opening_hours": null
+    }
+   ],
+   "nearest_cafe": {
+    "name": "Kyndfolk",
+    "distance_m": 596.5,
+    "opening_hours": null,
+    "open": null,
+    "close": null,
+    "opens_before_0900": null
+   },
+   "named_cafe": {
+    "name": null,
+    "distance_m": null,
+    "matched": null,
+    "note": "no cached course page"
+   },
+   "source": "OpenStreetMap Overpass (ODbL 1.0)"
+  },
+  "worthing": {
+   "event": "worthing",
+   "name": "Worthing",
+   "country": "United Kingdom",
+   "lat": 50.810312,
+   "lon": -0.3645,
+   "radius_m": 1500,
+   "counts": {
+    "cafe": 70,
+    "restaurant": 125,
+    "parking": 36,
+    "toilets": 6,
+    "drinking_water": 0,
+    "pub": 41,
+    "bus_stop": 82,
+    "bus_station": 0,
+    "rail": 2,
+    "supermarket": 43,
+    "park": 17,
+    "public_transport": 84
+   },
+   "within_500": {
+    "cafe": 24,
+    "restaurant": 54,
+    "parking": 16,
+    "toilets": 3,
+    "drinking_water": 0,
+    "pub": 17,
+    "bus_stop": 18,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 6,
+    "park": 7,
+    "public_transport": 18
+   },
+   "within_1000": {
+    "cafe": 51,
+    "restaurant": 91,
+    "parking": 29,
+    "toilets": 5,
+    "drinking_water": 0,
+    "pub": 32,
+    "bus_stop": 41,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 17,
+    "park": 11,
+    "public_transport": 41
+   },
+   "nearest_m": {
+    "cafe": 190.5,
+    "restaurant": 37.7,
+    "parking": 37.8,
+    "toilets": 256.1,
+    "drinking_water": null,
+    "pub": 170.6,
+    "bus_stop": 200.0,
+    "bus_station": null,
+    "rail": 1237.4,
+    "supermarket": 256.8,
+    "park": 127.8,
+    "public_transport": 200.0
+   },
+   "nearest_name": {
+    "cafe": "Laughing Dog",
+    "restaurant": "Crabshack",
+    "parking": null,
+    "toilets": "Promenade - opposite Dome",
+    "drinking_water": null,
+    "pub": "The Egremont",
+    "bus_stop": "Steyne Gardens",
+    "bus_station": null,
+    "rail": "Worthing",
+    "supermarket": "Shoppers Local",
+    "park": "Denton Gardens"
+   },
+   "names": {
+    "cafe": [
+     "The Lido Restaurant",
+     "Blend Coffee Co.",
+     "Floral Cafe",
+     "Munch",
+     "Welly's Kitchen and Bar",
+     "Cafheene 2 Go",
+     "Pret a Manger",
+     "Cafe Revive"
+    ],
+    "restaurant": [
+     "The Brunswick and Thorn",
+     "The Imperial China",
+     "Brio",
+     "Mr Toy's Flying Wok Noodle Bar",
+     "Ami Bistro",
+     "Montagues Tex Mex",
+     "Mahaan",
+     "Morley's Chicken and Burger"
+    ],
+    "parking": [
+     "Worthing Station Car Park",
+     "Montague Centre Car Park",
+     "Lyndhurst Road Car Park",
+     "Civic Quarter Multi-Story Car Park",
+     "Beach House East Car Park",
+     "Beach House West Car Park",
+     "Lyndhurst Road Car Park"
+    ],
+    "toilets": [
+     "Promenade - opposite Dome"
+    ],
+    "drinking_water": [],
+    "pub": [
+     "Bar 42",
+     "Marine View",
+     "The Projectionist's Bar",
+     "Bar Next Door",
+     "Slicks",
+     "Signal Post",
+     "Thieves Kitchen",
+     "O'Connor's on Warwick Street"
+    ],
+    "bus_stop": [
+     "Marine Parade (Stop F)",
+     "Marine Parade (Stop E)",
+     "Marine Parade (Stop G)",
+     "Marine Parade (Stop D)",
+     "Marine Parade (Stop C)",
+     "Marine Parade (Stop B)",
+     "Marine Parade (Stop A)",
+     "Marine Parade (Stop N)"
+    ],
+    "bus_station": [],
+    "rail": [
+     "Worthing",
+     "East Worthing"
+    ],
+    "supermarket": [
+     "Spar",
+     "Co-op Food",
+     "M&V Polish Shop",
+     "Londis",
+     "Global food market",
+     "Chapel News",
+     ":Wing Wah Oriental",
+     "Best One Express"
+    ],
+    "park": [
+     "East Hill Court Play Area",
+     "Steyne Gardens",
+     "Heene Terrace Gardens",
+     "Beach House Park",
+     "Homefield Park",
+     "Victoria Park",
+     "Amelia Park",
+     "Denton Gardens"
+    ]
+   },
+   "cafes": [
+    {
+     "name": "Laughing Dog",
+     "distance_m": 190.5,
+     "opening_hours": "Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00"
+    },
+    {
+     "name": "The Flour Pot Bakery",
+     "distance_m": 215.7,
+     "opening_hours": null
+    },
+    {
+     "name": "Milfey Patisserie",
+     "distance_m": 220.2,
+     "opening_hours": null
+    },
+    {
+     "name": "The Garden Pantry",
+     "distance_m": 266.7,
+     "opening_hours": null
+    },
+    {
+     "name": "Ayvel",
+     "distance_m": 301.2,
+     "opening_hours": null
+    },
+    {
+     "name": "Perch on the Parade",
+     "distance_m": 323.9,
+     "opening_hours": null
+    },
+    {
+     "name": "Son of a Peach",
+     "distance_m": 341.5,
+     "opening_hours": "Mo-Su 10:00-17:00"
+    },
+    {
+     "name": "Vudu",
+     "distance_m": 357.7,
+     "opening_hours": null
+    },
+    {
+     "name": "Delightful Desserts",
+     "distance_m": 370.3,
+     "opening_hours": null
+    },
+    {
+     "name": "Starbucks",
+     "distance_m": 374.5,
+     "opening_hours": null
+    },
+    {
+     "name": "Caff\u00e8 Nero",
+     "distance_m": 399.6,
+     "opening_hours": "Mo-Sa 07:00-18:30; Su 08:00-18:30"
+    },
+    {
+     "name": "Esquires Coffee",
+     "distance_m": 403.9,
+     "opening_hours": null
+    }
+   ],
+   "nearest_cafe": {
+    "name": "Laughing Dog",
+    "distance_m": 190.5,
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00",
+    "open": "08:00",
+    "close": "17:00",
+    "opens_before_0900": true
+   },
+   "named_cafe": {
+    "name": null,
+    "distance_m": null,
+    "matched": null,
+    "note": "no cached course page"
+   },
+   "source": "OpenStreetMap Overpass (ODbL 1.0)"
+  },
+  "wroclaw": {
+   "event": "wroclaw",
+   "name": "Wroc\u0142aw",
+   "country": "Poland",
+   "lat": 51.10058,
+   "lon": 17.120473,
+   "radius_m": 1500,
+   "counts": {
+    "cafe": 4,
+    "restaurant": 18,
+    "parking": 158,
+    "toilets": 1,
+    "drinking_water": 0,
+    "pub": 0,
+    "bus_stop": 33,
+    "bus_station": 0,
+    "rail": 4,
+    "supermarket": 22,
+    "park": 40,
+    "public_transport": 37
+   },
+   "within_500": {
+    "cafe": 0,
+    "restaurant": 1,
+    "parking": 5,
+    "toilets": 0,
+    "drinking_water": 0,
+    "pub": 0,
+    "bus_stop": 2,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 3,
+    "park": 7,
+    "public_transport": 2
+   },
+   "within_1000": {
+    "cafe": 0,
+    "restaurant": 12,
+    "parking": 75,
+    "toilets": 0,
+    "drinking_water": 0,
+    "pub": 0,
+    "bus_stop": 13,
+    "bus_station": 0,
+    "rail": 2,
+    "supermarket": 9,
+    "park": 18,
+    "public_transport": 15
+   },
+   "nearest_m": {
+    "cafe": 1079.3,
+    "restaurant": 44.0,
+    "parking": 36.2,
+    "toilets": 1464.0,
+    "drinking_water": null,
+    "pub": null,
+    "bus_stop": 356.7,
+    "bus_station": null,
+    "rail": 789.4,
+    "supermarket": 272.9,
+    "park": 164.1,
+    "public_transport": 356.7
+   },
+   "nearest_name": {
+    "cafe": "Cukiernia Magdalenka",
+    "restaurant": "La Isla",
+    "parking": null,
+    "toilets": null,
+    "drinking_water": null,
+    "pub": null,
+    "bus_stop": "Bartoszowice",
+    "bus_station": null,
+    "rail": "Biskupin",
+    "supermarket": "Biedronka",
+    "park": null
+   },
+   "names": {
+    "cafe": [
+     "Przystanek Opatowice \"Piwo i Pierogi\"",
+     "Cukiernia Magdalenka",
+     "Archon",
+     "Hot Coffee Port"
+    ],
+    "restaurant": [
+     "Pizza Station",
+     "P\u0119tla Biskupin",
+     "Express Pizza",
+     "Kasie\u0144ka",
+     "Z\u0142oty Smok",
+     "Bufet",
+     "Reset Bistro",
+     "Marco Polo"
+    ],
+    "parking": [],
+    "toilets": [],
+    "drinking_water": [],
+    "pub": [],
+    "bus_stop": [
+     "Nowy Dom",
+     "Nowy Dom",
+     "Opatowicka nr 59",
+     "Opatowicka nr 59",
+     "Opatowice",
+     "Opatowicka nr 127",
+     "Opatowicka nr 127",
+     "Opatowicka nr 85"
+    ],
+    "bus_station": [],
+    "rail": [
+     "Sp\u00f3\u0142dzielcza",
+     "Sp\u00f3\u0142dzielcza",
+     "Biskupin",
+     "Biskupin"
+    ],
+    "supermarket": [
+     "\u017babka",
+     "Ro\u017cek",
+     "\u017babka",
+     "Delikatesy T&J",
+     "\u017babka",
+     "Stokrotka Market",
+     "\u017babka",
+     "\u017babka"
+    ],
+    "park": [
+     "Park Biskupi\u0144ski",
+     "park Kolumba",
+     "Smocze Uroczysko"
+    ]
+   },
+   "cafes": [
+    {
+     "name": "Cukiernia Magdalenka",
+     "distance_m": 1079.3,
+     "opening_hours": "Mo-Fr 08:00-16:00; Sa 09:00-16:00; Su 10:00-16:00"
+    },
+    {
+     "name": "Przystanek Opatowice \"Piwo i Pierogi\"",
+     "distance_m": 1198.6,
+     "opening_hours": "Tu-Su 11:00-20:00"
+    },
+    {
+     "name": "Hot Coffee Port",
+     "distance_m": 1261.4,
+     "opening_hours": null
+    },
+    {
+     "name": "Archon",
+     "distance_m": 1375.6,
+     "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 09:00-20:00"
+    }
+   ],
+   "nearest_cafe": {
+    "name": "Cukiernia Magdalenka",
+    "distance_m": 1079.3,
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa 09:00-16:00; Su 10:00-16:00",
+    "open": "08:00",
+    "close": "16:00",
+    "opens_before_0900": true
+   },
+   "named_cafe": {
+    "name": null,
+    "distance_m": null,
+    "matched": null,
+    "note": "no cached course page"
+   },
+   "source": "OpenStreetMap Overpass (ODbL 1.0)"
+  },
+  "zegerplas": {
+   "event": "zegerplas",
+   "name": "Zegerplas",
+   "country": "Netherlands",
+   "lat": 52.141498,
+   "lon": 4.686521,
+   "radius_m": 1500,
+   "counts": {
+    "cafe": 0,
+    "restaurant": 5,
+    "parking": 69,
+    "toilets": 2,
+    "drinking_water": 4,
+    "pub": 1,
+    "bus_stop": 17,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 0,
+    "park": 25,
+    "public_transport": 17
+   },
+   "within_500": {
+    "cafe": 0,
+    "restaurant": 3,
+    "parking": 14,
+    "toilets": 0,
+    "drinking_water": 1,
+    "pub": 0,
+    "bus_stop": 2,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 0,
+    "park": 9,
+    "public_transport": 2
+   },
+   "within_1000": {
+    "cafe": 0,
+    "restaurant": 5,
+    "parking": 33,
+    "toilets": 1,
+    "drinking_water": 3,
+    "pub": 1,
+    "bus_stop": 9,
+    "bus_station": 0,
+    "rail": 0,
+    "supermarket": 0,
+    "park": 15,
+    "public_transport": 9
+   },
+   "nearest_m": {
+    "cafe": null,
+    "restaurant": 103.1,
+    "parking": 40.2,
+    "toilets": 722.4,
+    "drinking_water": 110.2,
+    "pub": 874.3,
+    "bus_stop": 65.8,
+    "bus_station": null,
+    "rail": null,
+    "supermarket": null,
+    "park": 50.9,
+    "public_transport": 65.8
+   },
+   "nearest_name": {
+    "cafe": null,
+    "restaurant": "Bij Hen",
+    "parking": null,
+    "toilets": null,
+    "drinking_water": null,
+    "pub": "Sunset Beachbar Alphen",
+    "bus_stop": "Zegerplas",
+    "bus_station": null,
+    "rail": null,
+    "supermarket": null,
+    "park": null
+   },
+   "names": {
+    "cafe": [],
+    "restaurant": [
+     "Wet 'n Wild",
+     "The Original Chinese Palace",
+     "Bij Hen",
+     "Mangerie De Zeeger",
+     "Pannenkoe"
+    ],
+    "parking": [
+     "De Bijlen",
+     "De Bijlen",
+     "Westkanaalweg",
+     "Carpoolplein"
+    ],
+    "toilets": [],
+    "drinking_water": [],
+    "pub": [
+     "Sunset Beachbar Alphen"
+    ],
+    "bus_stop": [
+     "Flat Meerzicht",
+     "Sportlaan",
+     "Sportlaan",
+     "Flat Meerzicht",
+     "Willem de Zwijgerlaan",
+     "Willem de Zwijgerlaan",
+     "Kromme Aar",
+     "Kromme Aar"
+    ],
+    "bus_station": [],
+    "rail": [],
+    "supermarket": [],
+    "park": [
+     "Limeshal",
+     "Klimpark Alphen",
+     "Roeivereniging Alphen",
+     "kanovereniging De Kromme Aar",
+     "Speeltuin Ruisdaelstraat",
+     "Sportpark De Bijlen",
+     "Kabouterbos",
+     "RV Alphen"
+    ]
+   },
+   "cafes": [],
+   "nearest_cafe": {
+    "name": null,
+    "distance_m": null,
+    "opening_hours": null,
+    "open": null,
+    "close": null,
+    "opens_before_0900": null
+   },
+   "named_cafe": {
+    "name": null,
+    "distance_m": null,
+    "matched": null,
+    "note": "no cafe within 1.5 km"
+   },
+   "source": "OpenStreetMap Overpass (ODbL 1.0)"
   }
  },
  "generated": "2026-12-10",
@@ -67245,14 +68850,6 @@
  "failed": {
   "frimleylodge": "OSError: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "bathurst": "OSError: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "northsydney": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API",
-  "oudewarande": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API",
-  "westpark": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API",
-  "wimbledon": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API",
-  "woodhousemoor": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API",
-  "worcesterpitchcroft": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API",
-  "worthing": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API",
-  "wroclaw": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API",
-  "zegerplas": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API"
+  "wimbledon": "OSError: Overpass disabled after a ban or a broken mirror; using the OSM map API"
  }
 }

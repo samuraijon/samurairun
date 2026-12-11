@@ -1,5 +1,5 @@
 {
- "events": 290,
+ "events": 305,
  "by_country": {
   "Australia": {
    "events": 96,
@@ -29,14 +29,24 @@
    "share_65_plus": -0.242,
    "share_female": -0.12,
    "log_field_vs_log_population": 0.094
+  },
+  "United States": {
+   "events": 15,
+   "median_field": 42.0,
+   "population": 0.071,
+   "median_age": -0.168,
+   "share_0_17": 0.375,
+   "share_65_plus": -0.182,
+   "share_female": 0.374,
+   "log_field_vs_log_population": 0.071
   }
  },
  "pooled": {
-  "population": 0.048,
-  "median_age": -0.255,
-  "share_0_17": -0.104,
-  "share_65_plus": -0.214,
-  "share_female": 0.049,
-  "events": 290
+  "population": 0.05,
+  "median_age": -0.244,
+  "share_0_17": -0.07,
+  "share_65_plus": -0.198,
+  "share_female": 0.066,
+  "events": 305
  }
 }

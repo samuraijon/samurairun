@@ -60,7 +60,16 @@ SOURCES = {
         "licence": "CC BY 4.0",
         "url": AU_LAYER,
     },
+    "US": {
+        "name": "US Census ACS 5-year 2023, tract",
+        "tables": ["B01003 population", "B01002 median age", "B01001 age and sex", "B11001 households"],
+        "licence": "Public domain (US Census Bureau)",
+        "url": "https://api.census.gov/data/2023/acs/acs5",
+    },
 }
+
+US_YOUNG = [3, 4, 5, 6, 27, 28, 29, 30]
+US_OLD = [20, 21, 22, 23, 24, 25, 44, 45, 46, 47, 48, 49]
 
 
 def http(url: str, data: bytes | None = None, headers: dict | None = None) -> bytes:
@@ -345,12 +354,72 @@ def au_row(lat: float, lon: float) -> dict:
     }
 
 
+def us_row(lat: float, lon: float) -> dict:
+    """Census tract that contains the point, then its ACS measures."""
+    geo_url = (
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?"
+        + urllib.parse.urlencode(
+            {
+                "x": lon,
+                "y": lat,
+                "benchmark": "Public_AR_Current",
+                "vintage": "Census2020_Current",
+                "format": "json",
+            }
+        )
+    )
+    tracts = (json_url(geo_url).get("result") or {}).get("geographies", {}).get("Census Tracts") or []
+    if not tracts:
+        return {}
+    tract = tracts[0]
+    state, county, code = tract.get("STATE"), tract.get("COUNTY"), tract.get("TRACT")
+    if not (state and county and code):
+        return {}
+
+    # The Census Bureau API now needs a key.  Census Reporter serves the same
+    # ACS tables for one tract without one, and accepts a simple user agent.
+    geoid = f"14000US{tract.get('GEOID')}"
+    api_url = (
+        "https://api.censusreporter.org/1.0/data/show/latest?table_ids="
+        "B01003,B01002,B01001,B11001&geo_ids=" + geoid
+    )
+    request = urllib.request.Request(api_url, headers={"User-Agent": "SamuraiRun/1.0"})
+    with urllib.request.urlopen(request, timeout=45) as response:
+        payload = json.loads(response.read())
+    tables = (payload.get("data") or {}).get(geoid) or {}
+    estimates = {name: (table.get("estimate") or {}) for name, table in tables.items()}
+    if not estimates:
+        return {}
+    total = float(estimates.get("B01003", {}).get("B01003001") or 0)
+    if not total:
+        return {}
+    young = sum(float(estimates.get("B01001", {}).get(f"B01001{item:03d}") or 0) for item in US_YOUNG)
+    old = sum(float(estimates.get("B01001", {}).get(f"B01001{item:03d}") or 0) for item in US_OLD)
+    female = float(estimates.get("B01001", {}).get("B01001026") or 0)
+    households = float(estimates.get("B11001", {}).get("B11001001") or 0) or None
+    return {
+        "population": int(total),
+        "median_age": round(float(estimates.get("B01002", {}).get("B01002001") or 0), 1) or None,
+        "share_0_17": share(young, total),
+        "share_65_plus": share(old, total),
+        "share_female": share(female, total),
+        "households": int(households) if households else None,
+        "mean_household_size": norm(total / households) if households else None,
+        "geography": {
+            "level": "tract",
+            "code": f"{tract.get('GEOID')}",
+            "name": tract.get("NAMELSAD"),
+        },
+    }
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     events = [event for event in json.loads((CENSUS / "events.json").read_text()) if event.get("weeks", 0) > 0]
     gb = [event for event in events if event["country"] == "United Kingdom"]
     nl = [event for event in events if event["country"] == "Netherlands"]
     au = [event for event in events if event["country"] == "Australia"]
+    us = [event for event in events if event["country"] == "United States"]
 
     cache_path = OUT / "geocode.json"
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
@@ -411,6 +480,24 @@ def main() -> int:
         time.sleep(0.05)
 
     fields = ["population", "median_age", "share_0_17", "share_65_plus", "share_female", "households", "mean_household_size"]
+    for event in us:
+        try:
+            values = us_row(event["lat"], event["lon"])
+        except Exception as exc:  # noqa: BLE001
+            failed.append({"slug": event["slug"], "reason": f"US Census: {exc}"[:160]})
+            continue
+        if not values:
+            failed.append({"slug": event["slug"], "reason": "no tract for this point"})
+            continue
+        rows[event["slug"]] = {
+            "country": "United States",
+            **values,
+            "source": "US Census ACS 5-year 2023, tract",
+            "licence": SOURCES["US"]["licence"],
+            "retrieved": RETRIEVED,
+        }
+        time.sleep(0.2)
+
     coverage = {
         "events": len(events),
         "with_demography": len(rows),
@@ -420,6 +507,8 @@ def main() -> int:
         "nl_joined": sum(1 for slug in rows if rows[slug]["country"] == "Netherlands"),
         "au_events": len(au),
         "au_joined": sum(1 for row in rows.values() if row["country"] == "Australia"),
+        "us_events": len(us),
+        "us_joined": sum(1 for row in rows.values() if row["country"] == "United States"),
         "by_field": {field: sum(1 for row in rows.values() if row.get(field) is not None) for field in fields},
     }
     payload = {

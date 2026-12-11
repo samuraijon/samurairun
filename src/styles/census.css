@@ -2838,3 +2838,42 @@ a.doi:hover {
   font-size: 13px;
   line-height: 1.55;
 }
+
+/* The full captured-location list, folded away under the hero numbers. */
+.census-hero__locations {
+  margin-top: 14px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.census-hero__locations summary {
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.census-hero__locations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 2px 14px;
+  max-height: 240px;
+  overflow-y: auto;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.census-hero__locations-grid span {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 1px 0;
+  border-bottom: 1px dotted rgba(16, 38, 63, 0.12);
+}
+
+.census-hero__locations-grid i {
+  font-style: normal;
+  color: var(--muted);
+  white-space: nowrap;
+}

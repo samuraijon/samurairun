@@ -699,20 +699,9 @@
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "published line 6477 m over 2 lap(s), drawn as 3206 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20240601103325",
-     "mid": "13klEMyuLXZr5sU1W68a-v4ahbGMmo2yx",
-     "raw_length_m": 3205.5,
-     "laps": 2,
-     "laps_source": "event-page",
-     "facts": {
-      "laps": 2,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=13klEMyuLXZr5sU1W68a-v4ahbGMmo2yx",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20241001174608",
@@ -1068,9 +1057,7 @@
     {
      "capture": "20170825065921",
      "source": "wayback",
-     "archive_url": "https://web.archive.org/web/20170825065921id_/https://www.parkrun.org.uk/arrowvalley/course/",
-     "mid": null,
-     "error": "no Google My Maps mid on archived course page"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20260206211209",
@@ -1207,10 +1194,32 @@
    "lat": 51.372899,
    "lon": -2.330376,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "no Google My Maps mid on archived course page",
    "domain": "www.parkrun.org.uk",
    "versions": [],
-   "course_page": "https://www.parkrun.org.uk/bathskyline/course/"
+   "course_page": "https://www.parkrun.org.uk/bathskyline/course/",
+   "captures": 30,
+   "observations": [
+    {
+     "capture": "20170712133031",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20170712133031id_/https://www.parkrun.org.uk/bathskyline/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "capture": "20180814230711",
+     "source": "wayback",
+     "archive_url": "https://web.archive.org/web/20180814230711id_/https://www.parkrun.org.uk/bathskyline/course/",
+     "mid": null,
+     "error": "no Google My Maps mid on archived course page"
+    },
+    {
+     "capture": "20241001174608",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ]
   },
   "bonessforeshore": {
    "slug": "bonessforeshore",
@@ -1218,8 +1227,8 @@
    "country": "United Kingdom",
    "lat": 56.020326,
    "lon": -3.605223,
-   "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "status": "no-archive",
+   "reason": "no archived course page",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/bonessforeshore/course/"
@@ -1344,7 +1353,7 @@
    "country": "Australia",
    "lat": -35.292148,
    "lon": 149.088585,
-   "status": "no-map",
+   "status": "error",
    "reason": "published line 3572 m over 1 lap(s), drawn as 2601 m, outside acceptance band",
    "domain": "www.parkrun.com.au",
    "versions": [],
@@ -1384,20 +1393,9 @@
      "map_kind": "google-my-maps"
     },
     {
-     "ok": false,
-     "reason": "published line 3572 m over 1 lap(s), drawn as 2601 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20230319131406",
-     "mid": "1zhPb-ZmNVZuKXN7eXpKdJ0TsH5Y",
-     "raw_length_m": 2600.6,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=1zhPb-ZmNVZuKXN7eXpKdJ0TsH5Y",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -1530,9 +1528,7 @@
     {
      "capture": "20200114013830",
      "source": "wayback",
-     "archive_url": "https://web.archive.org/web/20200114013830id_/https://www.parkrun.com.au/campbelltown/course/",
-     "mid": null,
-     "error": "no Google My Maps mid on archived course page"
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20250705023730",
@@ -1870,10 +1866,50 @@
    "lat": 38.999103,
    "lon": -76.932737,
    "status": "error",
-   "reason": "CDX: URLError: <urlopen error [Errno 111] Connection refused>",
+   "reason": "published line 4556 m over 1 lap(s), drawn as 2559 m, outside acceptance band",
    "domain": "www.parkrun.us",
    "versions": [],
-   "course_page": "https://www.parkrun.us/collegepark/course/"
+   "course_page": "https://www.parkrun.us/collegepark/course/",
+   "captures": 30,
+   "observations": [
+    {
+     "ok": false,
+     "reason": "published line 4556 m over 1 lap(s), drawn as 2559 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20171117030321",
+     "mid": "1c1u8-NUpNNHWKfNubTvn1fiwcCI",
+     "raw_length_m": 2559.0,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1c1u8-NUpNNHWKfNubTvn1fiwcCI",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "ok": false,
+     "reason": "published line 4556 m over 1 lap(s), drawn as 2559 m, outside acceptance band",
+     "source": "archived-course-page",
+     "capture": "20200619111431",
+     "mid": "1c1u8-NUpNNHWKfNubTvn1fiwcCI",
+     "raw_length_m": 2559.0,
+     "laps": 1,
+     "laps_source": "single-line",
+     "facts": {
+      "laps": null,
+      "distance_km": 5.0
+     },
+     "embed_url": "https://www.google.com/maps/d/embed?mid=1c1u8-NUpNNHWKfNubTvn1fiwcCI",
+     "map_kind": "google-my-maps"
+    },
+    {
+     "capture": "20251228182308",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ]
   },
   "eastville": {
    "slug": "eastville",
@@ -1882,27 +1918,16 @@
    "lat": 51.475453,
    "lon": -2.554304,
    "status": "error",
-   "reason": "published line 3560 m over 1 lap(s), drawn as 3334 m, outside acceptance band",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/eastville/course/",
    "captures": 26,
    "observations": [
     {
-     "ok": false,
-     "reason": "published line 3560 m over 1 lap(s), drawn as 3334 m, outside acceptance band",
-     "source": "archived-course-page",
      "capture": "20171124101232",
-     "mid": "17eX06hzsOr6nurXkfRAjuYdE4Qk",
-     "raw_length_m": 3334.1,
-     "laps": 1,
-     "laps_source": "single-line",
-     "facts": {
-      "laps": null,
-      "distance_km": 5.0
-     },
-     "embed_url": "https://www.google.com/maps/d/embed?mid=17eX06hzsOr6nurXkfRAjuYdE4Qk",
-     "map_kind": "google-my-maps"
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "ok": false,
@@ -2301,17 +2326,22 @@
    "lat": 53.894133,
    "lon": -1.665858,
    "status": "error",
-   "reason": "published line 2787 m over 1 lap(s), drawn as 2611 m, outside acceptance band",
+   "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
    "domain": "www.parkrun.org.uk",
    "versions": [],
    "course_page": "https://www.parkrun.org.uk/chevinforest/course/",
    "captures": 5,
    "observations": [
     {
+     "capture": "20210426201803",
+     "source": "wayback",
+     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
      "ok": false,
      "reason": "published line 2787 m over 1 lap(s), drawn as 2611 m, outside acceptance band",
      "source": "archived-course-page",
-     "capture": "20210426201803",
+     "capture": "20231225023047",
      "mid": "1eHpEhM7XxeudjBWjYL1L0VY5jbUjweiR",
      "raw_length_m": 2610.6,
      "laps": 1,
@@ -2322,11 +2352,6 @@
      },
      "embed_url": "https://www.google.com/maps/d/embed?mid=1eHpEhM7XxeudjBWjYL1L0VY5jbUjweiR",
      "map_kind": "google-my-maps"
-    },
-    {
-     "capture": "20231225023047",
-     "source": "wayback",
-     "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
      "capture": "20250124114552",

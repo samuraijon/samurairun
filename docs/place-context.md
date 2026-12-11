@@ -2,7 +2,7 @@
 
 **Status:** OSM layer complete for 389 of 398 captured events, 11 December 2026  
 **Unit:** parkrun event-week, aggregated finishers only  
-**Coverage:** 389 events with amenities; 182 British, 12 Dutch and 96 Australian events also carry a census profile  
+**Coverage:** 389 events with amenities; 305 events also carry a census profile (182 British, 12 Dutch, 96 Australian, 15 American)  
 **Data:** `data/places/index.json`, `data/census/place-model.json`, `data/demography/index.json`  
 **Code:** `pipeline/src/place.py`, `pipeline/src/place_model.py`, `pipeline/src/demography.py`
 
@@ -218,8 +218,8 @@ descriptive.
 1. Retry the 11 dense-city events with an Overpass instance that accepts large
    boxes.
 2. Extract start times from archived event home pages; the field is still empty.
-3. Join Scottish Data Zones and the smaller countries (US ACS, Ireland, NZ,
-   Poland, Germany).
+3. Join Scottish Data Zones and the smaller countries (Ireland, NZ, Poland,
+   Germany).
 4. Fit the multilevel model with the census values, country-centred as
    `docs/demography.md` describes.
 5. Add a place-context section and download to the Data page.

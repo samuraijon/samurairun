@@ -337,6 +337,19 @@
    "attribution": "Contains ONS, CBS and ABS data; geocoding by postcodes.io and PDOK",
    "openness": "open",
    "retrieved": "2026-12-11"
+  },
+  {
+   "id": "course-validation",
+   "label": "Comparison of every published course line with the 5 km distance and the start coordinate",
+   "paths": [
+    "data/census/course-validation.json"
+   ],
+   "source": "derived from data/routes/index.json and the published GPX files",
+   "method": "tools/validate-courses.py: measured length, lap count and nearest point to the event coordinate",
+   "licence": "ODbL 1.0 (line geometry derives from OpenStreetMap and Google My Maps drawings)",
+   "attribution": "\u00a9 OpenStreetMap contributors; course drawings by each event",
+   "openness": "needs-review",
+   "retrieved": "2026-12-11"
   }
  ]
 }

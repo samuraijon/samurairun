@@ -1,0 +1,913 @@
+{
+ "summary": {
+  "courses": 75,
+  "flagged": 36,
+  "length_median_m": 5005.7,
+  "length_min_m": 4605.8,
+  "length_max_m": 5396.9,
+  "start_gap_median_m": 8.7,
+  "start_gap_p90_m": 78.2,
+  "within_100m": 40,
+  "within_2pct": 58
+ },
+ "courses": [
+  {
+   "slug": "abbeypark",
+   "name": "Abbey Park",
+   "country": "United Kingdom",
+   "length_m": 4790.4,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 108,
+   "start_gap_m": 21.3,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "agnew",
+   "name": "Agnew",
+   "country": "United Kingdom",
+   "length_m": 4871.9,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 181,
+   "start_gap_m": 1.1,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "albertmelbourne",
+   "name": "Albert Melbourne",
+   "country": "Australia",
+   "length_m": 4986.5,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 75,
+   "start_gap_m": 9.9,
+   "flags": []
+  },
+  {
+   "slug": "alderleypark",
+   "name": "Alderley Park",
+   "country": "United Kingdom",
+   "length_m": 4845.0,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 298,
+   "start_gap_m": 5.8,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "aliceholt",
+   "name": "Alice Holt",
+   "country": "United Kingdom",
+   "length_m": 5175.2,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 142,
+   "start_gap_m": 10.2,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "altonabeach",
+   "name": "Altona Beach",
+   "country": "Australia",
+   "length_m": 5149.5,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 114,
+   "start_gap_m": 1.0,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "amager",
+   "name": "Amager F\u00e6lled",
+   "country": "Denmark",
+   "length_m": 4885.1,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 101,
+   "start_gap_m": 16.2,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "amsterdamsebos",
+   "name": "Amsterdamse Bos",
+   "country": "Netherlands",
+   "length_m": 4969.1,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 388,
+   "start_gap_m": 0.6,
+   "flags": []
+  },
+  {
+   "slug": "anacostia",
+   "name": "Anacostia",
+   "country": "United States",
+   "length_m": 4988.4,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 14,
+   "start_gap_m": 29.9,
+   "flags": []
+  },
+  {
+   "slug": "armley",
+   "name": "Armley",
+   "country": "United Kingdom",
+   "length_m": 4889.4,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 169,
+   "start_gap_m": 7.0,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "ashbournerecreationground",
+   "name": "Ashbourne Recreation Ground",
+   "country": "United Kingdom",
+   "length_m": 5027.7,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 97,
+   "start_gap_m": 26.6,
+   "flags": []
+  },
+  {
+   "slug": "aviemore",
+   "name": "Aviemore",
+   "country": "United Kingdom",
+   "length_m": 4816.3,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 221,
+   "start_gap_m": 295.6,
+   "flags": [
+    "1-2% from 5 km",
+    "start 296 m from published coordinate"
+   ]
+  },
+  {
+   "slug": "avondaleuniversitycollege",
+   "name": "Avondale University College",
+   "country": "Australia",
+   "length_m": 4971.4,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 258,
+   "start_gap_m": 2.9,
+   "flags": []
+  },
+  {
+   "slug": "batemansbay",
+   "name": "Batemans Bay",
+   "country": "Australia",
+   "length_m": 4805.6,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 33,
+   "start_gap_m": 7.9,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "bathurst",
+   "name": "Bathurst",
+   "country": "Australia",
+   "length_m": 4830.6,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 89,
+   "start_gap_m": 81.7,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "battersea",
+   "name": "Battersea",
+   "country": "United Kingdom",
+   "length_m": 4991.7,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 121,
+   "start_gap_m": 10.2,
+   "flags": []
+  },
+  {
+   "slug": "beachstrip",
+   "name": "Beach Strip",
+   "country": "Canada",
+   "length_m": 4818.2,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 29,
+   "start_gap_m": 78.2,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "bedford",
+   "name": "Bedford",
+   "country": "United Kingdom",
+   "length_m": 5046.4,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 347,
+   "start_gap_m": 5.2,
+   "flags": []
+  },
+  {
+   "slug": "bedgeburypinetum",
+   "name": "Bedgebury Pinetum",
+   "country": "United Kingdom",
+   "length_m": 5254.6,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 32,
+   "start_gap_m": 9.2,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "bedokreservoir",
+   "name": "Bedok Reservoir",
+   "country": "Singapore",
+   "length_m": 5066.3,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 138,
+   "start_gap_m": 9.8,
+   "flags": []
+  },
+  {
+   "slug": "bedworth",
+   "name": "Bedworth",
+   "country": "United Kingdom",
+   "length_m": 4875.1,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 100,
+   "start_gap_m": 58.1,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "belfastvictoria",
+   "name": "Belfast Victoria",
+   "country": "United Kingdom",
+   "length_m": 5062.2,
+   "laps": 3,
+   "claimed_km": null,
+   "points": 100,
+   "start_gap_m": 1.4,
+   "flags": []
+  },
+  {
+   "slug": "belvedere",
+   "name": "Belvedere",
+   "country": "Australia",
+   "length_m": 4992.6,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 314,
+   "start_gap_m": 2.8,
+   "flags": []
+  },
+  {
+   "slug": "bendigobotanicgardens",
+   "name": "Bendigo Botanic Gardens",
+   "country": "Australia",
+   "length_m": 4931.8,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 16,
+   "start_gap_m": 1.9,
+   "flags": []
+  },
+  {
+   "slug": "bestwoodvillage",
+   "name": "Bestwood Village",
+   "country": "United Kingdom",
+   "length_m": 5042.5,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 81,
+   "start_gap_m": 2.8,
+   "flags": []
+  },
+  {
+   "slug": "bexley",
+   "name": "Bexley",
+   "country": "United Kingdom",
+   "length_m": 5246.2,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 40,
+   "start_gap_m": 9.1,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "bigbay",
+   "name": "Big Bay",
+   "country": "South Africa",
+   "length_m": 4916.0,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 28,
+   "start_gap_m": 7.5,
+   "flags": []
+  },
+  {
+   "slug": "billrosesportscomplex",
+   "name": "Bill Rose Sports Complex",
+   "country": "Australia",
+   "length_m": 5098.7,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 75,
+   "start_gap_m": 34.6,
+   "flags": []
+  },
+  {
+   "slug": "birkenhead",
+   "name": "Birkenhead",
+   "country": "United Kingdom",
+   "length_m": 5361.0,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 216,
+   "start_gap_m": 8.7,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "brabrand",
+   "name": "Brabrand",
+   "country": "Denmark",
+   "length_m": 5005.3,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 312,
+   "start_gap_m": 20.9,
+   "flags": []
+  },
+  {
+   "slug": "brierleyforest",
+   "name": "Brierley Forest",
+   "country": "United Kingdom",
+   "length_m": 5088.8,
+   "laps": 1,
+   "claimed_km": 1.0,
+   "points": 178,
+   "start_gap_m": 7.6,
+   "flags": [
+    "page says 1.0 km"
+   ]
+  },
+  {
+   "slug": "brueton",
+   "name": "Brueton",
+   "country": "United Kingdom",
+   "length_m": 5213.3,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 261,
+   "start_gap_m": 4.1,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "buryfield",
+   "name": "Bury Field",
+   "country": "United Kingdom",
+   "length_m": 5022.3,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 1181,
+   "start_gap_m": 102.0,
+   "flags": []
+  },
+  {
+   "slug": "bushy",
+   "name": "Bushy Park",
+   "country": "United Kingdom",
+   "length_m": 5021.2,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 33,
+   "start_gap_m": 188.5,
+   "flags": []
+  },
+  {
+   "slug": "capepembrokelighthouse",
+   "name": "Cape Pembroke Lighthouse",
+   "country": "United Kingdom",
+   "length_m": 5215.7,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 15,
+   "start_gap_m": 32.5,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "cardiff",
+   "name": "Cardiff",
+   "country": "United Kingdom",
+   "length_m": 4689.4,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 43,
+   "start_gap_m": 8.7,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "castlepark",
+   "name": "Castle Park",
+   "country": "United Kingdom",
+   "length_m": 5015.9,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 125,
+   "start_gap_m": 1.2,
+   "flags": []
+  },
+  {
+   "slug": "chippingnorton",
+   "name": "Chipping Norton",
+   "country": "Australia",
+   "length_m": 4605.8,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 68,
+   "start_gap_m": 1.8,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "cieszyn",
+   "name": "Cieszyn",
+   "country": "Poland",
+   "length_m": 4707.9,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 40,
+   "start_gap_m": 13.0,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "coburg",
+   "name": "Coburg",
+   "country": "Australia",
+   "length_m": 4990.0,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 168,
+   "start_gap_m": 1.9,
+   "flags": []
+  },
+  {
+   "slug": "colchestercastle",
+   "name": "Colchester Castle",
+   "country": "United Kingdom",
+   "length_m": 5234.4,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 137,
+   "start_gap_m": 34.6,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "cooksriver",
+   "name": "Cooks River",
+   "country": "Australia",
+   "length_m": 4931.0,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 69,
+   "start_gap_m": 0.7,
+   "flags": []
+  },
+  {
+   "slug": "coombs",
+   "name": "Coombs",
+   "country": "Australia",
+   "length_m": 5031.9,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 609,
+   "start_gap_m": 3.2,
+   "flags": []
+  },
+  {
+   "slug": "corkagh",
+   "name": "Corkagh",
+   "country": "Ireland",
+   "length_m": 5130.9,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 97,
+   "start_gap_m": 7.2,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "cotsfordfields",
+   "name": "Cotsford Fields",
+   "country": "United Kingdom",
+   "length_m": 5005.7,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 127,
+   "start_gap_m": 17.4,
+   "flags": []
+  },
+  {
+   "slug": "crystalpalace",
+   "name": "Crystal Palace",
+   "country": "United Kingdom",
+   "length_m": 4958.4,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 91,
+   "start_gap_m": 2.8,
+   "flags": []
+  },
+  {
+   "slug": "curlcurl",
+   "name": "Curl Curl",
+   "country": "Australia",
+   "length_m": 5025.2,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 110,
+   "start_gap_m": 9.9,
+   "flags": []
+  },
+  {
+   "slug": "cyclopark",
+   "name": "Cyclopark",
+   "country": "United Kingdom",
+   "length_m": 5108.2,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 185,
+   "start_gap_m": 3.5,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "darebin",
+   "name": "Darebin",
+   "country": "Australia",
+   "length_m": 5154.1,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 140,
+   "start_gap_m": 184.8,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "dartford",
+   "name": "Dartford",
+   "country": "United Kingdom",
+   "length_m": 4719.1,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 93,
+   "start_gap_m": 37.5,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "dintonpastures",
+   "name": "Dinton Pastures",
+   "country": "United Kingdom",
+   "length_m": 5024.3,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 1670,
+   "start_gap_m": 1.4,
+   "flags": []
+  },
+  {
+   "slug": "donauradweg",
+   "name": "Donauradweg",
+   "country": "Austria",
+   "length_m": 5254.5,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 202,
+   "start_gap_m": 3.3,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "eastend",
+   "name": "East End",
+   "country": "New Zealand",
+   "length_m": 5123.7,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 267,
+   "start_gap_m": 138.2,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "eastrichmond",
+   "name": "East Richmond",
+   "country": "Australia",
+   "length_m": 4667.6,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 90,
+   "start_gap_m": 5.3,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "endcliffe",
+   "name": "Endcliffe",
+   "country": "United Kingdom",
+   "length_m": 4896.4,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 153,
+   "start_gap_m": 20.1,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "evesham",
+   "name": "Evesham",
+   "country": "United Kingdom",
+   "length_m": 5021.7,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 63,
+   "start_gap_m": 21.5,
+   "flags": []
+  },
+  {
+   "slug": "faelledparken",
+   "name": "F\u00e6lledparken",
+   "country": "Denmark",
+   "length_m": 5000.7,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 329,
+   "start_gap_m": 58.8,
+   "flags": []
+  },
+  {
+   "slug": "ferrymeadows",
+   "name": "Ferry Meadows",
+   "country": "United Kingdom",
+   "length_m": 4999.0,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 154,
+   "start_gap_m": 10.8,
+   "flags": []
+  },
+  {
+   "slug": "figtree",
+   "name": "Fig Tree",
+   "country": "South Africa",
+   "length_m": 4980.5,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 947,
+   "start_gap_m": 0.6,
+   "flags": []
+  },
+  {
+   "slug": "glengarriff",
+   "name": "Glengarriff",
+   "country": "Ireland",
+   "length_m": 5015.9,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 222,
+   "start_gap_m": 12.1,
+   "flags": []
+  },
+  {
+   "slug": "goffert",
+   "name": "Goffert",
+   "country": "Netherlands",
+   "length_m": 5320.9,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 145,
+   "start_gap_m": 1.0,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "greenock",
+   "name": "Greenock",
+   "country": "United Kingdom",
+   "length_m": 4901.1,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 22,
+   "start_gap_m": 2.4,
+   "flags": []
+  },
+  {
+   "slug": "hyde",
+   "name": "Hyde",
+   "country": "United Kingdom",
+   "length_m": 5396.9,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 190,
+   "start_gap_m": 2.7,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "kingstonpark",
+   "name": "Kingston Park",
+   "country": "Australia",
+   "length_m": 5008.9,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 184,
+   "start_gap_m": 200.7,
+   "flags": []
+  },
+  {
+   "slug": "orebro",
+   "name": "\u00d6rebro",
+   "country": "Sweden",
+   "length_m": 4773.0,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 44,
+   "start_gap_m": 1.1,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "penrith",
+   "name": "Penrith",
+   "country": "United Kingdom",
+   "length_m": 5027.7,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 103,
+   "start_gap_m": 9.7,
+   "flags": []
+  },
+  {
+   "slug": "perth",
+   "name": "Perth",
+   "country": "United Kingdom",
+   "length_m": 4667.6,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 32,
+   "start_gap_m": 6.8,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "riemer",
+   "name": "Riemer",
+   "country": "Germany",
+   "length_m": 5020.1,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 16,
+   "start_gap_m": 114.7,
+   "flags": []
+  },
+  {
+   "slug": "rockcreektrail",
+   "name": "Rock Creek Trail",
+   "country": "United States",
+   "length_m": 4941.7,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 95,
+   "start_gap_m": 8.7,
+   "flags": []
+  },
+  {
+   "slug": "schoterbos",
+   "name": "Schoterbos",
+   "country": "Netherlands",
+   "length_m": 5121.1,
+   "laps": 4,
+   "claimed_km": 5.0,
+   "points": 97,
+   "start_gap_m": 40.9,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "seafordbeach",
+   "name": "Seaford Beach",
+   "country": "United Kingdom",
+   "length_m": 5007.1,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 77,
+   "start_gap_m": 3.1,
+   "flags": []
+  },
+  {
+   "slug": "sencevalleyforestpark",
+   "name": "Sence Valley Forest Park",
+   "country": "United Kingdom",
+   "length_m": 4868.4,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 41,
+   "start_gap_m": 6.6,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "sizewell",
+   "name": "Sizewell",
+   "country": "United Kingdom",
+   "length_m": 5006.3,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 97,
+   "start_gap_m": 9.7,
+   "flags": []
+  },
+  {
+   "slug": "taree",
+   "name": "Taree",
+   "country": "Australia",
+   "length_m": 4976.2,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 11,
+   "start_gap_m": 4.4,
+   "flags": []
+  },
+  {
+   "slug": "westernsprings",
+   "name": "Western Springs",
+   "country": "New Zealand",
+   "length_m": 5093.5,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 220,
+   "start_gap_m": 20.8,
+   "flags": []
+  }
+ ]
+}

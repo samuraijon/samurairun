@@ -320,6 +320,20 @@ type Figures = {
     weeks: number;
     method: string;
   };
+  census_links: {
+    points: {
+      slug: string;
+      name: string;
+      country: string;
+      field: number;
+      weeks: number;
+      median_age: number | null;
+      share_65: number | null;
+      share_0_17: number | null;
+      population: number | null;
+    }[];
+    note?: string;
+  };
   repeats: {
     events_with_multiple_weeks: number;
     events_in_panel: number;
@@ -2627,6 +2641,84 @@ function RhoSpreadFigure({ data }: { data: Figures["correlations"]["spread"] }) 
   );
 }
 
+function CensusFieldFigure({ data }: { data: Figures["census_links"] }) {
+  const width = 760;
+  const height = 380;
+  const left = 56;
+  const right = 18;
+  const top = 24;
+  const bottom = 52;
+  const points = data.points.filter((point) => point.median_age !== null);
+  if (points.length < 10) {
+    return <p className="census-empty">Too few events carry both a census profile and a captured field.</p>;
+  }
+  const xLo = 20;
+  const xHi = 60;
+  const yMax = Math.max(...points.map((point) => point.field));
+  const x = (value: number) => left + ((value - xLo) / (xHi - xLo)) * (width - left - right);
+  const y = (value: number) => height - bottom - (value / yMax) * (height - top - bottom);
+  const colours: Record<string, string> = {
+    "United Kingdom": "#d92b1f",
+    Australia: "#1f6ff0",
+    Netherlands: "#0e7490",
+  };
+  const groups = [...new Set(points.map((point) => point.country))];
+  return (
+    <div className="census-svg">
+      <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Mean field against the median age of the local area">
+        {[0, 0.25, 0.5, 0.75, 1].map((share) => (
+          <g key={share}>
+            <line
+              x1={left}
+              x2={width - right}
+              y1={y(share * yMax)}
+              y2={y(share * yMax)}
+              stroke="var(--line)"
+              strokeWidth="0.6"
+            />
+            <text x={left - 6} y={y(share * yMax) + 3} textAnchor="end" className="census-tick">
+              {Math.round(share * yMax)}
+            </text>
+          </g>
+        ))}
+        {[20, 30, 40, 50, 60].map((value) => (
+          <text key={value} x={x(value)} y={height - bottom + 16} textAnchor="middle" className="census-tick">
+            {value}
+          </text>
+        ))}
+        {points.map((point) => (
+          <circle
+            key={point.slug}
+            cx={x(point.median_age as number)}
+            cy={y(point.field)}
+            r={point.weeks > 1 ? 3.4 : 2.6}
+            fill={colours[point.country] ?? "#8a8175"}
+            fillOpacity={0.6}
+            stroke="#fff"
+            strokeWidth={0.5}
+          >
+            <title>{`${point.name} (${point.country}): mean field ${point.field}, local median age ${point.median_age}`}</title>
+          </circle>
+        ))}
+        <text x={(left + width - right) / 2} y={height - 12} textAnchor="middle" className="census-tick">
+          median age of the local area (years)
+        </text>
+        <text x={14} y={height / 2} transform={`rotate(-90 14 ${height / 2})`} textAnchor="middle" className="census-tick">
+          mean finishers per captured week
+        </text>
+        {groups.map((country, index) => (
+          <g key={country} transform={`translate(${width - right - 130}, ${top + index * 16})`}>
+            <circle cx={4} cy={0} r={3} fill={colours[country] ?? "#8a8175"} />
+            <text x={12} y={3.5} className="census-tick">
+              {country}
+            </text>
+          </g>
+        ))}
+      </svg>
+    </div>
+  );
+}
+
 function FlowFigure({ data }: { data: Movement }) {
   const geo = useFile<GeoData>("geo/world-10m.json");
   const contextGeo = useFile<GeoData>("geo/world-50m.json");
@@ -3438,6 +3530,20 @@ export function Paper({
             <div><strong>{pct(c.share_of_possible, 2)}</strong><span>of possible event-weeks</span></div>
             <div><strong>{int(c.weather_joined)}</strong><span>weather-joined weeks</span></div>
           </div>
+          <details className="census-hero__locations">
+            <summary>{`${int(c.events_with_captures)} captured locations · full list`}</summary>
+            <div className="census-hero__locations-grid">
+              {events
+                .filter((event) => event.weeks > 0)
+                .sort((a, b) => a.country.localeCompare(b.country) || a.name.localeCompare(b.name))
+                .map((event) => (
+                  <span key={event.slug}>
+                    {event.name}
+                    <i>{event.country}</i>
+                  </span>
+                ))}
+            </div>
+          </details>
         </div>
       </header>
 
@@ -4166,11 +4272,26 @@ export function Paper({
             eight reach three, and one reaches five, which is why the pre-registered within-event
             model is not estimated.
           </p>
+          <p>
+            Five rows at the end of Figure 6 come from the local census, not from the results page:{" "}
+            {rho("finishers", "area_median_age")}, {rho("finishers", "area_share_65")} and{" "}
+            {rho("finishers", "area_share_0_17")} are the rank correlations between field size and the
+            age of the area around the start, and{" "}
+            {rho("finishers", "area_population_log")} is field size against the log of local
+            population. All four are small. The largest is log local population: a field is a little
+            larger where more people live nearby (ρ {rho("finishers", "area_population_log")}),
+            and a little smaller where the surrounding area is older (ρ{" "}
+            {rho("finishers", "area_median_age")}).
+            The median finish time moves with local age at ρ {rho("median_min", "area_median_age")},
+            which is close to nothing. These pairs are event-level: 342 of the 464 captured weeks
+            carry a profile, from 305 events, so an event with several weeks repeats in the pair.
+            That is why Figure 20 plots one point per event instead.
+          </p>
         </Sub>
 
         <Figure number={6}
           title="Rank correlations across the captured weeks"
-          caption={`Every pairwise Spearman ρ at once, in one triangle because ρ(a, b) equals ρ(b, a); click a cell to open that pair as a scatter. It is descriptive and does not control for event identity. Daylight hours is the time between sunrise and sunset; the start gap is the minutes from sunrise to the recorded start, which is negative when the run began before sunrise. The three course rows carry the score, the corners per kilometre and the climb per kilometre from the course lab. They cover the ${int(figures.courses.traced)} traced courses and their ${int(figures.courses.weeks_in_traced)} captured weeks, so they are hatched and read as a description of those courses, not as a tested pair.`}
+          caption={`Every pairwise Spearman ρ at once, in one triangle because ρ(a, b) equals ρ(b, a); click a cell to open that pair as a scatter. It is descriptive and does not control for event identity. Daylight hours is the time between sunrise and sunset; the start gap is the minutes from sunrise to the recorded start, which is negative when the run began before sunrise. The three course rows carry the score, the corners per kilometre and the climb per kilometre from the course lab. They cover the ${int(figures.courses.traced)} traced courses and their ${int(figures.courses.weeks_in_traced)} captured weeks, so they are hatched and read as a description of those courses, not as a tested pair. The last five rows come from the local census profile of the start area, so they describe the place, not the week; their pairs cover the 342 weeks from the 305 events that carry a profile.`}
           source={`${int(figures.correlations.weeks)} weeks · ${int(figures.correlations.pairs_tested)} pairs tested · Benjamini-Hochberg q`}
         >
           <CorrelationFigure data={figures.correlations} selected={pair} onSelect={(a, b) => setPair({ a, b })} />
@@ -5556,6 +5677,13 @@ export function AppendixPage({
           ) : (
             <p className="census-note">The field audit has not run in this build.</p>
           )}
+        </Figure>
+        <Figure number={20}
+          title="The field against the age of the local area"
+          caption={`One dot is one event: the mean captured field against the median age of the small census area around its start point, from ONS, CBS, ABS and the US Census Bureau. Colour is the country, and a larger dot marks an event with more than one captured week. The Netherlands is not drawn because the CBS table used here carries no median age; its age shares sit in Figure 6. The trend is downward but weak: older areas tend to have smaller fields, and the spread inside each country is wide. The census value belongs to the area, not to the runners, so this is a description of places, not of the people who turn up.`}
+          source={`${int(figures.census_links.points.length)} events with a field and a census profile · local median age`}
+        >
+          <CensusFieldFigure data={figures.census_links} />
         </Figure>
       </Section>
     </main>

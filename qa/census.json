@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T11:53:45.100Z",
+ "generated": "2026-12-11T12:13:38.455Z",
  "passed": true,
  "checks": [
   {
@@ -110,7 +110,7 @@
   {
    "ok": true,
    "label": "correlation matrix is square",
-   "detail": "27"
+   "detail": "32"
   },
   {
    "ok": true,

@@ -1,7 +1,7 @@
 # Local demographics
 
-Status: built for the three countries that hold most captured weeks. 290 of 398
-captured events now carry a census profile. The other 108 are Scotland, Northern
+Status: built for the four countries that hold most captured weeks. 305 of 398
+captured events now carry a census profile. The other 93 are Scotland, Northern
 Ireland and smaller parkrun countries; the reason for each is recorded in
 `data/demography/index.json` under `failed`.
 
@@ -14,6 +14,7 @@ Each event gets the profile of the **small area that contains its start point**:
 | England and Wales | MSOA | about 8,000 | ONS Census 2021, tables TS007 (age), TS008 (sex), TS041 (households) |
 | Netherlands | buurt | about 2,000 | CBS StatLine 85984NED, Kerncijfers wijken en buurten |
 | Australia | SA2 | about 10,000 | ABS Data by Region, SA2 (ERP 2022 and Census 2021) |
+| United States | census tract | about 4,000 | ACS 5-year 2023 via Census Reporter |
 
 Fields: `population`, `median_age`, `share_0_17`, `share_65_plus`,
 `share_female`, `households`, `mean_household_size`. The Netherlands also
@@ -31,18 +32,22 @@ population-weighted overlay; the containing area is the honest first step.
 | Scotland and Northern Ireland | 25 | 0 |
 | Netherlands | 13 | 12 |
 | Australia | 96 | 96 |
-| Other countries | 82 | 0 |
-| **Total** | **398** | **290** |
+| United States | 15 | 15 |
+| Other countries | 67 | 0 |
+| **Total** | **398** | **305** |
 
-Field coverage: population, age shares 290; median age 278; sex 288; households
-and household size 194 (the Dutch and British rows only).
+Field coverage: population, age shares and sex 305; median age 293; households
+and household size 209 (Britain, the Netherlands and the United States).
 
 ## Why the gaps exist
 
 - **Scotland and Northern Ireland** publish census data on different small
   areas (Data Zones, Super Data Zones). The ONS MSOA table does not cover them.
-- **United States, Poland, Germany, Ireland, New Zealand, Italy, Denmark** and
-  the rest need their own national census join. None is built yet.
+- **United States** is joined at census-tract level. The Census Bureau API now
+  requires a key, so the ACS tables come from Census Reporter, which serves the
+  same estimates without one.
+- **Poland, Germany, Ireland, New Zealand, Italy, Denmark** and the rest need
+  their own national census join. None is built yet.
 - Scotland, Poland and Germany together hold 48 of the 108 missing events, so a
   Scottish Data Zone join is the next largest single win.
 
@@ -53,6 +58,8 @@ and household size 194 (the Dutch and British rows only).
      100 m misses park starts in open ground).
    - Netherlands: PDOK locatieserver, address within reach.
    - Australia: the ABS ArcGIS point query returns the SA2 directly.
+   - United States: the Census geocoder returns the tract, and Census Reporter
+     returns the ACS estimates for it.
 2. Read the census values for that area code.
 3. Compute shares from counts. Median age comes from the single-year age table
    in Britain and from the published median in Australia.
@@ -83,13 +90,13 @@ from Nomis once and then read locally.
 finishers per week and by each census value inside its own country. Pooled
 values centre each measure on its country mean.
 
-| Measure | Pooled rank correlation | UK | Australia |
-|---|---:|---:|---:|
-| Median age of the area | -0.26 | -0.25 | -0.27 |
-| Share aged 65+ | -0.21 | -0.24 | -0.19 |
-| Share aged 0-17 | -0.10 | -0.06 | -0.24 |
-| Share female | +0.05 | -0.12 | +0.33 |
-| Population (log) | +0.05 | +0.09 | +0.05 |
+| Measure | Pooled | UK | Australia | United States |
+|---|---:|---:|---:|---:|
+| Median age of the area | -0.24 | -0.25 | -0.27 | -0.17 |
+| Share aged 65+ | -0.20 | -0.24 | -0.19 | -0.18 |
+| Share aged 0-17 | -0.07 | -0.06 | -0.24 | +0.38 |
+| Share female | +0.07 | -0.12 | +0.33 | +0.37 |
+| Population (log) | +0.05 | +0.09 | +0.05 | +0.07 |
 
 An older local population goes with a smaller field, and area population size
 almost does not matter. The female share points in opposite directions in
@@ -107,3 +114,5 @@ estimate, not a count.
 - ONS Census 2021: Open Government Licence v3.0.
 - CBS StatLine: CC BY 4.0.
 - ABS Data by Region: CC BY 4.0.
+- US Census Bureau ACS: public domain, served through Census Reporter (CC BY 4.0 for its own pages; the estimates are public domain).
+- Geocoding: postcodes.io (OGL), PDOK (CC BY 4.0), US Census Geocoder (public domain).

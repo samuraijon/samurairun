@@ -503,6 +503,14 @@ CORRELATION_VARIABLES: list[tuple[str, str]] = [
     ("course_score", "course score"),
     ("course_corners", "course corners per km"),
     ("course_climb", "course climb per km"),
+    # Local census profile of the start area, copied onto each week of the
+    # event.  It is an event-level measure, so it cannot vary within an event;
+    # its pairs are cross-sectional and cover the joined countries only.
+    ("area_median_age", "local median age"),
+    ("area_share_65", "local share aged 65+"),
+    ("area_share_0_17", "local share aged 0-17"),
+    ("area_share_female", "local share female"),
+    ("area_population_log", "log local population"),
     # Weekly volunteer counts.  Only a handful of weeks carry a volunteer
     # total, so these pairs are exploratory and labelled as such in the paper.
     ("volunteers", "volunteers"),
@@ -798,6 +806,45 @@ def activity(weeks: pd.DataFrame) -> dict[str, Any]:
     }
 
 
+def census_links(weeks: pd.DataFrame, events: list[dict[str, Any]]) -> dict[str, Any]:
+    """One point per event that has both a field and a census profile.
+
+    The x value is the local median age from the census; the y value is the mean
+    captured field.  A point is an event, not a week, so repeated weeks do not
+    get extra weight.
+    """
+    path = ROOT / "data" / "demography" / "index.json"
+    if not path.exists():
+        return {"points": [], "note": "no demography file"}
+    demo = json.loads(path.read_text()).get("events") or {}
+    names = {event["slug"]: event["name"] for event in events}
+    field = weeks.groupby("event")["finishers"].mean()
+    counts = weeks.groupby("event").size()
+    points = []
+    for slug, value in field.items():
+        row = demo.get(slug)
+        if not row or row.get("median_age") is None:
+            continue
+        points.append(
+            {
+                "slug": slug,
+                "name": names.get(slug, slug),
+                "country": row["country"],
+                "field": r(float(value), 1),
+                "weeks": int(counts[slug]),
+                "median_age": row["median_age"],
+                "share_65": row.get("share_65_plus"),
+                "share_0_17": row.get("share_0_17"),
+                "population": row.get("population"),
+            }
+        )
+    points.sort(key=lambda point: point["median_age"])
+    return {
+        "points": points,
+        "note": "event-level: mean captured field against the census profile of the start area",
+    }
+
+
 def main() -> None:
     weeks, events, coverage = load()
     # Keep the blocks that other builders add (attendance by temperature, the
@@ -818,6 +865,7 @@ def main() -> None:
         "hemispheres": hemispheres(weeks),
         "environment": environment(weeks),
         "correlations": correlations(weeks),
+        "census_links": census_links(weeks, events),
         "repeats": repeats(weeks),
         "activity": activity(weeks),
     }
