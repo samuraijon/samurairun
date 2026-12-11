@@ -173,13 +173,24 @@ ISO/IEC 29100, ISO/IEC 20889 and FAIR. Say "aligned with", never "certified to".
 6. Requirements register gains `SEC-` and `DQ-` rows and a v7 block of `DAT-`, `PRV-`,
    `ANA-`, `FIG-`, `TXT-` and `REP-` rows.
 
-## 5. Open author decisions
+## 5. Author decisions
 
-- S37 step 4: an optional Google Places API key. Not requested; without it the café
-  question uses the event page, OSM, Overture and Foursquare.
-- Y: photos need a licence check per photo, and no photo where an identifiable runner or
-  a child is the main subject; fallback is the course map.
-- The title. v7 gives a working title and a fallback title; not fixed yet.
+- **Title, fixed 11 December 2026:** "How weather, daylight, terrain and neighbourhood
+  shape attendance and performance at parkrun worldwide across two decades: a secondary
+  open-data analysis". 20 words, at the brief's limit, so no words can be added. It is in
+  `src/paper/PaperV3.tsx`. A shorter fallback, if a journal is strict, is "Weather,
+  daylight, terrain and neighbourhood in parkrun worldwide: a two-decade analysis of
+  attendance and performance from open data" (18 words).
+- **Café source (S37):** use the official Google Places API when a key is supplied, in
+  tier 4 of S37 and inside its terms: store `place_id` and the derived values only, never
+  bulk-copy Google data, never scrape Google Maps pages. Without a key, use the event
+  page, OSM, Overture and Foursquare.
+- **Photos (Y):** the tier order is confirmed as written: event Flickr account or group,
+  Wikimedia Commons, Geograph, any other openly licensed Flickr photo near the start,
+  other open sources such as Openverse, then the course map. Licence checked per photo;
+  no photo where an identifiable runner or a child is the main subject. The v1 register
+  `docs/image-register.md` covers the site's illustrative images only; per-event photos
+  are new work.
 
 ## 6. Order of work after the crawl
 

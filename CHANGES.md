@@ -8,6 +8,9 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 - The author supplied `parkrun-paper-complete-brief-v7.md`. It now controls;
   `docs/rewrite-brief-v3.md` stays for reference.
+- Title fixed: "How weather, daylight, terrain and neighbourhood shape attendance and
+  performance at parkrun worldwide across two decades: a secondary open-data analysis"
+  (20 words). Now in `src/paper/PaperV3.tsx`.
 - Change record `docs/brief-v7-deltas.md`: what changes for the running crawl, which
   rules are replaced, new work by phase, new files, decisions and open author decisions.
 - Two gaps against the running crawl, both fixed after it ends: the frame holds active

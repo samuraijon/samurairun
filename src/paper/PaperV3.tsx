@@ -145,8 +145,8 @@ export function PaperV3({ front }: { front: FrontCounts }) {
           <div className="p3-main">
             <Kicker>Draft v3 · design rebuild on live archive data</Kicker>
             <h1 className="p3-title">
-              A census of parkrun: how weather, light, terrain and place shape who turns up and how
-              fast they run
+              How weather, daylight, terrain and neighbourhood shape attendance and performance at
+              parkrun worldwide across two decades: a secondary open-data analysis
             </h1>
             <p className="p3-standfirst">
               parkrun runs the same free 5 km at thousands of sites every Saturday. The format is
