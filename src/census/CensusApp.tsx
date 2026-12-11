@@ -4274,18 +4274,30 @@ export function Paper({
           </p>
           <p>
             Five rows at the end of Figure 6 come from the local census, not from the results page:{" "}
-            {rho("finishers", "area_median_age")}, {rho("finishers", "area_share_65")} and{" "}
-            {rho("finishers", "area_share_0_17")} are the rank correlations between field size and the
-            age of the area around the start, and{" "}
-            {rho("finishers", "area_population_log")} is field size against the log of local
-            population. All four are small. The largest is log local population: a field is a little
-            larger where more people live nearby (ρ {rho("finishers", "area_population_log")}),
-            and a little smaller where the surrounding area is older (ρ{" "}
-            {rho("finishers", "area_median_age")}).
-            The median finish time moves with local age at ρ {rho("median_min", "area_median_age")},
-            which is close to nothing. These pairs are event-level: 342 of the 464 captured weeks
-            carry a profile, from 305 events, so an event with several weeks repeats in the pair.
-            That is why Figure 20 plots one point per event instead.
+            field size against the median age of the area around the start, its share of people aged
+            65 and over, its share aged 0 to 17, its share of women, and the log of its population.
+            The join covers 305 of the 398 captured events: 182 in England and Wales, 96 in
+            Australia, 15 in the United States and 12 in the Netherlands. The other 93 are missing
+            because Scotland and Northern Ireland use different census areas, and the smaller
+            countries have no table in this build.
+          </p>
+          <p>
+            Every value is small. A field is a little larger where more people live nearby (ρ{" "}
+            {rho("finishers", "area_population_log")}), and a little smaller where the surrounding
+            area is older (ρ {rho("finishers", "area_median_age")}). The share aged 65 and over goes
+            with field size at ρ {rho("finishers", "area_share_65")}. The median finish time moves
+            with local age at ρ {rho("median_min", "area_median_age")}, which is close to nothing.
+          </p>
+          <p>
+            The same direction holds inside the three countries with enough events: field against
+            local median age is −0.25 in England and Wales (182 events), −0.27 in Australia (96) and
+            −0.17 in the United States (15). The Netherlands has 12 events and no median age in the
+            table used here, so that country stays out of the age row.
+          </p>
+          <p>
+            These pairs are event-level: 342 of the 464 captured weeks carry a profile, from 305
+            events, so an event with several weeks repeats in the pair. That is why Figure 20 plots
+            one point per event instead.
           </p>
         </Sub>
 
@@ -4794,9 +4806,11 @@ export function Paper({
             <div className="census-playground__explain">
               <p>
                 <strong>What the model is.</strong> One linear model per outcome, regressed on the
-                eight core conditions and on any measure that clears an absolute ρ above 0.10 with
-                that outcome. The inputs are standardised, so a coefficient is the change for a one
-                standard-deviation change, holding the others fixed.
+                core weather conditions and on any measure that clears an absolute ρ above 0.10 with
+                that outcome. A condition that is a near copy of another (absolute ρ above 0.70) is
+                left out, because two copies of one signal give each an unstable sign. The inputs are
+                standardised, so a coefficient is the change for a one standard-deviation change,
+                holding the others fixed.
               </p>
               <p>
                 <strong>What the two values are.</strong> The left value is the fitted outcome for

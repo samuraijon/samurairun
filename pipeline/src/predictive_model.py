@@ -220,7 +220,7 @@ PLAYGROUND_BANNED = {
 PLAYGROUND_MIN_RHO = 0.10
 PLAYGROUND_MAX_FEATURES = 8
 #: Two conditions correlated at least this strongly are treated as one.
-PLAYGROUND_MAX_COLLINEAR = 0.90
+PLAYGROUND_MAX_COLLINEAR = 0.70
 PLAYGROUND_LABELS = {
     "finishers": ("field size", "people"),
     "temperature_c": ("temperature", "°C"),

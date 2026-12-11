@@ -1,0 +1,43 @@
+{
+ "generated": "2026-12-09",
+ "panels": {
+  "median_min": {
+   "n": 464,
+   "cv_mae": 1.689
+  },
+  "finishers": {
+   "n": 464,
+   "cv_mae": 134.965
+  },
+  "male_share": {
+   "n": 464,
+   "cv_mae": 0.061
+  },
+  "first_timer_share": {
+   "n": 464,
+   "cv_mae": 0.125
+  },
+  "pb_share": {
+   "n": 464,
+   "cv_mae": 0.046
+  }
+ },
+ "main": {
+  "rows": 464,
+  "features": 8,
+  "mae": {
+   "constant": 1.778,
+   "linear": 1.683,
+   "ridge": 1.682,
+   "gbm": 1.812
+  },
+  "skill_vs_constant_pct": 5.3
+ },
+ "checks": {
+  "sign_threshold": 0.1,
+  "collinear_threshold": 0.7,
+  "samples_equal": true
+ },
+ "findings": [],
+ "verdict": "clean"
+}
