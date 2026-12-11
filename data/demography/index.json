@@ -1,0 +1,5418 @@
+{
+ "meta": {
+  "generated": "2026-12-11",
+  "method": "Area containing the start point. Not a 1/3/5 km buffer.",
+  "sources": {
+   "GB": {
+    "name": "ONS Census 2021, MSOA",
+    "tables": [
+     "TS007 age",
+     "TS008 sex",
+     "TS041 households"
+    ],
+    "licence": "Open Government Licence v3.0",
+    "url": "https://www.nomisweb.co.uk/census/2021/bulk"
+   },
+   "NL": {
+    "name": "CBS StatLine 85984NED, buurt",
+    "tables": [
+     "Kerncijfers wijken en buurten 2023"
+    ],
+    "licence": "CC BY 4.0",
+    "url": "https://opendata.cbs.nl/ODataApi/odata/85984NED"
+   },
+   "AU": {
+    "name": "ABS Data by Region, SA2",
+    "tables": [
+     "Population and people, 2022"
+    ],
+    "licence": "CC BY 4.0",
+    "url": "https://geo.abs.gov.au/arcgis/rest/services/Hosted/ABS_Population_and_people_by_2021_SA2_Nov_2023/FeatureServer/1"
+   }
+  },
+  "pending": "Scotland and Northern Ireland use different census geographies. Australian households and income are not joined yet."
+ },
+ "coverage": {
+  "events": 398,
+  "with_demography": 290,
+  "gb_events": 207,
+  "gb_joined": 182,
+  "nl_events": 13,
+  "nl_joined": 12,
+  "au_events": 96,
+  "au_joined": 96,
+  "by_field": {
+   "population": 290,
+   "median_age": 278,
+   "share_0_17": 290,
+   "share_65_plus": 290,
+   "share_female": 288,
+   "households": 194,
+   "mean_household_size": 194
+  }
+ },
+ "events": {
+  "abbeypark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002834",
+    "name": "Leicester 008"
+   },
+   "population": 12020,
+   "median_age": 36,
+   "share_0_17": 0.1906,
+   "share_65_plus": 0.161,
+   "share_female": 0.4995,
+   "households": 4701,
+   "mean_household_size": 2.5569,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "aberbeeg": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "W02000322",
+    "name": "Blaenau Gwent 009"
+   },
+   "population": 6739,
+   "median_age": 44,
+   "share_0_17": 0.1785,
+   "share_65_plus": 0.2162,
+   "share_female": 0.5005,
+   "households": 3153,
+   "mean_household_size": 2.1373,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "aberystwyth": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "W02000117",
+    "name": "Ceredigion 002"
+   },
+   "population": 9090,
+   "median_age": 22,
+   "share_0_17": 0.0714,
+   "share_65_plus": 0.1154,
+   "share_female": 0.4939,
+   "households": 2948,
+   "mean_household_size": 3.0834,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "abingdon": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005963",
+    "name": "South Oxfordshire 006"
+   },
+   "population": 8198,
+   "median_age": 48,
+   "share_0_17": 0.1802,
+   "share_65_plus": 0.2532,
+   "share_female": 0.5037,
+   "households": 3312,
+   "mean_household_size": 2.4752,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "aintreereserve": {
+   "country": "Australia",
+   "population": 22941,
+   "median_age": 31.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6667,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "213041359",
+    "name": "Rockbank - Mount Cottrell"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "albertmelbourne": {
+   "country": "Australia",
+   "population": 16161,
+   "median_age": 41.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5556,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "206051128",
+    "name": "Albert Park"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "alderleypark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003864",
+    "name": "Cheshire East 012"
+   },
+   "population": 8978,
+   "median_age": 53,
+   "share_0_17": 0.1515,
+   "share_65_plus": 0.3239,
+   "share_female": 0.5254,
+   "households": 3928,
+   "mean_household_size": 2.2856,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "alexandra": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001074",
+    "name": "Manchester 030"
+   },
+   "population": 11875,
+   "median_age": 34,
+   "share_0_17": 0.2414,
+   "share_65_plus": 0.1215,
+   "share_female": 0.5146,
+   "households": 4226,
+   "mean_household_size": 2.81,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "aliceholt": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004697",
+    "name": "East Hampshire 001"
+   },
+   "population": 7035,
+   "median_age": 48,
+   "share_0_17": 0.1956,
+   "share_65_plus": 0.261,
+   "share_female": 0.5212,
+   "households": 2669,
+   "mean_household_size": 2.6358,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "altonabeach": {
+   "country": "Australia",
+   "population": 13720,
+   "median_age": 42.2,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6167,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "213021341",
+    "name": "Altona"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "amsterdamsebos": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU03621401",
+    "name": "Amsterdamse Bos Noord",
+    "municipality": "Amstelveen"
+   },
+   "population": 95,
+   "median_age": null,
+   "share_0_17": 0.2105,
+   "share_65_plus": 0.1579,
+   "share_female": 0.4737,
+   "households": 35,
+   "mean_household_size": 2.6,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": null,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "armley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002400",
+    "name": "Leeds 071"
+   },
+   "population": 9713,
+   "median_age": 32,
+   "share_0_17": 0.2159,
+   "share_65_plus": 0.0851,
+   "share_female": 0.4468,
+   "households": 4252,
+   "mean_household_size": 2.2843,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "arrowvalley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006727",
+    "name": "Redditch 007"
+   },
+   "population": 6010,
+   "median_age": 45,
+   "share_0_17": 0.1812,
+   "share_65_plus": 0.2576,
+   "share_female": 0.4993,
+   "households": 2495,
+   "mean_household_size": 2.4088,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "ashbournerecreationground": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004076",
+    "name": "Derbyshire Dales 009"
+   },
+   "population": 7695,
+   "median_age": 45,
+   "share_0_17": 0.1939,
+   "share_65_plus": 0.2464,
+   "share_female": 0.5181,
+   "households": 3335,
+   "mean_household_size": 2.3073,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "ashford": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005000",
+    "name": "Ashford 005"
+   },
+   "population": 12068,
+   "median_age": 35,
+   "share_0_17": 0.2128,
+   "share_65_plus": 0.1309,
+   "share_female": 0.501,
+   "households": 4963,
+   "mean_household_size": 2.4316,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "atherton": {
+   "country": "Australia",
+   "population": 11932,
+   "median_age": 45.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5294,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "306051166",
+    "name": "Atherton"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "aubotanicgardenmountannan": {
+   "country": "Australia",
+   "population": 19170,
+   "median_age": 34.8,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5385,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "123011701",
+    "name": "Mount Annan"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "auburnbotanicgardens": {
+   "country": "Australia",
+   "population": 19751,
+   "median_age": 31.2,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.55,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "125011582",
+    "name": "Auburn - Central"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "australianstandingstones": {
+   "country": "Australia",
+   "population": 8945,
+   "median_age": 50.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6154,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "110021190",
+    "name": "Glen Innes"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "avondaleuniversitycollege": {
+   "country": "Australia",
+   "population": 18687,
+   "median_age": 45,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5938,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "111021218",
+    "name": "Morisset - Cooranbong"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "barclay": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004845",
+    "name": "Broxbourne 003"
+   },
+   "population": 8060,
+   "median_age": 42,
+   "share_0_17": 0.1873,
+   "share_65_plus": 0.2212,
+   "share_female": 0.5086,
+   "households": 3634,
+   "mean_household_size": 2.2179,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "batemansbay": {
+   "country": "Australia",
+   "population": 8651,
+   "median_age": 51.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6286,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "101041017",
+    "name": "Batemans Bay"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "bathskyline": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002996",
+    "name": "Bath and North East Somerset 012"
+   },
+   "population": 11972,
+   "median_age": 24,
+   "share_0_17": 0.1085,
+   "share_65_plus": 0.1665,
+   "share_female": 0.493,
+   "households": 3587,
+   "mean_household_size": 3.3376,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bathurst": {
+   "country": "Australia",
+   "population": 10727,
+   "median_age": 38.1,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.7073,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "103011612",
+    "name": "Bathurst - South"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "battersea": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000923",
+    "name": "Wandsworth 001"
+   },
+   "population": 7659,
+   "median_age": 38,
+   "share_0_17": 0.1324,
+   "share_65_plus": 0.1895,
+   "share_female": 0.5252,
+   "households": 3469,
+   "mean_household_size": 2.2078,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bedfont": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000548",
+    "name": "Hounslow 023"
+   },
+   "population": 10595,
+   "median_age": 36,
+   "share_0_17": 0.2432,
+   "share_65_plus": 0.1162,
+   "share_female": 0.5177,
+   "households": 3726,
+   "mean_household_size": 2.8435,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bedford": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003624",
+    "name": "Bedford 009"
+   },
+   "population": 6149,
+   "median_age": 42,
+   "share_0_17": 0.1599,
+   "share_65_plus": 0.2274,
+   "share_female": 0.4971,
+   "households": 2461,
+   "mean_household_size": 2.4986,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bedgeburypinetum": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005172",
+    "name": "Tunbridge Wells 011"
+   },
+   "population": 8389,
+   "median_age": 48,
+   "share_0_17": 0.2154,
+   "share_65_plus": 0.2309,
+   "share_female": 0.5028,
+   "households": 3273,
+   "mean_household_size": 2.5631,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bedworth": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006489",
+    "name": "Nuneaton and Bedworth 015"
+   },
+   "population": 8082,
+   "median_age": 39,
+   "share_0_17": 0.2219,
+   "share_65_plus": 0.1701,
+   "share_female": 0.508,
+   "households": 3368,
+   "mean_household_size": 2.3996,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "beeston": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005861",
+    "name": "Broxtowe 012"
+   },
+   "population": 5441,
+   "median_age": 40,
+   "share_0_17": 0.1553,
+   "share_65_plus": 0.1889,
+   "share_female": 0.5045,
+   "households": 2534,
+   "mean_household_size": 2.1472,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "belvedere": {
+   "country": "Australia",
+   "population": 17478,
+   "median_age": 40.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "214011375",
+    "name": "Seaford (Vic.)"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "bendigobotanicgardens": {
+   "country": "Australia",
+   "population": 14897,
+   "median_age": 34.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5217,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "202011025",
+    "name": "White Hills - Ascot"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "bensyardely": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003735",
+    "name": "East Cambridgeshire 004"
+   },
+   "population": 8790,
+   "median_age": 44,
+   "share_0_17": 0.195,
+   "share_65_plus": 0.2214,
+   "share_female": 0.5124,
+   "households": 3762,
+   "mean_household_size": 2.3365,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "berrinba": {
+   "country": "Australia",
+   "population": 8548,
+   "median_age": 32.3,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6316,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "311031312",
+    "name": "Browns Plains"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "bestwoodvillage": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006835",
+    "name": "Gedling 016"
+   },
+   "population": 6143,
+   "median_age": 44,
+   "share_0_17": 0.1859,
+   "share_65_plus": 0.2168,
+   "share_female": 0.5129,
+   "households": 2619,
+   "mean_household_size": 2.3456,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bexley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000085",
+    "name": "Bexley 021"
+   },
+   "population": 8046,
+   "median_age": 40,
+   "share_0_17": 0.2076,
+   "share_65_plus": 0.198,
+   "share_female": 0.5242,
+   "households": 3073,
+   "mean_household_size": 2.6183,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "billrosesportscomplex": {
+   "country": "Australia",
+   "population": 6040,
+   "median_age": 39.2,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6615,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "106041128",
+    "name": "Scone"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "birchallplayingfields": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006209",
+    "name": "Staffordshire Moorlands 006"
+   },
+   "population": 10907,
+   "median_age": 51,
+   "share_0_17": 0.1657,
+   "share_65_plus": 0.3015,
+   "share_female": 0.5136,
+   "households": 4615,
+   "mean_household_size": 2.3634,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "birkenhead": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001481",
+    "name": "Wirral 015"
+   },
+   "population": 8241,
+   "median_age": 47,
+   "share_0_17": 0.1793,
+   "share_65_plus": 0.2415,
+   "share_female": 0.516,
+   "households": 3518,
+   "mean_household_size": 2.3425,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "birtinyaisland": {
+   "country": "Australia",
+   "population": 11174,
+   "median_age": 38.8,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5417,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "316021424",
+    "name": "Wurtulla - Birtinya"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "blackrocks": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004074",
+    "name": "Derbyshire Dales 007"
+   },
+   "population": 5946,
+   "median_age": 52,
+   "share_0_17": 0.1626,
+   "share_65_plus": 0.3014,
+   "share_female": 0.5191,
+   "households": 2708,
+   "mean_household_size": 2.1957,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "blaisecastle": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003012",
+    "name": "Bristol 001"
+   },
+   "population": 12189,
+   "median_age": 38,
+   "share_0_17": 0.2216,
+   "share_65_plus": 0.1689,
+   "share_female": 0.5095,
+   "households": 5057,
+   "mean_household_size": 2.4103,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "blandford": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004261",
+    "name": "Dorset 011"
+   },
+   "population": 10658,
+   "median_age": 47,
+   "share_0_17": 0.1835,
+   "share_65_plus": 0.2777,
+   "share_female": 0.5148,
+   "households": 4767,
+   "mean_household_size": 2.2358,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "blythlinks": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005713",
+    "name": "Northumberland 026"
+   },
+   "population": 6343,
+   "median_age": 51,
+   "share_0_17": 0.1616,
+   "share_65_plus": 0.2847,
+   "share_female": 0.5164,
+   "households": 2767,
+   "mean_household_size": 2.2924,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bournemouth": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003182",
+    "name": "Bournemouth, Christchurch and Poole 020"
+   },
+   "population": 6694,
+   "median_age": 45,
+   "share_0_17": 0.1984,
+   "share_65_plus": 0.2338,
+   "share_female": 0.5135,
+   "households": 2636,
+   "mean_household_size": 2.5395,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bracknell": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003360",
+    "name": "Bracknell Forest 009"
+   },
+   "population": 11611,
+   "median_age": 37,
+   "share_0_17": 0.2485,
+   "share_65_plus": 0.1404,
+   "share_female": 0.5067,
+   "households": 4335,
+   "mean_household_size": 2.6784,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bramley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002387",
+    "name": "Leeds 058"
+   },
+   "population": 6081,
+   "median_age": 36,
+   "share_0_17": 0.2195,
+   "share_65_plus": 0.151,
+   "share_female": 0.5199,
+   "households": 2719,
+   "mean_household_size": 2.2365,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "brandoncountrypark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006238",
+    "name": "West Suffolk 002"
+   },
+   "population": 9922,
+   "median_age": 46,
+   "share_0_17": 0.1691,
+   "share_65_plus": 0.2698,
+   "share_female": 0.4988,
+   "households": 4499,
+   "mean_household_size": 2.2054,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "braunstone": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002852",
+    "name": "Leicester 026"
+   },
+   "population": 7380,
+   "median_age": 32,
+   "share_0_17": 0.3131,
+   "share_65_plus": 0.102,
+   "share_female": 0.5176,
+   "households": 2604,
+   "mean_household_size": 2.8341,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "brierleyforest": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005821",
+    "name": "Ashfield 003"
+   },
+   "population": 6745,
+   "median_age": 41,
+   "share_0_17": 0.2085,
+   "share_65_plus": 0.1991,
+   "share_female": 0.5108,
+   "households": 2978,
+   "mean_household_size": 2.2649,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "brockenhurst": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004793",
+    "name": "New Forest 015"
+   },
+   "population": 7772,
+   "median_age": 57,
+   "share_0_17": 0.1507,
+   "share_65_plus": 0.3789,
+   "share_female": 0.5212,
+   "households": 3099,
+   "mean_household_size": 2.5079,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "brueton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002106",
+    "name": "Solihull 026"
+   },
+   "population": 10120,
+   "median_age": 51,
+   "share_0_17": 0.1914,
+   "share_65_plus": 0.3251,
+   "share_female": 0.5181,
+   "households": 4084,
+   "mean_household_size": 2.478,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bunyaville": {
+   "country": "Australia",
+   "population": 25046,
+   "median_age": 38.1,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6522,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "314011386",
+    "name": "The Hills District"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "burleygriffin": {
+   "country": "Australia",
+   "population": 3094,
+   "median_age": 50.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5738,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "801061070",
+    "name": "Yarralumla"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "burnhamandhighbridge": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006065",
+    "name": "Sedgemoor 005"
+   },
+   "population": 9011,
+   "median_age": 47,
+   "share_0_17": 0.1953,
+   "share_65_plus": 0.2547,
+   "share_female": 0.5131,
+   "households": 3953,
+   "mean_household_size": 2.2795,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "buryfield": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003462",
+    "name": "Milton Keynes 004"
+   },
+   "population": 8181,
+   "median_age": 42,
+   "share_0_17": 0.1995,
+   "share_65_plus": 0.2002,
+   "share_female": 0.5136,
+   "households": 3495,
+   "mean_household_size": 2.3408,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "bushy": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000806",
+    "name": "Richmond upon Thames 023"
+   },
+   "population": 10473,
+   "median_age": 45,
+   "share_0_17": 0.1988,
+   "share_65_plus": 0.2191,
+   "share_female": 0.5134,
+   "households": 4254,
+   "mean_household_size": 2.4619,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "campbelltown": {
+   "country": "Australia",
+   "population": 20120,
+   "median_age": 35.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "123021438",
+    "name": "Claymore - Eagle Vale - Raby"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "cardiff": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "W02000389",
+    "name": "Cardiff 023"
+   },
+   "population": 8481,
+   "median_age": 39,
+   "share_0_17": 0.2256,
+   "share_65_plus": 0.1663,
+   "share_female": 0.5231,
+   "households": 3479,
+   "mean_household_size": 2.4378,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "carlislepark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005723",
+    "name": "Northumberland 016"
+   },
+   "population": 6341,
+   "median_age": 54,
+   "share_0_17": 0.1523,
+   "share_65_plus": 0.3436,
+   "share_female": 0.5375,
+   "households": 3108,
+   "mean_household_size": 2.0402,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "castlepark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004881",
+    "name": "East Hertfordshire 004"
+   },
+   "population": 7045,
+   "median_age": 42,
+   "share_0_17": 0.193,
+   "share_65_plus": 0.2125,
+   "share_female": 0.5122,
+   "households": 2989,
+   "mean_household_size": 2.357,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "centrevale": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002256",
+    "name": "Calderdale 013"
+   },
+   "population": 9579,
+   "median_age": 44,
+   "share_0_17": 0.2054,
+   "share_65_plus": 0.2144,
+   "share_female": 0.5198,
+   "households": 4237,
+   "mean_household_size": 2.2608,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "cheadlehulme": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001220",
+    "name": "Stockport 034"
+   },
+   "population": 5781,
+   "median_age": 44,
+   "share_0_17": 0.2133,
+   "share_65_plus": 0.2233,
+   "share_female": 0.5117,
+   "households": 2319,
+   "mean_household_size": 2.4929,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "chevinforest": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002333",
+    "name": "Leeds 004"
+   },
+   "population": 8085,
+   "median_age": 50,
+   "share_0_17": 0.164,
+   "share_65_plus": 0.2907,
+   "share_female": 0.5194,
+   "households": 3726,
+   "mean_household_size": 2.1699,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "chippingnorton": {
+   "country": "Australia",
+   "population": 20996,
+   "median_age": 37.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6207,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "127031523",
+    "name": "Chipping Norton - Moorebank"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "clumberpark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005848",
+    "name": "Bassetlaw 014"
+   },
+   "population": 6538,
+   "median_age": 50,
+   "share_0_17": 0.1682,
+   "share_65_plus": 0.277,
+   "share_female": 0.5073,
+   "households": 2745,
+   "mean_household_size": 2.3818,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "coburg": {
+   "country": "Australia",
+   "population": 8607,
+   "median_age": 37.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6232,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "210031236",
+    "name": "Coburg North"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "colchestercastle": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004512",
+    "name": "Colchester 007"
+   },
+   "population": 11544,
+   "median_age": 38,
+   "share_0_17": 0.1626,
+   "share_65_plus": 0.1917,
+   "share_female": 0.5086,
+   "households": 5556,
+   "mean_household_size": 2.0778,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "coldhamscommon": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003724",
+    "name": "Cambridge 006"
+   },
+   "population": 10396,
+   "median_age": 36,
+   "share_0_17": 0.1818,
+   "share_65_plus": 0.125,
+   "share_female": 0.4953,
+   "households": 4235,
+   "mean_household_size": 2.4548,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "cooksriver": {
+   "country": "Australia",
+   "population": 12529,
+   "median_age": 35.8,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5556,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "119021661",
+    "name": "Canterbury - South"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "coombs": {
+   "country": "Australia",
+   "population": 5062,
+   "median_age": 31,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.4,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "801101135",
+    "name": "Coombs"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "cosmestonlakes": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "W02000244",
+    "name": "Vale of Glamorgan 008"
+   },
+   "population": 10478,
+   "median_age": 49,
+   "share_0_17": 0.1993,
+   "share_65_plus": 0.2842,
+   "share_female": 0.5211,
+   "households": 4308,
+   "mean_household_size": 2.4322,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "cotsfordfields": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004327",
+    "name": "County Durham 036"
+   },
+   "population": 5680,
+   "median_age": 48,
+   "share_0_17": 0.1702,
+   "share_65_plus": 0.2583,
+   "share_female": 0.5212,
+   "households": 2771,
+   "mean_household_size": 2.0498,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "crystalpalace": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000131",
+    "name": "Bromley 005"
+   },
+   "population": 10342,
+   "median_age": 36,
+   "share_0_17": 0.1794,
+   "share_65_plus": 0.0739,
+   "share_female": 0.5221,
+   "households": 5068,
+   "mean_household_size": 2.0406,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "curlcurl": {
+   "country": "Australia",
+   "population": 22006,
+   "median_age": 37.2,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6452,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "122031429",
+    "name": "Freshwater - Brookvale"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "cyclopark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005063",
+    "name": "Gravesham 009"
+   },
+   "population": 7429,
+   "median_age": 41,
+   "share_0_17": 0.2216,
+   "share_65_plus": 0.1977,
+   "share_female": 0.5139,
+   "households": 2679,
+   "mean_household_size": 2.773,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "dalby": {
+   "country": "Australia",
+   "population": 17416,
+   "median_age": 37.8,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.65,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "307021183",
+    "name": "Wambo"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "darebin": {
+   "country": "Australia",
+   "population": 13012,
+   "median_age": 37.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6463,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "209021525",
+    "name": "Reservoir - South East"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "dartford": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005036",
+    "name": "Dartford 009"
+   },
+   "population": 6755,
+   "median_age": 37,
+   "share_0_17": 0.2517,
+   "share_65_plus": 0.1482,
+   "share_female": 0.5175,
+   "households": 2599,
+   "mean_household_size": 2.5991,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "delamere": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003891",
+    "name": "Cheshire West and Chester 045"
+   },
+   "population": 6608,
+   "median_age": 52,
+   "share_0_17": 0.1781,
+   "share_65_plus": 0.311,
+   "share_female": 0.5101,
+   "households": 2797,
+   "mean_household_size": 2.3625,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "delftsehout": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU05031602",
+    "name": "De Grote Plas",
+    "municipality": "Delft"
+   },
+   "population": 40,
+   "median_age": null,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.25,
+   "share_female": 0.5,
+   "households": 25,
+   "mean_household_size": 1.8,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": null,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "devonport": {
+   "country": "Australia",
+   "population": 14917,
+   "median_age": 43.2,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6143,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "604021085",
+    "name": "Devonport"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "dintonpastures": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003447",
+    "name": "Wokingham 009"
+   },
+   "population": 10818,
+   "median_age": 40,
+   "share_0_17": 0.2342,
+   "share_65_plus": 0.155,
+   "share_female": 0.5158,
+   "households": 3949,
+   "mean_household_size": 2.7394,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "dudley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002016",
+    "name": "Dudley 017"
+   },
+   "population": 8111,
+   "median_age": 37,
+   "share_0_17": 0.2399,
+   "share_65_plus": 0.1743,
+   "share_female": 0.5199,
+   "households": 3318,
+   "mean_household_size": 2.4445,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "durlstoncountrypark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004268",
+    "name": "Dorset 042"
+   },
+   "population": 9920,
+   "median_age": 58,
+   "share_0_17": 0.1313,
+   "share_65_plus": 0.3933,
+   "share_female": 0.5215,
+   "households": 4512,
+   "mean_household_size": 2.1986,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "eastbrighton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003515",
+    "name": "Brighton and Hove 025"
+   },
+   "population": 9115,
+   "median_age": 38,
+   "share_0_17": 0.2205,
+   "share_65_plus": 0.1393,
+   "share_female": 0.5205,
+   "households": 3703,
+   "mean_household_size": 2.4615,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "eastleigh": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004717",
+    "name": "Eastleigh 006"
+   },
+   "population": 13093,
+   "median_age": 36,
+   "share_0_17": 0.2359,
+   "share_65_plus": 0.1443,
+   "share_female": 0.5109,
+   "households": 5224,
+   "mean_household_size": 2.5063,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "eastrichmond": {
+   "country": "Australia",
+   "population": 15532,
+   "median_age": 39.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6667,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "124041466",
+    "name": "Richmond - Clarendon"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "eastville": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003030",
+    "name": "Bristol 019"
+   },
+   "population": 7932,
+   "median_age": 36,
+   "share_0_17": 0.1823,
+   "share_65_plus": 0.118,
+   "share_female": 0.4882,
+   "households": 3250,
+   "mean_household_size": 2.4406,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "endcliffe": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001648",
+    "name": "Sheffield 038"
+   },
+   "population": 8391,
+   "median_age": 30,
+   "share_0_17": 0.1233,
+   "share_65_plus": 0.1734,
+   "share_female": 0.5047,
+   "households": 2568,
+   "mean_household_size": 3.2675,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "evesham": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006762",
+    "name": "Wychavon 015"
+   },
+   "population": 7239,
+   "median_age": 45,
+   "share_0_17": 0.1785,
+   "share_65_plus": 0.239,
+   "share_female": 0.5072,
+   "households": 3109,
+   "mean_household_size": 2.3284,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "fareham": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004734",
+    "name": "Fareham 008"
+   },
+   "population": 10459,
+   "median_age": 48,
+   "share_0_17": 0.1609,
+   "share_65_plus": 0.266,
+   "share_female": 0.5136,
+   "households": 4493,
+   "mean_household_size": 2.3278,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "ferrymeadows": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003254",
+    "name": "Peterborough 018"
+   },
+   "population": 9463,
+   "median_age": 48,
+   "share_0_17": 0.1762,
+   "share_65_plus": 0.2639,
+   "share_female": 0.5086,
+   "households": 4067,
+   "mean_household_size": 2.3268,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "fingalbay": {
+   "country": "Australia",
+   "population": 21968,
+   "median_age": 55.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5843,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "106031121",
+    "name": "Nelson Bay Peninsula"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "finsbury": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000432",
+    "name": "Haringey 036"
+   },
+   "population": 6081,
+   "median_age": 35,
+   "share_0_17": 0.1309,
+   "share_65_plus": 0.108,
+   "share_female": 0.5165,
+   "households": 2798,
+   "mean_household_size": 2.1733,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "fireservicecollege": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004616",
+    "name": "Cotswold 002"
+   },
+   "population": 10403,
+   "median_age": 53,
+   "share_0_17": 0.1488,
+   "share_65_plus": 0.3267,
+   "share_female": 0.5248,
+   "households": 4746,
+   "mean_household_size": 2.192,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "flattslane": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002529",
+    "name": "Redcar and Cleveland 015"
+   },
+   "population": 5785,
+   "median_age": 48,
+   "share_0_17": 0.1818,
+   "share_65_plus": 0.2408,
+   "share_female": 0.5153,
+   "households": 2614,
+   "mean_household_size": 2.2131,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "fodderforest": {
+   "country": "Australia",
+   "population": 15358,
+   "median_age": 49.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5784,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "301021013",
+    "name": "Victoria Point"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "folkestone": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006879",
+    "name": "Folkestone and Hythe 014"
+   },
+   "population": 6592,
+   "median_age": 40,
+   "share_0_17": 0.1746,
+   "share_65_plus": 0.1748,
+   "share_female": 0.4869,
+   "households": 3544,
+   "mean_household_size": 1.86,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "footscraymeadows": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000092",
+    "name": "Bexley 028"
+   },
+   "population": 6862,
+   "median_age": 40,
+   "share_0_17": 0.2276,
+   "share_65_plus": 0.1928,
+   "share_female": 0.5341,
+   "households": 2714,
+   "mean_household_size": 2.5284,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "ford": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004026",
+    "name": "South Lakeland 012"
+   },
+   "population": 8276,
+   "median_age": 47,
+   "share_0_17": 0.1663,
+   "share_65_plus": 0.2452,
+   "share_female": 0.503,
+   "households": 3869,
+   "mean_household_size": 2.1391,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "forestofdean": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004632",
+    "name": "Forest of Dean 007"
+   },
+   "population": 11093,
+   "median_age": 49,
+   "share_0_17": 0.1758,
+   "share_65_plus": 0.2772,
+   "share_female": 0.5118,
+   "households": 4864,
+   "mean_household_size": 2.2806,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "forestrec": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002889",
+    "name": "Nottingham 022"
+   },
+   "population": 11298,
+   "median_age": 20,
+   "share_0_17": 0.0461,
+   "share_65_plus": 0.0305,
+   "share_female": 0.5081,
+   "households": 2674,
+   "mean_household_size": 4.2251,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "fountainsabbey": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005761",
+    "name": "Harrogate 001"
+   },
+   "population": 5636,
+   "median_age": 53,
+   "share_0_17": 0.1735,
+   "share_65_plus": 0.3066,
+   "share_female": 0.5096,
+   "households": 2376,
+   "mean_household_size": 2.3721,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "frimleylodge": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006426",
+    "name": "Surrey Heath 011"
+   },
+   "population": 5653,
+   "median_age": 45,
+   "share_0_17": 0.1953,
+   "share_65_plus": 0.233,
+   "share_female": 0.5056,
+   "households": 2252,
+   "mean_household_size": 2.5102,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "fulhampalace": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000395",
+    "name": "Hammersmith and Fulham 024"
+   },
+   "population": 5731,
+   "median_age": 37,
+   "share_0_17": 0.1448,
+   "share_65_plus": 0.1768,
+   "share_female": 0.5426,
+   "households": 2640,
+   "mean_household_size": 2.1708,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "gardinerscreek": {
+   "country": "Australia",
+   "population": 12912,
+   "median_age": 31.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6338,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "207031165",
+    "name": "Burwood (Vic.)"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "garveypark": {
+   "country": "Australia",
+   "population": 15797,
+   "median_age": 38.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6415,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "506021118",
+    "name": "Belmont - Ascot - Redcliffe"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "gateshead": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001691",
+    "name": "Gateshead 010"
+   },
+   "population": 8489,
+   "median_age": 34,
+   "share_0_17": 0.2117,
+   "share_65_plus": 0.1269,
+   "share_female": 0.4855,
+   "households": 3809,
+   "mean_household_size": 2.2287,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "geographebay": {
+   "country": "Australia",
+   "population": 9759,
+   "median_age": 46.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5814,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "501011293",
+    "name": "Busselton - East"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "gladstone": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000107",
+    "name": "Brent 015"
+   },
+   "population": 10944,
+   "median_age": 37,
+   "share_0_17": 0.1785,
+   "share_65_plus": 0.118,
+   "share_female": 0.5085,
+   "households": 4362,
+   "mean_household_size": 2.5089,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "gloucesterdistrict": {
+   "country": "Australia",
+   "population": 5310,
+   "median_age": 55.9,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6543,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "108051167",
+    "name": "Gloucester"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "goffert": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU02680512",
+    "name": "Goffert",
+    "municipality": "Nijmegen"
+   },
+   "population": 2940,
+   "median_age": null,
+   "share_0_17": 0.0918,
+   "share_65_plus": 0.1582,
+   "share_female": 0.4371,
+   "households": 1455,
+   "mean_household_size": 1.6,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": 0.0434,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "greatdenham": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003623",
+    "name": "Bedford 008"
+   },
+   "population": 12920,
+   "median_age": 39,
+   "share_0_17": 0.2218,
+   "share_65_plus": 0.1827,
+   "share_female": 0.5081,
+   "households": 5083,
+   "mean_household_size": 2.5418,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "greatdunmow": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004597",
+    "name": "Uttlesford 007"
+   },
+   "population": 9144,
+   "median_age": 43,
+   "share_0_17": 0.201,
+   "share_65_plus": 0.2114,
+   "share_female": 0.5194,
+   "households": 3854,
+   "mean_household_size": 2.3726,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "greatsalterns": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003537",
+    "name": "Portsmouth 014"
+   },
+   "population": 10360,
+   "median_age": 40,
+   "share_0_17": 0.2013,
+   "share_65_plus": 0.1819,
+   "share_female": 0.5084,
+   "households": 4164,
+   "mean_household_size": 2.488,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "greendalefarmshop": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004141",
+    "name": "East Devon 013"
+   },
+   "population": 6468,
+   "median_age": 52,
+   "share_0_17": 0.1668,
+   "share_65_plus": 0.3231,
+   "share_female": 0.5197,
+   "households": 2675,
+   "mean_household_size": 2.4179,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "guildford": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006354",
+    "name": "Guildford 011"
+   },
+   "population": 9886,
+   "median_age": 46,
+   "share_0_17": 0.2195,
+   "share_65_plus": 0.231,
+   "share_female": 0.5158,
+   "households": 3816,
+   "mean_household_size": 2.5907,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "gunpowder": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004534",
+    "name": "Epping Forest 008"
+   },
+   "population": 9119,
+   "median_age": 40,
+   "share_0_17": 0.2192,
+   "share_65_plus": 0.1717,
+   "share_female": 0.5085,
+   "households": 3680,
+   "mean_household_size": 2.478,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "haighwoodland": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001290",
+    "name": "Wigan 004"
+   },
+   "population": 6238,
+   "median_age": 48,
+   "share_0_17": 0.1767,
+   "share_65_plus": 0.253,
+   "share_female": 0.5154,
+   "households": 2689,
+   "mean_household_size": 2.3198,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "haldonforest": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004202",
+    "name": "Teignbridge 002"
+   },
+   "population": 8880,
+   "median_age": 48,
+   "share_0_17": 0.1825,
+   "share_65_plus": 0.2676,
+   "share_female": 0.5206,
+   "households": 3811,
+   "mean_household_size": 2.3301,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "hampsteadheath": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000167",
+    "name": "Camden 002"
+   },
+   "population": 7302,
+   "median_age": 43,
+   "share_0_17": 0.1731,
+   "share_65_plus": 0.2057,
+   "share_female": 0.5233,
+   "households": 3373,
+   "mean_household_size": 2.1648,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "harmonyboulevard": {
+   "country": "Australia",
+   "population": 17560,
+   "median_age": 35.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5294,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "316061442",
+    "name": "Landsborough"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "hazelwood": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006413",
+    "name": "Spelthorne 011"
+   },
+   "population": 6674,
+   "median_age": 47,
+   "share_0_17": 0.1892,
+   "share_65_plus": 0.2639,
+   "share_female": 0.5194,
+   "households": 2628,
+   "mean_household_size": 2.5396,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "heartlands": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003922",
+    "name": "Cornwall 051"
+   },
+   "population": 9077,
+   "median_age": 43,
+   "share_0_17": 0.2023,
+   "share_65_plus": 0.2073,
+   "share_female": 0.4971,
+   "households": 3863,
+   "mean_household_size": 2.3497,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "heaton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001048",
+    "name": "Manchester 004"
+   },
+   "population": 9435,
+   "median_age": 34,
+   "share_0_17": 0.2704,
+   "share_65_plus": 0.1347,
+   "share_female": 0.4994,
+   "households": 3487,
+   "mean_household_size": 2.7058,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "heritagecoastalpatheasington": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004324",
+    "name": "County Durham 025"
+   },
+   "population": 5808,
+   "median_age": 46,
+   "share_0_17": 0.1789,
+   "share_65_plus": 0.2288,
+   "share_female": 0.504,
+   "households": 2697,
+   "mean_household_size": 2.1535,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "herringtoncountry": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001822",
+    "name": "Sunderland 032"
+   },
+   "population": 7787,
+   "median_age": 46,
+   "share_0_17": 0.1682,
+   "share_65_plus": 0.2224,
+   "share_female": 0.5106,
+   "households": 3304,
+   "mean_household_size": 2.3568,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "herveybay": {
+   "country": "Australia",
+   "population": 15539,
+   "median_age": 51.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5417,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "319041521",
+    "name": "Urangan - Wondunna"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "hillsborough": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001626",
+    "name": "Sheffield 016"
+   },
+   "population": 5911,
+   "median_age": 45,
+   "share_0_17": 0.1847,
+   "share_65_plus": 0.2179,
+   "share_female": 0.523,
+   "households": 2542,
+   "mean_household_size": 2.3253,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "horsham": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006593",
+    "name": "Horsham 006"
+   },
+   "population": 11723,
+   "median_age": 43,
+   "share_0_17": 0.1759,
+   "share_65_plus": 0.2426,
+   "share_female": 0.5111,
+   "households": 5235,
+   "mean_household_size": 2.2394,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "houghtonhall": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003644",
+    "name": "Central Bedfordshire 026"
+   },
+   "population": 10109,
+   "median_age": 38,
+   "share_0_17": 0.2166,
+   "share_65_plus": 0.1612,
+   "share_female": 0.512,
+   "households": 4005,
+   "mean_household_size": 2.5241,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "hull": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002671",
+    "name": "Kingston upon Hull 020"
+   },
+   "population": 9063,
+   "median_age": 38,
+   "share_0_17": 0.1962,
+   "share_65_plus": 0.1538,
+   "share_female": 0.4601,
+   "households": 3436,
+   "mean_household_size": 2.6377,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "huskisson": {
+   "country": "Australia",
+   "population": 4914,
+   "median_age": 51.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6415,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "114011276",
+    "name": "Huskisson - Vincentia"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "hyde": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001248",
+    "name": "Tameside 020"
+   },
+   "population": 11954,
+   "median_age": 36,
+   "share_0_17": 0.2343,
+   "share_65_plus": 0.1345,
+   "share_female": 0.5115,
+   "households": 5215,
+   "mean_household_size": 2.2922,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "ifieldmillpond": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006586",
+    "name": "Crawley 012"
+   },
+   "population": 7964,
+   "median_age": 34,
+   "share_0_17": 0.25,
+   "share_65_plus": 0.0951,
+   "share_female": 0.4983,
+   "households": 2665,
+   "mean_household_size": 2.9884,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "inverloch": {
+   "country": "Australia",
+   "population": 27529,
+   "median_age": 51.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5424,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "205031093",
+    "name": "Wonthaggi - Inverloch"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "kagerzoom": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU15252104",
+    "name": "Veerpolder",
+    "municipality": "Teylingen"
+   },
+   "population": 65,
+   "median_age": null,
+   "share_0_17": 0.0769,
+   "share_65_plus": 0.2308,
+   "share_female": 0.4615,
+   "households": 35,
+   "mean_household_size": 2.1,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": null,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "karkarook": {
+   "country": "Australia",
+   "population": 9213,
+   "median_age": 39.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5319,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "208031191",
+    "name": "Moorabbin - Heatherton"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "kawana": {
+   "country": "Australia",
+   "population": 7018,
+   "median_age": 47.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.569,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "316021418",
+    "name": "Buddina - Minyama"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "kedron": {
+   "country": "Australia",
+   "population": 14814,
+   "median_age": 35.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6452,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "302021031",
+    "name": "Kedron - Gordon Park"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "keswick": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003976",
+    "name": "Allerdale 012"
+   },
+   "population": 6546,
+   "median_age": 54,
+   "share_0_17": 0.1341,
+   "share_65_plus": 0.3359,
+   "share_female": 0.5125,
+   "households": 2908,
+   "mean_household_size": 2.251,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "kewarrabeach": {
+   "country": "Australia",
+   "population": 12135,
+   "median_age": 47.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5517,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "306011139",
+    "name": "Clifton Beach - Kewarra Beach"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "killerton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02007027",
+    "name": "East Devon 021"
+   },
+   "population": 10987,
+   "median_age": 40,
+   "share_0_17": 0.2084,
+   "share_65_plus": 0.1957,
+   "share_female": 0.5107,
+   "households": 4337,
+   "mean_household_size": 2.5333,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "kingdom": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005101",
+    "name": "Sevenoaks 015"
+   },
+   "population": 7167,
+   "median_age": 48,
+   "share_0_17": 0.2041,
+   "share_65_plus": 0.234,
+   "share_female": 0.5092,
+   "households": 2831,
+   "mean_household_size": 2.5316,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "kingston": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000598",
+    "name": "Kingston upon Thames 001"
+   },
+   "population": 8214,
+   "median_age": 44,
+   "share_0_17": 0.2569,
+   "share_65_plus": 0.178,
+   "share_female": 0.5162,
+   "households": 2970,
+   "mean_household_size": 2.7657,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "kingstonpark": {
+   "country": "Australia",
+   "population": 13908,
+   "median_age": 36.9,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5745,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "601041022",
+    "name": "Kingston - Huntingfield"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "kirkdalereserve": {
+   "country": "Australia",
+   "population": 13296,
+   "median_age": 33.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5385,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "206011106",
+    "name": "Brunswick East"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "lancingbeachgreen": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006541",
+    "name": "Adur 008"
+   },
+   "population": 8050,
+   "median_age": 50,
+   "share_0_17": 0.1554,
+   "share_65_plus": 0.3078,
+   "share_female": 0.5203,
+   "households": 3692,
+   "mean_household_size": 2.1804,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "leamington": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006528",
+    "name": "Warwick 010"
+   },
+   "population": 11313,
+   "median_age": 34,
+   "share_0_17": 0.1538,
+   "share_65_plus": 0.1494,
+   "share_female": 0.4818,
+   "households": 4818,
+   "mean_household_size": 2.3481,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "leazes": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02007099",
+    "name": "Newcastle upon Tyne 036"
+   },
+   "population": 10280,
+   "median_age": 22,
+   "share_0_17": 0.0305,
+   "share_65_plus": 0.0471,
+   "share_female": 0.4764,
+   "households": 3273,
+   "mean_household_size": 3.1408,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "leeonthesolent": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004746",
+    "name": "Gosport 006"
+   },
+   "population": 11443,
+   "median_age": 50,
+   "share_0_17": 0.1826,
+   "share_65_plus": 0.3087,
+   "share_female": 0.5177,
+   "households": 4864,
+   "mean_household_size": 2.3526,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "lewisparkreserve": {
+   "country": "Australia",
+   "population": 17964,
+   "median_age": 44.1,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6316,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "211011260",
+    "name": "Wantirna South"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "lillydalelake": {
+   "country": "Australia",
+   "population": 19900,
+   "median_age": 40.1,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.587,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "211051278",
+    "name": "Lilydale - Coldstream"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "lithgow": {
+   "country": "Australia",
+   "population": 12372,
+   "median_age": 45.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.661,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "103031070",
+    "name": "Lithgow"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "littlehamptonprom": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006552",
+    "name": "Arun 011"
+   },
+   "population": 7530,
+   "median_age": 46,
+   "share_0_17": 0.1538,
+   "share_65_plus": 0.2393,
+   "share_female": 0.4901,
+   "households": 3630,
+   "mean_household_size": 2.0744,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "longeaton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004092",
+    "name": "Erewash 015"
+   },
+   "population": 9535,
+   "median_age": 45,
+   "share_0_17": 0.1885,
+   "share_65_plus": 0.2323,
+   "share_female": 0.5073,
+   "households": 4185,
+   "mean_household_size": 2.2784,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "lordshiprecreationground": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000409",
+    "name": "Haringey 013"
+   },
+   "population": 6076,
+   "median_age": 36,
+   "share_0_17": 0.1896,
+   "share_65_plus": 0.13,
+   "share_female": 0.527,
+   "households": 2370,
+   "mean_household_size": 2.5637,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "lullingstone": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005091",
+    "name": "Sevenoaks 005"
+   },
+   "population": 6954,
+   "median_age": 48,
+   "share_0_17": 0.179,
+   "share_65_plus": 0.2729,
+   "share_female": 0.5172,
+   "households": 2904,
+   "mean_household_size": 2.3946,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "lymingtonwoodside": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004801",
+    "name": "New Forest 023"
+   },
+   "population": 8355,
+   "median_age": 65,
+   "share_0_17": 0.1077,
+   "share_65_plus": 0.5037,
+   "share_female": 0.5329,
+   "households": 3747,
+   "mean_household_size": 2.2298,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "macclesfield": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003870",
+    "name": "Cheshire East 018"
+   },
+   "population": 10540,
+   "median_age": 41,
+   "share_0_17": 0.1479,
+   "share_65_plus": 0.1806,
+   "share_female": 0.4991,
+   "households": 5370,
+   "mean_household_size": 1.9628,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "mackay": {
+   "country": "Australia",
+   "population": 6469,
+   "median_age": 41.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6744,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "312021358",
+    "name": "West Mackay"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "macquarieuniversity": {
+   "country": "Australia",
+   "population": 24831,
+   "median_age": 33.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6724,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "126021500",
+    "name": "Macquarie Park - Marsfield"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "mallingrec": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004381",
+    "name": "Lewes 003"
+   },
+   "population": 9613,
+   "median_age": 48,
+   "share_0_17": 0.1808,
+   "share_65_plus": 0.2451,
+   "share_female": 0.5212,
+   "households": 4388,
+   "mean_household_size": 2.1907,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "marineparade": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003084",
+    "name": "North Somerset 020"
+   },
+   "population": 10884,
+   "median_age": 42,
+   "share_0_17": 0.1575,
+   "share_65_plus": 0.218,
+   "share_female": 0.4995,
+   "households": 5186,
+   "mean_household_size": 2.0987,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "mawsonlakes": {
+   "country": "Australia",
+   "population": 14284,
+   "median_age": 33,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6667,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "402041171",
+    "name": "Mawson Lakes - Globe Derby Park"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "maxima": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU03441014",
+    "name": "M\u00e1ximapark",
+    "municipality": "Utrecht"
+   },
+   "population": 985,
+   "median_age": null,
+   "share_0_17": 0.2792,
+   "share_65_plus": 0.0914,
+   "share_female": 0.4873,
+   "households": 310,
+   "mean_household_size": 3.2,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": 0.0261,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "medina": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003588",
+    "name": "Isle of Wight 008"
+   },
+   "population": 9417,
+   "median_age": 42,
+   "share_0_17": 0.1843,
+   "share_65_plus": 0.2229,
+   "share_female": 0.4695,
+   "households": 3625,
+   "mean_household_size": 2.5978,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "meonvalleytrailwickham": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004841",
+    "name": "Winchester 013"
+   },
+   "population": 11922,
+   "median_age": 44,
+   "share_0_17": 0.1942,
+   "share_65_plus": 0.2019,
+   "share_female": 0.5026,
+   "households": 4928,
+   "mean_household_size": 2.4192,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "mernda": {
+   "country": "Australia",
+   "population": 11649,
+   "median_age": 34.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "209041531",
+    "name": "Mernda - North"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "minnippi": {
+   "country": "Australia",
+   "population": 12099,
+   "median_age": 37.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.65,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "303011049",
+    "name": "Carina"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "mitchelton": {
+   "country": "Australia",
+   "population": 10402,
+   "median_age": 34.9,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6047,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "302011025",
+    "name": "Everton Park"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "molevalley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006370",
+    "name": "Mole Valley 009"
+   },
+   "population": 6514,
+   "median_age": 47,
+   "share_0_17": 0.173,
+   "share_65_plus": 0.2462,
+   "share_female": 0.514,
+   "households": 2838,
+   "mean_household_size": 2.2953,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "moorsvalley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004246",
+    "name": "Dorset 015"
+   },
+   "population": 8272,
+   "median_age": 60,
+   "share_0_17": 0.1249,
+   "share_65_plus": 0.4259,
+   "share_female": 0.5139,
+   "households": 3477,
+   "mean_household_size": 2.3791,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "mosman": {
+   "country": "Australia",
+   "population": 13735,
+   "median_age": 45.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5802,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "121041688",
+    "name": "Mosman - North"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "mountainslie": {
+   "country": "Australia",
+   "population": 4861,
+   "median_age": 37.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.64,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "801051124",
+    "name": "Campbell"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "mountbarker": {
+   "country": "Australia",
+   "population": 23575,
+   "median_age": 37.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5854,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "401021007",
+    "name": "Mount Barker"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "mtpenang": {
+   "country": "Australia",
+   "population": 6408,
+   "median_age": 36.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.52,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "102011033",
+    "name": "Kariong"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "nepeanriver": {
+   "country": "Australia",
+   "population": 17403,
+   "median_age": 37.1,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6552,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "124031461",
+    "name": "Jamisontown - South Penrith"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "newbigginbythesea": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005734",
+    "name": "Northumberland 009"
+   },
+   "population": 6035,
+   "median_age": 50,
+   "share_0_17": 0.1718,
+   "share_65_plus": 0.282,
+   "share_female": 0.5217,
+   "households": 2870,
+   "mean_household_size": 2.1028,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "newfarm": {
+   "country": "Australia",
+   "population": 12837,
+   "median_age": 39,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6429,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "305011109",
+    "name": "New Farm"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "newy": {
+   "country": "Australia",
+   "population": 9511,
+   "median_age": 35.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5714,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "111031235",
+    "name": "Wickham - Carrington - Tighes Hill"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "nightcliff": {
+   "country": "Australia",
+   "population": 3381,
+   "median_age": 34.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5833,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "701021026",
+    "name": "Rapid Creek"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "nonsuch": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006837",
+    "name": "Epsom and Ewell 010"
+   },
+   "population": 12090,
+   "median_age": 45,
+   "share_0_17": 0.2022,
+   "share_65_plus": 0.2417,
+   "share_female": 0.5084,
+   "households": 4438,
+   "mean_household_size": 2.7242,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "northlakes": {
+   "country": "Australia",
+   "population": 23709,
+   "median_age": 34.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5714,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "314021579",
+    "name": "North Lakes"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "northsydney": {
+   "country": "Australia",
+   "population": 12651,
+   "median_age": 38.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5238,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "121041417",
+    "name": "North Sydney - Lavender Bay"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "orpington": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000158",
+    "name": "Bromley 032"
+   },
+   "population": 7939,
+   "median_age": 43,
+   "share_0_17": 0.2241,
+   "share_65_plus": 0.2315,
+   "share_female": 0.5267,
+   "households": 3034,
+   "mean_household_size": 2.6167,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "osterley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000534",
+    "name": "Hounslow 009"
+   },
+   "population": 8594,
+   "median_age": 39,
+   "share_0_17": 0.2003,
+   "share_65_plus": 0.1516,
+   "share_female": 0.504,
+   "households": 2999,
+   "mean_household_size": 2.8656,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "oudewarande": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU08554101",
+    "name": "De Oude Warande",
+    "municipality": "Tilburg"
+   },
+   "population": 20,
+   "median_age": null,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.5,
+   "share_female": 0.75,
+   "households": 5,
+   "mean_household_size": 1.9,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": null,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "pakapakanthi": {
+   "country": "Australia",
+   "population": 19187,
+   "median_age": 31.1,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.65,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "401011001",
+    "name": "Adelaide"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "panania": {
+   "country": "Australia",
+   "population": 11350,
+   "median_age": 38.3,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5455,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "119011657",
+    "name": "Panania (North) - Milperra"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "panboolawetlands": {
+   "country": "Australia",
+   "population": 11506,
+   "median_age": 54.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.557,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "101041025",
+    "name": "Merimbula - Tura Beach"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "panshanger": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004887",
+    "name": "East Hertfordshire 010"
+   },
+   "population": 7661,
+   "median_age": 48,
+   "share_0_17": 0.1897,
+   "share_65_plus": 0.2471,
+   "share_female": 0.5054,
+   "households": 3085,
+   "mean_household_size": 2.4833,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "parkville": {
+   "country": "Australia",
+   "population": 8150,
+   "median_age": 33.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5833,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "206071140",
+    "name": "Carlton North - Princes Hill"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "parramatta": {
+   "country": "Australia",
+   "population": 25193,
+   "median_age": 37.1,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5484,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "125021477",
+    "name": "Ermington - Rydalmere"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "peacehaven": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004388",
+    "name": "Lewes 010"
+   },
+   "population": 7966,
+   "median_age": 46,
+   "share_0_17": 0.187,
+   "share_65_plus": 0.2518,
+   "share_female": 0.5122,
+   "households": 3374,
+   "mean_household_size": 2.361,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "peel": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006960",
+    "name": "Salford 034"
+   },
+   "population": 9290,
+   "median_age": 26,
+   "share_0_17": 0.1022,
+   "share_65_plus": 0.0382,
+   "share_female": 0.4812,
+   "households": 3795,
+   "mean_household_size": 2.448,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "penrith": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004011",
+    "name": "Eden 004"
+   },
+   "population": 11230,
+   "median_age": 51,
+   "share_0_17": 0.1598,
+   "share_65_plus": 0.2998,
+   "share_female": 0.5104,
+   "households": 4914,
+   "mean_household_size": 2.2853,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "penrose": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003928",
+    "name": "Cornwall 071"
+   },
+   "population": 12362,
+   "median_age": 43,
+   "share_0_17": 0.2094,
+   "share_65_plus": 0.2307,
+   "share_female": 0.5207,
+   "households": 5214,
+   "mean_household_size": 2.3709,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "peterpan": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002682",
+    "name": "Kingston upon Hull 031"
+   },
+   "population": 10704,
+   "median_age": 35,
+   "share_0_17": 0.2368,
+   "share_65_plus": 0.1397,
+   "share_female": 0.4988,
+   "households": 4590,
+   "mean_household_size": 2.332,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "pioneerdairy": {
+   "country": "Australia",
+   "population": 5243,
+   "median_age": 38,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5312,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "102021055",
+    "name": "Tuggerah - Kangy Angy"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "plymvalley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003126",
+    "name": "Plymouth 005"
+   },
+   "population": 8527,
+   "median_age": 41,
+   "share_0_17": 0.1801,
+   "share_65_plus": 0.2426,
+   "share_female": 0.5261,
+   "households": 3466,
+   "mean_household_size": 2.4602,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "pointhutpond": {
+   "country": "Australia",
+   "population": 7820,
+   "median_age": 38,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.625,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "801071078",
+    "name": "Gordon (ACT)"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "pontefract": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002452",
+    "name": "Wakefield 015"
+   },
+   "population": 9271,
+   "median_age": 40,
+   "share_0_17": 0.1864,
+   "share_65_plus": 0.1837,
+   "share_female": 0.5009,
+   "households": 4288,
+   "mean_household_size": 2.1621,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "portsmouthlakeside": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003527",
+    "name": "Portsmouth 004"
+   },
+   "population": 6450,
+   "median_age": 41,
+   "share_0_17": 0.1966,
+   "share_65_plus": 0.2042,
+   "share_female": 0.5074,
+   "households": 2726,
+   "mean_household_size": 2.3661,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "potternewton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002371",
+    "name": "Leeds 042"
+   },
+   "population": 10630,
+   "median_age": 35,
+   "share_0_17": 0.2134,
+   "share_65_plus": 0.1262,
+   "share_female": 0.5133,
+   "households": 4381,
+   "mean_household_size": 2.4264,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "prestonpark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003504",
+    "name": "Brighton and Hove 014"
+   },
+   "population": 8603,
+   "median_age": 37,
+   "share_0_17": 0.1572,
+   "share_65_plus": 0.1255,
+   "share_female": 0.5075,
+   "households": 3903,
+   "mean_household_size": 2.2042,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "pyramidhillgolftrail": {
+   "country": "Australia",
+   "population": 7272,
+   "median_age": 52.9,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5904,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "202031033",
+    "name": "Loddon"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "queenelizabeth": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004709",
+    "name": "East Hampshire 013"
+   },
+   "population": 8855,
+   "median_age": 48,
+   "share_0_17": 0.1912,
+   "share_65_plus": 0.2473,
+   "share_female": 0.515,
+   "households": 3585,
+   "mean_household_size": 2.47,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "raphael": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000475",
+    "name": "Havering 012"
+   },
+   "population": 9835,
+   "median_age": 43,
+   "share_0_17": 0.1806,
+   "share_65_plus": 0.2425,
+   "share_female": 0.5197,
+   "households": 3958,
+   "mean_household_size": 2.4848,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "reading": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003444",
+    "name": "Wokingham 006"
+   },
+   "population": 9563,
+   "median_age": 41,
+   "share_0_17": 0.2255,
+   "share_65_plus": 0.1846,
+   "share_female": 0.4987,
+   "households": 3279,
+   "mean_household_size": 2.9164,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "rexjacksonoval": {
+   "country": "Australia",
+   "population": 9088,
+   "median_age": 38.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5455,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "107041147",
+    "name": "Helensburgh"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "richmond": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000789",
+    "name": "Richmond upon Thames 006"
+   },
+   "population": 6405,
+   "median_age": 43,
+   "share_0_17": 0.1897,
+   "share_65_plus": 0.1938,
+   "share_female": 0.5266,
+   "households": 2842,
+   "mean_household_size": 2.2537,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "riddlesdown": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000235",
+    "name": "Croydon 042"
+   },
+   "population": 6998,
+   "median_age": 45,
+   "share_0_17": 0.1915,
+   "share_65_plus": 0.2182,
+   "share_female": 0.5146,
+   "households": 2657,
+   "mean_household_size": 2.6338,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "riverway": {
+   "country": "Australia",
+   "population": 11080,
+   "median_age": 35.8,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6389,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "318021471",
+    "name": "Condon - Rasmussen"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "rootyhill": {
+   "country": "Australia",
+   "population": 23459,
+   "median_age": 37,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5789,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "116011306",
+    "name": "Doonside - Woodcroft"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "rosebud": {
+   "country": "Australia",
+   "population": 22978,
+   "median_age": 52.1,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.569,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "214021384",
+    "name": "Rosebud - McCrae"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "rothaypark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004015",
+    "name": "South Lakeland 001"
+   },
+   "population": 6391,
+   "median_age": 53,
+   "share_0_17": 0.1131,
+   "share_65_plus": 0.3234,
+   "share_female": 0.5032,
+   "households": 2744,
+   "mean_household_size": 2.3291,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "rothervalley": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001608",
+    "name": "Rotherham 031"
+   },
+   "population": 7109,
+   "median_age": 43,
+   "share_0_17": 0.2007,
+   "share_65_plus": 0.2193,
+   "share_female": 0.5057,
+   "households": 2950,
+   "mean_household_size": 2.4098,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "rothwell": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002427",
+    "name": "Leeds 098"
+   },
+   "population": 6833,
+   "median_age": 46,
+   "share_0_17": 0.1854,
+   "share_65_plus": 0.2475,
+   "share_female": 0.5247,
+   "households": 3032,
+   "mean_household_size": 2.2536,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "royaltunbridgewells": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005170",
+    "name": "Tunbridge Wells 009"
+   },
+   "population": 10114,
+   "median_age": 42,
+   "share_0_17": 0.2126,
+   "share_65_plus": 0.2165,
+   "share_female": 0.522,
+   "households": 4137,
+   "mean_household_size": 2.4448,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "rushmoor": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004808",
+    "name": "Rushmoor 007"
+   },
+   "population": 12140,
+   "median_age": 36,
+   "share_0_17": 0.1972,
+   "share_65_plus": 0.1286,
+   "share_female": 0.4732,
+   "households": 4929,
+   "mean_household_size": 2.463,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "salceyforest": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005683",
+    "name": "West Northamptonshire 046"
+   },
+   "population": 15209,
+   "median_age": 42,
+   "share_0_17": 0.2182,
+   "share_65_plus": 0.1913,
+   "share_female": 0.5053,
+   "households": 5967,
+   "mean_household_size": 2.5489,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "samfordparklands": {
+   "country": "Australia",
+   "population": 12704,
+   "median_age": 46,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.4783,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "314011387",
+    "name": "Samford Valley"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "sandonpoint": {
+   "country": "Australia",
+   "population": 20622,
+   "median_age": 41.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6441,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "107041150",
+    "name": "Woonona - Bulli - Russell Vale"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "sandringham": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005554",
+    "name": "King's Lynn and West Norfolk 004"
+   },
+   "population": 7340,
+   "median_age": 58,
+   "share_0_17": 0.1345,
+   "share_65_plus": 0.403,
+   "share_female": 0.5248,
+   "households": 3331,
+   "mean_household_size": 2.2035,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "schoterbos": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU03921301",
+    "name": "Noorderhout",
+    "municipality": "Haarlem"
+   },
+   "population": 50,
+   "median_age": null,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.5,
+   "share_female": 0.6,
+   "households": 30,
+   "mean_household_size": 1.7,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": null,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "seafordbeach": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004389",
+    "name": "Lewes 011"
+   },
+   "population": 9893,
+   "median_age": 59,
+   "share_0_17": 0.1323,
+   "share_65_plus": 0.4171,
+   "share_female": 0.5211,
+   "households": 4172,
+   "mean_household_size": 2.3713,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "seaton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004138",
+    "name": "East Devon 010"
+   },
+   "population": 8306,
+   "median_age": 64,
+   "share_0_17": 0.1017,
+   "share_65_plus": 0.4863,
+   "share_female": 0.5334,
+   "households": 3874,
+   "mean_household_size": 2.144,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "sencevalleyforestpark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005409",
+    "name": "North West Leicestershire 013"
+   },
+   "population": 12103,
+   "median_age": 43,
+   "share_0_17": 0.2026,
+   "share_65_plus": 0.2028,
+   "share_female": 0.5051,
+   "households": 5112,
+   "mean_household_size": 2.3676,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "shelley": {
+   "country": "Australia",
+   "population": 14965,
+   "median_age": 42.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5738,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "506031129",
+    "name": "Riverton - Shelley - Rossmoyne"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "shellharbour": {
+   "country": "Australia",
+   "population": 19815,
+   "median_age": 39.8,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.4545,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "107031141",
+    "name": "Shellharbour - Flinders"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "silksworth": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001816",
+    "name": "Sunderland 026"
+   },
+   "population": 6958,
+   "median_age": 48,
+   "share_0_17": 0.1659,
+   "share_65_plus": 0.2563,
+   "share_female": 0.5356,
+   "households": 3423,
+   "mean_household_size": 2.0327,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "simmonspark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004230",
+    "name": "West Devon 002"
+   },
+   "population": 7937,
+   "median_age": 48,
+   "share_0_17": 0.1847,
+   "share_65_plus": 0.2816,
+   "share_female": 0.5047,
+   "households": 3513,
+   "mean_household_size": 2.2593,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "sixfieldsupton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02007073",
+    "name": "West Northamptonshire 039"
+   },
+   "population": 7692,
+   "median_age": 37,
+   "share_0_17": 0.2259,
+   "share_65_plus": 0.158,
+   "share_female": 0.5055,
+   "households": 3003,
+   "mean_household_size": 2.5614,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "sizewell": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006290",
+    "name": "East Suffolk 019"
+   },
+   "population": 8463,
+   "median_age": 55,
+   "share_0_17": 0.146,
+   "share_65_plus": 0.36,
+   "share_female": 0.5242,
+   "households": 3943,
+   "mean_household_size": 2.1463,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "sonsbeek": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU02021261",
+    "name": "Burgemeesterswijk",
+    "municipality": "Arnhem"
+   },
+   "population": 2920,
+   "median_age": null,
+   "share_0_17": 0.1079,
+   "share_65_plus": 0.238,
+   "share_female": 0.5068,
+   "households": 1705,
+   "mean_household_size": 1.7,
+   "mean_income_per_resident_eur": 47.9,
+   "low_income_40pc_share": 0.0261,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "southampton": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003559",
+    "name": "Southampton 011"
+   },
+   "population": 7960,
+   "median_age": 42,
+   "share_0_17": 0.2087,
+   "share_65_plus": 0.2038,
+   "share_female": 0.5117,
+   "households": 3043,
+   "mean_household_size": 2.6158,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "southbank": {
+   "country": "Australia",
+   "population": 15440,
+   "median_age": 29.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.4167,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "305011110",
+    "name": "South Brisbane"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "southmanchester": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001076",
+    "name": "Manchester 032"
+   },
+   "population": 11274,
+   "median_age": 21,
+   "share_0_17": 0.0827,
+   "share_65_plus": 0.0403,
+   "share_female": 0.5157,
+   "households": 2797,
+   "mean_household_size": 4.0307,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "southnorwood": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006788",
+    "name": "Croydon 045"
+   },
+   "population": 7589,
+   "median_age": 37,
+   "share_0_17": 0.2384,
+   "share_65_plus": 0.1154,
+   "share_female": 0.5392,
+   "households": 2895,
+   "mean_household_size": 2.6214,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "southsea": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003546",
+    "name": "Portsmouth 023"
+   },
+   "population": 8049,
+   "median_age": 44,
+   "share_0_17": 0.1574,
+   "share_65_plus": 0.219,
+   "share_female": 0.5067,
+   "households": 3718,
+   "mean_household_size": 2.1649,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "southtoowoomba": {
+   "country": "Australia",
+   "population": 7849,
+   "median_age": 43.3,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5652,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "317011452",
+    "name": "Middle Ridge"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "southwark": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000813",
+    "name": "Southwark 007"
+   },
+   "population": 10204,
+   "median_age": 32,
+   "share_0_17": 0.1757,
+   "share_65_plus": 0.0789,
+   "share_female": 0.5121,
+   "households": 4483,
+   "mean_household_size": 2.2762,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "southwoodhamferrers": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004563",
+    "name": "Rochford 001"
+   },
+   "population": 6782,
+   "median_age": 55,
+   "share_0_17": 0.1469,
+   "share_65_plus": 0.3499,
+   "share_female": 0.5148,
+   "households": 2909,
+   "mean_household_size": 2.3314,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "squerryeswinery": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005099",
+    "name": "Sevenoaks 013"
+   },
+   "population": 8090,
+   "median_age": 48,
+   "share_0_17": 0.1962,
+   "share_65_plus": 0.2449,
+   "share_female": 0.5154,
+   "households": 3350,
+   "mean_household_size": 2.4149,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "stadsparksittard": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU18830103",
+    "name": "Kollenberg-Park Leyenbroek",
+    "municipality": "Sittard-Geleen"
+   },
+   "population": 3370,
+   "median_age": null,
+   "share_0_17": 0.1172,
+   "share_65_plus": 0.3442,
+   "share_female": 0.5237,
+   "households": 1650,
+   "mean_household_size": 2.0,
+   "mean_income_per_resident_eur": 48.2,
+   "low_income_40pc_share": 0.0176,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "stlucia": {
+   "country": "Australia",
+   "population": 12903,
+   "median_age": 25,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5238,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "304031096",
+    "name": "St Lucia"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "stockleycountry": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000518",
+    "name": "Hillingdon 025"
+   },
+   "population": 9607,
+   "median_age": 35,
+   "share_0_17": 0.2509,
+   "share_65_plus": 0.1321,
+   "share_female": 0.5248,
+   "households": 3329,
+   "mean_household_size": 2.8859,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "stockton": {
+   "country": "Australia",
+   "population": 9142,
+   "median_age": 46.7,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5789,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "111031232",
+    "name": "Stockton - Fullerton Cove"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "street": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006060",
+    "name": "Mendip 014"
+   },
+   "population": 8461,
+   "median_age": 45,
+   "share_0_17": 0.1863,
+   "share_65_plus": 0.2476,
+   "share_female": 0.5147,
+   "households": 3787,
+   "mean_household_size": 2.2342,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "stretford": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001269",
+    "name": "Trafford 011"
+   },
+   "population": 8469,
+   "median_age": 40,
+   "share_0_17": 0.2129,
+   "share_65_plus": 0.1711,
+   "share_female": 0.5114,
+   "households": 3576,
+   "mean_household_size": 2.3683,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "studley": {
+   "country": "Australia",
+   "population": 13179,
+   "median_age": 40.9,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6833,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "207011522",
+    "name": "Kew - West"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "surfersparadise": {
+   "country": "Australia",
+   "population": 15127,
+   "median_age": 39.4,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5484,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "309101562",
+    "name": "Surfers Paradise - South"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "tamworthcastlegrounds": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006218",
+    "name": "Tamworth 002"
+   },
+   "population": 8588,
+   "median_age": 43,
+   "share_0_17": 0.169,
+   "share_65_plus": 0.2313,
+   "share_female": 0.5113,
+   "households": 4109,
+   "mean_household_size": 2.09,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "taree": {
+   "country": "Australia",
+   "population": 21316,
+   "median_age": 45.3,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6071,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "108051169",
+    "name": "Taree"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "teignmouthpromenade": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004210",
+    "name": "Teignbridge 010"
+   },
+   "population": 6890,
+   "median_age": 51,
+   "share_0_17": 0.1543,
+   "share_65_plus": 0.3068,
+   "share_female": 0.5197,
+   "households": 3255,
+   "mean_household_size": 2.1167,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "thebeaches": {
+   "country": "Australia",
+   "population": 14619,
+   "median_age": 39.3,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6136,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "111031228",
+    "name": "Merewether - The Junction"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "theleas": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005117",
+    "name": "Swale 003"
+   },
+   "population": 6696,
+   "median_age": 52,
+   "share_0_17": 0.1576,
+   "share_65_plus": 0.3029,
+   "share_female": 0.5041,
+   "households": 2779,
+   "mean_household_size": 2.4095,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "thepharlaptrack": {
+   "country": "Australia",
+   "population": 28,
+   "median_age": 54,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": null,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "208031184",
+    "name": "Braeside"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "tilgate": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006585",
+    "name": "Crawley 011"
+   },
+   "population": 8465,
+   "median_age": 38,
+   "share_0_17": 0.2347,
+   "share_65_plus": 0.1728,
+   "share_female": 0.5176,
+   "households": 3083,
+   "mean_household_size": 2.7457,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "tonbridge": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02005160",
+    "name": "Tonbridge and Malling 012"
+   },
+   "population": 12708,
+   "median_age": 39,
+   "share_0_17": 0.2217,
+   "share_65_plus": 0.1756,
+   "share_female": 0.5008,
+   "households": 5372,
+   "mean_household_size": 2.3656,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "tootingcommon": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000952",
+    "name": "Wandsworth 030"
+   },
+   "population": 6167,
+   "median_age": 33,
+   "share_0_17": 0.1513,
+   "share_65_plus": 0.1108,
+   "share_female": 0.5316,
+   "households": 2657,
+   "mean_household_size": 2.321,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "toowoomba": {
+   "country": "Australia",
+   "population": 10698,
+   "median_age": 40.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.617,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "317011457",
+    "name": "Toowoomba - East"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "tuggeranong": {
+   "country": "Australia",
+   "population": 4412,
+   "median_age": 37,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5833,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "801071080",
+    "name": "Greenway"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "tworiverswines": {
+   "country": "Australia",
+   "population": 4123,
+   "median_age": 42.8,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.7368,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "106041127",
+    "name": "Muswellbrook Surrounds"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "uptoncourt": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003417",
+    "name": "Slough 011"
+   },
+   "population": 12777,
+   "median_age": 36,
+   "share_0_17": 0.2441,
+   "share_65_plus": 0.1132,
+   "share_female": 0.5041,
+   "households": 4588,
+   "mean_household_size": 2.7849,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "wagibridge": {
+   "country": "Australia",
+   "population": 5495,
+   "median_age": 31,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": null,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "801041120",
+    "name": "Moncrieff"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "wantijpark": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU05050500",
+    "name": "Wantijpark en omgeving",
+    "municipality": "Dordrecht"
+   },
+   "population": 575,
+   "median_age": null,
+   "share_0_17": 0.0957,
+   "share_65_plus": 0.3217,
+   "share_female": 0.487,
+   "households": 280,
+   "mean_household_size": 2.1,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": 0.0811,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "waterakkers": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU07580107",
+    "name": "Waterdonken",
+    "municipality": "Breda"
+   },
+   "population": 1405,
+   "median_age": null,
+   "share_0_17": 0.242,
+   "share_65_plus": 0.0783,
+   "share_female": 0.5053,
+   "households": 595,
+   "mean_household_size": 2.4,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": 0.0445,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "watergrove": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001133",
+    "name": "Rochdale 002"
+   },
+   "population": 6650,
+   "median_age": 44,
+   "share_0_17": 0.2129,
+   "share_65_plus": 0.2126,
+   "share_female": 0.5042,
+   "households": 2736,
+   "mean_household_size": 2.4306,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "wendoverwoods": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003675",
+    "name": "Buckinghamshire 024"
+   },
+   "population": 9883,
+   "median_age": 42,
+   "share_0_17": 0.207,
+   "share_65_plus": 0.2143,
+   "share_female": 0.4855,
+   "households": 3762,
+   "mean_household_size": 2.6271,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "wentworthcommon": {
+   "country": "Australia",
+   "population": 21985,
+   "median_age": 32.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6667,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "125011710",
+    "name": "Wentworth Point - Sydney Olympic Park"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "westerfolds": {
+   "country": "Australia",
+   "population": 17154,
+   "median_age": 45.6,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6026,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "207021159",
+    "name": "Templestowe"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "westmill": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004891",
+    "name": "East Hertfordshire 014"
+   },
+   "population": 8037,
+   "median_age": 45,
+   "share_0_17": 0.2039,
+   "share_65_plus": 0.2314,
+   "share_female": 0.5156,
+   "households": 3386,
+   "mean_household_size": 2.3736,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "whitleybay": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02001740",
+    "name": "North Tyneside 003"
+   },
+   "population": 6052,
+   "median_age": 46,
+   "share_0_17": 0.232,
+   "share_65_plus": 0.2421,
+   "share_female": 0.5158,
+   "households": 2304,
+   "mean_household_size": 2.6267,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "wildflower": {
+   "country": "Australia",
+   "population": 21786,
+   "median_age": 43.5,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5493,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "121031410",
+    "name": "St Ives"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "wimbledon": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02000938",
+    "name": "Wandsworth 016"
+   },
+   "population": 10914,
+   "median_age": 38,
+   "share_0_17": 0.2085,
+   "share_65_plus": 0.1505,
+   "share_female": 0.5317,
+   "households": 4345,
+   "mean_household_size": 2.5119,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "winchester": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004835",
+    "name": "Winchester 007"
+   },
+   "population": 11006,
+   "median_age": 39,
+   "share_0_17": 0.1887,
+   "share_65_plus": 0.2051,
+   "share_female": 0.4903,
+   "households": 4654,
+   "mean_household_size": 2.3648,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "woodhousemoor": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002392",
+    "name": "Leeds 063"
+   },
+   "population": 9988,
+   "median_age": 21,
+   "share_0_17": 0.0523,
+   "share_65_plus": 0.0255,
+   "share_female": 0.5506,
+   "households": 2771,
+   "mean_household_size": 3.6045,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "woodlandshistoricpark": {
+   "country": "Australia",
+   "population": 23512,
+   "median_age": 35.3,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.5833,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "210051246",
+    "name": "Greenvale - Bulla"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "woolacombedunes": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02004178",
+    "name": "North Devon 004"
+   },
+   "population": 5412,
+   "median_age": 52,
+   "share_0_17": 0.1735,
+   "share_65_plus": 0.3071,
+   "share_female": 0.5081,
+   "households": 2190,
+   "mean_household_size": 2.4712,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "worcester": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006743",
+    "name": "Worcester 010"
+   },
+   "population": 6974,
+   "median_age": 38,
+   "share_0_17": 0.2316,
+   "share_65_plus": 0.1619,
+   "share_female": 0.4999,
+   "households": 2691,
+   "mean_household_size": 2.5916,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "worcesterpitchcroft": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006740",
+    "name": "Worcester 007"
+   },
+   "population": 7454,
+   "median_age": 37,
+   "share_0_17": 0.1072,
+   "share_65_plus": 0.1798,
+   "share_female": 0.4928,
+   "households": 3843,
+   "mean_household_size": 1.9396,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "worthing": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02006631",
+    "name": "Worthing 011"
+   },
+   "population": 10435,
+   "median_age": 43,
+   "share_0_17": 0.1316,
+   "share_65_plus": 0.2126,
+   "share_female": 0.5058,
+   "households": 5445,
+   "mean_household_size": 1.9164,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "wycomberye": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02003711",
+    "name": "Buckinghamshire 051"
+   },
+   "population": 9781,
+   "median_age": 36,
+   "share_0_17": 0.2071,
+   "share_65_plus": 0.1398,
+   "share_female": 0.5075,
+   "households": 4265,
+   "mean_household_size": 2.2933,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "york": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "E02002792",
+    "name": "York 021"
+   },
+   "population": 7939,
+   "median_age": 43,
+   "share_0_17": 0.1659,
+   "share_65_plus": 0.2202,
+   "share_female": 0.5181,
+   "households": 3515,
+   "mean_household_size": 2.2586,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "ypromenad": {
+   "country": "United Kingdom",
+   "geography": {
+    "level": "MSOA",
+    "code": "W02000113",
+    "name": "Powys 017"
+   },
+   "population": 8485,
+   "median_age": 46,
+   "share_0_17": 0.1736,
+   "share_65_plus": 0.2746,
+   "share_female": 0.5042,
+   "households": 3718,
+   "mean_household_size": 2.2821,
+   "source": "ONS Census 2021 (TS007, TS008, TS041)",
+   "licence": "Open Government Licence v3.0",
+   "retrieved": "2026-12-11"
+  },
+  "zeehangolfclub": {
+   "country": "Australia",
+   "population": 4351,
+   "median_age": 46.8,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.0,
+   "share_female": 0.6552,
+   "households": null,
+   "mean_household_size": null,
+   "geography": {
+    "level": "SA2",
+    "code": "604031097",
+    "name": "West Coast (Tas.)"
+   },
+   "source": "ABS Data by Region, SA2 (ERP 2022 and Census 2021)",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  },
+  "zegerplas": {
+   "country": "Netherlands",
+   "geography": {
+    "level": "buurt",
+    "code": "BU04840307",
+    "name": "Kromme Aar",
+    "municipality": "Alphen aan den Rijn"
+   },
+   "population": 30,
+   "median_age": null,
+   "share_0_17": 0.0,
+   "share_65_plus": 0.1667,
+   "share_female": 0.5,
+   "households": 10,
+   "mean_household_size": 3.2,
+   "mean_income_per_resident_eur": null,
+   "low_income_40pc_share": null,
+   "source": "CBS StatLine 85984NED",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-11"
+  }
+ },
+ "failed": [
+  {
+   "slug": "bonessforeshore",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "greenock",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "perth",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "agnew",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "auldcathiedistrict",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "aviemore",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "belfastvictoria",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "capepembrokelighthouse",
+   "reason": "no postcode within reach (sea or outside GB)"
+  },
+  {
+   "slug": "christie",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "falls",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "faskallyforest",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "holyrood",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "kirkwall",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "largsprom",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "lewscastle",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "livingston",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "lochendwoods",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "newboroughforest",
+   "reason": "no postcode within reach (sea or outside GB)"
+  },
+  {
+   "slug": "ormeau",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "portobello",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "riversideparkglenrothes",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "standrews",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "universityofstirling",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "vogrie",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "whitekirkhill",
+   "reason": "no MSOA census row"
+  },
+  {
+   "slug": "beatrixpark",
+   "reason": "no CBS row for buurt"
+  }
+ ]
+}

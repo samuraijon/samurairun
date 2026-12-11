@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "excluded": [
   {
    "path": "data/parkrun/archive/salt",
@@ -310,6 +310,33 @@
    "retrieved": "2026-12-10",
    "code": "tools/build-validation.py",
    "notes": "The published totals shown are a reader's copy of the event page, not an archive capture, and are stored only to test the panel. No name or key is published."
+  },
+  {
+   "id": "places-osm",
+   "label": "OpenStreetMap place context around each event start (cafes, parking, transit, parks)",
+   "paths": [
+    "data/places/**",
+    "data/census/place-model.json"
+   ],
+   "source": "https://overpass-api.de/api/interpreter",
+   "method": "One Overpass query per event for selected amenity tags within 1,500 m; nearest cafe and its opening_hours, and a named cafe read from the archived course page",
+   "licence": "ODbL 1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors",
+   "openness": "open",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "demography-panel",
+   "label": "Local census profile of the small area that contains each event start",
+   "paths": [
+    "data/demography/**"
+   ],
+   "source": "ONS Census 2021 via Nomis; CBS StatLine 85984NED; ABS Data by Region SA2; postcodes.io; PDOK locatieserver",
+   "method": "Reverse geocode the start point to MSOA, buurt or SA2, then read published counts for that area. Area value, not a distance buffer",
+   "licence": "OGL v3.0 (ONS); CC BY 4.0 (CBS, ABS); postcodes.io OGL; PDOK CC BY 4.0",
+   "attribution": "Contains ONS, CBS and ABS data; geocoding by postcodes.io and PDOK",
+   "openness": "open",
+   "retrieved": "2026-12-11"
   }
  ]
 }

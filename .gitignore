@@ -32,3 +32,6 @@ qa/shots/
 samurairun.bundle
 
 data/census/notheld-*/
+
+# Census bulk downloads stay local; the join output carries the values.
+data/demography/raw/

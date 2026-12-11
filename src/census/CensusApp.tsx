@@ -2710,6 +2710,12 @@ function FlowFigure({ data }: { data: Movement }) {
   const viewH = viewV1 - viewV0;
   const aspect = frameW / viewH;
   const width = Math.round(height * aspect);
+  // A tall, narrow country (the United Kingdom is one) has a small viewBox.
+  // The stylesheet stretches every figure to the full column, which turned a
+  // 278 x 420 map into a 950 x 1435 wall.  The width is set here instead, so
+  // the drawn height never exceeds the frame height and a wide map still
+  // fills the column.
+  const displayWidth = Math.min(width, 760);
   const scale = height / viewH;
   const offsetX = (width - frameW * scale) / 2;
   const offsetY = 0;
@@ -2856,7 +2862,7 @@ function FlowFigure({ data }: { data: Movement }) {
       </div>
       {flows.length ? (
         <div className="census-svg">
-          <svg viewBox={`0 0 ${width} ${height}`} role="img"           aria-label={cross ? "Shared names between events in different countries" : `Links between events in ${country} drawn over a coastline outline`}>
+          <svg viewBox={`0 0 ${width} ${height}`} role="img" style={{ width: displayWidth, maxWidth: "100%", minWidth: 0, height: "auto", margin: "0 auto" }} aria-label={cross ? "Shared names between events in different countries" : `Links between events in ${country} drawn over a coastline outline`}>
             <defs>
               <clipPath id="census-flow-clip">
                 <rect x="0" y="0" width={width} height={height} />

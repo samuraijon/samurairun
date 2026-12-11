@@ -1,0 +1,1739 @@
+{
+ "abbeypark": {
+  "code": "E02002834",
+  "level": "MSOA",
+  "name": "Leicester 008",
+  "nation": "England",
+  "postcode": "LE1 3UD",
+  "source": "postcodes.io reverse geocode"
+ },
+ "aberbeeg": {
+  "code": "W02000322",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Blaenau Gwent 009",
+  "postcode": "NP13 2AH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "aberystwyth": {
+  "code": "W02000117",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Ceredigion 002",
+  "postcode": "SY23 1PT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "abingdon": {
+  "code": "E02005963",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "South Oxfordshire 006",
+  "postcode": "OX14 3HY",
+  "source": "postcodes.io reverse geocode"
+ },
+ "agnew": {
+  "code": "S02002807",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Stranraer West",
+  "postcode": "DG9 0DZ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "alderleypark": {
+  "code": "E02003864",
+  "level": "MSOA",
+  "name": "Cheshire East 012",
+  "nation": "England",
+  "postcode": "SK10 4TG",
+  "source": "postcodes.io reverse geocode"
+ },
+ "alexandra": {
+  "code": "E02001074",
+  "level": "MSOA",
+  "name": "Manchester 030",
+  "nation": "England",
+  "postcode": "M16 8PH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "aliceholt": {
+  "code": "E02004697",
+  "level": "MSOA",
+  "name": "East Hampshire 001",
+  "nation": "England",
+  "postcode": "GU10 4LS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "amsterdamsebos": {
+  "code": "BU03621401",
+  "level": "buurt",
+  "municipality": "Amstelveen",
+  "name": "Amsterdamse Bos Noord",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "armley": {
+  "code": "E02002400",
+  "level": "MSOA",
+  "name": "Leeds 071",
+  "nation": "England",
+  "postcode": "LS12 2HE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "arrowvalley": {
+  "code": "E02006727",
+  "level": "MSOA",
+  "name": "Redditch 007",
+  "nation": "England",
+  "postcode": "B98 8YW",
+  "source": "postcodes.io reverse geocode"
+ },
+ "ashbournerecreationground": {
+  "code": "E02004076",
+  "level": "MSOA",
+  "name": "Derbyshire Dales 009",
+  "nation": "England",
+  "postcode": "DE6 1EJ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "ashford": {
+  "code": "E02005000",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Ashford 005",
+  "postcode": "TN23 4QA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "auldcathiedistrict": {
+  "code": "S02003844",
+  "level": "MSOA",
+  "name": "Winchburgh, Bridgend and Philpstoun",
+  "nation": "Scotland",
+  "postcode": "EH52 6FG",
+  "source": "postcodes.io reverse geocode"
+ },
+ "aviemore": {
+  "code": "S02003284",
+  "level": "MSOA",
+  "name": "Badenoch and Strathspey Central",
+  "nation": "Scotland",
+  "postcode": "PH22 1UH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "barclay": {
+  "code": "E02004845",
+  "level": "MSOA",
+  "name": "Broxbourne 003",
+  "nation": "England",
+  "postcode": "EN11 8NH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bathskyline": {
+  "code": "E02002996",
+  "level": "MSOA",
+  "name": "Bath and North East Somerset 012",
+  "nation": "England",
+  "postcode": "BA2 6EF",
+  "source": "postcodes.io reverse geocode"
+ },
+ "battersea": {
+  "code": "E02000923",
+  "level": "MSOA",
+  "name": "Wandsworth 001",
+  "nation": "England",
+  "postcode": "SW11 4NJ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "beatrixpark": {
+  "code": "BU00342609",
+  "level": "buurt",
+  "municipality": "Almere",
+  "name": "Koningin Beatrixpark",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "bedfont": {
+  "code": "E02000548",
+  "level": "MSOA",
+  "name": "Hounslow 023",
+  "nation": "England",
+  "postcode": "TW14 8QA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bedford": {
+  "code": "E02003624",
+  "level": "MSOA",
+  "name": "Bedford 009",
+  "nation": "England",
+  "postcode": "MK40 2NF",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bedgeburypinetum": {
+  "code": "E02005172",
+  "level": "MSOA",
+  "name": "Tunbridge Wells 011",
+  "nation": "England",
+  "postcode": "TN17 2SJ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bedworth": {
+  "code": "E02006489",
+  "level": "MSOA",
+  "name": "Nuneaton and Bedworth 015",
+  "nation": "England",
+  "postcode": "CV12 8JT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "beeston": {
+  "code": "E02005861",
+  "level": "MSOA",
+  "name": "Broxtowe 012",
+  "nation": "England",
+  "postcode": "NG9 1LX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "belfastvictoria": {
+  "code": "N99999999",
+  "level": "MSOA",
+  "name": "N99999999",
+  "nation": "Northern Ireland",
+  "postcode": "BT4 1QS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bensyardely": {
+  "code": "E02003735",
+  "level": "MSOA",
+  "name": "East Cambridgeshire 004",
+  "nation": "England",
+  "postcode": "CB7 5TR",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bestwoodvillage": {
+  "code": "E02006835",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Gedling 016",
+  "postcode": "NG6 8ZA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bexley": {
+  "code": "E02000085",
+  "level": "MSOA",
+  "name": "Bexley 021",
+  "nation": "England",
+  "postcode": "DA16 2BX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "birchallplayingfields": {
+  "code": "E02006209",
+  "level": "MSOA",
+  "name": "Staffordshire Moorlands 006",
+  "nation": "England",
+  "postcode": "ST13 5RE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "birkenhead": {
+  "code": "E02001481",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Wirral 015",
+  "postcode": "CH43 8SQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "blackrocks": {
+  "code": "E02004074",
+  "level": "MSOA",
+  "name": "Derbyshire Dales 007",
+  "nation": "England",
+  "postcode": "DE4 4GT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "blaisecastle": {
+  "code": "E02003012",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Bristol 001",
+  "postcode": "BS10 7QS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "blandford": {
+  "code": "E02004261",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Dorset 011",
+  "postcode": "DT11 7UB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "blythlinks": {
+  "code": "E02005713",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Northumberland 026",
+  "postcode": "NE24 3PQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bonessforeshore": {
+  "code": "S02003029",
+  "level": "MSOA",
+  "name": "Bo'ness - town centre",
+  "nation": "Scotland",
+  "postcode": "EH51 9AE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bournemouth": {
+  "code": "E02003182",
+  "level": "MSOA",
+  "name": "Bournemouth, Christchurch and Poole 020",
+  "nation": "England",
+  "postcode": "BH7 6JB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bracknell": {
+  "code": "E02003360",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Bracknell Forest 009",
+  "postcode": "RG40 3EE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bramley": {
+  "code": "E02002387",
+  "level": "MSOA",
+  "name": "Leeds 058",
+  "nation": "England",
+  "postcode": "LS13 3PQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "brandoncountrypark": {
+  "code": "E02006238",
+  "level": "MSOA",
+  "name": "West Suffolk 002",
+  "nation": "England",
+  "postcode": "IP27 0SU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "braunstone": {
+  "code": "E02002852",
+  "level": "MSOA",
+  "name": "Leicester 026",
+  "nation": "England",
+  "postcode": "LE3 1HX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "brierleyforest": {
+  "code": "E02005821",
+  "level": "MSOA",
+  "name": "Ashfield 003",
+  "nation": "England",
+  "postcode": "NG17 2PL",
+  "source": "postcodes.io reverse geocode"
+ },
+ "brockenhurst": {
+  "code": "E02004793",
+  "level": "MSOA",
+  "name": "New Forest 015",
+  "nation": "England",
+  "postcode": "BH25 5TZ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "brueton": {
+  "code": "E02002106",
+  "level": "MSOA",
+  "name": "Solihull 026",
+  "nation": "England",
+  "postcode": "B91 3HW",
+  "source": "postcodes.io reverse geocode"
+ },
+ "burnhamandhighbridge": {
+  "code": "E02006065",
+  "level": "MSOA",
+  "name": "Sedgemoor 005",
+  "nation": "England",
+  "postcode": "TA8 1LU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "buryfield": {
+  "code": "E02003462",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Milton Keynes 004",
+  "postcode": "MK16 8EU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "bushy": {
+  "code": "E02000806",
+  "level": "MSOA",
+  "name": "Richmond upon Thames 023",
+  "nation": "England",
+  "postcode": "KT8 9BZ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "capepembrokelighthouse": {
+  "error": "no postcode within reach (sea or outside GB)"
+ },
+ "cardiff": {
+  "code": "W02000389",
+  "level": "MSOA",
+  "name": "Cardiff 023",
+  "nation": "Wales",
+  "postcode": "CF14 2SD",
+  "source": "postcodes.io reverse geocode"
+ },
+ "carlislepark": {
+  "code": "E02005723",
+  "level": "MSOA",
+  "name": "Northumberland 016",
+  "nation": "England",
+  "postcode": "NE61 1QE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "castlepark": {
+  "code": "E02004881",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "East Hertfordshire 004",
+  "postcode": "CM23 2AY",
+  "source": "postcodes.io reverse geocode"
+ },
+ "centrevale": {
+  "code": "E02002256",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Calderdale 013",
+  "postcode": "OL14 5JT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "cheadlehulme": {
+  "code": "E02001220",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Stockport 034",
+  "postcode": "SK8 1HT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "chevinforest": {
+  "code": "E02002333",
+  "level": "MSOA",
+  "name": "Leeds 004",
+  "nation": "England",
+  "postcode": "LS21 3DD",
+  "source": "postcodes.io reverse geocode"
+ },
+ "christie": {
+  "code": "N99999999",
+  "level": "MSOA",
+  "name": "N99999999",
+  "nation": "Northern Ireland",
+  "postcode": "BT51 3AF",
+  "source": "postcodes.io reverse geocode"
+ },
+ "clumberpark": {
+  "code": "E02005848",
+  "level": "MSOA",
+  "name": "Bassetlaw 014",
+  "nation": "England",
+  "postcode": "S80 3BA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "colchestercastle": {
+  "code": "E02004512",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Colchester 007",
+  "postcode": "CO1 1UB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "coldhamscommon": {
+  "code": "E02003724",
+  "level": "MSOA",
+  "name": "Cambridge 006",
+  "nation": "England",
+  "postcode": "CB5 8LY",
+  "source": "postcodes.io reverse geocode"
+ },
+ "cosmestonlakes": {
+  "code": "W02000244",
+  "level": "MSOA",
+  "name": "Vale of Glamorgan 008",
+  "nation": "Wales",
+  "postcode": "CF64 5UY",
+  "source": "postcodes.io reverse geocode"
+ },
+ "cotsfordfields": {
+  "code": "E02004327",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "County Durham 036",
+  "postcode": "SR8 4HN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "crystalpalace": {
+  "code": "E02000131",
+  "level": "MSOA",
+  "name": "Bromley 005",
+  "nation": "England",
+  "postcode": "SE19 2BB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "cyclopark": {
+  "code": "E02005063",
+  "level": "MSOA",
+  "name": "Gravesham 009",
+  "nation": "England",
+  "postcode": "DA11 8AB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "dartford": {
+  "code": "E02005036",
+  "level": "MSOA",
+  "name": "Dartford 009",
+  "nation": "England",
+  "postcode": "DA1 1JR",
+  "source": "postcodes.io reverse geocode"
+ },
+ "delamere": {
+  "code": "E02003891",
+  "level": "MSOA",
+  "name": "Cheshire West and Chester 045",
+  "nation": "England",
+  "postcode": "CW8 2JD",
+  "source": "postcodes.io reverse geocode"
+ },
+ "delftsehout": {
+  "code": "BU05031602",
+  "level": "buurt",
+  "municipality": "Delft",
+  "name": "De Grote Plas",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "dintonpastures": {
+  "code": "E02003447",
+  "level": "MSOA",
+  "name": "Wokingham 009",
+  "nation": "England",
+  "postcode": "RG41 5TU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "dudley": {
+  "code": "E02002016",
+  "level": "MSOA",
+  "name": "Dudley 017",
+  "nation": "England",
+  "postcode": "DY5 4NE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "durlstoncountrypark": {
+  "code": "E02004268",
+  "level": "MSOA",
+  "name": "Dorset 042",
+  "nation": "England",
+  "postcode": "BH19 2JL",
+  "source": "postcodes.io reverse geocode"
+ },
+ "eastbrighton": {
+  "code": "E02003515",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Brighton and Hove 025",
+  "postcode": "BN2 5UA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "eastleigh": {
+  "code": "E02004717",
+  "level": "MSOA",
+  "name": "Eastleigh 006",
+  "nation": "England",
+  "postcode": "SO50 9YX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "eastville": {
+  "code": "E02003030",
+  "level": "MSOA",
+  "name": "Bristol 019",
+  "nation": "England",
+  "postcode": "BS5 6PX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "endcliffe": {
+  "code": "E02001648",
+  "level": "MSOA",
+  "name": "Sheffield 038",
+  "nation": "England",
+  "postcode": "S10 3FQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "evesham": {
+  "code": "E02006762",
+  "level": "MSOA",
+  "name": "Wychavon 015",
+  "nation": "England",
+  "postcode": "WR11 2FW",
+  "source": "postcodes.io reverse geocode"
+ },
+ "falls": {
+  "code": "N99999999",
+  "level": "MSOA",
+  "name": "N99999999",
+  "nation": "Northern Ireland",
+  "postcode": "BT11 8AD",
+  "source": "postcodes.io reverse geocode"
+ },
+ "fareham": {
+  "code": "E02004734",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Fareham 008",
+  "postcode": "PO16 8UB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "faskallyforest": {
+  "code": "S02003576",
+  "level": "MSOA",
+  "name": "Rannoch and Aberfeldy",
+  "nation": "Scotland",
+  "postcode": "PH16 5NF",
+  "source": "postcodes.io reverse geocode"
+ },
+ "ferrymeadows": {
+  "code": "E02003254",
+  "level": "MSOA",
+  "name": "Peterborough 018",
+  "nation": "England",
+  "postcode": "PE2 5AE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "finsbury": {
+  "code": "E02000432",
+  "level": "MSOA",
+  "name": "Haringey 036",
+  "nation": "England",
+  "postcode": "N4 3EU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "fireservicecollege": {
+  "code": "E02004616",
+  "level": "MSOA",
+  "name": "Cotswold 002",
+  "nation": "England",
+  "postcode": "GL56 0RH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "flattslane": {
+  "code": "E02002529",
+  "level": "MSOA",
+  "name": "Redcar and Cleveland 015",
+  "nation": "England",
+  "postcode": "TS6 0PX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "folkestone": {
+  "code": "E02006879",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Folkestone and Hythe 014",
+  "postcode": "CT20 2DZ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "footscraymeadows": {
+  "code": "E02000092",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Bexley 028",
+  "postcode": "DA14 5EB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "ford": {
+  "code": "E02004026",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "South Lakeland 012",
+  "postcode": "LA12 7FT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "forestofdean": {
+  "code": "E02004632",
+  "level": "MSOA",
+  "name": "Forest of Dean 007",
+  "nation": "England",
+  "postcode": "GL16 7JU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "forestrec": {
+  "code": "E02002889",
+  "level": "MSOA",
+  "name": "Nottingham 022",
+  "nation": "England",
+  "postcode": "NG1 4HH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "fountainsabbey": {
+  "code": "E02005761",
+  "level": "MSOA",
+  "name": "Harrogate 001",
+  "nation": "England",
+  "postcode": "HG4 3DZ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "frimleylodge": {
+  "code": "E02006426",
+  "level": "MSOA",
+  "name": "Surrey Heath 011",
+  "nation": "England",
+  "postcode": "GU16 6NS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "fulhampalace": {
+  "code": "E02000395",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Hammersmith and Fulham 024",
+  "postcode": "SW6 6ER",
+  "source": "postcodes.io reverse geocode"
+ },
+ "gateshead": {
+  "code": "E02001691",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Gateshead 010",
+  "postcode": "NE9 5EG",
+  "source": "postcodes.io reverse geocode"
+ },
+ "gladstone": {
+  "code": "E02000107",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Brent 015",
+  "postcode": "NW2 6AY",
+  "source": "postcodes.io reverse geocode"
+ },
+ "goffert": {
+  "code": "BU02680512",
+  "level": "buurt",
+  "municipality": "Nijmegen",
+  "name": "Goffert",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "greatdenham": {
+  "code": "E02003623",
+  "level": "MSOA",
+  "name": "Bedford 008",
+  "nation": "England",
+  "postcode": "MK40 4SQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "greatdunmow": {
+  "code": "E02004597",
+  "level": "MSOA",
+  "name": "Uttlesford 007",
+  "nation": "England",
+  "postcode": "CM6 2AB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "greatsalterns": {
+  "code": "E02003537",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Portsmouth 014",
+  "postcode": "PO3 6QA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "greendalefarmshop": {
+  "code": "E02004141",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "East Devon 013",
+  "postcode": "EX5 2JU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "greenock": {
+  "code": "S02003347",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Greenock West and Central",
+  "postcode": "PA16 7XH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "guildford": {
+  "code": "E02006354",
+  "level": "MSOA",
+  "name": "Guildford 011",
+  "nation": "England",
+  "postcode": "GU1 1UP",
+  "source": "postcodes.io reverse geocode"
+ },
+ "gunpowder": {
+  "code": "E02004534",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Epping Forest 008",
+  "postcode": "EN9 3XN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "haighwoodland": {
+  "code": "E02001290",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Wigan 004",
+  "postcode": "WN2 1PE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "haldonforest": {
+  "code": "E02004202",
+  "level": "MSOA",
+  "name": "Teignbridge 002",
+  "nation": "England",
+  "postcode": "EX6 7XR",
+  "source": "postcodes.io reverse geocode"
+ },
+ "hampsteadheath": {
+  "code": "E02000167",
+  "level": "MSOA",
+  "name": "Camden 002",
+  "nation": "England",
+  "postcode": "NW3 1TH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "hazelwood": {
+  "code": "E02006413",
+  "level": "MSOA",
+  "name": "Spelthorne 011",
+  "nation": "England",
+  "postcode": "TW16 6QU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "heartlands": {
+  "code": "E02003922",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Cornwall 051",
+  "postcode": "TR15 3FS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "heaton": {
+  "code": "E02001048",
+  "level": "MSOA",
+  "name": "Manchester 004",
+  "nation": "England",
+  "postcode": "M25 2SW",
+  "source": "postcodes.io reverse geocode"
+ },
+ "heritagecoastalpatheasington": {
+  "code": "E02004324",
+  "level": "MSOA",
+  "name": "County Durham 025",
+  "nation": "England",
+  "postcode": "SR8 3QW",
+  "source": "postcodes.io reverse geocode"
+ },
+ "herringtoncountry": {
+  "code": "E02001822",
+  "level": "MSOA",
+  "name": "Sunderland 032",
+  "nation": "England",
+  "postcode": "DH4 7NJ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "hillsborough": {
+  "code": "E02001626",
+  "level": "MSOA",
+  "name": "Sheffield 016",
+  "nation": "England",
+  "postcode": "S6 4HE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "holyrood": {
+  "code": "S02002730",
+  "level": "MSOA",
+  "name": "Meadowbank and Abbeyhill North",
+  "nation": "Scotland",
+  "postcode": "EH8 8JA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "horsham": {
+  "code": "E02006593",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Horsham 006",
+  "postcode": "RH12 1BA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "houghtonhall": {
+  "code": "E02003644",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Central Bedfordshire 026",
+  "postcode": "LU5 5FU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "hull": {
+  "code": "E02002671",
+  "level": "MSOA",
+  "name": "Kingston upon Hull 020",
+  "nation": "England",
+  "postcode": "HU8 9AD",
+  "source": "postcodes.io reverse geocode"
+ },
+ "hyde": {
+  "code": "E02001248",
+  "level": "MSOA",
+  "name": "Tameside 020",
+  "nation": "England",
+  "postcode": "SK14 2AE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "ifieldmillpond": {
+  "code": "E02006586",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Crawley 012",
+  "postcode": "RH11 8JX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "kagerzoom": {
+  "code": "BU15252104",
+  "level": "buurt",
+  "municipality": "Teylingen",
+  "name": "Veerpolder",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "keswick": {
+  "code": "E02003976",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Allerdale 012",
+  "postcode": "CA12 4NQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "killerton": {
+  "code": "E02007027",
+  "level": "MSOA",
+  "name": "East Devon 021",
+  "nation": "England",
+  "postcode": "EX5 3LE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "kingdom": {
+  "code": "E02005101",
+  "level": "MSOA",
+  "name": "Sevenoaks 015",
+  "nation": "England",
+  "postcode": "TN11 8DU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "kingston": {
+  "code": "E02000598",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Kingston upon Thames 001",
+  "postcode": "KT2 5BH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "kirkwall": {
+  "code": "S02003538",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "East Kirkwall",
+  "postcode": "KW15 1LJ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "lancingbeachgreen": {
+  "code": "E02006541",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Adur 008",
+  "postcode": "BN15 8BG",
+  "source": "postcodes.io reverse geocode"
+ },
+ "largsprom": {
+  "code": "S02003444",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Largs North",
+  "postcode": "KA30 8PQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "leamington": {
+  "code": "E02006528",
+  "level": "MSOA",
+  "name": "Warwick 010",
+  "nation": "England",
+  "postcode": "CV31 1LA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "leazes": {
+  "code": "E02007099",
+  "level": "MSOA",
+  "name": "Newcastle upon Tyne 036",
+  "nation": "England",
+  "postcode": "NE4 6BB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "leeonthesolent": {
+  "code": "E02004746",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Gosport 006",
+  "postcode": "PO13 9LB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "lewscastle": {
+  "code": "S02003409",
+  "level": "MSOA",
+  "name": "Stornoway West",
+  "nation": "Scotland",
+  "postcode": "HS1 2XS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "littlehamptonprom": {
+  "code": "E02006552",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Arun 011",
+  "postcode": "BN17 5LH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "livingston": {
+  "code": "S02003821",
+  "level": "MSOA",
+  "name": "Livingston Howden",
+  "nation": "Scotland",
+  "postcode": "EH54 6WF",
+  "source": "postcodes.io reverse geocode"
+ },
+ "lochendwoods": {
+  "code": "S02002963",
+  "level": "MSOA",
+  "name": "Dunbar East",
+  "nation": "Scotland",
+  "postcode": "EH42 1QZ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "longeaton": {
+  "code": "E02004092",
+  "level": "MSOA",
+  "name": "Erewash 015",
+  "nation": "England",
+  "postcode": "NG10 3NP",
+  "source": "postcodes.io reverse geocode"
+ },
+ "lordshiprecreationground": {
+  "code": "E02000409",
+  "level": "MSOA",
+  "name": "Haringey 013",
+  "nation": "England",
+  "postcode": "N17 6BQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "lullingstone": {
+  "code": "E02005091",
+  "level": "MSOA",
+  "name": "Sevenoaks 005",
+  "nation": "England",
+  "postcode": "DA4 0JF",
+  "source": "postcodes.io reverse geocode"
+ },
+ "lymingtonwoodside": {
+  "code": "E02004801",
+  "level": "MSOA",
+  "name": "New Forest 023",
+  "nation": "England",
+  "postcode": "SO41 8AA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "macclesfield": {
+  "code": "E02003870",
+  "level": "MSOA",
+  "name": "Cheshire East 018",
+  "nation": "England",
+  "postcode": "SK11 8AS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "mallingrec": {
+  "code": "E02004381",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Lewes 003",
+  "postcode": "BN7 2HX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "marineparade": {
+  "code": "E02003084",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "North Somerset 020",
+  "postcode": "BS23 1BE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "maxima": {
+  "code": "BU03441014",
+  "level": "buurt",
+  "municipality": "Utrecht",
+  "name": "M\u00e1ximapark",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "medina": {
+  "code": "E02003588",
+  "level": "MSOA",
+  "name": "Isle of Wight 008",
+  "nation": "England",
+  "postcode": "PO30 5XH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "meonvalleytrailwickham": {
+  "code": "E02004841",
+  "level": "MSOA",
+  "name": "Winchester 013",
+  "nation": "England",
+  "postcode": "PO17 5GW",
+  "source": "postcodes.io reverse geocode"
+ },
+ "molevalley": {
+  "code": "E02006370",
+  "level": "MSOA",
+  "name": "Mole Valley 009",
+  "nation": "England",
+  "postcode": "RH5 6AA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "moorsvalley": {
+  "code": "E02004246",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Dorset 015",
+  "postcode": "BH24 2ET",
+  "source": "postcodes.io reverse geocode"
+ },
+ "newbigginbythesea": {
+  "code": "E02005734",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Northumberland 009",
+  "postcode": "NE64 6DB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "newboroughforest": {
+  "error": "no postcode within reach (sea or outside GB)"
+ },
+ "nonsuch": {
+  "code": "E02006837",
+  "level": "MSOA",
+  "name": "Epsom and Ewell 010",
+  "nation": "England",
+  "postcode": "SM3 8AL",
+  "source": "postcodes.io reverse geocode"
+ },
+ "ormeau": {
+  "code": "N99999999",
+  "level": "MSOA",
+  "name": "N99999999",
+  "nation": "Northern Ireland",
+  "postcode": "BT6 8LT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "orpington": {
+  "code": "E02000158",
+  "level": "MSOA",
+  "name": "Bromley 032",
+  "nation": "England",
+  "postcode": "BR6 7TA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "osterley": {
+  "code": "E02000534",
+  "level": "MSOA",
+  "name": "Hounslow 009",
+  "nation": "England",
+  "postcode": "TW7 4RB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "oudewarande": {
+  "code": "BU08554101",
+  "level": "buurt",
+  "municipality": "Tilburg",
+  "name": "De Oude Warande",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "panshanger": {
+  "code": "E02004887",
+  "level": "MSOA",
+  "name": "East Hertfordshire 010",
+  "nation": "England",
+  "postcode": "SG14 2TS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "peacehaven": {
+  "code": "E02004388",
+  "level": "MSOA",
+  "name": "Lewes 010",
+  "nation": "England",
+  "postcode": "BN10 8GN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "peel": {
+  "code": "E02006960",
+  "level": "MSOA",
+  "name": "Salford 034",
+  "nation": "England",
+  "postcode": "M5 4NT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "penrith": {
+  "code": "E02004011",
+  "level": "MSOA",
+  "name": "Eden 004",
+  "nation": "England",
+  "postcode": "CA11 8UA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "penrose": {
+  "code": "E02003928",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Cornwall 071",
+  "postcode": "TR13 8WN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "perth": {
+  "code": "S02003558",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Muirton",
+  "postcode": "PH1 5DN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "peterpan": {
+  "code": "E02002682",
+  "level": "MSOA",
+  "name": "Kingston upon Hull 031",
+  "nation": "England",
+  "postcode": "HU4 6EL",
+  "source": "postcodes.io reverse geocode"
+ },
+ "plymvalley": {
+  "code": "E02003126",
+  "level": "MSOA",
+  "name": "Plymouth 005",
+  "nation": "England",
+  "postcode": "PL6 8AW",
+  "source": "postcodes.io reverse geocode"
+ },
+ "pontefract": {
+  "code": "E02002452",
+  "level": "MSOA",
+  "name": "Wakefield 015",
+  "nation": "England",
+  "postcode": "WF8 4QS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "portobello": {
+  "code": "S02002740",
+  "level": "MSOA",
+  "name": "Mountcastle",
+  "nation": "Scotland",
+  "postcode": "EH8 7TE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "portsmouthlakeside": {
+  "code": "E02003527",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Portsmouth 004",
+  "postcode": "PO6 3AA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "potternewton": {
+  "code": "E02002371",
+  "level": "MSOA",
+  "name": "Leeds 042",
+  "nation": "England",
+  "postcode": "LS7 4HN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "prestonpark": {
+  "code": "E02003504",
+  "level": "MSOA",
+  "name": "Brighton and Hove 014",
+  "nation": "England",
+  "postcode": "BN1 6SD",
+  "source": "postcodes.io reverse geocode"
+ },
+ "queenelizabeth": {
+  "code": "E02004709",
+  "level": "MSOA",
+  "name": "East Hampshire 013",
+  "nation": "England",
+  "postcode": "PO8 0QE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "raphael": {
+  "code": "E02000475",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Havering 012",
+  "postcode": "RM2 5AN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "reading": {
+  "code": "E02003444",
+  "level": "MSOA",
+  "name": "Wokingham 006",
+  "nation": "England",
+  "postcode": "RG6 1PQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "richmond": {
+  "code": "E02000789",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Richmond upon Thames 006",
+  "postcode": "TW10 6JH",
+  "source": "postcodes.io reverse geocode"
+ },
+ "riddlesdown": {
+  "code": "E02000235",
+  "level": "MSOA",
+  "name": "Croydon 042",
+  "nation": "England",
+  "postcode": "CR8 5GX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "riversideparkglenrothes": {
+  "code": "S02003098",
+  "level": "MSOA",
+  "name": "Glenrothes Auchmuty",
+  "nation": "Scotland",
+  "postcode": "KY7 5PS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "rothaypark": {
+  "code": "E02004015",
+  "level": "MSOA",
+  "name": "South Lakeland 001",
+  "nation": "England",
+  "postcode": "LA22 9LJ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "rothervalley": {
+  "code": "E02001608",
+  "level": "MSOA",
+  "name": "Rotherham 031",
+  "nation": "England",
+  "postcode": "S26 5RN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "rothwell": {
+  "code": "E02002427",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Leeds 098",
+  "postcode": "LS26 0LE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "royaltunbridgewells": {
+  "code": "E02005170",
+  "level": "MSOA",
+  "name": "Tunbridge Wells 009",
+  "nation": "England",
+  "postcode": "TN2 3QA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "rushmoor": {
+  "code": "E02004808",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Rushmoor 007",
+  "postcode": "GU11 2JL",
+  "source": "postcodes.io reverse geocode"
+ },
+ "salceyforest": {
+  "code": "E02005683",
+  "level": "MSOA",
+  "name": "West Northamptonshire 046",
+  "nation": "England",
+  "postcode": "NN7 2HX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "sandringham": {
+  "code": "E02005554",
+  "level": "MSOA",
+  "name": "King's Lynn and West Norfolk 004",
+  "nation": "England",
+  "postcode": "PE35 6AB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "schoterbos": {
+  "code": "BU03921301",
+  "level": "buurt",
+  "municipality": "Haarlem",
+  "name": "Noorderhout",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "seafordbeach": {
+  "code": "E02004389",
+  "level": "MSOA",
+  "name": "Lewes 011",
+  "nation": "England",
+  "postcode": "BN25 2QR",
+  "source": "postcodes.io reverse geocode"
+ },
+ "seaton": {
+  "code": "E02004138",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "East Devon 010",
+  "postcode": "EX12 2QW",
+  "source": "postcodes.io reverse geocode"
+ },
+ "sencevalleyforestpark": {
+  "code": "E02005409",
+  "level": "MSOA",
+  "name": "North West Leicestershire 013",
+  "nation": "England",
+  "postcode": "LE67 6AQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "silksworth": {
+  "code": "E02001816",
+  "level": "MSOA",
+  "name": "Sunderland 026",
+  "nation": "England",
+  "postcode": "SR3 1DE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "simmonspark": {
+  "code": "E02004230",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "West Devon 002",
+  "postcode": "EX20 1GE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "sixfieldsupton": {
+  "code": "E02007073",
+  "level": "MSOA",
+  "name": "West Northamptonshire 039",
+  "nation": "England",
+  "postcode": "NN5 4EQ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "sizewell": {
+  "code": "E02006290",
+  "level": "MSOA",
+  "name": "East Suffolk 019",
+  "nation": "England",
+  "postcode": "IP16 4UE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "sonsbeek": {
+  "code": "BU02021261",
+  "level": "buurt",
+  "municipality": "Arnhem",
+  "name": "Burgemeesterswijk",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "southampton": {
+  "code": "E02003559",
+  "level": "MSOA",
+  "name": "Southampton 011",
+  "nation": "England",
+  "postcode": "SO15 7NN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "southmanchester": {
+  "code": "E02001076",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Manchester 032",
+  "postcode": "M14 6LA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "southnorwood": {
+  "code": "E02006788",
+  "level": "MSOA",
+  "name": "Croydon 045",
+  "nation": "England",
+  "postcode": "SE25 4FR",
+  "source": "postcodes.io reverse geocode"
+ },
+ "southsea": {
+  "code": "E02003546",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Portsmouth 023",
+  "postcode": "PO4 9ND",
+  "source": "postcodes.io reverse geocode"
+ },
+ "southwark": {
+  "code": "E02000813",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Southwark 007",
+  "postcode": "SE16 2UA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "southwoodhamferrers": {
+  "code": "E02004563",
+  "level": "MSOA",
+  "name": "Rochford 001",
+  "nation": "England",
+  "postcode": "SS5 6PJ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "squerryeswinery": {
+  "code": "E02005099",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Sevenoaks 013",
+  "postcode": "TN16 1QP",
+  "source": "postcodes.io reverse geocode"
+ },
+ "stadsparksittard": {
+  "code": "BU18830103",
+  "level": "buurt",
+  "municipality": "Sittard-Geleen",
+  "name": "Kollenberg-Park Leyenbroek",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "standrews": {
+  "code": "S02003132",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "St Andrews North and Strathkinness",
+  "postcode": "KY16 8NX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "stockleycountry": {
+  "code": "E02000518",
+  "level": "MSOA",
+  "name": "Hillingdon 025",
+  "nation": "England",
+  "postcode": "UB7 8BU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "street": {
+  "code": "E02006060",
+  "level": "MSOA",
+  "name": "Mendip 014",
+  "nation": "England",
+  "postcode": "BA16 0DJ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "stretford": {
+  "code": "E02001269",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Trafford 011",
+  "postcode": "M21 9TA",
+  "source": "postcodes.io reverse geocode"
+ },
+ "tamworthcastlegrounds": {
+  "code": "E02006218",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Tamworth 002",
+  "postcode": "B79 7ND",
+  "source": "postcodes.io reverse geocode"
+ },
+ "teignmouthpromenade": {
+  "code": "E02004210",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Teignbridge 010",
+  "postcode": "TQ14 8BB",
+  "source": "postcodes.io reverse geocode"
+ },
+ "theleas": {
+  "code": "E02005117",
+  "level": "MSOA",
+  "name": "Swale 003",
+  "nation": "England",
+  "postcode": "ME12 2JX",
+  "source": "postcodes.io reverse geocode"
+ },
+ "tilgate": {
+  "code": "E02006585",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Crawley 011",
+  "postcode": "RH10 5PG",
+  "source": "postcodes.io reverse geocode"
+ },
+ "tonbridge": {
+  "code": "E02005160",
+  "level": "MSOA",
+  "name": "Tonbridge and Malling 012",
+  "nation": "England",
+  "postcode": "TN9 1HF",
+  "source": "postcodes.io reverse geocode"
+ },
+ "tootingcommon": {
+  "code": "E02000952",
+  "level": "MSOA",
+  "name": "Wandsworth 030",
+  "nation": "England",
+  "postcode": "SW17 8JU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "universityofstirling": {
+  "code": "S02003784",
+  "level": "MSOA",
+  "name": "Bridge of Allan and University",
+  "nation": "Scotland",
+  "postcode": "FK9 4LP",
+  "source": "postcodes.io reverse geocode"
+ },
+ "uptoncourt": {
+  "code": "E02003417",
+  "level": "MSOA",
+  "name": "Slough 011",
+  "nation": "England",
+  "postcode": "SL3 7LT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "vogrie": {
+  "code": "S02003373",
+  "level": "MSOA",
+  "name": "Rural North East Midlothian",
+  "nation": "Scotland",
+  "postcode": "EH23 4NU",
+  "source": "postcodes.io reverse geocode"
+ },
+ "wantijpark": {
+  "code": "BU05050500",
+  "level": "buurt",
+  "municipality": "Dordrecht",
+  "name": "Wantijpark en omgeving",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "waterakkers": {
+  "code": "BU07580107",
+  "level": "buurt",
+  "municipality": "Breda",
+  "name": "Waterdonken",
+  "source": "PDOK locatieserver reverse geocode"
+ },
+ "watergrove": {
+  "code": "E02001133",
+  "level": "MSOA",
+  "name": "Rochdale 002",
+  "nation": "England",
+  "postcode": "OL12 9NE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "wendoverwoods": {
+  "code": "E02003675",
+  "level": "MSOA",
+  "name": "Buckinghamshire 024",
+  "nation": "England",
+  "postcode": "HP22 5GY",
+  "source": "postcodes.io reverse geocode"
+ },
+ "westmill": {
+  "code": "E02004891",
+  "level": "MSOA",
+  "name": "East Hertfordshire 014",
+  "nation": "England",
+  "postcode": "SG12 0ES",
+  "source": "postcodes.io reverse geocode"
+ },
+ "whitekirkhill": {
+  "code": "S02002961",
+  "level": "MSOA",
+  "name": "East Linton and Rural",
+  "nation": "Scotland",
+  "postcode": "EH39 5PR",
+  "source": "postcodes.io reverse geocode"
+ },
+ "whitleybay": {
+  "code": "E02001740",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "North Tyneside 003",
+  "postcode": "NE26 1PS",
+  "source": "postcodes.io reverse geocode"
+ },
+ "wimbledon": {
+  "code": "E02000938",
+  "level": "MSOA",
+  "name": "Wandsworth 016",
+  "nation": "England",
+  "postcode": "SW15 4BY",
+  "source": "postcodes.io reverse geocode"
+ },
+ "winchester": {
+  "code": "E02004835",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Winchester 007",
+  "postcode": "SO23 7EG",
+  "source": "postcodes.io reverse geocode"
+ },
+ "woodhousemoor": {
+  "code": "E02002392",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Leeds 063",
+  "postcode": "LS6 1AN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "woolacombedunes": {
+  "code": "E02004178",
+  "level": "MSOA",
+  "name": "North Devon 004",
+  "nation": "England",
+  "postcode": "EX34 7FL",
+  "source": "postcodes.io reverse geocode"
+ },
+ "worcester": {
+  "code": "E02006743",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Worcester 010",
+  "postcode": "WR5 2LG",
+  "source": "postcodes.io reverse geocode"
+ },
+ "worcesterpitchcroft": {
+  "code": "E02006740",
+  "level": "MSOA",
+  "name": "Worcester 007",
+  "nation": "England",
+  "postcode": "WR1 3JE",
+  "source": "postcodes.io reverse geocode"
+ },
+ "worthing": {
+  "code": "E02006631",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "Worthing 011",
+  "postcode": "BN11 3PN",
+  "source": "postcodes.io reverse geocode"
+ },
+ "wycomberye": {
+  "code": "E02003711",
+  "level": "MSOA",
+  "name": "Buckinghamshire 051",
+  "nation": "England",
+  "postcode": "HP11 1DZ",
+  "source": "postcodes.io reverse geocode"
+ },
+ "york": {
+  "code": "E02002792",
+  "distance_m": null,
+  "level": "MSOA",
+  "name": "York 021",
+  "postcode": "YO24 1JT",
+  "source": "postcodes.io reverse geocode"
+ },
+ "ypromenad": {
+  "code": "W02000113",
+  "level": "MSOA",
+  "name": "Powys 017",
+  "nation": "Wales",
+  "postcode": "LD3 9LL",
+  "source": "postcodes.io reverse geocode"
+ },
+ "zegerplas": {
+  "code": "BU04840307",
+  "level": "buurt",
+  "municipality": "Alphen aan den Rijn",
+  "name": "Kromme Aar",
+  "source": "PDOK locatieserver reverse geocode"
+ }
+}
