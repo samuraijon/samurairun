@@ -219,6 +219,8 @@ PLAYGROUND_BANNED = {
 #: A predictor enters only above this absolute rank correlation with the target.
 PLAYGROUND_MIN_RHO = 0.10
 PLAYGROUND_MAX_FEATURES = 8
+#: Two conditions correlated at least this strongly are treated as one.
+PLAYGROUND_MAX_COLLINEAR = 0.90
 PLAYGROUND_LABELS = {
     "finishers": ("field size", "people"),
     "temperature_c": ("temperature", "°C"),
@@ -228,7 +230,19 @@ PLAYGROUND_LABELS = {
     "cloud_pct": ("cloud cover", "%"),
     "snow_depth_m": ("snow depth", "m"),
     "daylight_hours": ("daylight", "hours"),
+    "sunrise_h": ("sunrise", "hour"),
+    "sunrise_gap_min": ("gap after sunrise", "minutes"),
+    "sunshine_hours": ("sunshine", "hours"),
+    "apparent_temperature_c": ("apparent temperature", "°C"),
+    "dew_point_c": ("dew point", "°C"),
+    "wet_bulb_c": ("wet-bulb temperature", "°C"),
 }
+
+#: The panel is a weather lab, so only weather columns may join the eight core
+#: conditions. Census and course context would change the row count between
+#: targets (a census value is missing for 93 events), and a model fitted on a
+#: different sample per outcome cannot be compared across outcomes.
+PLAYGROUND_ALLOWED: set[str] = set(PLAYGROUND_LABELS)
 
 
 def playground(weeks: pd.DataFrame) -> dict[str, object]:
@@ -243,7 +257,9 @@ def playground(weeks: pd.DataFrame) -> dict[str, object]:
     out: dict[str, object] = {
         "note": (
             "Least squares on standardised inputs, grouped cross-validation by event; descriptive only. "
-            f"A predictor must clear an absolute ρ above {PLAYGROUND_MIN_RHO} with the target."
+            f"A predictor must clear an absolute ρ above {PLAYGROUND_MIN_RHO} with the target, and a "
+            f"condition that is a near copy of another (|ρ| above {PLAYGROUND_MAX_COLLINEAR}) is left out, "
+            "because two copies of one signal give each an unstable sign."
         )
     }
     for target, (label, unit) in PLAYGROUND.items():
@@ -272,15 +288,38 @@ def playground(weeks: pd.DataFrame) -> dict[str, object]:
                 continue
             scored.append((abs(value), value, name))
         scored.sort(reverse=True)
-        passed = [name for magnitude, _, name in scored if magnitude >= PLAYGROUND_MIN_RHO]
+        passed = [
+            name
+            for magnitude, _, name in scored
+            if magnitude >= PLAYGROUND_MIN_RHO and name in PLAYGROUND_ALLOWED
+        ]
         # The eight conditions of the main benchmark are always offered, even when
         # their marginal rank correlation is small: together they are the model.
-        names = list(
+        candidates = list(
             dict.fromkeys(
                 [name for name in FEATURES if name != target]
                 + passed
             )
-        )[:PLAYGROUND_MAX_FEATURES]
+        )
+        # Two near copies of one condition split the same signal, and the fit
+        # then gives each of them an unstable sign: sunrise and daylight are
+        # rank-correlated at -0.92, and together they flipped the temperature
+        # coefficient against its own +0.14 marginal correlation with the field.
+        # Keep the first of a near-copy pair and drop the rest.
+        names: list[str] = []
+        for name in candidates:
+            duplicate = False
+            for kept in names:
+                pair = weeks[[name, kept]].dropna()
+                if len(pair) <= 2:
+                    continue
+                value = abs(float(np.ravel(spearmanr(pair.iloc[:, 0], pair.iloc[:, 1]).statistic)[0]))
+                if value >= PLAYGROUND_MAX_COLLINEAR:
+                    duplicate = True
+                    break
+            if not duplicate:
+                names.append(name)
+        names = names[:PLAYGROUND_MAX_FEATURES]
         data = weeks.dropna(subset=[target, *names])
         if len(data) < 60 or len(names) < 2:
             continue
