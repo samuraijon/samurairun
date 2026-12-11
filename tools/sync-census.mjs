@@ -16,6 +16,13 @@ const files = [
   "linkage.json",
   "movement.json",
 ];
+// The v2 front page reads its own file, built from the history cache.
+try {
+  await copyFile("data/history/front.json", "public/census/front.json");
+  console.log("copied front.json");
+} catch {
+  console.warn("skip missing data/history/front.json");
+}
 await mkdir("public/geo", { recursive: true });
 try {
   await copyFile("data/geo/world-110m.json", "public/geo/world-110m.json");

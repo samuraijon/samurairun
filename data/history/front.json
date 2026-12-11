@@ -1,0 +1,14 @@
+{
+ "generated": "2026-12-11",
+ "frame_events": 2430,
+ "events_with_history": 19,
+ "saturdays": 4159,
+ "finishers": 574063,
+ "volunteer_roles": 47081,
+ "countries_with_history": 6,
+ "first_date": "2008-05-31",
+ "last_date": "2022-06-25",
+ "weeks_with_both_winners": 4158,
+ "complete": false,
+ "note": "Counts come from cached archived event-history pages. An event with no capture is missing, not zero."
+}

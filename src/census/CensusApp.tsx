@@ -373,6 +373,21 @@ type Figures = {
   };
 };
 
+type Front = {
+  generated: string;
+  frame_events: number;
+  events_with_history: number;
+  saturdays: number;
+  finishers: number;
+  volunteer_roles: number;
+  countries_with_history: number;
+  first_date: string | null;
+  last_date: string | null;
+  weeks_with_both_winners: number;
+  complete: boolean;
+  note: string;
+};
+
 type Model = {
   estimable: boolean;
   rows?: number;
@@ -3415,6 +3430,99 @@ function Cite({ n }: { n: number | number[] }) {
   );
 }
 
+function V2Front({ front }: { front: Front }) {
+  const blocks: [number, string][] = [
+    [front.frame_events, "events in the frame"],
+    [front.events_with_history, "events with a history page"],
+    [front.saturdays, "Saturdays held"],
+    [front.finishers, "finishers counted"],
+    [front.countries_with_history, "countries with history"],
+    [front.weeks_with_both_winners, "weeks with both winners"],
+  ];
+  return (
+    <article className="census-paper">
+      <header className="census-masthead">
+        <div className="census-masthead__body">
+          <p className="census-byline">
+            <strong>Jonathan Wei</strong>
+            <span>Draft v2 · {front.generated}</span>
+          </p>
+          <h1>A census of parkrun: how weather, light, terrain and place shape who turns up and how fast they run</h1>
+          <p className="census-standfirst">
+            parkrun runs the same free 5 km at thousands of sites every Saturday. The format is
+            fixed. The weather, the light, the ground and the place are not. This paper rebuilds the
+            whole network from public archives and measures what those conditions do to attendance,
+            to winning times and to who turns up.
+          </p>
+          <p className="census-note">
+            <strong>Draft.</strong> The history build is running: {int(front.events_with_history)} of{" "}
+            {int(front.frame_events)} events are parsed. Every number below comes from the cached
+            archived pages, and it will change as the crawl finishes. The published paper stays at
+            version 1 until this draft is complete.
+          </p>
+          <div className="census-stats">
+            {blocks.map(([value, label]) => (
+              <div key={label}>
+                <strong>{int(value)}</strong>
+                <span>{label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </header>
+      <section className="census-abstract">
+        <h2>Abstract</h2>
+        <div>
+          <h3>Background</h3>
+          <p>
+            parkrun is the largest repeated natural experiment in everyday physical activity:
+            thousands of sites, one fixed distance, one fixed format, every Saturday. Weather,
+            daylight, terrain and the surrounding community vary from week to week and from place to
+            place. parkrun publishes each result one page at a time, so nobody has mapped how those
+            conditions relate to attendance, performance and participation across the network.
+          </p>
+        </div>
+        <div>
+          <h3>Aim</h3>
+          <p>
+            Build the most complete open, de-identified parkrun panel that public archives and open
+            data allow, and use it to measure how uncontrollable conditions shape attendance,
+            performance and participation.
+          </p>
+        </div>
+        <div>
+          <h3>Data</h3>
+          <p>
+            The backbone is the archived event history page. One capture lists every Saturday an
+            event has held, with finishers, volunteers and the first male and female finisher. The
+            frame holds {int(front.frame_events)} events. So far {int(front.events_with_history)}{" "}
+            events are parsed, covering {int(front.saturdays)} Saturdays and{" "}
+            {int(front.finishers)} finishers. Weather comes from ERA5, light is computed, routes come
+            from the course pages, and place data comes from open census and health tables.
+          </p>
+        </div>
+        <div>
+          <h3>Questions</h3>
+          <p>
+            Does weather keep people home? What weather cancels an event? Does weather change
+            winning times? Does terrain cost time? Do light and season matter? Who turns up, and
+            where? Which family of factors explains most of the variation? Each question has a
+            direction, an estimand and a test, fixed in the pre-registration before the analysis.
+          </p>
+        </div>
+        <div>
+          <h3>Status</h3>
+          <p>
+            This is a draft front page. The history crawl, the weather join and the analysis are
+            still running, so no effect is reported here yet. A number appears on this page only
+            when the file behind it exists.
+          </p>
+        </div>
+      </section>
+    </article>
+  );
+}
+
 export function Paper({
   figures,
   model,
@@ -5780,6 +5888,7 @@ export function CensusApp() {
   const fields = useJson<Fields>("fields.json");
   const movement = useJson<Movement>("movement.json");
   const routes = useJson<Routes>("routes.json");
+  const front = useJson<Front>("front.json");
 
   if (figures.error) {
     return (
@@ -5815,6 +5924,12 @@ export function CensusApp() {
         )
       ) : route === "credits" ? (
         <CreditsPage />
+      ) : route === "v2" ? (
+        front.data ? (
+          <V2Front front={front.data} />
+        ) : (
+          <p className="census-loading">Loading the draft front page…</p>
+        )
       ) : (
         <Paper
           figures={figures.data}
