@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Barclay parkrun Winter (from Feb 2023)</name>
+    <description/>
+    <Style id="icon-1899-FFD600-nodesc-normal">
+      <IconStyle>
+        <color>ff00d6ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-FFD600-nodesc-highlight">
+      <IconStyle>
+        <color>ff00d6ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-FFD600-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-FFD600-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-FFD600-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="line-0288D1-5263-nodesc-normal">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>5.263</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-0288D1-5263-nodesc-highlight">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>7.8945</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-0288D1-5263-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-0288D1-5263-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-0288D1-5263-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Course</name>
+        <styleUrl>#line-0288D1-5263-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            -0.0165091,51.7569605,0
+            -0.016004,51.75797,0
+            -0.0169702,51.7578112,0
+            -0.0170566,51.7578185,0
+            -0.017541,51.758393,0
+            -0.018163,51.758741,0
+            -0.0185583,51.7591188,0
+            -0.0193523,51.7593512,0
+            -0.019852,51.760086,0
+            -0.0222079,51.7601092,0
+            -0.0221031,51.7599071,0
+            -0.0217837,51.7590476,0
+            -0.0217778,51.7589356,0
+            -0.0219594,51.7587735,0
+            -0.021212,51.7585593,0
+            -0.020529,51.758199,0
+            -0.0202818,51.7581345,0
+            -0.0195781,51.7582667,0
+            -0.019341,51.7582694,0
+            -0.018812,51.75814,0
+            -0.0185661,51.7582407,0
+            -0.018465,51.758421,0
+            -0.0185661,51.7582407,0
+            -0.018812,51.75814,0
+            -0.019341,51.7582694,0
+            -0.0195781,51.7582667,0
+            -0.0202818,51.7581345,0
+            -0.020529,51.758199,0
+            -0.020562,51.758265,0
+            -0.020551,51.758435,0
+            -0.0204216,51.7585859,0
+            -0.020217,51.758677,0
+            -0.020051,51.758728,0
+            -0.019643,51.758761,0
+            -0.0192864,51.7588173,0
+            -0.0189163,51.7587889,0
+            -0.018764,51.758727,0
+            -0.018636,51.758643,0
+            -0.018465,51.758421,0
+            -0.018048,51.758355,0
+            -0.0175242,51.7583517,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Start / Finish
+</name>
+        <styleUrl>#icon-1899-FFD600-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -0.0165342,51.7569364,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

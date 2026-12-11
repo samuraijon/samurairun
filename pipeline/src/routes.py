@@ -94,16 +94,17 @@ def _json(url: str, attempts: int = 4) -> Any:
 
 
 def cdx_captures(page: str, limit: int = 20) -> list[dict[str, str]]:
+    # Two filter parameters: a dict would keep only the last one.
     query = urllib.parse.urlencode(
-        {
-            "url": page,
-            "output": "json",
-            "filter": "statuscode:200",
-            "filter": "mimetype:text/html",
-            "collapse": "digest",
-            "fl": "timestamp,original,digest",
-            "limit": str(-limit),
-        }
+        [
+            ("url", page),
+            ("output", "json"),
+            ("filter", "statuscode:200"),
+            ("filter", "mimetype:text/html"),
+            ("collapse", "digest"),
+            ("fl", "timestamp,original,digest"),
+            ("limit", str(-limit)),
+        ]
     )
     rows = _json(f"{CDX}?{query}")
     if not rows:
@@ -352,7 +353,7 @@ def process_event(event: dict[str, Any], force: bool = False) -> dict[str, Any]:
     page = f"https://{domain}/{slug}/course/"
     record["course_page"] = page
     try:
-        captures = cdx_captures(page, limit=30)
+        captures = cdx_captures(page, limit=60)
     except Exception as exc:  # noqa: BLE001
         record.update(status="error", reason=f"CDX: {exc}"[:240])
         return record
@@ -360,9 +361,18 @@ def process_event(event: dict[str, Any], force: bool = False) -> dict[str, Any]:
         record.update(status="no-archive", reason="no archived course page")
         return record
     record["captures"] = len(captures)
-    # Earliest, middle and latest distinct captures: enough to see a route change
-    # without hammering one host for every snapshot.
-    indices = sorted({0, len(captures) // 2, len(captures) - 1})
+    # Sample up to eight captures spread over the whole history.  Three was not
+    # enough: a page can lose its map for a while (a template change, a
+    # redirect), so the snapshot that carries the My Maps link can sit between
+    # the ones a three-point sample reads.
+    # Read the newest captures first: the map link is more likely in a recent
+    # template.  If the newest eight carry no map, fall back to four snapshots
+    # spread over the whole history, because an older template may still hold
+    # the My Maps link that a redesign dropped.
+    count = len(captures)
+    newest = list(range(count - 1, max(-1, count - 9), -1))
+    older = {int(round(step * (count - 1) / 7)) for step in range(8)} - set(newest)
+    indices = newest + sorted(older, reverse=True)
     observations: list[dict[str, Any]] = []
     for index in indices:
         capture = captures[index]
@@ -411,6 +421,10 @@ def process_event(event: dict[str, Any], force: bool = False) -> dict[str, Any]:
         route["embed_url"] = embed
         route["map_kind"] = map_kind
         observations.append(route)
+        if route.get("ok"):
+            # The newest usable capture is enough; stop before the older ones
+            # cost another eight archive requests.
+            break
 
     good = [o for o in observations if o.get("ok")]
     record["observations"] = [

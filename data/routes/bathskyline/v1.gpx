@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="samurai-run census routes" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>bathskyline parkrun course v1 (approximate)</name>
+    <desc>Course line drawn by the event on Google My Maps and read from its KML. Archive capture 20200814225102; map id 1nVLTYwAIJJaPw1TndY6Dy6mvs58. Measured 5090 m over 1 lap(s). This is a volunteer-drawn route, not an official survey, and its reuse terms are not an open-data licence. KML: https://www.google.com/maps/d/kml?mid=1nVLTYwAIJJaPw1TndY6Dy6mvs58. Source: https://web.archive.org/web/20200814225102id_/https://www.parkrun.org.uk/bathskyline/course/</desc>
+    <time>2026-12-11T12:27:12Z</time>
+  </metadata>
+  <trk>
+    <name>bathskyline v1</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="51.3647740" lon="-2.3384360"/>
+      <trkpt lat="51.3648280" lon="-2.3372340"/>
+      <trkpt lat="51.3649480" lon="-2.3371700"/>
+      <trkpt lat="51.3650150" lon="-2.3384140"/>
+      <trkpt lat="51.3650420" lon="-2.3398520"/>
+      <trkpt lat="51.3655510" lon="-2.3401310"/>
+      <trkpt lat="51.3663950" lon="-2.3401950"/>
+      <trkpt lat="51.3667440" lon="-2.3405380"/>
+      <trkpt lat="51.3671320" lon="-2.3400240"/>
+      <trkpt lat="51.3675740" lon="-2.3390360"/>
+      <trkpt lat="51.3680700" lon="-2.3379850"/>
+      <trkpt lat="51.3684850" lon="-2.3372980"/>
+      <trkpt lat="51.3688060" lon="-2.3368910"/>
+      <trkpt lat="51.3693020" lon="-2.3359250"/>
+      <trkpt lat="51.3708700" lon="-2.3351740"/>
+      <trkpt lat="51.3709230" lon="-2.3349810"/>
+      <trkpt lat="51.3707760" lon="-2.3348090"/>
+      <trkpt lat="51.3652300" lon="-2.3370840"/>
+      <trkpt lat="51.3647740" lon="-2.3360750"/>
+      <trkpt lat="51.3643590" lon="-2.3346810"/>
+      <trkpt lat="51.3643720" lon="-2.3336720"/>
+      <trkpt lat="51.3646270" lon="-2.3325560"/>
+      <trkpt lat="51.3646670" lon="-2.3314620"/>
+      <trkpt lat="51.3648410" lon="-2.3305820"/>
+      <trkpt lat="51.3651630" lon="-2.3295520"/>
+      <trkpt lat="51.3652560" lon="-2.3278780"/>
+      <trkpt lat="51.3653500" lon="-2.3269340"/>
+      <trkpt lat="51.3655780" lon="-2.3263550"/>
+      <trkpt lat="51.3659530" lon="-2.3258190"/>
+      <trkpt lat="51.3660600" lon="-2.3254320"/>
+      <trkpt lat="51.3659800" lon="-2.3246380"/>
+      <trkpt lat="51.3661670" lon="-2.3238020"/>
+      <trkpt lat="51.3669180" lon="-2.3246170"/>
+      <trkpt lat="51.3672660" lon="-2.3246600"/>
+      <trkpt lat="51.3679490" lon="-2.3245520"/>
+      <trkpt lat="51.3684310" lon="-2.3242950"/>
+      <trkpt lat="51.3694630" lon="-2.3241880"/>
+      <trkpt lat="51.3704140" lon="-2.3259260"/>
+      <trkpt lat="51.3708700" lon="-2.3272130"/>
+      <trkpt lat="51.3717800" lon="-2.3285220"/>
+      <trkpt lat="51.3719410" lon="-2.3286510"/>
+      <trkpt lat="51.3719410" lon="-2.3289940"/>
+      <trkpt lat="51.3720220" lon="-2.3310540"/>
+      <trkpt lat="51.3721550" lon="-2.3316120"/>
+      <trkpt lat="51.3721960" lon="-2.3332000"/>
+      <trkpt lat="51.3724230" lon="-2.3346160"/>
+      <trkpt lat="51.3726110" lon="-2.3347880"/>
+      <trkpt lat="51.3711370" lon="-2.3346380"/>
+      <trkpt lat="51.3706420" lon="-2.3348520"/>
+      <trkpt lat="51.3648810" lon="-2.3371910"/>
+      <trkpt lat="51.3648540" lon="-2.3386720"/>
+      <trkpt lat="51.3645330" lon="-2.3389720"/>
+      <trkpt lat="51.3647740" lon="-2.3384360"/>
+    </trkseg>
+  </trk>
+</gpx>

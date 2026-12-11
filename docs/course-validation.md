@@ -1,7 +1,7 @@
 # Course line validation
 
 **Checked:** 11 December 2026  
-**Input:** 75 published course lines in `data/routes/index.json`  
+**Input:** 92 published course lines in `data/routes/index.json`  
 **Code:** `tools/validate-courses.py`  
 **Output:** `data/census/course-validation.json`
 
@@ -10,8 +10,8 @@
 Each line was measured against three independent facts:
 
 1. **Length.** parkrun is 5 km. A drawn line should measure close to 5,000 m.
-2. **Laps.** A two-lap course should draw one lap of about 2,500 m. The
-   line is published as the full route, so the check is the measured total.
+2. **Laps.** A two-lap course should draw one lap of about 2,500 m. The line is
+   published as the full route, so the check is the measured total.
 3. **Start.** The nearest point on the line should sit near the event's
    published coordinate.
 
@@ -19,52 +19,61 @@ Each line was measured against three independent facts:
 
 | Measure | Value |
 |---|---:|
-| Lines checked | 75 |
-| Median length | 5,005.7 m |
+| Lines checked | 92 |
+| Median length | 5,012.4 m |
 | Shortest | 4,605.8 m |
 | Longest | 5,396.9 m |
-| Within 100 m of 5 km | 40 |
-| Within 2% (4,900–5,100 m) | 58 |
-| Median start gap | 8.7 m |
+| Within 100 m of 5 km | 43 |
+| Within 200 m (4%) | 65 |
+| More than 100 m off | 27 |
+| Between 50 m and 100 m off | 22 |
+| Median start gap | 9.7 m |
 | 90th percentile start gap | 78.2 m |
 
-The median line is 6 m from the nominal distance and starts 9 m from the
+The median line is 12 m from the nominal distance and starts 10 m from the
 published coordinate. That is a good result: the drawings are not traced at
 survey precision, but they describe the course.
 
 ## The lines that look off
 
-35 lines sit more than 1% from 5 km. 18 of them are between 1% and 2% away,
-and 17 are more than 2% away. The 17 are the ones to read with care:
+The 20 lines more than 200 m from 5 km, in each direction:
 
-| Event | Measured | Why it stands out |
-|---|---:|---|
-| chippingnorton | 4,606 m | 394 m short |
-| eastrichmond | 4,668 m | 332 m short |
-| perth | 4,668 m | 332 m short |
-| cardiff | 4,689 m | 311 m short |
-| cieszyn | 4,708 m | 292 m short |
-| dartford | 4,719 m | 281 m short |
-| orebro | 4,773 m | 227 m short |
-| abbeypark | 4,790 m | 210 m short |
-| brueton | 5,213 m | 213 m long |
-| capepembrokelighthouse | 5,216 m | 216 m long |
-| colchestercastle | 5,234 m | 234 m long |
-| bexley | 5,246 m | 246 m long |
-| bedgeburypinetum | 5,255 m | 255 m long |
-| donauradweg | 5,255 m | 255 m long |
-| goffert | 5,321 m | 321 m long |
-| birkenhead | 5,361 m | 361 m long |
-| hyde | 5,397 m | 397 m long |
-
-Aviemore sits inside 2% on length (4,816 m) but its line starts 296 m from
-the published coordinate. That is a different error: the drawing covers the
-right distance from the wrong place.
+| Event | Measured | Off by |
+|---|---:|---:|
+| chippingnorton | 4,606 m | −394 m |
+| devonport | 4,623 m | −377 m |
+| eastrichmond | 4,668 m | −332 m |
+| perth | 4,668 m | −332 m |
+| cardiff | 4,689 m | −311 m |
+| bramley | 4,705 m | −295 m |
+| brockenhurst | 4,707 m | −293 m |
+| cieszyn | 4,708 m | −292 m |
+| dartford | 4,719 m | −281 m |
+| orebro | 4,773 m | −227 m |
+| hyde | 5,397 m | +397 m |
+| nonsuch | 5,375 m | +375 m |
+| birkenhead | 5,361 m | +361 m |
+| clumberpark | 5,349 m | +349 m |
+| arrowvalley | 5,347 m | +347 m |
+| goffert | 5,321 m | +321 m |
+| blandford | 5,292 m | +292 m |
+| bedfont | 5,291 m | +291 m |
+| bedgeburypinetum | 5,255 m | +255 m |
+| donauradweg | 5,255 m | +255 m |
 
 The short lines are mostly hand-drawn maps that stop at a gate or a path
-junction. The long ones often include a warm-up loop or a car-park spur. A
-few, such as Aviemore, are on a different part of the park from the published
-start.
+junction. The long ones often include a warm-up loop or a car-park spur.
+
+Start gaps over 100 m:
+
+| Event | Gap |
+|---|---:|
+| blandford | 370 m |
+| aviemore | 296 m |
+| kingstonpark | 201 m |
+| bushy | 189 m |
+| darebin | 185 m |
+| eastend | 138 m |
 
 ## What this changes
 

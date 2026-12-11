@@ -1,14 +1,14 @@
 {
  "summary": {
-  "courses": 75,
-  "flagged": 36,
-  "length_median_m": 5005.7,
+  "courses": 92,
+  "flagged": 50,
+  "length_median_m": 5012.4,
   "length_min_m": 4605.8,
   "length_max_m": 5396.9,
-  "start_gap_median_m": 8.7,
+  "start_gap_median_m": 9.7,
   "start_gap_p90_m": 78.2,
-  "within_100m": 40,
-  "within_2pct": 58
+  "within_100m": 43,
+  "within_2pct": 65
  },
  "courses": [
   {
@@ -136,6 +136,19 @@
    ]
   },
   {
+   "slug": "arrowvalley",
+   "name": "Arrow Valley",
+   "country": "United Kingdom",
+   "length_m": 5346.9,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 352,
+   "start_gap_m": 5.4,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
    "slug": "ashbournerecreationground",
    "name": "Ashbourne Recreation Ground",
    "country": "United Kingdom",
@@ -145,6 +158,19 @@
    "points": 97,
    "start_gap_m": 26.6,
    "flags": []
+  },
+  {
+   "slug": "ashford",
+   "name": "Ashford",
+   "country": "United Kingdom",
+   "length_m": 5217.6,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 236,
+   "start_gap_m": 26.4,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
   },
   {
    "slug": "aviemore",
@@ -172,6 +198,19 @@
    "flags": []
   },
   {
+   "slug": "barclay",
+   "name": "Barclay",
+   "country": "United Kingdom",
+   "length_m": 5199.6,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 124,
+   "start_gap_m": 28.6,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
    "slug": "batemansbay",
    "name": "Batemans Bay",
    "country": "Australia",
@@ -183,6 +222,17 @@
    "flags": [
     "1-2% from 5 km"
    ]
+  },
+  {
+   "slug": "bathskyline",
+   "name": "Bath Skyline",
+   "country": "United Kingdom",
+   "length_m": 5090.5,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 53,
+   "start_gap_m": 108.3,
+   "flags": []
   },
   {
    "slug": "bathurst",
@@ -219,6 +269,19 @@
    "start_gap_m": 78.2,
    "flags": [
     "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "bedfont",
+   "name": "Bedfont Lakes",
+   "country": "United Kingdom",
+   "length_m": 5290.6,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 187,
+   "start_gap_m": 17.1,
+   "flags": [
+    "more than 2% from 5 km"
    ]
   },
   {
@@ -362,6 +425,33 @@
    ]
   },
   {
+   "slug": "blandford",
+   "name": "Blandford",
+   "country": "United Kingdom",
+   "length_m": 5292.5,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 67,
+   "start_gap_m": 370.3,
+   "flags": [
+    "more than 2% from 5 km",
+    "start 370 m from published coordinate"
+   ]
+  },
+  {
+   "slug": "bournemouth",
+   "name": "Bournemouth",
+   "country": "United Kingdom",
+   "length_m": 5137.1,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 87,
+   "start_gap_m": 42.8,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
    "slug": "brabrand",
    "name": "Brabrand",
    "country": "Denmark",
@@ -371,6 +461,32 @@
    "points": 312,
    "start_gap_m": 20.9,
    "flags": []
+  },
+  {
+   "slug": "bramley",
+   "name": "Bramley",
+   "country": "United Kingdom",
+   "length_m": 4705.4,
+   "laps": 3,
+   "claimed_km": 5.0,
+   "points": 73,
+   "start_gap_m": 9.9,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "brandoncountrypark",
+   "name": "Brandon Country Park",
+   "country": "United Kingdom",
+   "length_m": 5119.9,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 85,
+   "start_gap_m": 9.7,
+   "flags": [
+    "1-2% from 5 km"
+   ]
   },
   {
    "slug": "brierleyforest",
@@ -383,6 +499,19 @@
    "start_gap_m": 7.6,
    "flags": [
     "page says 1.0 km"
+   ]
+  },
+  {
+   "slug": "brockenhurst",
+   "name": "Brockenhurst",
+   "country": "United Kingdom",
+   "length_m": 4707.1,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 51,
+   "start_gap_m": 7.5,
+   "flags": [
+    "more than 2% from 5 km"
    ]
   },
   {
@@ -484,6 +613,19 @@
    ]
   },
   {
+   "slug": "clumberpark",
+   "name": "Clumber Park",
+   "country": "United Kingdom",
+   "length_m": 5349.2,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 59,
+   "start_gap_m": 20.8,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
    "slug": "coburg",
    "name": "Coburg",
    "country": "Australia",
@@ -506,6 +648,17 @@
    "flags": [
     "more than 2% from 5 km"
    ]
+  },
+  {
+   "slug": "coldhamscommon",
+   "name": "Coldham\u2019s Common",
+   "country": "United Kingdom",
+   "length_m": 5001.8,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 392,
+   "start_gap_m": 5.9,
+   "flags": []
   },
   {
    "slug": "cooksriver",
@@ -610,6 +763,30 @@
    "claimed_km": 5.0,
    "points": 93,
    "start_gap_m": 37.5,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "delamere",
+   "name": "Delamere",
+   "country": "United Kingdom",
+   "length_m": 4945.7,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 78,
+   "start_gap_m": 12.2,
+   "flags": []
+  },
+  {
+   "slug": "devonport",
+   "name": "Devonport",
+   "country": "Australia",
+   "length_m": 4622.7,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 59,
+   "start_gap_m": 7.2,
    "flags": [
     "more than 2% from 5 km"
    ]
@@ -781,6 +958,32 @@
    "flags": []
   },
   {
+   "slug": "newy",
+   "name": "Newy",
+   "country": "Australia",
+   "length_m": 5126.2,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 721,
+   "start_gap_m": 14.7,
+   "flags": [
+    "1-2% from 5 km"
+   ]
+  },
+  {
+   "slug": "nonsuch",
+   "name": "Nonsuch",
+   "country": "United Kingdom",
+   "length_m": 5375.4,
+   "laps": 2,
+   "claimed_km": 5.0,
+   "points": 141,
+   "start_gap_m": 2.6,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
    "slug": "orebro",
    "name": "\u00d6rebro",
    "country": "Sweden",
@@ -789,6 +992,19 @@
    "claimed_km": 5.0,
    "points": 44,
    "start_gap_m": 1.1,
+   "flags": [
+    "more than 2% from 5 km"
+   ]
+  },
+  {
+   "slug": "pakapakanthi",
+   "name": "Pakapakanthi",
+   "country": "Australia",
+   "length_m": 5227.1,
+   "laps": 1,
+   "claimed_km": 5.0,
+   "points": 73,
+   "start_gap_m": 24.2,
    "flags": [
     "more than 2% from 5 km"
    ]
