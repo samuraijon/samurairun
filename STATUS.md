@@ -1,6 +1,8 @@
 # Status
 
-Brief: `docs/rewrite-brief-v3.md` (v3, 11 December 2026). Read it before any work.
+Brief: **v7 controls** (`parkrun-paper-complete-brief-v7.md`, 11 December 2026).
+`docs/rewrite-brief-v3.md` is kept for reference. Changes from v3 are recorded in
+`docs/brief-v7-deltas.md`.
 Updated: 11 December 2026.
 
 ## Now
@@ -8,10 +10,14 @@ Updated: 11 December 2026.
 - Phase 1a: history crawl running in the background.
   - Command: `setsid env PYTHONPATH=pipeline HISTORY_RATE=2 python3 -m src.history --workers 8`
   - Log: `data/history/crawl.log`. Cache: `data/history/cache/*.json`. PID: `data/history/crawl.pid`.
-  - Progress: see the last line of the log. The frame is 2,430 events; 1,684
-    processed at 22:42, about 23 events a minute, so roughly 32 minutes left.
-  - Status mix at 22:42: 222 parsed, 739 no capture, 700 cdx failed. The
+  - Progress: see the last line of the log. The frame is 2,430 events; about 1,970
+    processed at 23:00, about 23 events a minute, so roughly 20 minutes left.
+  - Status mix: mostly no capture and cdx failed, a minority parsed. The
     `--retry-failed` pass must run before `history.parquet` is written.
+  - v7 gap: the frame holds the 2,430 **active** events from the current
+    `events.json` only. v7 1a.1 also wants closed and suspended events, taken from
+    archived `events.json` copies and country events pages. That is a supplement
+    after this crawl, not a restart.
 - Phase 1c: course crawler exists (`pipeline/src/routes.py`, 92 routes from 159 events). It is paused on purpose: two crawlers at once get connection refusals from web.archive.org. Restart it when the history crawl ends:
   `setsid env PYTHONPATH=pipeline python3 -m src.routes --workers 2 > data/routes/crawl.log 2>&1 &`
 - Archive limit: one crawler at a time. Above about two requests a second the archive refuses connections.
@@ -20,8 +26,13 @@ Updated: 11 December 2026.
 
 ### Phase 1: build the data
 
-- [x] 1a frame from events.json (2,430 events)
+- [x] 1a frame from events.json (2,430 active events)
+- [ ] 1a frame rebuilt from every archived events.json and country events pages;
+      closed, suspended and relocated events with status and closure dates (v7 1a.1)
 - [ ] 1a history crawl complete, `history.parquet` written
+- [ ] 1a provenance fields on every record, replay_url per row (v7 5d)
+- [ ] 1a `crawl_ledger` and `logs/crawl_*.md` per run (v7 5d)
+- [ ] 1a conflicting finisher counts for one Saturday flagged, not dropped
 - [ ] 1a event-number continuity check
 - [ ] 1a finishers per country-year vs published totals (S19)
 - [ ] 1b full results, every capture, two parsers, `results_weeks.parquet`
@@ -33,6 +44,14 @@ Updated: 11 December 2026.
 - [ ] 1h validation against event statistics blocks (S42)
 - [ ] 1i stopwatch and trivia checks
 - [ ] 1j club and tourism aggregates
+- [ ] 1c course surface by class along every 10 m (v7 S)
+- [ ] 1c route map-matching and smoothing with sensitivity check (v7 T)
+- [ ] 1c course difficulty score, physics and data-driven, compared (v7 U)
+- [ ] 1d air quality joined per event-date (v7 C)
+- [ ] 1d start time parsed per event and date (v7 N, S41)
+- [ ] 1e population within 5 km and finishers per 1,000 residents (v7 B)
+- [ ] 1a event survival analysis (v7 1a.1)
+- [ ] 1h external validation against prior studies (v7 F)
 - [ ] `phase1_report.md` with funnel, completeness, validation, privacy scan
 - [ ] `sources.csv` rows S1–S44 with status
 
@@ -61,21 +80,37 @@ Updated: 11 December 2026.
 - [ ] power curve
 - [ ] variable soup (RQ12)
 - [ ] simulator models
+- [ ] GAMMs with smooths, EDF and linearity tests (v7 V)
+- [ ] suspension weeks excluded, era interaction, pre/post refits (v7 W)
+- [ ] DST design with non-DST controls; QLD-NSW border design (v7 D, N)
+- [ ] replication panel against published estimates (v7 E, F)
 - [ ] `results.json`
 
 ### Phase 5: figures and interactives
 
 - [ ] 8 main figures, 4 tables, supporting figures
+- [ ] captions, axis units and citation order per v7 AA
+- [ ] winners board uses random per-event UUIDs (v7 X)
+- [ ] event photos with a per-photo licence check (v7 Y)
 - [ ] interactive JSON bundles under 5 MB each
 - [ ] `figures/manifest.csv`
 
 ### Phase 6: write
 
-- [ ] main text 6,000–7,500 words
+- [ ] main text 6,000–8,000 words; flag above 9,000
 - [ ] numbers check against `results.json`
 - [ ] DOI check
 - [ ] privacy scan on the site build
+- [ ] statements used as written (v7 H, M)
 - [ ] PDF export
+
+### Phase 7: peer review (v7 I)
+
+- [ ] three independent reviewer passes, then an editor decision
+- [ ] `rebuttal_letter.md`, and the changes made in the paper itself
+- [ ] at most three rounds, logged in `review/round_N/`
+- [ ] whole-paper consistency audit (v7 J) passes
+- [ ] SportRxiv-ready PDF
 
 ### Deliverables
 
@@ -122,6 +157,22 @@ Updated: 11 December 2026.
 - Audit: **AUD-2026-02 planned, not run** (`qms/records/audits/AUD-2026-02.md`).
   It runs at the end of Phase 1 as a separate session. Open majors: 0. Open
   minors: 0.
+- Requirements: the v3 baseline is `qms/requirements-v3.csv`; the v7 additions are in
+  `qms/requirements-v7.csv` (`DAT-30` to `DAT-42`, `SRC-09`, `SRC-10`, `PRV-09` to
+  `PRV-15`, `SEC-01` to `SEC-08`, `DQ-01` to `DQ-03`, `ANA-19` to `ANA-26`, `FIG-09` to
+  `FIG-13`, `TXT-11` to `TXT-17`, `REP-09` to `REP-12`). `PRV-03` and `PRV-05` are
+  marked superseded by v7 O.
+
+### Integrated management system (v7 Q)
+
+- [ ] `qms/ims-manual.md`: scope and policy over quality, security and privacy
+- [ ] `qms/statement-of-applicability.csv`
+- [ ] `qms/information-asset-register.csv`
+- [ ] `qms/dpia.md` and `qms/records-of-processing.md`
+- [ ] `qms/retention-schedule.md`
+- [ ] `qms/data-quality-scorecard.csv`
+- [ ] IMS gap audit, CAPA, re-audit to no open majors
+- [ ] "Quality and validation" page text brought up to date
 
 ## Last acceptance check
 
@@ -133,8 +184,13 @@ Phase 1 is still open.
 
 ## Next action
 
-1. When the history crawl ends: run `--retry-failed`, write `history.parquet`,
-   run the event-number continuity check, then restart the course crawler.
-2. Wait for the author's sign-off on the design sheet at `#/style`.
-3. At the end of Phase 1, run the AUD-2026-02 audit in a separate session and
-   close every major before Phase 2.
+1. When the history crawl ends: run `--retry-failed`, add the provenance fields and
+   re-hash the captures used for the parsed events, then write `history.parquet` and
+   run the event-number continuity check.
+2. Rebuild the frame from archived `events.json` copies and country events pages;
+   crawl the closed and suspended events with the same pipeline.
+3. Build the IMS files, then run the IMS gap audit.
+4. Write `phase1_report.md`, then run AUD-2026-02 in a separate session and close
+   every major before Phase 2.
+5. Author: sign-off on the design sheet (`#/style`); decisions on the Google Places
+   key (S37), on photos (Y) and on the title.

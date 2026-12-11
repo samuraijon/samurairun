@@ -4,6 +4,21 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 ## 11 December 2026
 
+### Brief v7 adopted
+
+- The author supplied `parkrun-paper-complete-brief-v7.md`. It now controls;
+  `docs/rewrite-brief-v3.md` stays for reference.
+- Change record `docs/brief-v7-deltas.md`: what changes for the running crawl, which
+  rules are replaced, new work by phase, new files, decisions and open author decisions.
+- Two gaps against the running crawl, both fixed after it ends: the frame holds active
+  events only (v7 1a.1 also wants closed, suspended and relocated events); records carry
+  no provenance fields (v7 5d).
+- Privacy rule replaced (v7 O): public outputs are aggregates with no minimum cell size,
+  and runner-level rows are never released. `PRV-03` and `PRV-05` are marked superseded,
+  and `docs/prereg.md` is amended before any model ran.
+- v7 requirements added in `qms/requirements-v7.csv` (57 rows; `SEC-` and `DQ-` are new
+  areas). Four malformed rows in `qms/requirements-v3.csv` fixed (unquoted commas).
+
 ### Design system applied to the draft paper
 
 - One token file, `styles/tokens.css`, scoped to `.p3`, takes the house style 3.2

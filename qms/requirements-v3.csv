@@ -38,9 +38,9 @@ SRC-07,Source,Only derived resampled geometry published; never the raw KML,Brief
 SRC-08,Source,Data request to the parkrun Research Board drafted and not sent,Brief 8,inspection,research_board_request.md present and unsent,research_board_request.md
 PRV-01,Privacy,No name or barcode in any released file; figure or page,Brief rule 5,script,Privacy scan finds zero identifier fields,qms/checks/privacy_scan.py
 PRV-02,Privacy,Names hashed at ingest with a local salt held outside the repository,Brief rule 5,inspection,Salt path git-ignored; only 16-char keys stored,data/history/.salt
-PRV-03,Privacy,Clubs analysed and named only at group level and only where the aggregate covers 10 or more distinct runners,Brief rule 5,script,No club row below k=10,qms/checks/privacy_scan.py
+PRV-03,Privacy,"Superseded 11 December 2026 by v7 O and replaced by PRV-10: club aggregates are internal at full granularity; public outputs carry no minimum cell size","Brief rule 5 (v3, superseded)",inspection,Superseded; see PRV-10,qms/requirements-v3.csv
 PRV-04,Privacy,Cross-event linking only in aggregate with the collision rate reported as an upper bound,Brief rule 5,inspection,Aggregate only; upper bound stated in Methods,data/history/
-PRV-05,Privacy,Any aggregate cell with fewer than 10 people suppressed,Brief rule 5,script,Zero cells below k=10 in any release,qms/checks/privacy_scan.py
+PRV-05,Privacy,"Superseded 11 December 2026 by v7 O and replaced by PRV-10: no minimum cell size in public aggregates; runner-level rows never released","Brief rule 5 (v3, superseded)",inspection,Superseded; see PRV-10,qms/requirements-v3.csv
 PRV-06,Privacy,Disclosure check run before any release,Brief rule 5,inspection,Release record names the disclosure check,qms/records/releases/
 PRV-07,Privacy,Age grade never used as an explanatory variable; age and sex composition used as controls; age grade only an outcome,Brief rule 6,script,No model lists age grade as a predictor,pipeline/src/
 PRV-08,Privacy,Area-level joins only; nothing joined to an individual,Brief 4,inspection,Join keys are event or small area,qms/checks/privacy_scan.py
@@ -50,7 +50,7 @@ ANA-03,Analysis,Benjamini-Hochberg within each family; effect sizes with 95% clu
 ANA-04,Analysis,Variance decomposition with country; event and date levels for log finishers; winning times and median,Brief 4.1,script,Three variance-share figures produced,results.json
 ANA-05,Analysis,Within/between (Mundlak) models for every outcome and uncontrollable factor; weather centred on each event's seasonal norm; natural cubic spline 4 df; lagged term,Brief 4.2,script,Model table with within and between coefficients,results.json
 ANA-06,Analysis,Cancellation model with event random effects; report the weather values where the probability crosses 5% and 20%,Brief 4.3,script,Threshold table reported,results.json
-ANA-07,Analysis,Course models adjust for composition, log field size, surface, laps and country,Brief 4.4,script,Model table for median and winning times,results.json
+ANA-07,Analysis,"Course models adjust for composition, log field size, surface, laps and country",Brief 4.4,script,Model table for median and winning times,results.json
 ANA-08,Analysis,Light and season: latitude-band seasonal amplitude; regression discontinuity either side of each DST change with trend controls; New Year surge and decay,Brief 4.5,script,All three panels produced,results.json
 ANA-09,Analysis,Place models include deprivation decile; density; urban class; transit distance; country fixed effects,Brief 4.6,script,Model table reported,results.json
 ANA-10,Analysis,Cannibalisation estimated with staggered difference-in-differences and an event study from 26 weeks before to 104 weeks after at 5; 10 and 20 km,Brief 4.7,script,Event-study plot with three distance bands,results.json
@@ -70,7 +70,7 @@ FIG-05,Figures,One style: typography and palette from the earlier version; one a
 FIG-06,Figures,Every figure referenced in the text before it appears,Brief 6,script,Reference check passes,qms/checks/traceability.py
 FIG-07,Figures,Four tables at most in the main text; each built from results.json,Brief 5,script,Table count 4; numbers check passes,results.json
 FIG-08,Figures,Interactive versions built from precomputed JSON under about 5 MB; each interactive exports a static PNG or SVG,Brief 5,test,File sizes under budget; export exists,public/
-TXT-01,Writing,Main text 6,000-7,500 words; each section within 15% of its budget,Brief 6,script,Word count per section within budget,qms/checks/numbers.py
+TXT-01,Writing,"Superseded 11 December 2026 by v7 Phase 6 and TXT-14: main text 6,000-8,000 words, flag above 9,000",Brief 6 (v3),inspection,Superseded; see TXT-14,qms/requirements-v3.csv
 TXT-02,Writing,Every number in the text comes from results.json through a template key,Brief rule 2,script,Numbers check finds zero untraced numbers,qms/checks/numbers.py
 TXT-03,Writing,First person singular; plain British English; short paragraphs; topic sentence first; units always given,Brief 6,inspection,Style read-through passes,docs/voice.md
 TXT-04,Writing,No causal language for between-event results; association wording only,Brief rule 7 + 7,inspection,Claim audit passes,qms/checks/numbers.py

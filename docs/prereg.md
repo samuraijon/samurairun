@@ -55,6 +55,9 @@ Named checks, reported whatever the result:
 - Validation agreement: TOST with margins fixed in advance, plus or minus 30 s for average finish time and plus or minus 5% for average finishers, and Bland-Altman limits of agreement.
 - COVID cohorts: pre-COVID, launched during suspension, launched after restart. Run every analysis on all events, then within each cohort, and with baselines of at least 1, 13 and 26 pre-COVID Saturdays. Report all versions side by side.
 - Corners: heading change above 45 degrees within 30 m after a 3-point smooth; sensitivity at 30 and 60 degrees.
-- k >= 10 for every published cell.
+- Published cells carry no minimum cell size. Public outputs are event-, event-date-,
+  area- or group-level aggregates; runner-level rows, hashes and identifiers are never
+  published (v7 section O, which replaces the earlier k >= 10 rule). Amended 11 December
+  2026, before any model ran; the earlier rule is kept in the change record.
 - Age grade is never an explanatory variable.
 - A not-held Saturday is not called a cancellation without a notice.
