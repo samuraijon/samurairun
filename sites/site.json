@@ -1,0 +1,7 @@
+{
+  "name": "parkrun-census-paper",
+  "siteId": "2a3b59ab-e4dd-4cad-9f93-5994f4c7daf8",
+  "preview": "https://parkrun-census-paper-48gord-preview.freebuff.site",
+  "production": "https://parkrun-census-paper-48gord.freebuff.site",
+  "note": "Static Vite build in dist; sites/worker.js serves env.ASSETS."
+}
