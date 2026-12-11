@@ -17,11 +17,13 @@ Usage::
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import hashlib
 import html
 import json
 import re
 import secrets
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -42,7 +44,28 @@ FRAME_JSON = ROOT / "data" / "census" / "events.json"
 
 CDX = "https://web.archive.org/cdx/search/cdx"
 UA = "samurai-run-research/0.5 (census of parkrun; archive-only; aggregate research)"
-DELAY = float(__import__("os").environ.get("HISTORY_DELAY", "0.5"))
+RATE = float(__import__("os").environ.get("HISTORY_RATE", "4"))  # requests a second, all workers
+
+
+class Limiter:
+    """One shared clock, so parallel workers still respect the host rate."""
+
+    def __init__(self, per_second: float) -> None:
+        self.gap = 1.0 / max(0.1, per_second)
+        self.lock = threading.Lock()
+        self.next = 0.0
+
+    def wait(self) -> None:
+        with self.lock:
+            now = time.monotonic()
+            slot = max(now, self.next)
+            self.next = slot + self.gap
+        pause = slot - time.monotonic()
+        if pause > 0:
+            time.sleep(pause)
+
+
+LIMITER = Limiter(RATE)
 SUSPENSION = (date(2020, 3, 21), date(2021, 7, 24))
 CAPTURES = int(__import__("os").environ.get("HISTORY_CAPTURES", "2"))
 
@@ -157,26 +180,26 @@ def key(name: str | None, pepper: str) -> str | None:
 def get(url: str, tries: int = 3) -> tuple[int, bytes]:
     last = 0
     for attempt in range(tries):
+        LIMITER.wait()
         request = urllib.request.Request(url, headers={"User-Agent": UA})
         try:
-            with urllib.request.urlopen(request, timeout=120) as response:
-                body = response.read()
-            time.sleep(DELAY)
-            return 200, body
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return 200, response.read()
         except urllib.error.HTTPError as exc:
             last = exc.code
             if exc.code in (429, 503, 502, 504):
-                time.sleep(DELAY * (2 ** (attempt + 1)))
+                time.sleep(2.0 * (attempt + 1))
                 continue
-            time.sleep(DELAY)
             return exc.code, b""
         except Exception:
+            # A refused or reset connection usually means the archive is
+            # throttling this address. Back off harder than for a 5xx.
             last = 0
-            time.sleep(DELAY * (2 ** (attempt + 1)))
+            time.sleep(5.0 * (attempt + 1))
     return last, b""
 
 
-def captures(domain: str, slug: str) -> list[tuple[str, str]]:
+def captures(domain: str, slug: str) -> tuple[list[tuple[str, str]], str]:
     target = f"https://{domain}/{slug}/results/eventhistory/"
     query = urllib.parse.urlencode(
         [
@@ -189,13 +212,15 @@ def captures(domain: str, slug: str) -> list[tuple[str, str]]:
         ]
     )
     status, body = get(f"{CDX}?{query}")
-    if status != 200 or not body.strip() or body.strip() == b"[]":
-        return []
+    if status != 200:
+        return [], "http"
+    if not body.strip() or body.strip() == b"[]":
+        return [], "empty"
     try:
         table = json.loads(body)
     except json.JSONDecodeError:
-        return []
-    return [(str(row[0]), str(row[1])) for row in table[1:]]
+        return [], "http"
+    return [(str(row[0]), str(row[1])) for row in table[1:]], "ok"
 
 
 def fetch_event(site: dict[str, Any], pepper: str, refresh: bool) -> dict[str, Any]:
@@ -211,7 +236,11 @@ def fetch_event(site: dict[str, Any], pepper: str, refresh: bool) -> dict[str, A
             pass
 
     record: dict[str, Any] = {"slug": slug, "status": "no capture", "used": [], "rows": []}
-    found = captures(site["domain"], slug)
+    found, why = captures(site["domain"], slug)
+    if why == "http":
+        record["status"] = "cdx failed"
+        path.write_text(json.dumps(record, separators=(",", ":")))
+        return record
     if not found:
         path.write_text(json.dumps(record, separators=(",", ":")))
         return record
@@ -234,6 +263,15 @@ def fetch_event(site: dict[str, Any], pepper: str, refresh: bool) -> dict[str, A
         for row in parsed:
             if row["date"] not in merged:
                 merged[row["date"]] = row
+        # A complete page ends near its own capture date. If it does, older
+        # captures cannot add anything newer, so stop after one read.
+        try:
+            captured = date(int(stamp[0:4]), int(stamp[4:6]), int(stamp[6:8]))
+            newest = date.fromisoformat(max(row["date"] for row in parsed))
+            if (captured - newest).days <= 60:
+                break
+        except Exception:
+            pass
         if len(merged) == before:
             stable += 1
         if stable >= 2:
@@ -251,6 +289,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--report", action="store_true")
+    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--retry-failed", action="store_true")
     args = parser.parse_args(argv)
 
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -260,12 +300,32 @@ def main(argv: list[str] | None = None) -> int:
 
     if not args.report:
         subset = frame[args.offset : args.offset + args.limit if args.limit else None]
-        for n, site in enumerate(subset, 1):
-            record = fetch_event(site, pepper, args.refresh)
-            print(
-                f"{n}/{len(subset)} {site['slug']:24s} {record['status']:12s} rows={len(record['rows'])}",
-                flush=True,
-            )
+        if args.retry_failed:
+            # Only the events that failed or parsed to nothing. A genuine
+            # "no capture" is left alone: the archive has no page for it.
+            subset = [
+                site
+                for site in subset
+                if (CACHE / f"{site['slug']}.json").exists()
+                and json.loads((CACHE / f"{site['slug']}.json").read_text()).get("status")
+                in ("cdx failed", "no rows")
+            ]
+            print(f"retrying {len(subset)} failed events", flush=True)
+        done = 0
+        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+            futures = {pool.submit(fetch_event, site, pepper, args.refresh): site for site in subset}
+            for future in concurrent.futures.as_completed(futures):
+                site = futures[future]
+                done += 1
+                try:
+                    record = future.result()
+                except Exception as exc:  # noqa: BLE001
+                    print(f"{done}/{len(subset)} {site['slug']:24s} failed {str(exc)[:80]}", flush=True)
+                    continue
+                print(
+                    f"{done}/{len(subset)} {site['slug']:24s} {record['status']:12s} rows={len(record['rows'])}",
+                    flush=True,
+                )
 
     rows_out: list[dict[str, Any]] = []
     by_country: dict[str, dict[str, Any]] = {}
