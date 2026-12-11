@@ -1,0 +1,31 @@
+# qms/checks — automated checks for the v3 build
+
+Four checks, each mapped to requirement ids in `qms/requirements-v3.csv`. Run
+them before every phase audit and before every release.
+
+```bash
+python3 qms/checks/licence_check.py
+python3 qms/checks/privacy_scan.py
+python3 qms/checks/numbers.py
+python3 qms/checks/traceability.py
+```
+
+| Check | Requirements | What it does |
+| --- | --- | --- |
+| `licence_check.py` | SRC-01, SRC-06 | Every source row has a status, a licence and an attribution string |
+| `privacy_scan.py` | PRV-01, PRV-05, PRV-08 | No identifier field name, no barcode-shaped token, no cell below 10 in released files |
+| `numbers.py` | TXT-01, TXT-02, TXT-07 | Every number in the text resolves to `results.json`; DOI list resolves |
+| `traceability.py` | FIG-03, FIG-06, REP-08 | Every figure, table and download has a traceability row with n and level |
+
+## Lifecycle rule
+
+These checks run from the first day of the build, before their targets exist.
+Each one therefore has three outcomes:
+
+- **SKIP (exit 0)** — the artefact it guards is not built yet. It says which
+  path it looked for, so a silent absence cannot be mistaken for a pass.
+- **PASS (exit 0)** — the artefact exists and meets the rule.
+- **FAIL (exit 1)** — the artefact exists and breaks the rule.
+
+A skip is never recorded as evidence of conformity. The phase audit records
+skips as "not yet applicable" and re-runs the check at the next gate.

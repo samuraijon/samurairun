@@ -1,0 +1,97 @@
+req_id,clause,requirement,source,verification_method,acceptance_criterion,owner_files
+DAT-01,Data,Frame built from every archived copy of events.json plus the current copy; first-seen and last-seen dates recorded per event,Brief 4 S4 + 1a,script,Frame covers every event in the current list and every archived copy is logged,data/census/events.json; pipeline/src/history.py
+DAT-02,Data,Event history page fetched for every event: newest good capture; older captures merged when truncated or missing,Brief 1a,script,One cache entry per event and every merge logged,data/history/cache/
+DAT-03,Data,Each history row parsed for event number; date; finishers; volunteers; first male and first female time; names replaced by salted keys,Brief 1a,script,Every parsed row has all fields or a recorded gap,data/history/history.csv
+DAT-04,Data,Missing Saturdays classified as regular missing; special (Christmas or New Year); or COVID window,Brief 1a,script,Every gap carries one class,data/history/history.csv
+DAT-05,Data,Event number continuity checked per event,Brief 1a,script,No unexplained break in the event number sequence,data/history/
+DAT-06,Data,history.parquet holds one row per event and date,Brief 1a,script,Row count equals distinct event-date pairs,data/history/history.parquet
+DAT-07,Data,Full results pages fetched for every capture; deduplicated by event and date,Brief 1b,script,Every capture in the CDX index is cached or its failure logged,data/results/
+DAT-08,Data,Two independent parsers (DOM and text regex) must agree on finisher count and median before a week is kept,Brief 1b,script,Weeks kept have parser agreement; disagreement rate reported,pipeline/src/results.py
+DAT-09,Data,results_weeks.parquet holds weekly aggregates; the row-level file stays internal,Brief 1b,inspection,No row-level file in any release,data/results/
+DAT-10,Data,Course routes traced from Google My Maps KML and from OpenStreetMap; only derived resampled geometry stored,Brief 1c + rule 4,script,No raw KML file in the repository or a release,pipeline/src/routes.py; pipeline/src/geometry.py
+DAT-11,Data,Course passes validation: drawn length x laps 4.5-5.5 km; start within 300 m of event coordinate; no resampled gap above 50 m,Brief 1c,script,Every course has course_status and the failing rule recorded,data/courses/courses.parquet
+DAT-12,Data,Routes resampled to 10 m before measurement; corners counted as heading change above 45 degrees within 30 m after a 3-point smooth; sensitivities at 30 and 60 degrees,Brief 1c,script,All derived metrics reproducible from the resampled line,pipeline/src/course.py
+DAT-13,Data,Elevation sampled from GLO-30 at every 10 m point; smoothed over 50 m with a 2 m hysteresis filter; climb; climb/km; max 100 m gradient reported,Brief 1c,script,Metrics present for every ok course,data/courses/courses.parquet
+DAT-14,Data,Surface share from OSM surface tags plus a keyword classifier on the course text; 30 events hand-checked,Brief 1c,sample,Hand-check agreement reported,data/courses/
+DAT-15,Data,Courses with climb/km above 25; corners/km above 12; or length outside 4.8-5.2 km go to a manual review list with a decision,Brief 1c,inspection,No course published without a review decision,data/courses/manual-review.csv
+DAT-16,Data,Course routes versioned across captures; results joined to the course version in force on the day,Brief 1c,script,Every changed route has dated versions,data/courses/
+DAT-17,Data,ERA5 joined to every event and date in the history panel; race window start hour plus or minus 1 hour and the 24 h before; apparent temperature; wet bulb; gusts; 7-day rain; snow depth,Brief 1d,script,Join coverage reported; no weather row imputed,data/weather/
+DAT-18,Data,Sunrise; sun elevation at start; minutes from sunrise to start; DST flag computed,Brief 1d,script,Fields present for every event-date,data/weather/
+DAT-19,Data,ERA5 validated against Meteostat stations at 50 events; bias and correlation reported,Brief 1d,test,Bias and correlation table in Phase 1 report,data/weather/validation.csv
+DAT-20,Data,Place joined to every event: within-country deprivation decile; population within 2; 5 and 10 km; urban class; park area; transit distance; cafe presence,Brief 1e,script,Coverage per join reported in the funnel,data/place/
+DAT-21,Data,Network measures per event and date: other active events within 5; 10 and 20 km; distance to nearest; date a new neighbour opened,Brief 1e,script,Measures present for every event-date,data/network/
+DAT-22,Data,First finishers per event stored as salted keys by sex with times,Brief 1f,script,No name or barcode stored in any file,data/history/
+DAT-23,Data,Name-collision rate estimated; cross-event repeat winners reported as an upper bound with a sensitivity analysis,Brief 1f,test,Collision estimate and sensitivity table reported,data/history/
+DAT-24,Data,COVID restart dates per country; OxCGRT stringency; 2019 same-season baseline attendance per event,Brief 1g,script,Baseline defined for every event with pre-pandemic runs,data/covid/
+DAT-25,Data,Event statistics block compared with our reconstruction: exact count ratios; Bland-Altman; TOST with stated margins; share inside our CI,Brief 1h,test,All three reported per statistic; events below 0.95 listed with a reason,data/validation/
+DAT-26,Data,Finish-time seconds distribution checked per event for heaping at 00 and 30,Brief 1i,script,Heaping flagged weeks listed for sensitivity analysis,data/validation/
+DAT-27,Data,Club travel aggregates only for clubs with 10 or more distinct runners; tourist share per event from sampled weeks,Brief 1j,script,No club named below 10 runners; no individual record,data/clubs/
+DAT-28,Data,Coverage funnel reported: frame; history; results; weather; course ok; place; per country,Brief 1 acceptance,script,Funnel table in phase1_report.md and Figure 1b,data/results/
+DAT-29,Data,History completeness reported as the share of each event's Saturdays recovered,Brief 1 acceptance,script,Per-event and per-country completeness table,data/validation/
+SRC-01,Source,sources.csv has a row for S1-S44 with status fetched; partial; not available; or skipped with reason; records; date range; licence; failure,Brief 4 acceptance,inspection,44 rows; no empty status or licence column,data/history/sources.csv
+SRC-02,Source,Parkrun pages taken from Wayback captures only; no request to any parkrun host,Brief rule 4,test,Crawl logs show archive.org only,pipeline/src/history.py
+SRC-03,Source,Every capture used; not only the nearest,Brief rule 4,script,Multiple captures per event where they exist,data/history/cache/
+SRC-04,Source,Adaptive concurrency per host (AIMD): start 8; add 1 after 50 clean responses; halve on 429; 503 or timeout; exponential backoff with jitter; never below 1 request per 2 s after repeated 429s; cache; resumable; settled rate logged,Brief rule 4,script,Rate limiter unit test plus settled-rate line in the log,pipeline/src/net.py
+SRC-05,Source,Bulk downloads used where a source offers them,Brief rule 4,inspection,Bulk route recorded per source,data/history/sources.csv
+SRC-06,Source,Licence and required attribution recorded for every source before use; attribution shown on the site,Brief 4 + rule 5,script,Licence check passes; attribution page lists every source,data/history/sources.csv; src/census/
+SRC-07,Source,Only derived resampled geometry published; never the raw KML,Brief rule 4,script,No KML in the built site or a release,pipeline/src/routes.py
+SRC-08,Source,Data request to the parkrun Research Board drafted and not sent,Brief 8,inspection,research_board_request.md present and unsent,research_board_request.md
+PRV-01,Privacy,No name or barcode in any released file; figure or page,Brief rule 5,script,Privacy scan finds zero identifier fields,qms/checks/privacy_scan.py
+PRV-02,Privacy,Names hashed at ingest with a local salt held outside the repository,Brief rule 5,inspection,Salt path git-ignored; only 16-char keys stored,data/history/.salt
+PRV-03,Privacy,Clubs analysed and named only at group level and only where the aggregate covers 10 or more distinct runners,Brief rule 5,script,No club row below k=10,qms/checks/privacy_scan.py
+PRV-04,Privacy,Cross-event linking only in aggregate with the collision rate reported as an upper bound,Brief rule 5,inspection,Aggregate only; upper bound stated in Methods,data/history/
+PRV-05,Privacy,Any aggregate cell with fewer than 10 people suppressed,Brief rule 5,script,Zero cells below k=10 in any release,qms/checks/privacy_scan.py
+PRV-06,Privacy,Disclosure check run before any release,Brief rule 5,inspection,Release record names the disclosure check,qms/records/releases/
+PRV-07,Privacy,Age grade never used as an explanatory variable; age and sex composition used as controls; age grade only an outcome,Brief rule 6,script,No model lists age grade as a predictor,pipeline/src/
+PRV-08,Privacy,Area-level joins only; nothing joined to an individual,Brief 4,inspection,Join keys are event or small area,qms/checks/privacy_scan.py
+ANA-01,Analysis,RQs and hypotheses saved as prereg.md before Phase 4; deviations logged,Brief 3,test,Prereg timestamp precedes the first model run,docs/prereg.md
+ANA-02,Analysis,Every result labelled within-event or between-event,Brief rule 7,inspection,Every result table and figure carries the label,qms/checks/traceability.py
+ANA-03,Analysis,Benjamini-Hochberg within each family; effect sizes with 95% cluster-bootstrap CI by event; never a p-value alone,Brief 3,script,Every reported test has an effect and a CI,results.json
+ANA-04,Analysis,Variance decomposition with country; event and date levels for log finishers; winning times and median,Brief 4.1,script,Three variance-share figures produced,results.json
+ANA-05,Analysis,Within/between (Mundlak) models for every outcome and uncontrollable factor; weather centred on each event's seasonal norm; natural cubic spline 4 df; lagged term,Brief 4.2,script,Model table with within and between coefficients,results.json
+ANA-06,Analysis,Cancellation model with event random effects; report the weather values where the probability crosses 5% and 20%,Brief 4.3,script,Threshold table reported,results.json
+ANA-07,Analysis,Course models adjust for composition, log field size, surface, laps and country,Brief 4.4,script,Model table for median and winning times,results.json
+ANA-08,Analysis,Light and season: latitude-band seasonal amplitude; regression discontinuity either side of each DST change with trend controls; New Year surge and decay,Brief 4.5,script,All three panels produced,results.json
+ANA-09,Analysis,Place models include deprivation decile; density; urban class; transit distance; country fixed effects,Brief 4.6,script,Model table reported,results.json
+ANA-10,Analysis,Cannibalisation estimated with staggered difference-in-differences and an event study from 26 weeks before to 104 weeks after at 5; 10 and 20 km,Brief 4.7,script,Event-study plot with three distance bands,results.json
+ANA-11,Analysis,COVID recovery per event against the 2019 same-season baseline; every event kept; cohort and alternative-baseline versions reported side by side,Brief 4.8,script,All versions in one table,results.json
+ANA-12,Analysis,Winning concentration per event: top-1 and top-5 share; HHI; longest streak; against field size and event age,Brief 4.9,script,Concentration table and figure,results.json
+ANA-13,Analysis,Long-run trends in median and winning times with event fixed effects; sex gap by country,Brief 4.10,script,Trend table and figure,results.json
+ANA-14,Analysis,Partial R2 by factor family with bootstrap CIs,Brief 4.11,script,Family shares with CIs,results.json
+ANA-15,Analysis,Power curve: minimum detectable within-event effect against number of event-dates,Brief 4.12,script,Curve for median; finishers and winners,results.json
+ANA-16,Analysis,Variable soup: 20% spatial hold-out before fitting; last two years held out for time-varying models; clustering at 0.7; gradient boosting with grouped CV; SHAP; elastic net cross-check; 200 bootstrap resamples; stability at 70%; labelled exploratory,Brief 4.13,script,Only stable and confirmed clusters enter the main text,results.json
+ANA-17,Analysis,The eight named RQ12 checks (a)-(h) pre-stated and reported whatever their result,Brief 3 RQ12,script,All eight appear in one Results subsection and an appendix,results.json
+ANA-18,Analysis,Simulator models fitted with grouped cross-validation by event; benchmark reported in an appendix,Brief 4.14,script,Benchmark table reported,results.json
+FIG-01,Figures,Eight multi-panel main figures with lettered panels,Brief 5,script,Eight figures; panel letters present,figures/manifest.csv
+FIG-02,Figures,Every figure title is the question it answers; captions 60 words or fewer ending with n and the level,Brief 5,inspection,Zero breaches of the caption rule,figures/manifest.csv
+FIG-03,Figures,manifest.csv row per figure: fig_id; title; RQ; data file; n_dates; n_events; level; status; reason,Brief 9,script,Every figure has a row,figures/manifest.csv
+FIG-04,Figures,No simulated data in any figure; a figure that real data cannot fill is dropped with the reason recorded,Brief rule 1 + 7,script,Zero simulated series; every dropped figure has a reason,figures/manifest.csv
+FIG-05,Figures,One style: typography and palette from the earlier version; one accent colour; grey for the rest,Brief 5,inspection,Style tokens defined once and used,src/census/
+FIG-06,Figures,Every figure referenced in the text before it appears,Brief 6,script,Reference check passes,qms/checks/traceability.py
+FIG-07,Figures,Four tables at most in the main text; each built from results.json,Brief 5,script,Table count 4; numbers check passes,results.json
+FIG-08,Figures,Interactive versions built from precomputed JSON under about 5 MB; each interactive exports a static PNG or SVG,Brief 5,test,File sizes under budget; export exists,public/
+TXT-01,Writing,Main text 6,000-7,500 words; each section within 15% of its budget,Brief 6,script,Word count per section within budget,qms/checks/numbers.py
+TXT-02,Writing,Every number in the text comes from results.json through a template key,Brief rule 2,script,Numbers check finds zero untraced numbers,qms/checks/numbers.py
+TXT-03,Writing,First person singular; plain British English; short paragraphs; topic sentence first; units always given,Brief 6,inspection,Style read-through passes,docs/voice.md
+TXT-04,Writing,No causal language for between-event results; association wording only,Brief rule 7 + 7,inspection,Claim audit passes,qms/checks/numbers.py
+TXT-05,Writing,Each caveat stated once in Limitations; not repeated per section,Brief 7,inspection,No repeated caveat,paper/
+TXT-06,Writing,Failed hypotheses reported as failed; RQs not changed after results,Brief 7,inspection,Table 3 verdicts match the prereg,results.json
+TXT-07,Writing,Only verified papers cited; every DOI resolves,Brief 6,script,DOI check passes,qms/checks/numbers.py
+TXT-08,Writing,Results section reports results without interpretation,Brief 6,inspection,Read-through passes,paper/
+TXT-09,Writing,No figure added only because a variable exists,Brief 7,inspection,Every figure maps to an RQ or to coverage,figures/manifest.csv
+TXT-10,Writing,Archive shape presented as coverage; never as a finding about parkrun,Brief 1 + 7,inspection,Coverage confined to Figure 1b and an appendix,paper/
+WEB-01,Website,Paper site rebuilt from results.json; no hand-edited number,Brief rule 2,test,Build gate rebuilds every published number,src/census/
+WEB-02,Website,WCAG 2.2 AA on automated checks; every figure has alt text,Brief 5,test,Zero automated failures; zero missing alt text,qms/checks/
+WEB-03,Website,Zero broken internal links; zero console errors,Brief 5,test,Link and console checks pass,qms/checks/
+WEB-04,Website,Interactive strip with the named tools; each referenced from its figure,Brief 5,inspection,All interactives present and linked,src/census/
+WEB-05,Website,Licence and attribution page; downloads with checksums,Brief 4 + 5,inspection,Page present; checksums match,qms/checks/
+WEB-06,Website,Public quality and validation page: objectives; validation results; latest audit; open issues; how to report an error,QMS module 8,inspection,Page present and current,src/census/
+WEB-07,Website,Layout works at mobile width,Brief 5,test,No horizontal scroll at 360 px,src/census/
+REP-01,Reproducibility,One command rebuilds data; results and site from a clean checkout,Brief 9,test,Rebuild matches to the stated precision,package.json
+REP-02,Reproducibility,Prereg timestamped before analysis,Brief 3,inspection,Timestamp precedes model run,docs/prereg.md
+REP-03,Reproducibility,STATUS.md current after every step; one git commit per step,Brief 5b,inspection,STATUS.md matches the last commit,STATUS.md
+REP-04,Reproducibility,Parquet outputs with CSV copies,Brief 9,script,Every parquet has a CSV copy,data/
+REP-05,Reproducibility,PDF export of the paper with static figures,Brief 9,test,PDF builds from the same results.json,paper/
+REP-06,Reproducibility,referee_response.md; research_board_request.md; CHANGES.md present,Brief 6 + 8 + 9,inspection,All three files present,CHANGES.md
+REP-07,Reproducibility,Independent audit at the end of every phase and before every release; zero open major and at most 5 open minor before release,QMS module 6,inspection,Audit report per phase; gate blocks on majors,qms/records/audits/
+REP-08,Reproducibility,Traceability row for every published number; figure; table and download,QMS module 1,script,Traceability check finds no missing row,qms/traceability.csv

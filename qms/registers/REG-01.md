@@ -1,7 +1,7 @@
 ---
 id: REG-01
 title: Risk and opportunity register
-version: 1.0
+version: 1.1
 status: approved
 owner: Project owner
 approver: Project owner
@@ -56,6 +56,23 @@ numbering in `docs/plan.md` §10 so a reader can follow them across documents.
 | R14 | Brand or legal issue in using the parkrun name | 2 | 3 | 6 | Project owner | Non-affiliation statement; lower-case brand rule; no logo | REG-02 |
 | R29 | Findings read as criticism of individual events or volunteers | 3 | 3 | 9 | Project owner | Framing at system level; no event league table; limitations stated | QP-13 |
 
+## v3 programme (11 December 2026)
+
+Added when the backbone moved to archived event-history pages and the paper was
+rebuilt on real data only.
+
+| ID | Risk | L | I | Score | Owner | Control | Procedure |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| R30 | Cross-event matching of salted name keys re-identifies a repeat winner | 2 | 5 | 10 | Project owner | Aggregate release only; collision rate reported as an upper bound; k≥10; no person record published | QP-09, QP-13 |
+| R31 | A published route is read as redistribution of a Google My Maps file | 2 | 4 | 8 | Project owner | Only the derived 10 m-resampled line and its metrics are published; raw KML never committed or exported | QP-13 |
+| R32 | OSM-derived course geometry triggers ODbL share-alike in the released atlas | 3 | 4 | 12 | Project owner | Licence position recorded per course source; OSM-derived lines flagged in the release note; legal read before publication | REG-02, QP-13 |
+| R33 | Archive refusals bias the panel towards events whose captures succeed | 4 | 3 | 12 | Project owner | Retry pass; failure counts in the coverage funnel; no imputation; no representativeness claim | QP-10, QP-13 |
+| R34 | One bad history capture poisons an event's whole series | 3 | 4 | 12 | Project owner | Event-number continuity check; cross-check against the event statistics block; older captures merged | QP-10 |
+| R35 | ERA5 grid resolution misstates weather at coastal or urban courses | 3 | 3 | 9 | Project owner | Station validation at 50 events; bias and correlation reported; stated as a limitation | QP-10 |
+| R36 | Events with no capture read as missing attendance | 4 | 4 | 16 | Project owner | Coverage reported per country; captured-subset sensitivity; "unknown" never coded as zero | QP-10, QP-13 |
+| R37 | The interactive simulator reads as a prediction of real attendance | 3 | 4 | 12 | Project owner | 80% intervals; extrapolation greyed and labelled; exploratory label on every view | QP-13 |
+| R38 | Draft front-page numbers published before the panel is complete | 2 | 4 | 8 | Project owner | v3 draft stays on a non-linked route; no release until the audit passes | QP-13 |
+
 ## Opportunities
 
 | ID | Opportunity | Owner | Decision |
@@ -75,3 +92,4 @@ numbering in `docs/plan.md` §10 so a reader can follow them across documents.
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
 | 1.0 | 2026-12-07 | Project owner | Initial register |
+| 1.1 | 2026-12-11 | Project owner | Added R30–R38 for the v3 brief: cross-event linkage, derived geometry, ODbL, archive refusal bias, capture quality, ERA5 resolution, missing events, simulator over-claim, premature release |

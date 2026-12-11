@@ -559,6 +559,36 @@ Answer each point in referee_response.md, with where in the paper it is addresse
 8. Practical meaning: express effects in units people understand ("+10 °C above norm costs the winner X s and the field Y finishers").
 9. Reproducibility: code repository, a Zenodo DOI for the data, and one command to rebuild.
 
+## 6b. QMS and audit loop
+
+This section was added on 11 December 2026 by the author, with the module
+`docs/qms-audit-loop.md`. The project already runs a controlled QMS at `qms/`
+(quality manual, 18 procedures, registers, records, gate `tools/qa-qms.mjs`).
+The module scales that system to this brief and adds what it did not have:
+
+- a requirements register derived from every rule, acceptance check, privacy
+  rule, style rule and deliverable in this brief
+  (`qms/requirements-v3.csv`, ids `DAT-`, `SRC-`, `PRV-`, `ANA-`, `FIG-`,
+  `TXT-`, `WEB-`, `REP-`);
+- traceability from every published number, figure, table and download to its
+  `results.json` key, script and commit (`qms/traceability.csv`);
+- automated checks in `qms/checks/` (numbers, traceability, privacy, licences);
+- an independent audit of the entire site and dataset at the end of every
+  phase and before every release (`qms/records/audits/`);
+- NCR and CAPA with a QMS change where the root cause is a process gap
+  (`qms/records/ncr/`, `qms/registers/REG-14-capa-log.csv`);
+- re-audit until no major is open and at most 5 minors remain, then carry on
+  with the next phase.
+
+Quality objectives: 100% of text numbers trace to `results.json`; 100% of
+figures and tables have a traceability row with n and level; sampled data
+accuracy at least 99%; no identifiers and no cell below k = 10 in any release;
+every source licensed and attributed; one command rebuilds data, results and
+site; zero open majors before a release.
+
+The QMS and this brief are controlled documents. A change to either follows
+change control (QP-01) and is recorded in `CHANGES.md`.
+
 ## 7. Things to stop doing
 
 - Don't add a figure because a variable exists. Every figure answers an RQ or documents coverage.

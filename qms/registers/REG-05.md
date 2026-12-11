@@ -1,7 +1,7 @@
 ---
 id: REG-05
 title: Document register
-version: 1.0
+version: 1.1
 status: approved
 owner: Project owner
 approver: Project owner
@@ -47,6 +47,9 @@ two directions.
 | QP-16 | Management review | 1.0 | Project owner | 2027-12-07 |
 | QP-17 | Continual improvement | 1.0 | Project owner | 2027-12-07 |
 | QP-18 | Records retention, destruction and incident response | 1.0 | Project owner | 2027-12-07 |
+| QP-19 | Variable audit | 1.0 | Project owner | 2027-12-11 |
+| QP-20 | Figures and tables | 1.0 | Project owner | 2027-12-11 |
+| QP-21 | Writing and numbers | 1.0 | Project owner | 2027-12-11 |
 
 ## Level 3 — work instructions
 
@@ -132,6 +135,7 @@ two directions.
 | D-008 | 2025 national archive census and clean-slate publication | `qms/records/decisions/D-008.md` |
 | D-009 | Expanded 2025 archive programme, secondary analyses and tiered open data | `qms/records/decisions/D-009.md` |
 | AUD-2026-01 | Internal audit 1/2026 | `qms/records/audits/AUD-2026-01.md` |
+| AUD-2026-02 | Phase 1 audit plan (v3 brief) | `qms/records/audits/AUD-2026-02.md` |
 | NCR-001 | Individual-record guard inspected only five items | `qms/records/ncr/NCR-001.md` |
 | NCR-002 | Provenance chain not implemented | `qms/records/ncr/NCR-002.md` |
 | CAPA-001 | Recursive allowlist guard | `qms/records/ncr/CAPA-001.md` |
@@ -147,3 +151,4 @@ two directions.
 | Version | Date | Author | Change |
 |---|---|---|---|
 | 1.0 | 2026-12-07 | Project owner | Register created with 2 manual documents, 18 procedures, 18 work instructions, 12 registers, 25 forms |
+| 1.1 | 2026-12-11 | Project owner | Added QP-19 to QP-21 for the v3 brief (variable audit; figures and tables; writing and numbers) and the AUD-2026-02 plan |

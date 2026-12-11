@@ -87,10 +87,32 @@ Updated: 11 December 2026.
 - [ ] `research_board_request.md`
 - [ ] `CHANGES.md`
 
+### Quality system (v3)
+
+- Requirements register: `qms/requirements-v3.csv`, 96 rows (`DAT-`, `SRC-`,
+  `PRV-`, `ANA-`, `FIG-`, `TXT-`, `WEB-`, `REP-`), derived from every rule and
+  acceptance check in the brief.
+- New procedures: QP-19 variable audit, QP-20 figures and tables, QP-21 writing
+  and numbers. Registered in REG-05.
+- Risk register REG-01 v1.1 adds R30–R38: cross-event linkage, derived geometry,
+  ODbL, archive refusal bias, capture quality, ERA5 resolution, missing events,
+  simulator over-claim, premature release.
+- Checks: `qms/checks/` (licences, privacy, numbers, traceability). The numbers
+  and traceability checks skip until `results.json` and `figures/manifest.csv`
+  exist.
+- Registries: `qms/traceability.csv` and `qms/capa-log.csv` (headers only; rows
+  are added by the build, never by hand).
+- Audit: **AUD-2026-02 planned, not run** (`qms/records/audits/AUD-2026-02.md`).
+  It runs at the end of Phase 1 as a separate session. Open majors: 0. Open
+  minors: 0.
+
 ## Last acceptance check
 
 None yet. Phase 1 is open.
 
 ## Next action
 
-Write the course geometry crawler (Phase 1c): course page → Google My Maps id → KML, plus Overpass search for parkrun routes. Run it in the background while the history crawl finishes.
+1. When the history crawl ends: write `history.parquet`, run the event-number
+   continuity check, then restart the course crawler.
+2. At the end of Phase 1, run the AUD-2026-02 audit in a separate session and
+   close every major before Phase 2.
