@@ -38,3 +38,6 @@ data/demography/raw/
 
 # Overpass/OSM map responses are reproducible and large; the index carries the values.
 data/places/raw/batch-0*.json
+
+data/history/cache/
+data/history/.salt
