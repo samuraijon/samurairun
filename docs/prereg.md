@@ -1,4 +1,4 @@
-# Pre-registration: parkrun census paper v2
+# Pre-registration: parkrun census paper v3
 
 Written 11 December 2026, before the history analysis ran. Direction, estimand and test for every question. Any change after this date is recorded in CHANGES.md and reported as a change, not folded in.
 
@@ -32,11 +32,28 @@ Written 11 December 2026, before the history analysis ran. Direction, estimand a
 
 ## Exploratory
 
-RQ12. Which place characteristics (census, health, income, safety, green space, transport, climate, altitude, course) best predict attendance, composition and speed? Spatially blocked cross-validation, gradient boosting with SHAP, variable clusters at |rho| 0.7, bootstrap stability. Labels every result hypothesis-generating. Two pre-stated checks: area inactivity and obesity against finishers per 1,000 residents, and altitude against winning time.
+RQ12. Which place characteristics (census, health, income, safety, green space, transport, climate, altitude, course) best predict attendance, composition and speed? Spatially blocked cross-validation, gradient boosting with SHAP, variable clusters at |rho| 0.7, bootstrap stability. Labels every result hypothesis-generating.
+
+Named checks, reported whatever the result:
+
+| # | Check |
+|---|---|
+| a | Area physical inactivity and obesity (S22) against finishers per 1,000 residents |
+| b | Altitude (S28) against winning time |
+| c | Cafe distance and open-by-finish-time (S37) against finishers, returning-runner share and volunteers |
+| d | Playground nearby against share under 11 |
+| e | University nearby against first-timer share and a summer dip |
+| f | Transit departures before the start against finishers per capita in low car-ownership areas |
+| g | Beach or sand courses against heat sensitivity |
+| h | Crime rate against female share |
 
 ## Rules fixed in advance
 
-- Course band: drawn length times laps between 4.5 and 5.5 km; start within 300 m of the event point; resample to 10 m before any measure.
+- Course band: drawn length times laps between 4.5 and 5.5 km; start within 300 m of the event point; no gap above 50 m after resampling; resample to 10 m before any measure.
+- Course cross-validation: Google My Maps route against OSM route. Agree if Hausdorff distance is at most 30 m and length differs by at most 3%. Report courses from Google only, OSM only, and both.
+- Multiplicity: Benjamini-Hochberg within each family of questions. Effect sizes with 95% cluster-bootstrap intervals by event. Never a p-value alone.
+- Validation agreement: TOST with margins fixed in advance, plus or minus 30 s for average finish time and plus or minus 5% for average finishers, and Bland-Altman limits of agreement.
+- COVID cohorts: pre-COVID, launched during suspension, launched after restart. Run every analysis on all events, then within each cohort, and with baselines of at least 1, 13 and 26 pre-COVID Saturdays. Report all versions side by side.
 - Corners: heading change above 45 degrees within 30 m after a 3-point smooth; sensitivity at 30 and 60 degrees.
 - k >= 10 for every published cell.
 - Age grade is never an explanatory variable.
