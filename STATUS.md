@@ -14,25 +14,39 @@ Updated: 12 December 2026.
   open-data analysis" (20 words). Café: the event page names the official café; Google
   Places locates it when a key is supplied.
 
-- Phase 1a: history crawl **finished** at 00:00 on 12 December. All 2,430 events are
-  cached; 309 parsed at that point. The retry pass is running now on the 1,110 failed or
-  empty events (`data/history/crawl-retry.log`, one request a second). The first retry
-  process stopped at 639 of 1,110 when the session paused; a second pass covers the rest
-  (`data/history/crawl-retry-2.log`). Snapshot at 00:45 was 418 events; the latest
-  snapshot is **495 events parsed, 81,642 run rows, 80,487 Saturdays**. Coverage report:
-  `docs/history-coverage.md`, from `pipeline/src/history_coverage.py`; regenerate it with
-  `PYTHONPATH=pipeline python3 -m src.history_coverage` as the pass moves.
-  - The panel is mostly pre-COVID, and the share grows with the retry pass: at 12:57,
-    444 of 495 events end before 2020, 47 reach a Saturday on or after the 24 July 2021
-    restart, and 41 reach 2022.
-  - Countries at 12:57: UK 265, Australia 109, Ireland 49, South Africa 38, New Zealand
-    17, Denmark 6, United States 4, Germany 3, Japan 1, Netherlands 1; Poland, Canada,
-    Sweden, Norway, Austria, Singapore, Lithuania and Malaysia 0.
-  - Mean field 146.6 finishers per event (median 120.0). A recent measured field exists
-    for only 398 frame events; there the mean is 218.0. On the 114 events in both sets the
+- Phase 1a: history crawl **finished**. All 2,430 events are cached. The retry pass
+  ended at 15:00 on 12 December: **583 events parsed**, 1,683 `no capture`,
+  106 `cdx failed`, 58 `no rows`. That is 94,896 run rows and 93,573 Saturdays in
+  `docs/history-coverage.md`: 24.0% of the frame, up from 309 events (12.7%) at the first
+  pass. The first retry process had stopped at 639 of 1,110 when the session paused; the
+  second pass (`data/history/crawl-retry-2.log`) covered the rest.
+  - Phase 1a provenance is **not complete**: 29,025 of 94,896 rows carry a content hash.
+    Run `PYTHONPATH=pipeline python3 -m src.history --backfill-provenance` (one crawler,
+    one request a second) to finish it; nothing else may crawl the archive at the same time.
+  - Memento and Common Crawl search, 12 December: 300 events asked of the public MemGator,
+    60 of Common Crawl. 54 events have mementos, all UK Web Archive; 80 captures from 2020
+    or later were replayed and **all 80 answered HTTP 451**, so 0 rows were added. Common
+    Crawl held no history page. Report: `docs/history-extra-sources.md`.
+  - Phase 1b sweep running as a **seeded sample of 300 of 2,430 events** (seed 12), captures
+    from 2020 on: 1,771 distinct full-results addresses found, 304 pages parsed across 178
+    events. By country and year: `docs/results-coverage.md`, from
+    `pipeline/src/results_coverage.py`. A whole-frame sweep is the next step; it is about
+    40 minutes of CDX queries plus replays.
+  - The panel is mostly pre-COVID: 523 of 583 events end before 2020, 55 reach a Saturday
+    on or after the 24 July 2021 restart, and 49 reach 2022. This is why the paper scope is
+    now 2004-2019 with a descriptive post-2021 section (`docs/scope.md`).
+  - Countries: UK 313, Australia 125, Ireland 56, South Africa 46, New Zealand 23,
+    Denmark 7, United States 5, Germany 3, Netherlands 2, Japan 1, Italy 1, Finland 1; the
+    rest 0. The exact table is in `docs/history-coverage.md`.
+  - Mean field 147.9 finishers per event (median 120.0). A recent measured field exists
+    for only 398 frame events; there the mean is 218.0. On the 140 events in both sets the
     history mean is 0.59 times the recent mean, so the pages describe an older, smaller
     parkrun. No field size exists for the other events, so no like-for-like size
     comparison over all 2,430 is possible.
+  - Launches in the parsed panel peak in the 2010s, inside the 2004-2019 window: the five
+    busiest years are 2013 and 2014 (119 events each), 2015 (88), 2012 (65) and 2016 (49),
+    440 in all. The 2011-2015 band holds 436. That keeps RQ8's treatment dates inside the
+    panel.
   - Re-run the report when the retry pass ends: `PYTHONPATH=pipeline python3 -m
     src.history_coverage`.
   - The archive holds no event history page for most events. Checked by hand: Wimbledon
@@ -108,6 +122,9 @@ Updated: 12 December 2026.
       not treated as errors.
 - [ ] 1a finishers per country-year vs published totals (S19)
 - [ ] 1b full results, every capture, two parsers, `results_weeks.parquet`
+      Sample sweep done: 300 of 2,430 events, 304 pages parsed from 1,771 found addresses,
+      by country and year in `docs/results-coverage.md`. The whole-frame sweep, the second
+      parser and the parquet release are open.
 - [ ] 1c course geometry from Google My Maps and OSM, validation, `courses.parquet`
 - [ ] 1d ERA5 and light for every event-date
 - [ ] 1e place and network joins
@@ -256,13 +273,16 @@ Phase 1 is still open.
 
 ## Next action
 
-1. When the history crawl ends: run `--backfill-provenance` to hash the captures used
-   for the parsed events, then write `history.parquet` and run the event-number
-   continuity check. The code for the six fields is already in place.
-2. Rebuild the frame from archived `events.json` copies and country events pages;
+1. Run `PYTHONPATH=pipeline python3 -m src.history --backfill-provenance` alone, one
+   crawler, until the remaining 65,871 rows carry a hash. Then re-run
+   `src.history_table` and `src.history_coverage`.
+2. Run the whole-frame Phase 1b sweep
+   (`PYTHONPATH=pipeline python3 -m src.results_coverage`), about 40 minutes of CDX
+   queries plus replays, then write `results_weeks.parquet`.
+3. Rebuild the frame from archived `events.json` copies and country events pages;
    crawl the closed and suspended events with the same pipeline.
-3. Build the IMS files, then run the IMS gap audit.
-4. Write `phase1_report.md`, then run AUD-2026-02 in a separate session and close
+4. Build the IMS files, then run the IMS gap audit.
+5. Write `phase1_report.md`, then run AUD-2026-02 in a separate session and close
    every major before Phase 2.
-5. Author: sign-off on the design sheet (`#/style`); decisions on the Google Places
-   key (S37), on photos (Y) and on the title.
+6. Author: sign-off on the design sheet (`#/style`); decisions on the Google Places
+   key (S37), on photos (Y) and on the title once coverage is final.

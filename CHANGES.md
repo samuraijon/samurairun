@@ -4,6 +4,45 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 ## 12 December 2026
 
+### Scope: 2004-2019, with a descriptive post-2021 section
+
+- Decided after the coverage report and before any model ran. Written in `docs/scope.md`
+  and in `docs/prereg.md` under "Scope".
+- Reason: the history pages are right-censored. 523 of 583 parsed events end before 2020 and
+  55 reach the 24 July 2021 restart, so a 2021+ test would use a small, self-selected set.
+- Launches peak in the 2010s inside the panel (2013 and 2014 at 119 events each, 2015 at 88),
+  so RQ8 keeps its treatment dates.
+- Effect: RQ9 becomes descriptive only, RQ11 ends at 2019. The title is unchanged until
+  coverage is final.
+
+### RQ8 in the support table, and RQ2 renamed
+
+- The "what each part supports" table in `docs/history-coverage.md` now has a row for launch
+  dates and the RQ8 new-neighbour effect, and the launch section names the busiest years.
+- RQ2 is renamed to "Which Saturdays are unrecorded, and does weather explain them?" and is
+  tested against weather extremes. A Saturday with no row is called unrecorded, never a
+  cancellation, because the archived page gives no reason.
+
+### Memento and Common Crawl search
+
+- New `pipeline/src/history_extra.py`. It asks the public MemGator aggregator and the Common
+  Crawl index for the event history page, replays every memento from 2020 on, and writes
+  `data/history/extra-memento.json` and `data/history/extra-cc.json`.
+- 300 events asked of MemGator: 54 have mementos, all UK Web Archive; 80 captures from 2020
+  or later, and every replay answered HTTP 451. Common Crawl: 60 events, 3 collections, no
+  capture. 0 rows added. Report: `docs/history-extra-sources.md`.
+- archive.today was probed and answers with a CAPTCHA page; recorded as blocked, not empty.
+
+### Phase 1b: full-results coverage
+
+- New `pipeline/src/results_coverage.py`. One CDX query per event from 2020 on, then the
+  newest capture of each full-results address is replayed and parsed. A page counts as
+  parsed only when the table parser returns rows and the `Results-table-row` marker count is
+  at least as large.
+- Seeded sample of 300 of 2,430 events (seed 12): 1,771 distinct addresses found, 304 pages
+  parsed across 178 events. Tables by country and year in `docs/results-coverage.md`.
+- The whole-frame sweep, the second parser and `results_weeks.parquet` remain open.
+
 ### Provenance fields in the history parser
 
 - `pipeline/src/history.py` now writes the six v7 5d fields on every parsed row:

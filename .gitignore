@@ -42,4 +42,5 @@ data/demography/raw/
 data/places/raw/batch-0*.json
 
 data/history/cache/
+data/results/cache/
 data/history/.salt

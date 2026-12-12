@@ -1,98 +1,98 @@
 {
- "generated": "2026-12-12T12:57:32",
+ "generated": "2026-12-12T15:54:30",
  "frame_events": 2430,
- "parsed_events": 495,
- "rows": 81642,
- "saturdays": 80487,
- "first_number_one": 495,
- "rows_with_volunteers": 80562,
- "rows_with_both_winners": 81597,
+ "parsed_events": 583,
+ "rows": 94896,
+ "saturdays": 93573,
+ "first_number_one": 583,
+ "rows_with_volunteers": 93673,
+ "rows_with_both_winners": 94824,
  "country": [
   {
    "country": "United Kingdom",
-   "parsed": 265,
+   "parsed": 313,
    "frame": 904,
-   "share_parsed": 0.5354,
+   "share_parsed": 0.5369,
    "share_frame": 0.372,
-   "coverage": 0.2931
+   "coverage": 0.3462
   },
   {
    "country": "Australia",
-   "parsed": 109,
+   "parsed": 125,
    "frame": 549,
-   "share_parsed": 0.2202,
+   "share_parsed": 0.2144,
    "share_frame": 0.2259,
-   "coverage": 0.1985
+   "coverage": 0.2277
   },
   {
    "country": "Ireland",
-   "parsed": 49,
+   "parsed": 56,
    "frame": 116,
-   "share_parsed": 0.099,
+   "share_parsed": 0.0961,
    "share_frame": 0.0477,
-   "coverage": 0.4224
+   "coverage": 0.4828
   },
   {
    "country": "South Africa",
-   "parsed": 38,
+   "parsed": 46,
    "frame": 235,
-   "share_parsed": 0.0768,
+   "share_parsed": 0.0789,
    "share_frame": 0.0967,
-   "coverage": 0.1617
+   "coverage": 0.1957
   },
   {
    "country": "New Zealand",
-   "parsed": 17,
+   "parsed": 23,
    "frame": 81,
-   "share_parsed": 0.0343,
+   "share_parsed": 0.0395,
    "share_frame": 0.0333,
-   "coverage": 0.2099
+   "coverage": 0.284
   },
   {
    "country": "Denmark",
-   "parsed": 6,
+   "parsed": 7,
    "frame": 14,
-   "share_parsed": 0.0121,
+   "share_parsed": 0.012,
    "share_frame": 0.0058,
-   "coverage": 0.4286
+   "coverage": 0.5
   },
   {
    "country": "United States",
-   "parsed": 4,
+   "parsed": 5,
    "frame": 104,
-   "share_parsed": 0.0081,
+   "share_parsed": 0.0086,
    "share_frame": 0.0428,
-   "coverage": 0.0385
+   "coverage": 0.0481
   },
   {
    "country": "Germany",
    "parsed": 3,
    "frame": 84,
-   "share_parsed": 0.0061,
+   "share_parsed": 0.0051,
    "share_frame": 0.0346,
    "coverage": 0.0357
+  },
+  {
+   "country": "Netherlands",
+   "parsed": 2,
+   "frame": 32,
+   "share_parsed": 0.0034,
+   "share_frame": 0.0132,
+   "coverage": 0.0625
   },
   {
    "country": "Japan",
    "parsed": 1,
    "frame": 55,
-   "share_parsed": 0.002,
+   "share_parsed": 0.0017,
    "share_frame": 0.0226,
    "coverage": 0.0182
-  },
-  {
-   "country": "Netherlands",
-   "parsed": 1,
-   "frame": 32,
-   "share_parsed": 0.002,
-   "share_frame": 0.0132,
-   "coverage": 0.0312
   },
   {
    "country": "Italy",
    "parsed": 1,
    "frame": 17,
-   "share_parsed": 0.002,
+   "share_parsed": 0.0017,
    "share_frame": 0.007,
    "coverage": 0.0588
   },
@@ -100,7 +100,7 @@
    "country": "Finland",
    "parsed": 1,
    "frame": 10,
-   "share_parsed": 0.002,
+   "share_parsed": 0.0017,
    "share_frame": 0.0041,
    "coverage": 0.1
   },
@@ -172,21 +172,21 @@
  "launch": {
   "by_year": {
    "2004": 1,
-   "2007": 4,
-   "2008": 4,
-   "2009": 9,
-   "2010": 18,
-   "2011": 37,
-   "2012": 54,
-   "2013": 105,
-   "2014": 96,
-   "2015": 79,
-   "2016": 40,
-   "2017": 24,
-   "2018": 13,
+   "2007": 5,
+   "2008": 5,
+   "2009": 10,
+   "2010": 19,
+   "2011": 45,
+   "2012": 65,
+   "2013": 119,
+   "2014": 119,
+   "2015": 88,
+   "2016": 49,
+   "2017": 28,
+   "2018": 16,
    "2019": 4,
-   "2020": 3,
-   "2021": 2,
+   "2020": 4,
+   "2021": 4,
    "2022": 1,
    "2023": 1
   },
@@ -195,21 +195,21 @@
  },
  "first_saturday": {
   "2004": 1,
-  "2007": 4,
-  "2008": 4,
-  "2009": 9,
-  "2010": 18,
-  "2011": 37,
-  "2012": 54,
-  "2013": 105,
-  "2014": 96,
-  "2015": 79,
-  "2016": 40,
-  "2017": 24,
-  "2018": 13,
+  "2007": 5,
+  "2008": 5,
+  "2009": 10,
+  "2010": 19,
+  "2011": 45,
+  "2012": 65,
+  "2013": 119,
+  "2014": 119,
+  "2015": 88,
+  "2016": 49,
+  "2017": 28,
+  "2018": 16,
   "2019": 4,
-  "2020": 3,
-  "2021": 2,
+  "2020": 4,
+  "2021": 4,
   "2022": 1,
   "2023": 1
  },
@@ -217,42 +217,42 @@
   "by_year": {
    "2012": 1,
    "2013": 1,
-   "2015": 97,
-   "2016": 167,
-   "2017": 104,
-   "2018": 73,
-   "2019": 1,
-   "2021": 10,
-   "2022": 22,
-   "2023": 14,
+   "2015": 115,
+   "2016": 201,
+   "2017": 124,
+   "2018": 79,
+   "2019": 2,
+   "2021": 11,
+   "2022": 26,
+   "2023": 18,
    "2024": 5
   },
   "bands": {
-   "before 2020": 444,
-   "2020 to 24 July 2021 (suspension)": 4,
+   "before 2020": 523,
+   "2020 to 24 July 2021 (suspension)": 5,
    "24 July 2021 to 2021": 6,
-   "2022 to 2023": 36,
+   "2022 to 2023": 44,
    "2024 or later": 5
   },
-  "past_restart": 47,
-  "past_2022": 41,
-  "before_2020": 444
+  "past_restart": 55,
+  "past_2022": 49,
+  "before_2020": 523
  },
  "field": {
-  "rows_with_finishers": 81639,
-  "mean_row": 171.9,
-  "median_row": 129,
-  "events": 495,
-  "mean_event": 146.6,
+  "rows_with_finishers": 94893,
+  "mean_row": 173.0,
+  "median_row": 131,
+  "events": 583,
+  "mean_event": 147.9,
   "median_event": 120.0,
-  "p10": 48.4,
-  "p90": 278.6,
+  "p10": 47.6,
+  "p90": 282.2,
   "bands": {
-   "under 50": 54,
-   "50 to 99": 139,
-   "100 to 199": 201,
-   "200 to 399": 84,
-   "400 or more": 17
+   "under 50": 65,
+   "50 to 99": 158,
+   "100 to 199": 236,
+   "200 to 399": 102,
+   "400 or more": 22
   }
  },
  "comparison": {
@@ -261,7 +261,7 @@
   "mean_event": 218.0,
   "median_event": 179.0,
   "weeks": 464,
-  "overlap": 114,
+  "overlap": 140,
   "median_ratio": 0.59
  },
  "note": "An event with no archived history page is missing, not zero. Field size is mean finishers per run."

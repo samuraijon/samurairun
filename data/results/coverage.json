@@ -1,0 +1,592 @@
+{
+ "generated": "2026-12-12T15:53:28Z",
+ "from": "2020",
+ "mode": "seeded random sample",
+ "sample": 300,
+ "seed": 12,
+ "events_swept": 303,
+ "frame_events": 2430,
+ "events_with_capture": 202,
+ "events_with_parsed": 178,
+ "addresses_found": 1771,
+ "pages_parsed": 304,
+ "years": [
+  2012,
+  2016,
+  2018,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "countries": [
+  {
+   "country": "United Kingdom",
+   "found": 875,
+   "parsed": 146,
+   "by_year": {
+    "2016": {
+     "found": 0,
+     "parsed": 3,
+     "events": 3,
+     "median_finishers": 245
+    },
+    "2020": {
+     "found": 171,
+     "parsed": 32,
+     "events": 32,
+     "median_finishers": 204.5
+    },
+    "2021": {
+     "found": 191,
+     "parsed": 13,
+     "events": 13,
+     "median_finishers": 157
+    },
+    "2022": {
+     "found": 31,
+     "parsed": 6,
+     "events": 6,
+     "median_finishers": 191.5
+    },
+    "2023": {
+     "found": 18,
+     "parsed": 6,
+     "events": 4,
+     "median_finishers": 318.5
+    },
+    "2024": {
+     "found": 14,
+     "parsed": 13,
+     "events": 11,
+     "median_finishers": 202
+    },
+    "2025": {
+     "found": 234,
+     "parsed": 38,
+     "events": 29,
+     "median_finishers": 276.0
+    },
+    "2026": {
+     "found": 216,
+     "parsed": 35,
+     "events": 35,
+     "median_finishers": 248
+    }
+   }
+  },
+  {
+   "country": "Australia",
+   "found": 341,
+   "parsed": 80,
+   "by_year": {
+    "2012": {
+     "found": 0,
+     "parsed": 2,
+     "events": 1,
+     "median_finishers": 36.0
+    },
+    "2020": {
+     "found": 35,
+     "parsed": 7,
+     "events": 7,
+     "median_finishers": 178
+    },
+    "2021": {
+     "found": 171,
+     "parsed": 32,
+     "events": 31,
+     "median_finishers": 85.0
+    },
+    "2022": {
+     "found": 32,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 196
+    },
+    "2023": {
+     "found": 0,
+     "parsed": 5,
+     "events": 5,
+     "median_finishers": 119
+    },
+    "2024": {
+     "found": 43,
+     "parsed": 5,
+     "events": 5,
+     "median_finishers": 243
+    },
+    "2025": {
+     "found": 23,
+     "parsed": 16,
+     "events": 15,
+     "median_finishers": 211.5
+    },
+    "2026": {
+     "found": 37,
+     "parsed": 12,
+     "events": 12,
+     "median_finishers": 290.5
+    }
+   }
+  },
+  {
+   "country": "Ireland",
+   "found": 83,
+   "parsed": 12,
+   "by_year": {
+    "2016": {
+     "found": 0,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 133
+    },
+    "2018": {
+     "found": 0,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 218
+    },
+    "2020": {
+     "found": 7,
+     "parsed": 4,
+     "events": 4,
+     "median_finishers": 91.5
+    },
+    "2021": {
+     "found": 9,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 29
+    },
+    "2022": {
+     "found": 3,
+     "parsed": 3,
+     "events": 2,
+     "median_finishers": 36
+    },
+    "2023": {
+     "found": 64,
+     "parsed": 2,
+     "events": 2,
+     "median_finishers": 143.0
+    }
+   }
+  },
+  {
+   "country": "South Africa",
+   "found": 47,
+   "parsed": 12,
+   "by_year": {
+    "2020": {
+     "found": 15,
+     "parsed": 4,
+     "events": 4,
+     "median_finishers": 103.0
+    },
+    "2021": {
+     "found": 25,
+     "parsed": 2,
+     "events": 2,
+     "median_finishers": 88.0
+    },
+    "2025": {
+     "found": 1,
+     "parsed": 3,
+     "events": 2,
+     "median_finishers": 656
+    },
+    "2026": {
+     "found": 6,
+     "parsed": 3,
+     "events": 3,
+     "median_finishers": 240
+    }
+   }
+  },
+  {
+   "country": "Poland",
+   "found": 64,
+   "parsed": 9,
+   "by_year": {
+    "2020": {
+     "found": 49,
+     "parsed": 3,
+     "events": 3,
+     "median_finishers": 51
+    },
+    "2021": {
+     "found": 9,
+     "parsed": 2,
+     "events": 2,
+     "median_finishers": 46.0
+    },
+    "2022": {
+     "found": 1,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2023": {
+     "found": 1,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2025": {
+     "found": 4,
+     "parsed": 4,
+     "events": 4,
+     "median_finishers": 71.0
+    }
+   }
+  },
+  {
+   "country": "Sweden",
+   "found": 23,
+   "parsed": 8,
+   "by_year": {
+    "2020": {
+     "found": 2,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2021": {
+     "found": 14,
+     "parsed": 3,
+     "events": 3,
+     "median_finishers": 28
+    },
+    "2022": {
+     "found": 3,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 28
+    },
+    "2024": {
+     "found": 0,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 60
+    },
+    "2025": {
+     "found": 4,
+     "parsed": 3,
+     "events": 3,
+     "median_finishers": 59
+    }
+   }
+  },
+  {
+   "country": "Germany",
+   "found": 35,
+   "parsed": 7,
+   "by_year": {
+    "2023": {
+     "found": 28,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 35
+    },
+    "2024": {
+     "found": 2,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 47
+    },
+    "2025": {
+     "found": 4,
+     "parsed": 4,
+     "events": 3,
+     "median_finishers": 65.5
+    },
+    "2026": {
+     "found": 1,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 61
+    }
+   }
+  },
+  {
+   "country": "New Zealand",
+   "found": 36,
+   "parsed": 6,
+   "by_year": {
+    "2020": {
+     "found": 5,
+     "parsed": 3,
+     "events": 1,
+     "median_finishers": 132
+    },
+    "2021": {
+     "found": 25,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 92
+    },
+    "2023": {
+     "found": 4,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2025": {
+     "found": 1,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 147
+    },
+    "2026": {
+     "found": 1,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 198
+    }
+   }
+  },
+  {
+   "country": "Canada",
+   "found": 30,
+   "parsed": 5,
+   "by_year": {
+    "2020": {
+     "found": 5,
+     "parsed": 3,
+     "events": 3,
+     "median_finishers": 36
+    },
+    "2021": {
+     "found": 13,
+     "parsed": 2,
+     "events": 1,
+     "median_finishers": 14.0
+    },
+    "2024": {
+     "found": 2,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2025": {
+     "found": 3,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2026": {
+     "found": 7,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    }
+   }
+  },
+  {
+   "country": "Italy",
+   "found": 22,
+   "parsed": 5,
+   "by_year": {
+    "2020": {
+     "found": 1,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 34
+    },
+    "2021": {
+     "found": 14,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 23
+    },
+    "2023": {
+     "found": 2,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2025": {
+     "found": 4,
+     "parsed": 2,
+     "events": 1,
+     "median_finishers": 209.0
+    },
+    "2026": {
+     "found": 1,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 164
+    }
+   }
+  },
+  {
+   "country": "United States",
+   "found": 196,
+   "parsed": 4,
+   "by_year": {
+    "2021": {
+     "found": 0,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 1
+    },
+    "2022": {
+     "found": 14,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 6
+    },
+    "2023": {
+     "found": 12,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 16
+    },
+    "2025": {
+     "found": 112,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 48
+    },
+    "2026": {
+     "found": 58,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    }
+   }
+  },
+  {
+   "country": "Japan",
+   "found": 4,
+   "parsed": 4,
+   "by_year": {
+    "2021": {
+     "found": 1,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 21
+    },
+    "2025": {
+     "found": 2,
+     "parsed": 2,
+     "events": 1,
+     "median_finishers": 32.5
+    },
+    "2026": {
+     "found": 1,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 42
+    }
+   }
+  },
+  {
+   "country": "Finland",
+   "found": 11,
+   "parsed": 3,
+   "by_year": {
+    "2020": {
+     "found": 5,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2022": {
+     "found": 0,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 47
+    },
+    "2023": {
+     "found": 0,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 66
+    },
+    "2024": {
+     "found": 2,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2025": {
+     "found": 2,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    },
+    "2026": {
+     "found": 2,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 85
+    }
+   }
+  },
+  {
+   "country": "Netherlands",
+   "found": 2,
+   "parsed": 2,
+   "by_year": {
+    "2024": {
+     "found": 0,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 43
+    },
+    "2025": {
+     "found": 2,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 21
+    }
+   }
+  },
+  {
+   "country": "Denmark",
+   "found": 1,
+   "parsed": 1,
+   "by_year": {
+    "2025": {
+     "found": 1,
+     "parsed": 1,
+     "events": 1,
+     "median_finishers": 22
+    }
+   }
+  },
+  {
+   "country": "Lithuania",
+   "found": 1,
+   "parsed": 0,
+   "by_year": {
+    "2026": {
+     "found": 1,
+     "parsed": 0,
+     "events": 0,
+     "median_finishers": null
+    }
+   }
+  }
+ ],
+ "kinds": {
+  "fixed run page": 854,
+  "other": 757,
+  "latestresults": 160
+ },
+ "verdicts": {
+  "parsed": 304,
+  "no date": 114,
+  "http 403": 3,
+  "http 404": 1,
+  "http 0": 5,
+  "unusable": 1
+ },
+ "rate_per_second": 1.0,
+ "note": "A page is parsed when the table parser returns rows and the page has at least as many table-row markers. A capture is not a parsed week."
+}

@@ -1,0 +1,1348 @@
+{
+ "generated": "2026-12-12T15:05:49Z",
+ "task": "Memento (MemGator) and Common Crawl search for event history pages, 2020 onwards in focus",
+ "cutoff": "2020-01-01",
+ "rate_per_second": 1.0,
+ "collections": [
+  "CC-MAIN-2026-47",
+  "CC-MAIN-2026-43",
+  "CC-MAIN-2026-39"
+ ],
+ "events": {
+  "aberbeeg": {
+   "slug": "aberbeeg",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "alness": {
+   "slug": "alness",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "ardsforestpark": {
+   "slug": "ardsforestpark",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "bevendeandown": {
+   "slug": "bevendeandown",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "bideford": {
+   "slug": "bideford",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "borytucholskietlen": {
+   "slug": "borytucholskietlen",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "brimbank": {
+   "slug": "brimbank",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "brokenhillracecourse": {
+   "slug": "brokenhillracecourse",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cardwell": {
+   "slug": "cardwell",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "chopwellwood": {
+   "slug": "chopwellwood",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "clarens": {
+   "slug": "clarens",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cliffecastle": {
+   "slug": "cliffecastle",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cornerbrookstreamtrail": {
+   "slug": "cornerbrookstreamtrail",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "drumchapel": {
+   "slug": "drumchapel",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "eastend": {
+   "slug": "eastend",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "elk": {
+   "slug": "elk",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "endeavour": {
+   "slug": "endeavour",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "georgelanememorial": {
+   "slug": "georgelanememorial",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "glenriver": {
+   "slug": "glenriver",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "haylodge": {
+   "slug": "haylodge",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "homestead": {
+   "slug": "homestead",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "horseshoebayreserve": {
+   "slug": "horseshoebayreserve",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "invereskprecinct": {
+   "slug": "invereskprecinct",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kalgarden": {
+   "slug": "kalgarden",
+   "country": "88",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "katherinehotsprings": {
+   "slug": "katherinehotsprings",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kettering": {
+   "slug": "kettering",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lake2laketrail": {
+   "slug": "lake2laketrail",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "leetonsportandrecreationprecinct": {
+   "slug": "leetonsportandrecreationprecinct",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "leeupoort": {
+   "slug": "leeupoort",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lodz": {
+   "slug": "lodz",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "loughhead": {
+   "slug": "loughhead",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mandeville": {
+   "slug": "mandeville",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mauerweg": {
+   "slug": "mauerweg",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mensola": {
+   "slug": "mensola",
+   "country": "44",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "motepark": {
+   "slug": "motepark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mountisa": {
+   "slug": "mountisa",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "naturlehrpfadwetzlar": {
+   "slug": "naturlehrpfadwetzlar",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "noordwyk": {
+   "slug": "noordwyk",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "okanaganrailtrail": {
+   "slug": "okanaganrailtrail",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "pabianice": {
+   "slug": "pabianice",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "phoenix": {
+   "slug": "phoenix",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "portsorell": {
+   "slug": "portsorell",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "priessnitzgrund": {
+   "slug": "priessnitzgrund",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "renton": {
+   "slug": "renton",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "robertspark": {
+   "slug": "robertspark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "romapineto": {
+   "slug": "romapineto",
+   "country": "44",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rondebult": {
+   "slug": "rondebult",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rooipointfarm": {
+   "slug": "rooipointfarm",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rothamstedpark": {
+   "slug": "rothamstedpark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sandringham": {
+   "slug": "sandringham",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "schwanenteich": {
+   "slug": "schwanenteich",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sencevalleyforestpark": {
+   "slug": "sencevalleyforestpark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tsujidokaihinkoen": {
+   "slug": "tsujidokaihinkoen",
+   "country": "46",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "upperlasvirgenescanyon": {
+   "slug": "upperlasvirgenescanyon",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "veteranspark": {
+   "slug": "veteranspark",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "vicarstown": {
+   "slug": "vicarstown",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "vicarwatercountrypark": {
+   "slug": "vicarwatercountrypark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "weipa": {
+   "slug": "weipa",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "wilsonbotanic": {
+   "slug": "wilsonbotanic",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "wyreforest": {
+   "slug": "wyreforest",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "skipped",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  }
+ },
+ "summary": {
+  "events": 60,
+  "events_with_memento": 0,
+  "events_with_2020_plus_memento": 0,
+  "memento_captures": 0,
+  "memento_captures_2020_plus": 0,
+  "captures_by_archive": {},
+  "replays": 0,
+  "replay_parsed": 0,
+  "replay_blocked": 0,
+  "commoncrawl_events_with_capture": 0,
+  "commoncrawl_parsed": 0,
+  "rows_added": 0,
+  "write_cache": false
+ }
+}

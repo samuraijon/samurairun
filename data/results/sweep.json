@@ -1,0 +1,7 @@
+{
+ "mode": "seeded random sample",
+ "sample": 300,
+ "seed": 12,
+ "per_event": 4,
+ "started": "2026-12-12T15:15:00Z"
+}

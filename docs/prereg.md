@@ -9,12 +9,26 @@ Written 11 December 2026, before the history analysis ran. Direction, estimand a
 - Between-event: different events. Course, place and composition are tested here only.
 - All effects standardised. Cluster bootstrap by event, 95% intervals. Benjamini-Hochberg within each family.
 
+## Scope
+
+Amended 12 December 2026, after the coverage report and before any model ran.
+
+- The analysis panel is **2004 to 2019**. Every tested question is answered inside that window.
+- 2021 onwards is a **descriptive section**: restart, field size against a 2019 baseline, and
+  which events the archive still covers. It carries no tested effect and no national claim.
+- Reason: the archived history pages are right-censored. Most parsed events end before 2020,
+  and only a minority reach the 24 July 2021 restart. Launch dates peak in 2011-2015, inside the
+  window, so event-age and new-neighbour designs keep their treatment dates.
+- This changes the year range of RQ9 and RQ11 only. RQ1 to RQ8, RQ10 and RQ12 keep their
+  estimands. The change is logged in CHANGES.md and is not folded into an earlier text.
+- The title is not changed until coverage is final.
+
 ## Core questions
 
 | # | Question | Hypothesis | Estimand | Test |
 |---|---|---|---|---|
 | RQ1 | Does weather keep people home? | Finishers fall when the day is colder, wetter, windier or hotter than the event's own seasonal norm | Change in log finishers per 1 SD of within-event weather | Mundlak within/between model, season spline, event and country effects |
-| RQ2 | What weather cancels parkrun? | Cancellation rises with snow, ice, high wind and extreme heat | Probability of a not-held Saturday | Logistic model with event effects, thresholds at 5% and 20% |
+| RQ2 | Which Saturdays are unrecorded, and does weather explain them? | Unrecorded Saturdays cluster in snow, ice, high wind and extreme heat | Share of unrecorded Saturdays by weather extreme | Logistic model with event effects, thresholds at 5% and 20%; a Saturday with no row is called unrecorded, never a cancellation, because the page gives no reason. Renamed 12 December 2026 from "What weather cancels parkrun?". |
 | RQ3 | Does weather change speed? | Winning and median times rise above about 12-15 C and with wind, U-shaped in temperature | Seconds per 1 SD, spline curve | Within-event model on winners and on sampled medians |
 | RQ4 | Does terrain cost time? | Slower medians and winners on hillier and twistier courses | Seconds per m/km climb and per corner/km | Between-event model, composition and field size controlled |
 | RQ5 | Do light and season matter? | New Year peak, winter trough, latitude gradient, clock-change step | Finishers by week; step at DST | Season curves by latitude band; regression discontinuity at clock change |
@@ -26,9 +40,9 @@ Written 11 December 2026, before the history analysis ran. Direction, estimand a
 | # | Question | Hypothesis | Design |
 |---|---|---|---|
 | RQ8 | Do new events cannibalise neighbours? | Attendance falls after a new event opens within 5-10 km | Staggered difference-in-differences, event study -26 to +104 weeks |
-| RQ9 | How did parkrun recover from COVID? | Slower recovery in deprived areas and later-restart countries | Recovery curve per event against 2019 baseline |
+| RQ9 | How did parkrun recover from COVID? | Described only in this paper: slower recovery in deprived areas and later-restart countries is a hypothesis for later work | Recovery curve per event against a 2019 baseline, shown as a description; the analysis panel ends in 2019 (scope, 12 December 2026), so post-2021 material is not a tested effect |
 | RQ10 | How concentrated is winning? | Few runners take most first finishes; concentration falls with field size | History winners, salted keys, collision rate reported as an upper bound |
-| RQ11 | Is parkrun getting slower? | Median and winning times drift up as participation broadens | Year effects with event fixed effects, 2004-2026 |
+| RQ11 | Is parkrun getting slower? | Median and winning times drift up as participation broadens | Year effects with event fixed effects, 2004-2019 |
 
 ## Exploratory
 

@@ -218,9 +218,14 @@ def main() -> int:
     )
     md += ["", "## Launch year", ""]
     md += table([(year, count) for year, count in summary["launch"]["by_year"].items()], ("Year", "Events"))
+    peak = sorted(summary["launch"]["by_year"].items(), key=lambda kv: -kv[1])[:5]
     md += [
         "",
         f"Earliest inaugural {summary['launch']['min']}, latest {summary['launch']['max']}.",
+        "The five busiest launch years in the panel are "
+        + ", ".join(f"{year} ({count:,})" for year, count in peak)
+        + f"; all sit inside the 2004-2019 analysis window. "
+        "That is the reason RQ8 can be tested on launches here, and why a launch after 2019 is a limit, not a treatment.",
         "",
         "## First and last Saturday covered",
         "",
@@ -271,6 +276,7 @@ def main() -> int:
         "| Part of the data | Supports | Does not support |",
         "|---|---|---|",
         "| 2004-2019 Saturdays, most events | RQ1 weather, RQ3 speed, RQ5 season and light, RQ10 winning concentration, RQ11 trend to 2019 | Any claim about the 2020s |",
+        "| Launch date of every parsed event; launches peak in the 2010s, inside the panel | RQ8 new-neighbour effect: a launch inside the panel is the treatment date for the neighbours within 5-10 km | A national opening calendar, because only parsed events have a launch date, and a launch after 2019 is outside the analysis window |",
         f"| {summary['last_saturday']['past_restart']} events past July 2021 | A description of the restart in those events | RQ9 COVID recovery by country, or any national recovery claim |",
         "| UK (largest group) | Within-country place, deprivation and neighbourhood models (RQ6, RQ12) | Cross-country comparison of place effects |",
         "| Australia, Ireland, South Africa | Country fixed effects, latitude bands, southern-hemisphere season | Country-specific place models |",
@@ -284,7 +290,7 @@ def main() -> int:
         f"- Only {parsed / len(frame):.1%} of the frame. The archive holds no history page for most events.",
         "- Right-censoring: pages end at their capture date, so recent years are thin.",
         "- Field size is smaller than the recent frame because the pages are older, not because these events are small today.",
-        "- A missing Saturday inside a page is not called a cancellation: the page gives no reason (RQ2).",
+        "- A missing Saturday inside a page is an unrecorded Saturday, not a cancellation: the page gives no reason (RQ2, tested against weather extremes).",
         "",
     ]
     OUT_MD.write_text("\n".join(md))

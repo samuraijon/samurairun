@@ -1,0 +1,8178 @@
+{
+ "generated": "2026-12-12T15:05:45Z",
+ "task": "Memento (MemGator) and Common Crawl search for event history pages, 2020 onwards in focus",
+ "cutoff": "2020-01-01",
+ "rate_per_second": 1.0,
+ "collections": [
+  "CC-MAIN-2026-47",
+  "CC-MAIN-2026-43",
+  "CC-MAIN-2026-39",
+  "CC-MAIN-2026-34"
+ ],
+ "events": {
+  "aberbeeg": {
+   "slug": "aberbeeg",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 3
+    },
+    "captures": 3,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/aberbeeg/results/eventhistory/",
+      "capture_timestamp": "2022-10-12T12:53:19Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221012125319mp_/https://www.parkrun.org.uk/aberbeeg/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:05:52Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/aberbeeg/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T04:53:15Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409045315mp_/https://www.parkrun.org.uk/aberbeeg/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:05:53Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "aeforest": {
+   "slug": "aeforest",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "albertmelbourne": {
+   "slug": "albertmelbourne",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "aldingabeach": {
+   "slug": "aldingabeach",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "alness": {
+   "slug": "alness",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 6
+    },
+    "captures": 6,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/alness/results/eventhistory/",
+      "capture_timestamp": "2022-03-04T16:29:09Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220304162909mp_/https://www.parkrun.org.uk/alness/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:06:20Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/alness/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T05:29:24Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409052924mp_/https://www.parkrun.org.uk/alness/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:06:20Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "applecross": {
+   "slug": "applecross",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "ardsforestpark": {
+   "slug": "ardsforestpark",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "aspen": {
+   "slug": "aspen",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "atlasville": {
+   "slug": "atlasville",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "auerwelsbachpark": {
+   "slug": "auerwelsbachpark",
+   "country": "4",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "auldcathiedistrict": {
+   "slug": "auldcathiedistrict",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "aurora": {
+   "slug": "aurora",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "aviemore": {
+   "slug": "aviemore",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 2
+    },
+    "captures": 2,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/aviemore/results/eventhistory/",
+      "capture_timestamp": "2022-03-04T17:36:56Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220304173656mp_/https://www.parkrun.org.uk/aviemore/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:07:01Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/aviemore/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T05:49:34Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409054934mp_/https://www.parkrun.org.uk/aviemore/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:07:03Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "avondaleforest": {
+   "slug": "avondaleforest",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "balclutha": {
+   "slug": "balclutha",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "baringa": {
+   "slug": "baringa",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "barklyeastgolfclub": {
+   "slug": "barklyeastgolfclub",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "battersea": {
+   "slug": "battersea",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "battlesteadcroft": {
+   "slug": "battlesteadcroft",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "bearcreekgreenbelt": {
+   "slug": "bearcreekgreenbelt",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "becclesquay": {
+   "slug": "becclesquay",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "beltonhouse": {
+   "slug": "beltonhouse",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 9
+    },
+    "captures": 9,
+    "captures_2020_plus": 3,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/beltonhouse/results/eventhistory/",
+      "capture_timestamp": "2022-09-30T19:18:06Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220930191806mp_/https://www.parkrun.org.uk/beltonhouse/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:07:55Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/beltonhouse/results/eventhistory/",
+      "capture_timestamp": "2021-06-24T15:35:20Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210624153520mp_/https://www.parkrun.org.uk/beltonhouse/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:07:55Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/beltonhouse/results/eventhistory/",
+      "capture_timestamp": "2020-04-08T18:08:08Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200408180808mp_/https://www.parkrun.org.uk/beltonhouse/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:07:57Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "belvedere": {
+   "slug": "belvedere",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "bevendeandown": {
+   "slug": "bevendeandown",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/bevendeandown/results/eventhistory/",
+      "capture_timestamp": "2022-03-04T20:19:13Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220304201913mp_/https://www.parkrun.org.uk/bevendeandown/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:08:08Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/bevendeandown/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T07:15:36Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409071536mp_/https://www.parkrun.org.uk/bevendeandown/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:08:09Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "bideford": {
+   "slug": "bideford",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/bideford/results/eventhistory/",
+      "capture_timestamp": "2022-03-04T20:35:57Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220304203557mp_/https://www.parkrun.org.uk/bideford/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:08:24Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "blythlinks": {
+   "slug": "blythlinks",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 2
+    },
+    "captures": 2,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/blythlinks/results/eventhistory/",
+      "capture_timestamp": "2022-03-04T21:20:54Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220304212054mp_/https://www.parkrun.org.uk/blythlinks/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:08:29Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/blythlinks/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T07:43:16Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409074316mp_/https://www.parkrun.org.uk/blythlinks/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:08:31Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "bongamereserve": {
+   "slug": "bongamereserve",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "borytucholskietlen": {
+   "slug": "borytucholskietlen",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "bowerpark": {
+   "slug": "bowerpark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/bowerpark/results/eventhistory/",
+      "capture_timestamp": "2022-03-04T22:00:33Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220304220033mp_/https://www.parkrun.org.uk/bowerpark/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:08:47Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "breakwater": {
+   "slug": "breakwater",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "breareservoir": {
+   "slug": "breareservoir",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "breedevalley": {
+   "slug": "breedevalley",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "brimbank": {
+   "slug": "brimbank",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "brockshillcountrypark": {
+   "slug": "brockshillcountrypark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "brokenhillracecourse": {
+   "slug": "brokenhillracecourse",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "brookleys": {
+   "slug": "brookleys",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "bundaberg": {
+   "slug": "bundaberg",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "buttertrail": {
+   "slug": "buttertrail",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cardwell": {
+   "slug": "cardwell",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "carlislepark": {
+   "slug": "carlislepark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/carlislepark/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T01:04:28Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305010428mp_/https://www.parkrun.org.uk/carlislepark/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:09:47Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cascadesonclydewetlands": {
+   "slug": "cascadesonclydewetlands",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "casulaparklands": {
+   "slug": "casulaparklands",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "chainoflakes": {
+   "slug": "chainoflakes",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "chermside": {
+   "slug": "chermside",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "chopwellwood": {
+   "slug": "chopwellwood",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/chopwellwood/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T02:35:35Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305023535mp_/https://www.parkrun.org.uk/chopwellwood/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:10:13Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "churchillparkway": {
+   "slug": "churchillparkway",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "clarecastle": {
+   "slug": "clarecastle",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 2
+    },
+    "captures": 2,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/clarecastle/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T02:58:03Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305025803mp_/https://www.parkrun.org.uk/clarecastle/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:10:24Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/clarecastle/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T10:50:07Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409105007mp_/https://www.parkrun.org.uk/clarecastle/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:10:25Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "clarens": {
+   "slug": "clarens",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cliffecastle": {
+   "slug": "cliffecastle",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/cliffecastle/results/eventhistory/",
+      "capture_timestamp": "2020-10-22T10:18:39Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20201022101839mp_/https://www.parkrun.org.uk/cliffecastle/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:10:36Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "collierivertrail": {
+   "slug": "collierivertrail",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "colneylane": {
+   "slug": "colneylane",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 7
+    },
+    "captures": 7,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/colneylane/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T03:53:50Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305035350mp_/https://www.parkrun.org.uk/colneylane/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:10:52Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "corkagh": {
+   "slug": "corkagh",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cornerbrookstreamtrail": {
+   "slug": "cornerbrookstreamtrail",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cornwallpark": {
+   "slug": "cornwallpark",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "crathescastle": {
+   "slug": "crathescastle",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/crathescastle/results/eventhistory/",
+      "capture_timestamp": "2022-03-01T23:39:41Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220301233941mp_/https://www.parkrun.org.uk/crathescastle/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:11:19Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "cruickshankpark": {
+   "slug": "cruickshankpark",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "dainai": {
+   "slug": "dainai",
+   "country": "54",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "damhusengen": {
+   "slug": "damhusengen",
+   "country": "23",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "danesdviraciutakas": {
+   "slug": "danesdviraciutakas",
+   "country": "54",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "darebin": {
+   "slug": "darebin",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "deeprun": {
+   "slug": "deeprun",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "dhunggaarrreserve": {
+   "slug": "dhunggaarrreserve",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "didziojidailide": {
+   "slug": "didziojidailide",
+   "country": "54",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "dixonfield": {
+   "slug": "dixonfield",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "drumblade": {
+   "slug": "drumblade",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "drumchapel": {
+   "slug": "drumchapel",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 6
+    },
+    "captures": 6,
+    "captures_2020_plus": 3,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/drumchapel/results/eventhistory/",
+      "capture_timestamp": "2022-10-08T19:08:44Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221008190844mp_/https://www.parkrun.org.uk/drumchapel/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:12:50Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/drumchapel/results/eventhistory/",
+      "capture_timestamp": "2021-06-24T21:04:19Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210624210419mp_/https://www.parkrun.org.uk/drumchapel/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:12:51Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/drumchapel/results/eventhistory/",
+      "capture_timestamp": "2020-04-08T17:38:31Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200408173831mp_/https://www.parkrun.org.uk/drumchapel/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:12:53Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "drumlanrigcastle": {
+   "slug": "drumlanrigcastle",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "drumpelliercountry": {
+   "slug": "drumpelliercountry",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 3
+    },
+    "captures": 3,
+    "captures_2020_plus": 3,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/drumpelliercountry/results/eventhistory/",
+      "capture_timestamp": "2022-10-08T14:30:49Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221008143049mp_/https://www.parkrun.org.uk/drumpelliercountry/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:13:11Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/drumpelliercountry/results/eventhistory/",
+      "capture_timestamp": "2021-09-10T14:01:17Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210910140117mp_/https://www.parkrun.org.uk/drumpelliercountry/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:13:11Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/drumpelliercountry/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T11:04:08Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409110408mp_/https://www.parkrun.org.uk/drumpelliercountry/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:13:12Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "dungarvangreenway": {
+   "slug": "dungarvangreenway",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "eastbrighton": {
+   "slug": "eastbrighton",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 2
+    },
+    "captures": 2,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/eastbrighton/results/eventhistory/",
+      "capture_timestamp": "2022-09-30T19:49:33Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220930194933mp_/https://www.parkrun.org.uk/eastbrighton/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:13:29Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/eastbrighton/results/eventhistory/",
+      "capture_timestamp": "2021-06-24T16:07:27Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210624160727mp_/https://www.parkrun.org.uk/eastbrighton/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:13:30Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "eastend": {
+   "slug": "eastend",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "eastotagohighschool": {
+   "slug": "eastotagohighschool",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "eccoripley": {
+   "slug": "eccoripley",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "eildonpondage": {
+   "slug": "eildonpondage",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "ekebergsletta": {
+   "slug": "ekebergsletta",
+   "country": "67",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "elderpark": {
+   "slug": "elderpark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/elderpark/results/eventhistory/",
+      "capture_timestamp": "2022-10-08T19:02:46Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221008190246mp_/https://www.parkrun.org.uk/elderpark/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:14:28Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "elk": {
+   "slug": "elk",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "endeavour": {
+   "slug": "endeavour",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "erskinewaterfront": {
+   "slug": "erskinewaterfront",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "farfalle": {
+   "slug": "farfalle",
+   "country": "44",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "festningen": {
+   "slug": "festningen",
+   "country": "67",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "figtree": {
+   "slug": "figtree",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "flintcastle": {
+   "slug": "flintcastle",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "footscraymeadows": {
+   "slug": "footscraymeadows",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 3
+    },
+    "captures": 3,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/footscraymeadows/results/eventhistory/",
+      "capture_timestamp": "2022-10-01T05:41:51Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221001054151mp_/https://www.parkrun.org.uk/footscraymeadows/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:15:31Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/footscraymeadows/results/eventhistory/",
+      "capture_timestamp": "2021-09-11T23:55:24Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210911235524mp_/https://www.parkrun.org.uk/footscraymeadows/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:15:32Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "fortvwlochy": {
+   "slug": "fortvwlochy",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "frankstonnatureconservationres": {
+   "slug": "frankstonnatureconservationres",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "fuganungakansuikoen": {
+   "slug": "fuganungakansuikoen",
+   "country": "46",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "galston": {
+   "slug": "galston",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "ganavansands": {
+   "slug": "ganavansands",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 3
+    },
+    "captures": 3,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/ganavansands/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T13:40:40Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305134040mp_/https://www.parkrun.org.uk/ganavansands/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:16:25Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/ganavansands/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T11:14:56Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409111456mp_/https://www.parkrun.org.uk/ganavansands/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:16:26Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "gayndahriverwalk": {
+   "slug": "gayndahriverwalk",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "geoparkkamiennytrakt": {
+   "slug": "geoparkkamiennytrakt",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "georgelanememorial": {
+   "slug": "georgelanememorial",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "gillieslake": {
+   "slug": "gillieslake",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "glenoma": {
+   "slug": "glenoma",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "glenriver": {
+   "slug": "glenriver",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "goldfieldsreservoir": {
+   "slug": "goldfieldsreservoir",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "goondiwindi": {
+   "slug": "goondiwindi",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "gorzowwielkopolski": {
+   "slug": "gorzowwielkopolski",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "grafton": {
+   "slug": "grafton",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "greatnotley": {
+   "slug": "greatnotley",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 6
+    },
+    "captures": 6,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/greatnotley/results/eventhistory/",
+      "capture_timestamp": "2021-03-02T21:00:06Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210302210006mp_/https://www.parkrun.org.uk/greatnotley/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:17:47Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/greatnotley/results/eventhistory/",
+      "capture_timestamp": "2021-03-02T21:00:05Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210302210005mp_/http://www.parkrun.org.uk/greatnotley/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:17:49Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "grizedaleforest": {
+   "slug": "grizedaleforest",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "hastingshighschool": {
+   "slug": "hastingshighschool",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "haughmondhill": {
+   "slug": "haughmondhill",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "haverhill": {
+   "slug": "haverhill",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/haverhill/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T17:18:39Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305171839mp_/https://www.parkrun.org.uk/haverhill/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:18:21Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "haylodge": {
+   "slug": "haylodge",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 2
+    },
+    "captures": 2,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/haylodge/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T17:30:00Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305173000mp_/https://www.parkrun.org.uk/haylodge/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:18:26Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/haylodge/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T11:35:10Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409113510mp_/https://www.parkrun.org.uk/haylodge/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:18:27Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "heslington": {
+   "slug": "heslington",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 7
+    },
+    "captures": 7,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/heslington/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T18:09:31Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305180931mp_/https://www.parkrun.org.uk/heslington/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:18:34Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "hiddenvale": {
+   "slug": "hiddenvale",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "hluhluwe": {
+   "slug": "hluhluwe",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "hofgarten": {
+   "slug": "hofgarten",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "holmepierrepont": {
+   "slug": "holmepierrepont",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "homestead": {
+   "slug": "homestead",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "horseshoebayreserve": {
+   "slug": "horseshoebayreserve",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "houtbay": {
+   "slug": "houtbay",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "hyde": {
+   "slug": "hyde",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 6
+    },
+    "captures": 6,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/hyde/results/eventhistory/",
+      "capture_timestamp": "2022-10-01T02:28:53Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221001022853mp_/https://www.parkrun.org.uk/hyde/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:19:19Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "ingrebournehill": {
+   "slug": "ingrebournehill",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "invereskprecinct": {
+   "slug": "invereskprecinct",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "jagersplas": {
+   "slug": "jagersplas",
+   "country": "64",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "jamaicapond": {
+   "slug": "jamaicapond",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "jcslaughterfalls": {
+   "slug": "jcslaughterfalls",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "jeleniagora": {
+   "slug": "jeleniagora",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "jindabyne": {
+   "slug": "jindabyne",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "jubileebedford": {
+   "slug": "jubileebedford",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "jubileetenterfield": {
+   "slug": "jubileetenterfield",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "jubileeway": {
+   "slug": "jubileeway",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "juronglakegardens": {
+   "slug": "juronglakegardens",
+   "country": "82",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kalgarden": {
+   "slug": "kalgarden",
+   "country": "88",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kamay": {
+   "slug": "kamay",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "karamustream": {
+   "slug": "karamustream",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "katherinehotsprings": {
+   "slug": "katherinehotsprings",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kensington": {
+   "slug": "kensington",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "keswick": {
+   "slug": "keswick",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/keswick/results/eventhistory/",
+      "capture_timestamp": "2022-03-05T21:31:44Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220305213144mp_/https://www.parkrun.org.uk/keswick/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:20:55Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/keswick/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T11:53:04Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409115304mp_/https://www.parkrun.org.uk/keswick/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:20:56Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kettering": {
+   "slug": "kettering",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kilkennylanecountry": {
+   "slug": "kilkennylanecountry",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "killarneycountryclub": {
+   "slug": "killarneycountryclub",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "killarneyhouse": {
+   "slug": "killarneyhouse",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kirkdalereserve": {
+   "slug": "kirkdalereserve",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "komani": {
+   "slug": "komani",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "kulturparkneubrandenburg": {
+   "slug": "kulturparkneubrandenburg",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lake2laketrail": {
+   "slug": "lake2laketrail",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lakefyanswalkingtrack": {
+   "slug": "lakefyanswalkingtrack",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lasaniolowski": {
+   "slug": "lasaniolowski",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "laslagiewnicki": {
+   "slug": "laslagiewnicki",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lasmiejski": {
+   "slug": "lasmiejski",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lawson": {
+   "slug": "lawson",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "leetonsportandrecreationprecinct": {
+   "slug": "leetonsportandrecreationprecinct",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "leeupoort": {
+   "slug": "leeupoort",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lewisparkreserve": {
+   "slug": "lewisparkreserve",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lillsjon": {
+   "slug": "lillsjon",
+   "country": "88",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lingwood": {
+   "slug": "lingwood",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 2
+    },
+    "captures": 2,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/lingwood/results/eventhistory/",
+      "capture_timestamp": "2022-03-06T00:08:57Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220306000857mp_/https://www.parkrun.org.uk/lingwood/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:22:28Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lithgow": {
+   "slug": "lithgow",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "livingcolour": {
+   "slug": "livingcolour",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "livingston": {
+   "slug": "livingston",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 11
+    },
+    "captures": 11,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/livingston/results/eventhistory/",
+      "capture_timestamp": "2022-10-08T16:56:44Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221008165644mp_/https://www.parkrun.org.uk/livingston/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:22:44Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/livingston/results/eventhistory/",
+      "capture_timestamp": "2021-09-10T13:48:06Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210910134806mp_/https://www.parkrun.org.uk/livingston/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:22:45Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lodz": {
+   "slug": "lodz",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "loughhead": {
+   "slug": "loughhead",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "louistrichardt": {
+   "slug": "louistrichardt",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "lurganpark": {
+   "slug": "lurganpark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "maldonprom": {
+   "slug": "maldonprom",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/maldonprom/results/eventhistory/",
+      "capture_timestamp": "2021-03-02T21:41:04Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210302214104mp_/https://www.parkrun.org.uk/maldonprom/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:23:11Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "malyjeziorak": {
+   "slug": "malyjeziorak",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mandeville": {
+   "slug": "mandeville",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mapulesindaneschool": {
+   "slug": "mapulesindaneschool",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "maroondahdam": {
+   "slug": "maroondahdam",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "marysyoung": {
+   "slug": "marysyoung",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mauerweg": {
+   "slug": "mauerweg",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mbabane": {
+   "slug": "mbabane",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mcivorcreektrailheathcote": {
+   "slug": "mcivorcreektrailheathcote",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mcleanbeach": {
+   "slug": "mcleanbeach",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "memorialpark": {
+   "slug": "memorialpark",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mensola": {
+   "slug": "mensola",
+   "country": "44",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "miles": {
+   "slug": "miles",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "millenniumgrandrapids": {
+   "slug": "millenniumgrandrapids",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "modimolle": {
+   "slug": "modimolle",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mondscheinwiese": {
+   "slug": "mondscheinwiese",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "monsaltrail": {
+   "slug": "monsaltrail",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/monsaltrail/results/eventhistory/",
+      "capture_timestamp": "2022-03-06T03:52:57Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220306035257mp_/https://www.parkrun.org.uk/monsaltrail/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:24:37Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "montrose": {
+   "slug": "montrose",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 5
+    },
+    "captures": 5,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/montrose/results/eventhistory/",
+      "capture_timestamp": "2022-03-06T03:58:32Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220306035832mp_/https://www.parkrun.org.uk/montrose/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:24:44Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/montrose/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T12:25:28Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409122528mp_/https://www.parkrun.org.uk/montrose/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:24:45Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "moorbek": {
+   "slug": "moorbek",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "moree": {
+   "slug": "moree",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "motepark": {
+   "slug": "motepark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/motepark/results/eventhistory/",
+      "capture_timestamp": "2022-09-30T15:33:38Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220930153338mp_/https://www.parkrun.org.uk/motepark/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:25:02Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mountbellewforest": {
+   "slug": "mountbellewforest",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mountisa": {
+   "slug": "mountisa",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mountlucas": {
+   "slug": "mountlucas",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mtclarence": {
+   "slug": "mtclarence",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "mundyregional": {
+   "slug": "mundyregional",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "muromikahankoen": {
+   "slug": "muromikahankoen",
+   "country": "46",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "naroomawetlands": {
+   "slug": "naroomawetlands",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "naturlehrpfadwetzlar": {
+   "slug": "naturlehrpfadwetzlar",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "newtown": {
+   "slug": "newtown",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 3
+    },
+    "captures": 3,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/newtown/results/eventhistory/",
+      "capture_timestamp": "2020-04-09T12:28:39Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200409122839mp_/https://www.parkrun.org.uk/newtown/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:25:49Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "newyorkcentralfitnesstrail": {
+   "slug": "newyorkcentralfitnesstrail",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "noordwyk": {
+   "slug": "noordwyk",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "normhudlintrails": {
+   "slug": "normhudlintrails",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "northallerton": {
+   "slug": "northallerton",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "nosehill": {
+   "slug": "nosehill",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "nuriootpa": {
+   "slug": "nuriootpa",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "oakeypark": {
+   "slug": "oakeypark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "odakaryokuchi": {
+   "slug": "odakaryokuchi",
+   "country": "46",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "ohnogokurakujikoen": {
+   "slug": "ohnogokurakujikoen",
+   "country": "46",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "okanagan": {
+   "slug": "okanagan",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "okanaganrailtrail": {
+   "slug": "okanaganrailtrail",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "oldgolfcoursenarrogin": {
+   "slug": "oldgolfcoursenarrogin",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "onderstepoortcampus": {
+   "slug": "onderstepoortcampus",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "ormskirk": {
+   "slug": "ormskirk",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 7
+    },
+    "captures": 7,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/ormskirk/results/eventhistory/",
+      "capture_timestamp": "2021-06-24T20:55:27Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210624205527mp_/https://www.parkrun.org.uk/ormskirk/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:27:01Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "oudewarande": {
+   "slug": "oudewarande",
+   "country": "64",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "pabianice": {
+   "slug": "pabianice",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "palmcreek": {
+   "slug": "palmcreek",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "panania": {
+   "slug": "panania",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "parkmiejskiwejherowo": {
+   "slug": "parkmiejskiwejherowo",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "penryncampus": {
+   "slug": "penryncampus",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "pertonplayingfields": {
+   "slug": "pertonplayingfields",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "phoenix": {
+   "slug": "phoenix",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 8
+    },
+    "captures": 8,
+    "captures_2020_plus": 3,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/phoenix/results/eventhistory/",
+      "capture_timestamp": "2022-09-30T19:26:34Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220930192634mp_/https://www.parkrun.org.uk/phoenix/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:27:42Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/phoenix/results/eventhistory/",
+      "capture_timestamp": "2021-09-11T12:10:01Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210911121001mp_/https://www.parkrun.org.uk/phoenix/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:27:43Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/phoenix/results/eventhistory/",
+      "capture_timestamp": "2020-04-08T18:33:18Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200408183318mp_/https://www.parkrun.org.uk/phoenix/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:27:44Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "picnicpointparklands": {
+   "slug": "picnicpointparklands",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "plantationforest": {
+   "slug": "plantationforest",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "plean": {
+   "slug": "plean",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 9
+    },
+    "captures": 9,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/plean/results/eventhistory/",
+      "capture_timestamp": "2022-10-08T13:53:55Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221008135355mp_/https://www.parkrun.org.uk/plean/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:28:00Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/plean/results/eventhistory/",
+      "capture_timestamp": "2021-09-10T14:15:34Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210910141534mp_/https://www.parkrun.org.uk/plean/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:28:01Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "pobalscoilnatrionoide": {
+   "slug": "pobalscoilnatrionoide",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "pointvernonforeshorereserve": {
+   "slug": "pointvernonforeshorereserve",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "pongola": {
+   "slug": "pongola",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "portbroughton": {
+   "slug": "portbroughton",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "portlincoln": {
+   "slug": "portlincoln",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "portsorell": {
+   "slug": "portsorell",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "potternewton": {
+   "slug": "potternewton",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 3
+    },
+    "captures": 3,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/potternewton/results/eventhistory/",
+      "capture_timestamp": "2021-06-24T20:59:53Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210624205953mp_/https://www.parkrun.org.uk/potternewton/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:28:38Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "priessnitzgrund": {
+   "slug": "priessnitzgrund",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "primeview": {
+   "slug": "primeview",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "prudhoeriverside": {
+   "slug": "prudhoeriverside",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 2
+    },
+    "captures": 2,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "recplexnorth": {
+   "slug": "recplexnorth",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "reddallreserve": {
+   "slug": "reddallreserve",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "redmondcentralconnectortrail": {
+   "slug": "redmondcentralconnectortrail",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "redstar": {
+   "slug": "redstar",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "redwillowtrail": {
+   "slug": "redwillowtrail",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "renton": {
+   "slug": "renton",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "robertspark": {
+   "slug": "robertspark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/robertspark/results/eventhistory/",
+      "capture_timestamp": "2022-09-30T17:33:06Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220930173306mp_/https://www.parkrun.org.uk/robertspark/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:29:29Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rogiet": {
+   "slug": "rogiet",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 7
+    },
+    "captures": 7,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/rogiet/results/eventhistory/",
+      "capture_timestamp": "2022-10-12T17:29:47Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221012172947mp_/https://www.parkrun.org.uk/rogiet/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:29:35Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/rogiet/results/eventhistory/",
+      "capture_timestamp": "2021-09-10T01:37:15Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210910013715mp_/https://www.parkrun.org.uk/rogiet/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:29:36Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "romapineto": {
+   "slug": "romapineto",
+   "country": "44",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rondebult": {
+   "slug": "rondebult",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rooipointfarm": {
+   "slug": "rooipointfarm",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "roses": {
+   "slug": "roses",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rothamstedpark": {
+   "slug": "rothamstedpark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rousehill": {
+   "slug": "rousehill",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "royalcanalkilcock": {
+   "slug": "royalcanalkilcock",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "rutlandwater": {
+   "slug": "rutlandwater",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "saddlerivercounty": {
+   "slug": "saddlerivercounty",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "salewater": {
+   "slug": "salewater",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/salewater/results/eventhistory/",
+      "capture_timestamp": "2021-09-12T14:48:19Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210912144819mp_/https://www.parkrun.org.uk/salewater/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:30:28Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "salmoncreektrail": {
+   "slug": "salmoncreektrail",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sandringham": {
+   "slug": "sandringham",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sanumakoikikoenkanouen": {
+   "slug": "sanumakoikikoenkanouen",
+   "country": "46",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sasolburgstadium": {
+   "slug": "sasolburgstadium",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "schlossrheydt": {
+   "slug": "schlossrheydt",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "schwanenteich": {
+   "slug": "schwanenteich",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "seaton": {
+   "slug": "seaton",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 3
+    },
+    "captures": 3,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/seaton/results/eventhistory/",
+      "capture_timestamp": "2021-09-10T07:32:25Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210910073225mp_/https://www.parkrun.org.uk/seaton/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:31:04Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "seaview": {
+   "slug": "seaview",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "selby": {
+   "slug": "selby",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 3
+    },
+    "captures": 3,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sencevalleyforestpark": {
+   "slug": "sencevalleyforestpark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "severnbridge": {
+   "slug": "severnbridge",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 4
+    },
+    "captures": 4,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/severnbridge/results/eventhistory/",
+      "capture_timestamp": "2022-10-12T18:42:08Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221012184208mp_/https://www.parkrun.org.uk/severnbridge/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:31:25Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sharphamroadplayingfields": {
+   "slug": "sharphamroadplayingfields",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 1
+    },
+    "captures": 1,
+    "captures_2020_plus": 1,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/sharphamroadplayingfields/results/eventhistory/",
+      "capture_timestamp": "2022-02-28T20:55:46Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220228205546mp_/https://www.parkrun.org.uk/sharphamroadplayingfields/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:31:31Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "shawcherryhillfarm": {
+   "slug": "shawcherryhillfarm",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sheepriver": {
+   "slug": "sheepriver",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "shingashigawaukima": {
+   "slug": "shingashigawaukima",
+   "country": "46",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "simmonspark": {
+   "slug": "simmonspark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "skierniewice": {
+   "slug": "skierniewice",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "southnorwood": {
+   "slug": "southnorwood",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 5
+    },
+    "captures": 5,
+    "captures_2020_plus": 3,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/southnorwood/results/eventhistory/",
+      "capture_timestamp": "2022-09-30T21:34:18Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220930213418mp_/https://www.parkrun.org.uk/southnorwood/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:32:03Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/southnorwood/results/eventhistory/",
+      "capture_timestamp": "2021-06-24T19:33:23Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210624193323mp_/https://www.parkrun.org.uk/southnorwood/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:32:04Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/southnorwood/results/eventhistory/",
+      "capture_timestamp": "2020-04-08T17:21:40Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200408172140mp_/https://www.parkrun.org.uk/southnorwood/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:32:05Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "spanishbanksbeach": {
+   "slug": "spanishbanksbeach",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "sskoopatrail": {
+   "slug": "sskoopatrail",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "stadspark": {
+   "slug": "stadspark",
+   "country": "64",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "stgeorge": {
+   "slug": "stgeorge",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "stilbaaiwestbeach": {
+   "slug": "stilbaaiwestbeach",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "stonybrookschool": {
+   "slug": "stonybrookschool",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "suratmemorialpark": {
+   "slug": "suratmemorialpark",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "swidwin": {
+   "slug": "swidwin",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tamborinemountain": {
+   "slug": "tamborinemountain",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tamworthcastlegrounds": {
+   "slug": "tamworthcastlegrounds",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tedscobieoval": {
+   "slug": "tedscobieoval",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tempelhoferfeld": {
+   "slug": "tempelhoferfeld",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "thecindertrack": {
+   "slug": "thecindertrack",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "thefishermanswalk": {
+   "slug": "thefishermanswalk",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "thurrock": {
+   "slug": "thurrock",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 6
+    },
+    "captures": 6,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/thurrock/results/eventhistory/",
+      "capture_timestamp": "2022-09-30T04:59:33Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220930045933mp_/https://www.parkrun.org.uk/thurrock/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:33:37Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/thurrock/results/eventhistory/",
+      "capture_timestamp": "2020-10-07T04:44:56Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20201007044456mp_/https://www.parkrun.org.uk/thurrock/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:33:39Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tolkavalley": {
+   "slug": "tolkavalley",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tootingcommon": {
+   "slug": "tootingcommon",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 7
+    },
+    "captures": 7,
+    "captures_2020_plus": 3,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/tootingcommon/results/eventhistory/",
+      "capture_timestamp": "2022-10-01T10:07:32Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20221001100732mp_/https://www.parkrun.org.uk/tootingcommon/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:33:50Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/tootingcommon/results/eventhistory/",
+      "capture_timestamp": "2020-10-23T11:37:08Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20201023113708mp_/http://www.parkrun.org.uk/tootingcommon/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:33:51Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/tootingcommon/results/eventhistory/",
+      "capture_timestamp": "2020-10-23T00:39:13Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20201023003913mp_/https://www.parkrun.org.uk/tootingcommon/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:33:53Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "townbeach": {
+   "slug": "townbeach",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "toyen": {
+   "slug": "toyen",
+   "country": "67",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "trelissick": {
+   "slug": "trelissick",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 5
+    },
+    "captures": 5,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tsakanewetlands": {
+   "slug": "tsakanewetlands",
+   "country": "85",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tsujidokaihinkoen": {
+   "slug": "tsujidokaihinkoen",
+   "country": "46",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "tyneheadregional": {
+   "slug": "tyneheadregional",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "upperlasvirgenescanyon": {
+   "slug": "upperlasvirgenescanyon",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "valkeinen": {
+   "slug": "valkeinen",
+   "country": "30",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "veteranspark": {
+   "slug": "veteranspark",
+   "country": "98",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "vicarstown": {
+   "slug": "vicarstown",
+   "country": "42",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "vicarwatercountrypark": {
+   "slug": "vicarwatercountrypark",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "victoriatruro": {
+   "slug": "victoriatruro",
+   "country": "14",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "wansteadflats": {
+   "slug": "wansteadflats",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 11
+    },
+    "captures": 11,
+    "captures_2020_plus": 2,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/wansteadflats/results/eventhistory/",
+      "capture_timestamp": "2022-09-29T20:27:35Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220929202735mp_/https://www.parkrun.org.uk/wansteadflats/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:34:59Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/wansteadflats/results/eventhistory/",
+      "capture_timestamp": "2021-09-10T12:37:29Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210910123729mp_/https://www.parkrun.org.uk/wansteadflats/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:35:00Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "weipa": {
+   "slug": "weipa",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "whanganuiriverbank": {
+   "slug": "whanganuiriverbank",
+   "country": "65",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "whitemarkwharf": {
+   "slug": "whitemarkwharf",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "wickfordmemorial": {
+   "slug": "wickfordmemorial",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "wilsonbotanic": {
+   "slug": "wilsonbotanic",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "wimmerariverhorsham": {
+   "slug": "wimmerariverhorsham",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "wondai": {
+   "slug": "wondai",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "wyreforest": {
+   "slug": "wyreforest",
+   "country": "97",
+   "mem_before": 0,
+   "memento": {
+    "status": "ok",
+    "archives": {
+     "UK Web Archive": 8
+    },
+    "captures": 8,
+    "captures_2020_plus": 3,
+    "replays": [
+     {
+      "source_url": "https://www.parkrun.org.uk/wyreforest/results/eventhistory/",
+      "capture_timestamp": "2022-09-30T20:48:28Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20220930204828mp_/https://www.parkrun.org.uk/wyreforest/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:35:41Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/wyreforest/results/eventhistory/",
+      "capture_timestamp": "2021-06-24T17:22:37Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20210624172237mp_/https://www.parkrun.org.uk/wyreforest/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:35:42Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     },
+     {
+      "source_url": "https://www.parkrun.org.uk/wyreforest/results/eventhistory/",
+      "capture_timestamp": "2020-04-08T17:41:33Z",
+      "replay_url": "https://www.webarchive.org.uk/archive/20200408174133mp_/https://www.parkrun.org.uk/wyreforest/results/eventhistory/",
+      "content_hash": "",
+      "fetched_at": "2026-12-12T15:35:44Z",
+      "parser_version": "history-1.1",
+      "archive": "UK Web Archive",
+      "http": 451,
+      "bytes": 0,
+      "rows": 0,
+      "verdict": "blocked 451"
+     }
+    ]
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "yeldulknieweirtrail": {
+   "slug": "yeldulknieweirtrail",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "yeppoon": {
+   "slug": "yeppoon",
+   "country": "3",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "zalewzyrardowski": {
+   "slug": "zalewzyrardowski",
+   "country": "74",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "ziegelwiese": {
+   "slug": "ziegelwiese",
+   "country": "32",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  },
+  "zuiderparkrotterdam": {
+   "slug": "zuiderparkrotterdam",
+   "country": "64",
+   "mem_before": 0,
+   "memento": {
+    "status": "memento http 404",
+    "archives": {},
+    "captures": 0,
+    "captures_2020_plus": 0
+   },
+   "commoncrawl": {
+    "collections_asked": [
+     "CC-MAIN-2026-47",
+     "CC-MAIN-2026-43",
+     "CC-MAIN-2026-39",
+     "CC-MAIN-2026-34"
+    ],
+    "captures": 0
+   },
+   "added": 0,
+   "errors": [],
+   "mem_after": 0
+  }
+ },
+ "summary": {
+  "events": 300,
+  "events_with_memento": 54,
+  "events_with_2020_plus_memento": 48,
+  "memento_captures": 224,
+  "memento_captures_2020_plus": 80,
+  "captures_by_archive": {
+   "UK Web Archive": {
+    "captures": 224,
+    "events": 54
+   }
+  },
+  "replays": 80,
+  "replay_parsed": 0,
+  "replay_blocked": 80,
+  "commoncrawl_events_with_capture": 0,
+  "commoncrawl_parsed": 0,
+  "rows_added": 0,
+  "write_cache": true
+ }
+}
