@@ -57,9 +57,21 @@ Updated: 12 December 2026.
   - Checked with a stubbed replay, not against the live archive: the six fields are set,
     the hash equals the SHA-256 of the body, the replay URL and ISO timestamp are right,
     a legacy record is rehashed, and a failed replay keeps its rows.
+  - The backfill ran live for about seven minutes and hashed 41 events (52 have
+    provenance on every row now). It was stopped: see the archive limit below. Re-run the
+    same command later; it skips records that are already complete.
 - Phase 1c: course crawler exists (`pipeline/src/routes.py`, 92 routes from 159 events). It is paused on purpose: two crawlers at once get connection refusals from web.archive.org. Restart it when the history crawl ends:
   `setsid env PYTHONPATH=pipeline python3 -m src.routes --workers 2 > data/routes/crawl.log 2>&1 &`
-- Archive limit: one crawler at a time. Above about two requests a second the archive refuses connections.
+- Phase 1a retry pass, second attempt: the first retry process stopped at 639 of 1,110
+  when the session paused, so 622 events were still `cdx failed` or `no rows`. A new pass
+  runs on them (`data/history/crawl-retry-2.log`, 4 workers, one request a second).
+- Archive limit: one crawler at a time. Above about two requests a second the archive
+  refuses connections.
+  - Tested 12 December with two crawlers (retry pass plus provenance backfill, one request
+    a second each). Both ran and both wrote results, but replay requests then failed with
+    `[Errno 111] Connection refused`, and the refusals continued after one crawler was
+    stopped. So a second crawler does not raise throughput: the limit is per address, not
+    per process. Keep one crawler running and let its own retries absorb the refusals.
 
 ## Checklist
 

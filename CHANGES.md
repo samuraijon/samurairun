@@ -21,6 +21,18 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
   ISO timestamp and replay URL correct, a legacy record rehashed, a failed replay keeps
   its rows. Not yet run against the live archive, because one crawler at a time.
 
+### Two crawlers tested
+
+- Ran the retry pass and the provenance backfill at the same time, one request a second
+  each. Both made progress, but replay requests then failed with
+  `[Errno 111] Connection refused`, and the refusals continued after the backfill was
+  stopped. One crawler is the limit, as `STATUS.md` records.
+- The first retry process had stopped at 639 of 1,110 when the session paused. A new pass
+  runs on the 622 events still marked `cdx failed` or `no rows`
+  (`data/history/crawl-retry-2.log`).
+- The backfill hashed 41 events before it was stopped; 52 events now carry all six fields
+  on every row. It resumes where it left off.
+
 ### History coverage report
 
 - New `pipeline/src/history_coverage.py` writes `data/history/coverage.json` and
