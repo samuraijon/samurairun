@@ -15,9 +15,22 @@ Updated: 12 December 2026.
   Places locates it when a key is supplied.
 
 - Phase 1a: history crawl **finished** at 00:00 on 12 December. All 2,430 events are
-  cached; only 309 parsed (49,725 weekly rows, 99.1% of the Saturdays those pages
-  expect). The retry pass is running now on the 1,110 failed or empty events
-  (`data/history/crawl-retry.log`, one request a second, about 90 minutes).
+  cached; 309 parsed at that point. The retry pass is running now on the 1,110 failed or
+  empty events (`data/history/crawl-retry.log`, one request a second). Snapshot at 00:45:
+  418 events parsed (68,522 run rows, 67,558 Saturdays). Coverage report:
+  `docs/history-coverage.md`, from `pipeline/src/history_coverage.py`.
+  - The panel is mostly pre-COVID: 381 of 418 events end before 2020, 34 reach a Saturday
+    on or after the 24 July 2021 restart, and 29 reach 2022.
+  - Countries: UK 232, Australia 89, Ireland 40, South Africa 34, New Zealand 13,
+    Denmark 4, United States 3, Germany 1, Japan 1, Finland 1; Poland, Canada,
+    Netherlands, Italy, Sweden, Norway, Austria, Singapore, Lithuania and Malaysia 0.
+  - Mean field 146.6 finishers per event (median 120.3). A recent measured field exists
+    for only 398 frame events; there the mean is 218.0. On the 99 events in both sets the
+    history mean is 0.59 times the recent mean, so the pages describe an older, smaller
+    parkrun. No field size exists for the other events, so no like-for-like size
+    comparison over all 2,430 is possible.
+  - Re-run the report when the retry pass ends: `PYTHONPATH=pipeline python3 -m
+    src.history_coverage`.
   - The archive holds no event history page for most events. Checked by hand: Wimbledon
     Common and Altonwater have no capture at all; Abingdon's newest capture is June 2016;
     Bushy's is May 2022.

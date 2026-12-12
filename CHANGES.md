@@ -4,6 +4,17 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 ## 12 December 2026
 
+### History coverage report
+
+- New `pipeline/src/history_coverage.py` writes `data/history/coverage.json` and
+  `docs/history-coverage.md`. Every count comes from the cached history pages.
+- Snapshot at 00:45: 418 of 2,430 events parsed, 68,522 run rows, mean field 146.6 per
+  event. The retry pass is still running, so these counts will rise.
+- Headline limit: 381 of 418 events end before 2020 and only 34 reach a Saturday on or
+  after the 24 July 2021 restart. The panel describes the pre-COVID years, not the 2020s.
+- Field size exists for only 398 frame events (the 464 complete captured weeks), so a
+  like-for-like size comparison over all 2,430 is not possible.
+
 ### Brief v7 re-issued
 
 - The author supplied a new copy of `parkrun-paper-complete-brief-v7.md` (135,480
