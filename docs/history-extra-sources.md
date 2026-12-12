@@ -62,6 +62,35 @@ query (`parkrun.org.uk`, `matchType=domain`) times out with 504 and indexes main
 `robots.txt`. Common Crawl does not hold parkrun result pages at the depth this study
 needs.
 
+## Other archives probed, 12 December 2026
+
+Asked after the Memento pass: are there other national or public crawls that hold these
+pages? Each was probed once or twice by hand with `curl`, for an event history page or the
+domain root. No new crawler was started.
+
+| Archive | Endpoint tried | Result |
+|---|---|---|
+| Arquivo.pt (Portugal) | `arquivo.pt/wayback/cdx?url=parkrun.org.uk/bushy/results/eventhistory/&from=2020` | 0 captures. It holds one 2016 capture of the domain root, an HTTP 301. |
+| Archive-It | `wayback.archive-it.org/all/timemap/cdx?url=...` | HTTP 200 with "Rate limit reached" on every request, also after a 25 s pause. Not reachable from this address. |
+| Australian Web Archive (Trove) | `webarchive.nla.gov.au/awa/<date>/<url>` | Anubis bot challenge (proof of work). No page returned. |
+| WARP, National Diet Library Japan | `warp.ndl.go.jp/collections/timemap/link/<url>` | The timemap echoes `http://link/<url>` and lists no capture. The endpoint is public but mangles the address. |
+| National Library of New Zealand | `webarchive.natlib.govt.nz` | Incapsula bot block. |
+| Web Archive Singapore (NLB) | `eresources.nlb.gov.sg/webarchives/wayback/...` | HTTP 403. |
+| UK Web Archive | `webarchive.org.uk/wayback/archive/2020/<url>` | HTTP 451, as in the Memento pass. |
+
+MemGator already asks Archive-It, WARP, Arquivo.pt, BAnQ, the Icelandic archive and
+Stanford (`oduwsdl.github.io/MemGator/archives.json`). For the 300 events it returned only
+UK Web Archive mementos, so those indexes most likely hold nothing for these addresses,
+as well as being slow to reach.
+
+Archives that are onsite-only, so no request from here can read them: BnF (France), DNB
+(Germany), KB (Netherlands), the Royal Danish Library, the National Library of Sweden and
+the Library of Congress. The UK legal deposit libraries (British Library, Cambridge,
+Oxford, NLS, NLW, Trinity College Dublin) serve UK Web Archive captures onsite without the
+451 block; the UK Web Archive also gives bulk dataset access to researchers on request.
+Those two routes are the realistic way to read the ~1,847 unparsed events, and both need a
+person, not a crawler.
+
 ## What this changes
 
 - Nothing in the panel: 0 rows were added, so the coverage report is unchanged by this pass.
