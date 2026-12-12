@@ -4,6 +4,23 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 ## 12 December 2026
 
+### Provenance fields in the history parser
+
+- `pipeline/src/history.py` now writes the six v7 5d fields on every parsed row:
+  `source_url`, `capture_timestamp`, `replay_url`, `content_hash`, `fetched_at`,
+  `parser_version` (`history-1.1`). The CSV carries them as six extra columns, and
+  `summary.json` reports `rows_with_provenance`.
+- Each row is tagged with the capture it came from at merge time, so the newest capture
+  keeps its own hash and replay link.
+- The cache also stores a `captures` list: the six fields plus the row count for every
+  body read, including a capture that parsed to nothing.
+- New `--backfill-provenance` replays the captures already listed in each cache record to
+  add the hashes. It sends no CDX query, keeps the old rows if a replay fails, and is to
+  run after the retry pass ends.
+- Checked with a stubbed replay: fields present, hash equals the SHA-256 of the body,
+  ISO timestamp and replay URL correct, a legacy record rehashed, a failed replay keeps
+  its rows. Not yet run against the live archive, because one crawler at a time.
+
 ### History coverage report
 
 - New `pipeline/src/history_coverage.py` writes `data/history/coverage.json` and
@@ -70,7 +87,7 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 - New module `pipeline/src/history.py`. It reads the frame (`data/census/events.json`), asks the Internet Archive CDX index for each event's history page, replays the newest captures, parses every row (run number, date, finishers, volunteers, first male and female with time) and merges captures by date.
 - Names never leave the module: the first finisher is hashed with a local salt (`data/history/.salt`, git-ignored) and only the key is stored.
-- Output: `data/history/history.csv` (event, country, date, number, finishers, volunteers, male key, male seconds, female key, female seconds) and `data/history/summary.json`.
+- Output: `data/history/history.csv` (event, country, date, number, finishers, volunteers, male key, male seconds, female key, female seconds) and `data/history/summary.json`. Six provenance columns were added on 12 December.
 - Polite crawl: one request per second per host, six tries with exponential backoff, every response cached on disk, resumable by cache.
 - Source audit: `data/history/sources.csv` lists S1 to S36 with status, records, date range, licence and failure.
 

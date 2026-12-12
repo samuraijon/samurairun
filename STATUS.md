@@ -44,6 +44,19 @@ Updated: 12 December 2026.
     `events.json` only. v7 1a.1 also wants closed and suspended events, taken from
     archived `events.json` copies and country events pages. That is a supplement
     after this crawl, not a restart.
+- Phase 1a provenance: the six v7 5d fields are now in `pipeline/src/history.py`
+  (`parser_version = history-1.1`). Every parsed row carries `source_url`,
+  `capture_timestamp`, `replay_url`, `content_hash` (SHA-256 of the raw body),
+  `fetched_at` and `parser_version`; the cache also keeps a `captures` list with the
+  hash of every body read, including ones that parsed to nothing. Records written by
+  the running crawl have no hashes yet, so run this **after** it ends:
+  `PYTHONPATH=pipeline python3 -m src.history --backfill-provenance`. That replays the
+  captures already listed in each cache record (no CDX query), with one request at a
+  time. A failed replay keeps the old rows and writes `backfill: failed`. A plain crawl
+  run also re-fetches any parsed record that still lacks a hash.
+  - Checked with a stubbed replay, not against the live archive: the six fields are set,
+    the hash equals the SHA-256 of the body, the replay URL and ISO timestamp are right,
+    a legacy record is rehashed, and a failed replay keeps its rows.
 - Phase 1c: course crawler exists (`pipeline/src/routes.py`, 92 routes from 159 events). It is paused on purpose: two crawlers at once get connection refusals from web.archive.org. Restart it when the history crawl ends:
   `setsid env PYTHONPATH=pipeline python3 -m src.routes --workers 2 > data/routes/crawl.log 2>&1 &`
 - Archive limit: one crawler at a time. Above about two requests a second the archive refuses connections.
@@ -211,9 +224,9 @@ Phase 1 is still open.
 
 ## Next action
 
-1. When the history crawl ends: run `--retry-failed`, add the provenance fields and
-   re-hash the captures used for the parsed events, then write `history.parquet` and
-   run the event-number continuity check.
+1. When the history crawl ends: run `--backfill-provenance` to hash the captures used
+   for the parsed events, then write `history.parquet` and run the event-number
+   continuity check. The code for the six fields is already in place.
 2. Rebuild the frame from archived `events.json` copies and country events pages;
    crawl the closed and suspended events with the same pipeline.
 3. Build the IMS files, then run the IMS gap audit.

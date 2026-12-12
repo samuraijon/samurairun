@@ -28,7 +28,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -68,6 +68,18 @@ class Limiter:
 LIMITER = Limiter(RATE)
 SUSPENSION = (date(2020, 3, 21), date(2021, 7, 24))
 CAPTURES = int(__import__("os").environ.get("HISTORY_CAPTURES", "2"))
+
+# Increment when the parse or the merge changes how a row is read.
+PARSER_VERSION = "history-1.1"
+# Every parsed row carries these six fields (v7 5d).
+PROVENANCE_FIELDS = (
+    "source_url",
+    "capture_timestamp",
+    "replay_url",
+    "content_hash",
+    "fetched_at",
+    "parser_version",
+)
 
 TR_RE = re.compile(r"<tr[^>]*Results-table-row(.*?)</tr>", re.S)
 ATTR_RE = re.compile(r'data-([a-z]+)="([^"]*)"')
@@ -223,28 +235,42 @@ def captures(domain: str, slug: str) -> tuple[list[tuple[str, str]], str]:
     return [(str(row[0]), str(row[1])) for row in table[1:]], "ok"
 
 
-def fetch_event(site: dict[str, Any], pepper: str, refresh: bool) -> dict[str, Any]:
-    slug = site["slug"]
-    path = CACHE / f"{slug}.json"
-    if path.exists() and not refresh:
-        try:
-            cached = json.loads(path.read_text())
-            # A parsed history is final. A failure is retried on the next run.
-            if cached.get("status") == "parsed" and cached.get("rows"):
-                return cached
-        except Exception:
-            pass
+def utcnow() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    record: dict[str, Any] = {"slug": slug, "status": "no capture", "used": [], "rows": []}
-    found, why = captures(site["domain"], slug)
-    if why == "http":
-        record["status"] = "cdx failed"
-        path.write_text(json.dumps(record, separators=(",", ":")))
-        return record
-    if not found:
-        path.write_text(json.dumps(record, separators=(",", ":")))
-        return record
 
+def iso_stamp(stamp: str) -> str:
+    """CDX's 14-digit timestamp as ISO 8601 UTC."""
+    if len(stamp) == 14 and stamp.isdigit():
+        return (
+            f"{stamp[0:4]}-{stamp[4:6]}-{stamp[6:8]}"
+            f"T{stamp[8:10]}:{stamp[10:12]}:{stamp[12:14]}Z"
+        )
+    return stamp
+
+
+def provenance(stamp: str, original: str, body: bytes) -> dict[str, Any]:
+    """The six fields that let a later reader hash and replay this capture."""
+    return {
+        "source_url": original,
+        "capture_timestamp": iso_stamp(stamp),
+        "replay_url": f"https://web.archive.org/web/{stamp}/{original}",
+        "content_hash": hashlib.sha256(body).hexdigest(),
+        "fetched_at": utcnow(),
+        "parser_version": PARSER_VERSION,
+    }
+
+
+def missing_provenance(record: dict[str, Any]) -> bool:
+    """True when any parsed row still lacks a hash or a replay link."""
+    return any(
+        not row.get("content_hash") or not row.get("replay_url")
+        for row in (record.get("rows") or [])
+    )
+
+
+def read_captures(record: dict[str, Any], found: list[tuple[str, str]], pepper: str) -> dict[str, Any]:
+    """Replay captures, parse each, and merge rows by date with provenance."""
     merged: dict[str, dict[str, Any]] = {}
     stable = 0
     for stamp, original in found:
@@ -255,14 +281,21 @@ def fetch_event(site: dict[str, Any], pepper: str, refresh: bool) -> dict[str, A
         if status != 200 or not body:
             record["used_failed"] = record.get("used_failed", 0) + 1
             continue
+        prov = provenance(stamp, original, body)
         parsed = parse_history(body.decode("utf-8", "replace"), pepper)
+        # Keep every capture read, even one that parsed to nothing, so the hash
+        # of what was seen survives for a later check.
+        record.setdefault("captures", []).append({**prov, "rows": len(parsed)})
         if not parsed:
             continue
-        record["used"].append({"capture": stamp, "url": original, "rows": len(parsed)})
+        record.setdefault("used", []).append(
+            {"capture": stamp, "url": original, "rows": len(parsed), **prov}
+        )
         before = len(merged)
         for row in parsed:
             if row["date"] not in merged:
-                merged[row["date"]] = row
+                # The newest capture wins, so the row keeps its own capture.
+                merged[row["date"]] = {**row, **prov}
         # A complete page ends near its own capture date. If it does, older
         # captures cannot add anything newer, so stop after one read.
         try:
@@ -279,8 +312,83 @@ def fetch_event(site: dict[str, Any], pepper: str, refresh: bool) -> dict[str, A
 
     record["rows"] = [merged[d] for d in sorted(merged)]
     record["status"] = "parsed" if record["rows"] else "no rows"
+    record["parser_version"] = PARSER_VERSION
+    record["updated"] = utcnow()
+    return record
+
+
+def fetch_event(site: dict[str, Any], pepper: str, refresh: bool) -> dict[str, Any]:
+    slug = site["slug"]
+    path = CACHE / f"{slug}.json"
+    if path.exists() and not refresh:
+        try:
+            cached = json.loads(path.read_text())
+            # A parsed history is final, but a record written before the
+            # provenance fields existed is fetched once more to hash it.
+            if (
+                cached.get("status") == "parsed"
+                and cached.get("rows")
+                and not missing_provenance(cached)
+            ):
+                return cached
+        except Exception:
+            pass
+
+    record: dict[str, Any] = {
+        "slug": slug,
+        "status": "no capture",
+        "used": [],
+        "captures": [],
+        "rows": [],
+        "parser_version": PARSER_VERSION,
+    }
+    found, why = captures(site["domain"], slug)
+    if why == "http":
+        record["status"] = "cdx failed"
+        path.write_text(json.dumps(record, separators=(",", ":")))
+        return record
+    if not found:
+        path.write_text(json.dumps(record, separators=(",", ":")))
+        return record
+
+    read_captures(record, found, pepper)
     path.write_text(json.dumps(record, separators=(",", ":")))
     return record
+
+
+def backfill_event(path: Path, pepper: str) -> tuple[dict[str, Any], str]:
+    """Replay the captures already listed in a cache record, to hash them.
+
+    No CDX query: the timestamp and URL of each capture are in `used`. The
+    existing rows are kept if the replay yields nothing.
+    """
+    record = json.loads(path.read_text())
+    if not record.get("rows"):
+        return record, "no rows"
+    if not missing_provenance(record):
+        return record, "complete"
+    found = [
+        (entry["capture"], entry["url"])
+        for entry in record.get("used", [])
+        if entry.get("capture") and entry.get("url")
+    ]
+    if not found:
+        return record, "no capture listed"
+    fresh: dict[str, Any] = {
+        "slug": record["slug"],
+        "used": [],
+        "captures": [],
+        "rows": [],
+        "parser_version": PARSER_VERSION,
+    }
+    read_captures(fresh, found, pepper)
+    if not fresh["rows"]:
+        record["backfill"] = "failed: replay returned no rows"
+        path.write_text(json.dumps(record, separators=(",", ":")))
+        return record, "failed"
+    fresh["backfill"] = f"{len(found)} capture(s) replayed to hash"
+    path.write_text(json.dumps(fresh, separators=(",", ":")))
+    return fresh, "rehashed"
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -291,6 +399,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--report", action="store_true")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--retry-failed", action="store_true")
+    parser.add_argument(
+        "--backfill-provenance",
+        action="store_true",
+        help="replay the captures already in the cache to add the six provenance fields",
+    )
     args = parser.parse_args(argv)
 
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -298,7 +411,20 @@ def main(argv: list[str] | None = None) -> int:
     frame = sites()
     country = {row["slug"]: row.get("country") for row in json.loads(FRAME_JSON.read_text())}
 
-    if not args.report:
+    if args.backfill_provenance:
+        paths = sorted(CACHE.glob("*.json"))
+        counts: dict[str, int] = {}
+        for done, path in enumerate(paths, 1):
+            record, verdict = backfill_event(path, pepper)
+            counts[verdict] = counts.get(verdict, 0) + 1
+            if verdict == "rehashed":
+                print(
+                    f"{done}/{len(paths)} {record['slug']:24s} rehashed rows={len(record['rows'])}",
+                    flush=True,
+                )
+        print(json.dumps(counts, indent=1), flush=True)
+
+    if not args.report and not args.backfill_provenance:
         subset = frame[args.offset : args.offset + args.limit if args.limit else None]
         if args.retry_failed:
             # Only the events that failed or parsed to nothing. A genuine
@@ -366,12 +492,14 @@ def main(argv: list[str] | None = None) -> int:
                     "male_secs": row.get("male_secs"),
                     "female_key": row.get("female"),
                     "female_secs": row.get("female_secs"),
+                    **{field: row.get(field) for field in PROVENANCE_FIELDS},
                 }
             )
 
     fieldnames = [
         "event", "country", "date", "number", "finishers", "volunteers",
         "male_key", "male_secs", "female_key", "female_secs",
+        *PROVENANCE_FIELDS,
     ]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     with CSV.open("w", newline="") as handle:
@@ -387,6 +515,8 @@ def main(argv: list[str] | None = None) -> int:
         "cached_events": len(cached),
         "parsed_events": parsed,
         "rows": len(rows_out),
+        "rows_with_provenance": sum(1 for row in rows_out if row.get("content_hash")),
+        "parser_version": PARSER_VERSION,
         "completeness": round(
             sum(v["rows"] for v in by_country.values()) / max(1, sum(v["expected"] for v in by_country.values())), 4
         ),
@@ -394,7 +524,21 @@ def main(argv: list[str] | None = None) -> int:
         "note": "A Saturday between an event's first and last row with no row is not-held; the page gives no reason. The COVID window is excluded from the expected count.",
     }
     SUMMARY.write_text(json.dumps(summary, indent=1) + "\n")
-    print(json.dumps({k: summary[k] for k in ("frame_events", "parsed_events", "rows", "completeness")}, indent=1))
+    print(
+        json.dumps(
+            {
+                k: summary[k]
+                for k in (
+                    "frame_events",
+                    "parsed_events",
+                    "rows",
+                    "rows_with_provenance",
+                    "completeness",
+                )
+            },
+            indent=1,
+        )
+    )
     return 0
 
 
