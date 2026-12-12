@@ -2,6 +2,19 @@
 
 Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixed before analysis.
 
+## 12 December 2026
+
+### Brief v7 re-issued
+
+- The author supplied a new copy of `parkrun-paper-complete-brief-v7.md` (135,480
+  bytes). I read all 135,075 characters. The visible change is in section 2: the
+  working title is now the fixed title.
+- New record in `docs/brief-v7-deltas.md` §1.6: the crawl rule is every capture and every
+  address pattern, not the nearest capture of one address. The running crawl does not
+  meet it (309 of 2,430 events parsed), so the crawler is widened next.
+- Crawl result logged in `STATUS.md`: the archive holds no history page for most events,
+  and the live site is behind an Amazon WAF challenge.
+
 ## 11 December 2026
 
 ### Brief v7 adopted

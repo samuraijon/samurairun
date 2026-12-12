@@ -1,7 +1,8 @@
 # v7 brief: change record
 
-Date: 11 December 2026.
-Source: `parkrun-paper-complete-brief-v7.md`, supplied by the author (133,952 bytes).
+Date: 11 December 2026. Re-issued 11 December 2026, 135,480 bytes (135,075
+characters); read in full on 12 December.
+Source: `parkrun-paper-complete-brief-v7.md`, supplied by the author.
 Status: **v7 controls all work from now.** `docs/rewrite-brief-v3.md` stays for reference
 and for a record of what was agreed before. Where v7 and v3 differ, v7 wins.
 
@@ -84,6 +85,24 @@ secret scan. No cleartext names are stored (checked), so the correction is conta
 
 Main text 6,000–8,000 words; anything above 9,000 must be flagged. v3 said 6,000–7,500.
 TXT-01 is superseded.
+
+### 1.6 Every capture, every address pattern (v7 rule 4 and 5d, DAT-30)
+
+The re-issued brief makes the crawl rule explicit: **use every capture available, not
+just the nearest one**, crawl both `/results/latestresults/` (every capture) and
+`/results/weeklyresults/?runSeqNumber=N` (fixed run pages), and never mark data
+unavailable after one attempt.
+
+The running crawl does not meet this. `pipeline/src/history.py` reads **one address
+pattern** (`/{slug}/results/eventhistory/`) and only `CAPTURES = 2` captures of it. Its
+result at 2,430 events was 309 parsed, 1,011 "no capture" and 1,034 lookup failures;
+49,725 weekly rows.
+
+Decision: widen the crawler to ask the CDX index by **prefix** for each event and to try
+several address patterns per event (event history, latest results, weekly results,
+course page, statistics pages). Re-run only the events that have no usable history, so
+the 309 parsed events are not fetched again. If a prefix search still finds nothing, the
+event has no archived page and the gap is reported as such.
 
 ---
 

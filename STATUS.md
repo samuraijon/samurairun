@@ -3,7 +3,9 @@
 Brief: **v7 controls** (`parkrun-paper-complete-brief-v7.md`, 11 December 2026).
 `docs/rewrite-brief-v3.md` is kept for reference. Changes from v3 are recorded in
 `docs/brief-v7-deltas.md`.
-Updated: 11 December 2026.
+Re-issued 11 December 2026, 135,480 bytes; read in full on 12 December. The only change
+found by reading is the fixed title in section 2.
+Updated: 12 December 2026.
 
 ## Now
 
@@ -12,13 +14,19 @@ Updated: 11 December 2026.
   open-data analysis" (20 words). Café: the event page names the official café; Google
   Places locates it when a key is supplied.
 
-- Phase 1a: history crawl running in the background.
-  - Command: `setsid env PYTHONPATH=pipeline HISTORY_RATE=2 python3 -m src.history --workers 8`
-  - Log: `data/history/crawl.log`. Cache: `data/history/cache/*.json`. PID: `data/history/crawl.pid`.
-  - Progress: see the last line of the log. The frame is 2,430 events; about 1,970
-    processed at 23:00, about 23 events a minute, so roughly 20 minutes left.
-  - Status mix: mostly no capture and cdx failed, a minority parsed. The
-    `--retry-failed` pass must run before `history.parquet` is written.
+- Phase 1a: history crawl **finished** at 00:00 on 12 December. All 2,430 events are
+  cached; only 309 parsed (49,725 weekly rows, 99.1% of the Saturdays those pages
+  expect). The retry pass is running now on the 1,110 failed or empty events
+  (`data/history/crawl-retry.log`, one request a second, about 90 minutes).
+  - The archive holds no event history page for most events. Checked by hand: Wimbledon
+    Common and Altonwater have no capture at all; Abingdon's newest capture is June 2016;
+    Bushy's is May 2022.
+  - The live site is behind an Amazon WAF challenge (HTTP 202), so a direct crawl is
+    blocked.
+  - **Next action:** when the retry pass ends, search the CDX index by **prefix** and try
+    several address patterns per event (history, latest results, weekly results, course,
+    statistics) as v7 rule 4 and 5d require. Then decide with the author how to cover the
+    rest (data request to parkrun, a community mirror, or a stated sample).
   - v7 gap: the frame holds the 2,430 **active** events from the current
     `events.json` only. v7 1a.1 also wants closed and suspended events, taken from
     archived `events.json` copies and country events pages. That is a supplement
@@ -37,6 +45,7 @@ Updated: 11 December 2026.
 - [ ] 1a history crawl complete, `history.parquet` written
 - [ ] 1a provenance fields on every record, replay_url per row (v7 5d)
 - [ ] 1a `crawl_ledger` and `logs/crawl_*.md` per run (v7 5d)
+- [ ] 1a every capture, several address patterns per event (v7 rule 4, `docs/brief-v7-deltas.md` 1.6)
 - [ ] 1a conflicting finisher counts for one Saturday flagged, not dropped
 - [ ] 1a event-number continuity check
 - [ ] 1a finishers per country-year vs published totals (S19)
