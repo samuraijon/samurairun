@@ -16,16 +16,20 @@ Updated: 12 December 2026.
 
 - Phase 1a: history crawl **finished** at 00:00 on 12 December. All 2,430 events are
   cached; 309 parsed at that point. The retry pass is running now on the 1,110 failed or
-  empty events (`data/history/crawl-retry.log`, one request a second). Snapshot at 00:45:
-  418 events parsed (68,522 run rows, 67,558 Saturdays). Coverage report:
-  `docs/history-coverage.md`, from `pipeline/src/history_coverage.py`.
-  - The panel is mostly pre-COVID: 381 of 418 events end before 2020, 34 reach a Saturday
-    on or after the 24 July 2021 restart, and 29 reach 2022.
-  - Countries: UK 232, Australia 89, Ireland 40, South Africa 34, New Zealand 13,
-    Denmark 4, United States 3, Germany 1, Japan 1, Finland 1; Poland, Canada,
-    Netherlands, Italy, Sweden, Norway, Austria, Singapore, Lithuania and Malaysia 0.
-  - Mean field 146.6 finishers per event (median 120.3). A recent measured field exists
-    for only 398 frame events; there the mean is 218.0. On the 99 events in both sets the
+  empty events (`data/history/crawl-retry.log`, one request a second). The first retry
+  process stopped at 639 of 1,110 when the session paused; a second pass covers the rest
+  (`data/history/crawl-retry-2.log`). Snapshot at 00:45 was 418 events; the latest
+  snapshot is **495 events parsed, 81,642 run rows, 80,487 Saturdays**. Coverage report:
+  `docs/history-coverage.md`, from `pipeline/src/history_coverage.py`; regenerate it with
+  `PYTHONPATH=pipeline python3 -m src.history_coverage` as the pass moves.
+  - The panel is mostly pre-COVID, and the share grows with the retry pass: at 12:57,
+    444 of 495 events end before 2020, 47 reach a Saturday on or after the 24 July 2021
+    restart, and 41 reach 2022.
+  - Countries at 12:57: UK 265, Australia 109, Ireland 49, South Africa 38, New Zealand
+    17, Denmark 6, United States 4, Germany 3, Japan 1, Netherlands 1; Poland, Canada,
+    Sweden, Norway, Austria, Singapore, Lithuania and Malaysia 0.
+  - Mean field 146.6 finishers per event (median 120.0). A recent measured field exists
+    for only 398 frame events; there the mean is 218.0. On the 114 events in both sets the
     history mean is 0.59 times the recent mean, so the pages describe an older, smaller
     parkrun. No field size exists for the other events, so no like-for-like size
     comparison over all 2,430 is possible.
@@ -44,6 +48,15 @@ Updated: 12 December 2026.
     `events.json` only. v7 1a.1 also wants closed and suspended events, taken from
     archived `events.json` copies and country events pages. That is a supplement
     after this crawl, not a restart.
+- Phase 1a table: `PYTHONPATH=pipeline .venv/bin/python -m src.history_table` reads the
+  cache and writes `data/history/history.parquet` (one row per event-date with the six
+  provenance fields) and `data/history/continuity.json`. At 12 December: 80,934 rows,
+  492 events, 489 with a clean run-number sequence. 15,472 rows carry a content hash;
+  the rest wait for the backfill.
+- Environment: `pyarrow` was missing and the system Python blocks `pip`, so the analysis
+  steps run from `.venv` (created with `--system-site-packages`, so the installed pandas,
+  numpy and scipy are reused). The comparison of the three options and the reason for
+  this one are in `docs/environment.md`. The crawlers still use the system `python3`.
 - Phase 1a provenance: the six v7 5d fields are now in `pipeline/src/history.py`
   (`parser_version = history-1.1`). Every parsed row carries `source_url`,
   `capture_timestamp`, `replay_url`, `content_hash` (SHA-256 of the raw body),
@@ -80,12 +93,19 @@ Updated: 12 December 2026.
 - [x] 1a frame from events.json (2,430 active events)
 - [ ] 1a frame rebuilt from every archived events.json and country events pages;
       closed, suspended and relocated events with status and closure dates (v7 1a.1)
-- [ ] 1a history crawl complete, `history.parquet` written
+- [ ] 1a history crawl complete
+- [x] 1a `history.parquet` written from the cache by `pipeline/src/history_table.py`
+      (81,357 rows from 494 events at the 12 December run); regenerate after each crawl pass
 - [ ] 1a provenance fields on every record, replay_url per row (v7 5d)
 - [ ] 1a `crawl_ledger` and `logs/crawl_*.md` per run (v7 5d)
 - [ ] 1a every capture, several address patterns per event (v7 rule 4, `docs/brief-v7-deltas.md` 1.6)
 - [ ] 1a conflicting finisher counts for one Saturday flagged, not dropped
-- [ ] 1a event-number continuity check
+- [x] 1a event-number continuity check: 492 of 494 events rise by exactly one number
+      with no break. Two skip one number each (barnsley, oldham), one has a single row.
+      No duplicate numbers, no falling dates, every page starts at run 1. Reported in
+      `data/history/continuity.json`; special days (495 Christmas, 616 New Year, plus
+      Boxing Day, 31 December, the 2011 royal wedding and the 2012 jubilee) are counted,
+      not treated as errors.
 - [ ] 1a finishers per country-year vs published totals (S19)
 - [ ] 1b full results, every capture, two parsers, `results_weeks.parquet`
 - [ ] 1c course geometry from Google My Maps and OSM, validation, `courses.parquet`

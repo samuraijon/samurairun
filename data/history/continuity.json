@@ -1,0 +1,99 @@
+{
+ "events": 494,
+ "events_with_rows": 494,
+ "clean_sequence": 492,
+ "with_gap": 2,
+ "with_duplicate": 0,
+ "dates_not_rising": 0,
+ "first_number_not_one": 0,
+ "malformed_events": [],
+ "missing_numbers_total": 2,
+ "examples": {
+  "gap": [
+   {
+    "event": "barnsley",
+    "missing_numbers": 1,
+    "steps": {
+     "1": 304,
+     "2": 1
+    }
+   },
+   {
+    "event": "oldham",
+    "missing_numbers": 1,
+    "steps": {
+     "1": 268,
+     "2": 1
+    }
+   }
+  ],
+  "duplicate": [],
+  "dates_not_rising": [],
+  "first_number_not_one": [],
+  "other_non_saturday": [
+   {
+    "event": "amagerstrandpark",
+    "date": "2014-12-31"
+   },
+   {
+    "event": "amagerstrandpark",
+    "date": "2015-12-24"
+   },
+   {
+    "event": "amagerstrandpark",
+    "date": "2015-12-31"
+   },
+   {
+    "event": "andover",
+    "date": "2012-06-05"
+   },
+   {
+    "event": "basingstoke",
+    "date": "2010-12-26"
+   },
+   {
+    "event": "basingstoke",
+    "date": "2011-04-29"
+   },
+   {
+    "event": "basingstoke",
+    "date": "2011-12-26"
+   },
+   {
+    "event": "basingstoke",
+    "date": "2012-06-05"
+   }
+  ]
+ },
+ "special_days": {
+  "christmas": 497,
+  "new_year": 620
+ },
+ "other_non_saturday_rows": 37,
+ "generated": "2026-12-12T12:57:19",
+ "rows": 81357,
+ "parquet": "data/history/history.parquet",
+ "parquet_bytes": 1514922,
+ "columns": [
+  "event",
+  "country",
+  "date",
+  "number",
+  "finishers",
+  "volunteers",
+  "male_key",
+  "male_secs",
+  "female_key",
+  "female_secs",
+  "source_url",
+  "capture_timestamp",
+  "replay_url",
+  "content_hash",
+  "fetched_at",
+  "parser_version",
+  "weekday"
+ ],
+ "rows_with_provenance": 15895,
+ "rows_without_provenance": 65462,
+ "countries": 12
+}

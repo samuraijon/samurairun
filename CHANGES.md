@@ -21,6 +21,21 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
   ISO timestamp and replay URL correct, a legacy record rehashed, a failed replay keeps
   its rows. Not yet run against the live archive, because one crawler at a time.
 
+### History table, continuity check and Python environment
+
+- New `pipeline/src/history_table.py` writes `data/history/history.parquet` (one row per
+  event-date, with the six provenance fields) and `data/history/continuity.json`. First
+  run: 81,357 rows from 494 events, while the retry pass continues.
+- Continuity: 492 of 494 events rise by one run number with no break. Two skip one number
+  each (barnsley, oldham); one has a single row. No duplicated numbers, no falling dates,
+  and every page starts at run 1.
+- Non-Saturday rows are counted, not dropped: 495 Christmas, 616 New Year, and a few
+  others (Boxing Day, 31 December, the 2011 royal wedding, the 2012 jubilee).
+- Environment: the parquet step needed `pyarrow`, which was missing, and the system
+  Python refused `pip`. Tested three install options; chose a `.venv` that reuses the
+  system packages and adds only `pyarrow`. Reasoning in `docs/environment.md`.
+- `.venv/` is git-ignored.
+
 ### Two crawlers tested
 
 - Ran the retry pass and the provenance backfill at the same time, one request a second
