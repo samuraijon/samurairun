@@ -27,11 +27,21 @@ Updated: 12 December 2026.
     60 of Common Crawl. 54 events have mementos, all UK Web Archive; 80 captures from 2020
     or later were replayed and **all 80 answered HTTP 451**, so 0 rows were added. Common
     Crawl held no history page. Report: `docs/history-extra-sources.md`.
-  - Phase 1b sweep running as a **seeded sample of 300 of 2,430 events** (seed 12), captures
-    from 2020 on: 1,771 distinct full-results addresses found, 304 pages parsed across 178
-    events. By country and year: `docs/results-coverage.md`, from
-    `pipeline/src/results_coverage.py`. A whole-frame sweep is the next step; it is about
-    40 minutes of CDX queries plus replays.
+  - Phase 1b seed sample of 300 of 2,430 events (seed 12), captures from 2020 on: 1,771
+    distinct full-results addresses found, 304 pages parsed across 178 events. By country
+    and year: `docs/results-coverage.md`, from `pipeline/src/results_coverage.py`.
+  - Phase 1b whole-frame sweep **running**. The first process was lost when the session
+    paused on 12 December at 19:17, at event 193 of 2,430 (cache 469 events). Restarted
+    13 December from the cache, so no work was lost. Progress and the end report are in
+    `data/results/sweep-full.log`; the run rewrites `data/results/sweep.json` and
+    `docs/results-coverage.md` when it ends. It takes about 2 hours at one request a second.
+  - Phase 1b two-parser release **written and tested, not yet run on the whole frame**.
+    `pipeline/src/parse_dom.py` is the independent DOM parser and
+    `pipeline/src/results_weeks.py` replays each parsed page, keeps a week only when both
+    parsers agree on finishers, median, date and number (DAT-08), and writes
+    `results_weeks.parquet` plus `docs/results-weeks.md`. Tested on four real pages: no field
+    differed. Run it after the sweep ends, alone:
+    `PYTHONPATH=pipeline .venv/bin/python -m src.results_weeks`.
   - The panel is mostly pre-COVID: 523 of 583 events end before 2020, 55 reach a Saturday
     on or after the 24 July 2021 restart, and 49 reach 2022. This is why the paper scope is
     now 2004-2019 with a descriptive post-2021 section (`docs/scope.md`).
@@ -123,8 +133,9 @@ Updated: 12 December 2026.
 - [ ] 1a finishers per country-year vs published totals (S19)
 - [ ] 1b full results, every capture, two parsers, `results_weeks.parquet`
       Sample sweep done: 300 of 2,430 events, 304 pages parsed from 1,771 found addresses,
-      by country and year in `docs/results-coverage.md`. The whole-frame sweep, the second
-      parser and the parquet release are open.
+      by country and year in `docs/results-coverage.md`. The whole-frame sweep is running;
+      the two parsers and the release builder are written and tested on four pages. Open:
+      the whole-frame run of both.
 - [ ] 1c course geometry from Google My Maps and OSM, validation, `courses.parquet`
 - [ ] 1d ERA5 and light for every event-date
 - [ ] 1e place and network joins

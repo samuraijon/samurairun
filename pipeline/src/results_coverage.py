@@ -86,7 +86,12 @@ def get(url: str, tries: int = 3, timeout: int = 60) -> tuple[int, bytes]:
         except urllib.error.HTTPError as exc:
             status = exc.code
             if exc.code in (429, 500, 502, 503, 504) and attempt + 1 < tries:
-                time.sleep(3.0 * (attempt + 1))
+                # v7 5d: an explicit Retry-After sets the wait, not our guess.
+                header = exc.headers.get("Retry-After") if exc.headers else None
+                delay = 3.0 * (attempt + 1)
+                if header and str(header).strip().isdigit():
+                    delay = min(float(header), 300.0)
+                time.sleep(delay)
                 continue
             return status, b""
         except Exception:

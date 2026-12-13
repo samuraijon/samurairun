@@ -2,6 +2,34 @@
 
 Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixed before analysis.
 
+## 13 December 2026
+
+### Second parser and the two-parser weekly release
+
+- New `pipeline/src/parse_dom.py`: the second Phase 1b parser builds an element tree with the
+  standard library `html.parser` and reads the rows from the tree, so it shares no code with
+  the regex parser in `src/harvest.py` (v7 DAT-08).
+- New `pipeline/src/results_weeks.py`: it replays each page the sweep parsed, runs both
+  parsers, and keeps a week only when they agree on the finisher count, the median time,
+  the date and the event number. It writes `results_weeks.parquet` (aggregates, six
+  provenance fields, both parser versions), `data/results/pages.json` (every page, including
+  the ones that disagree) and `docs/results-weeks.md`. The row-level file is de-identified
+  and stays internal (DAT-09).
+- Tested on four archived pages from three events. The two parsers returned the same 33, 43,
+  217 and 65 rows, the same dates and numbers, and no field differed. One earlier difference
+  was found and fixed: `html.parser` decodes character references in attribute values, so a
+  name written `G&#xFC;li` hashed differently in the two parsers. The DOM parser now hashes
+  the raw start tag for the name only.
+- `src/results_coverage.get` now waits as long as a `Retry-After` header asks (v7 5d).
+
+### The whole-frame sweep restarted
+
+- The sweep process was lost when the session paused on 12 December at 19:17, at event 193
+  of 2,430. The cache held 469 events. It was restarted on 13 December from the cache, so no
+  work was lost, and it skips events it already has.
+- The `.venv` was also lost with the pause; it was rebuilt with `--system-site-packages` and
+  `pyarrow` 26.0.1, the same as `docs/environment.md` describes.
+
 ## 12 December 2026
 
 ### Scope: 2004-2019, with a descriptive post-2021 section
