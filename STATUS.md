@@ -30,11 +30,13 @@ Updated: 12 December 2026.
   - Phase 1b seed sample of 300 of 2,430 events (seed 12), captures from 2020 on: 1,771
     distinct full-results addresses found, 304 pages parsed across 178 events. By country
     and year: `docs/results-coverage.md`, from `pipeline/src/results_coverage.py`.
-  - Phase 1b whole-frame sweep **running**. The first process was lost when the session
-    paused on 12 December at 19:17, at event 193 of 2,430 (cache 469 events). Restarted
-    13 December from the cache, so no work was lost. Progress and the end report are in
-    `data/results/sweep-full.log`; the run rewrites `data/results/sweep.json` and
-    `docs/results-coverage.md` when it ends. It takes about 2 hours at one request a second.
+  - Phase 1b whole-frame sweep **running, restarted again**. The first process was lost
+    when the session paused on 12 December at 19:17, at event 193 of 2,430. The second was
+    lost the same way at event 284 (log stopped 13 December, 01:18; cache 552 events). It
+    restarted on 13 December from the cache, so no work was lost. Progress and the end
+    report are in `data/results/sweep-full.log`; the run rewrites `data/results/sweep.json`
+    and `docs/results-coverage.md` when it ends. It takes about 1.5 hours at one request a
+    second. The `.venv` was lost with the second pause and rebuilt the same way.
   - Phase 1b two-parser release **written and tested, not yet run on the whole frame**.
     `pipeline/src/parse_dom.py` is the independent DOM parser and
     `pipeline/src/results_weeks.py` replays each parsed page, keeps a week only when both
