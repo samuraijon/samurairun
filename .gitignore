@@ -43,4 +43,5 @@ data/places/raw/batch-0*.json
 
 data/history/cache/
 data/results/cache/
+data/results/weeks-cache/
 data/history/.salt
