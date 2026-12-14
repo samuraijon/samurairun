@@ -37,6 +37,12 @@ Updated: 14 December 2026.
     report are in `data/results/sweep-full.log`; the run rewrites `data/results/sweep.json`
     and `docs/results-coverage.md` when it ends. It takes about 1.5 hours at one request a
     second. The `.venv` was lost with the second pause and rebuilt the same way.
+  - A supervisor, `pipeline/keep_crawl.sh`, runs in the shared terminal. It checks every
+    15 s and starts the sweep again only after the process is gone, so there is never
+    more than one crawler on the archive. It stops when `data/results/coverage.json`
+    holds a run newer than the `started` time in `sweep.json`, and gives up after 40
+    restarts. Its own record is `data/results/keep-crawl.log`. If the session pauses, the
+    supervisor stops too and must be started again.
   - Phase 1a/1b ledger, per-run logs and finisher flags: **built from the cache on
     disk** on 14 December, with no crawl. New `pipeline/src/crawl_ledger.py` writes
     `data/crawl_ledger/ledger.csv` (3,383 rows, one per event and address pattern:
