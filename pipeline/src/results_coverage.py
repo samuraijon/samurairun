@@ -17,10 +17,16 @@ Every count in `docs/results-coverage.md` comes from the cache. An event with
 no capture is missing, not zero. The cache is resumable and one request a
 second: the archive refuses a faster crawl.
 
+A finished walk of an event is stored with status `done`, `no capture` or
+`found, none parsed`. `--resume` reuses all three, so a restart after a pause
+costs seconds for the events already walked. `cdx failed` is always tried
+again, because a failure is not a result.
+
 Usage::
 
     PYTHONPATH=pipeline python3 -m src.results_coverage --sample 300 --seed 7
     PYTHONPATH=pipeline python3 -m src.results_coverage          # whole frame
+    PYTHONPATH=pipeline python3 -m src.results_coverage --resume --timeout 30
 """
 
 from __future__ import annotations
@@ -108,7 +114,10 @@ def kind_of(url: str) -> str:
     return "other"
 
 
-def sweep(site: dict[str, Any], per_event: int) -> dict[str, Any]:
+REUSE = ("done", "no capture", "found, none parsed")
+
+
+def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: int = 60) -> dict[str, Any]:
     """One event: CDX, then replay the newest capture of each address."""
     slug = site["slug"]
     domain = site["domain"]
@@ -125,7 +134,10 @@ def sweep(site: dict[str, Any], per_event: int) -> dict[str, Any]:
     if path.exists():
         try:
             prior = json.loads(path.read_text())
-            if prior.get("from") == FROM and prior.get("status") in ("done", "no capture"):
+            walked = prior.get("status") in ("done", "no capture") or (
+                resume and prior.get("status") in REUSE
+            )
+            if prior.get("from") == FROM and walked:
                 return prior
             record = prior
             record["pages"] = []
@@ -182,7 +194,7 @@ def sweep(site: dict[str, Any], per_event: int) -> dict[str, Any]:
     chosen = (latest_pages[:1] + fixed_pages)[:per_event]
 
     for item in chosen:
-        status, raw = get(SNAPSHOT.format(stamp=item["capture"], url=item["url"]))
+        status, raw = get(SNAPSHOT.format(stamp=item["capture"], url=item["url"]), timeout=timeout)
         page: dict[str, Any] = {**item, "http": status}
         if status != 200 or not raw:
             page["verdict"] = f"http {status}"
@@ -372,6 +384,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--per-event", type=int, default=4)
     parser.add_argument("--report-only", action="store_true")
     parser.add_argument("--log", default="data/results/sweep.log")
+    parser.add_argument("--resume", action="store_true",
+                        help="reuse events already walked in this frame; cdx failed is retried")
+    parser.add_argument("--timeout", type=int, default=60,
+                        help="seconds to wait for one replay before a retry")
     args = parser.parse_args(argv)
     if args.report_only:
         return report()
@@ -398,7 +414,7 @@ def main(argv: list[str] | None = None) -> int:
         log.write(f"\n# run {datetime.now(timezone.utc).isoformat()} sample={args.sample}\n")
         for done, site in enumerate(rows, 1):
             try:
-                record = sweep(site, args.per_event)
+                record = sweep(site, args.per_event, resume=args.resume, timeout=args.timeout)
             except Exception as exc:  # noqa: BLE001
                 print(f"{done}/{len(rows)} {site['slug']:24s} failed {str(exc)[:80]}", flush=True)
                 log.write(f"{done}/{len(rows)} {site['slug']} failed {str(exc)[:120]}\n")

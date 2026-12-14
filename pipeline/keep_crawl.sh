@@ -56,7 +56,10 @@ while :; do
         exit 1
     fi
     say "sweep not running; restart $restarts. Cache $(count) events."
-    env PYTHONPATH=pipeline python3 -m src.results_coverage --per-event 4 >> "$SWEEP" 2>&1
+    # --resume: a restart reuses the events already walked (seconds, not minutes).
+    # --timeout 30: one replay waits 30 s, so a dead capture cannot hold the run
+    # for three minutes a page.  A timeout is recorded as a failed page, not as zero.
+    env PYTHONPATH=pipeline python3 -m src.results_coverage --per-event 4 --resume --timeout 30 >> "$SWEEP" 2>&1
     say "sweep exited with code $?. Restart after 10 s."
     sleep 10
 done

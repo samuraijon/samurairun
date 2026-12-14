@@ -43,6 +43,14 @@ Updated: 14 December 2026.
     holds a run newer than the `started` time in `sweep.json`, and gives up after 40
     restarts. Its own record is `data/results/keep-crawl.log`. If the session pauses, the
     supervisor stops too and must be started again.
+  - The sweep now runs with `--resume --timeout 30`. `--resume` reuses every event with a
+    finished walk (`done`, `no capture`, `found, none parsed`), so a restart reaches the
+    frontier in under a minute instead of re-walking the first 390 events; `cdx failed` is
+    still retried. `--timeout 30` stops one dead capture from holding the run for three
+    minutes a page. A timeout is recorded as a failed page, never as zero.
+  - State at 23:52 UTC on 14 Dec: event 394 of 2,430 walked, 651 events cached. The sweep
+    stalled between 19:46 and 23:49 while the session paused, at about 7 min per event
+    because of capture timeouts. No finish time is known yet.
   - Phase 1a/1b ledger, per-run logs and finisher flags: **built from the cache on
     disk** on 14 December, with no crawl. New `pipeline/src/crawl_ledger.py` writes
     `data/crawl_ledger/ledger.csv` (3,383 rows, one per event and address pattern:
