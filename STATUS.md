@@ -5,7 +5,7 @@ Brief: **v7 controls** (`parkrun-paper-complete-brief-v7.md`, 11 December 2026).
 `docs/brief-v7-deltas.md`.
 Re-issued 11 December 2026, 135,480 bytes; read in full on 12 December. The only change
 found by reading is the fixed title in section 2.
-Updated: 12 December 2026.
+Updated: 14 December 2026.
 
 ## Now
 
@@ -37,6 +37,25 @@ Updated: 12 December 2026.
     report are in `data/results/sweep-full.log`; the run rewrites `data/results/sweep.json`
     and `docs/results-coverage.md` when it ends. It takes about 1.5 hours at one request a
     second. The `.venv` was lost with the second pause and rebuilt the same way.
+  - Phase 1a/1b ledger, per-run logs and finisher flags: **built from the cache on
+    disk** on 14 December, with no crawl. New `pipeline/src/crawl_ledger.py` writes
+    `data/crawl_ledger/ledger.csv` (3,383 rows, one per event and address pattern:
+    newest capture, last run, found, new, parsed, failed, not attempted),
+    `conflicts.csv`, `summary.json`, and `logs/crawl_2026-12-11.md`,
+    `logs/crawl_2026-12-12.md`, `logs/crawl_2026-12-13.md`. How to read them:
+    `docs/crawl-ledger.md`. Run it again after each crawl day.
+  - The flag found one open problem: **566 of the 622 parsed full-results pages hold
+    more `Results-table-row` markers than the parser kept**. `src.harvest.parse_page`
+    skips a row with no time or no position. All 26 flagged Saturdays carry that
+    evidence, so none is yet a proven disagreement between two sources; each row of
+    `conflicts.csv` says which evidence it has. The two-parser check (DAT-08) cannot
+    see this: a row dropped by the same rule on both sides still agrees. Check the row
+    filter on one archived page after the sweep ends.
+  - The history merge now records a finisher disagreement between two captures in
+    `conflicts` on the cache record, instead of keeping the newer row silently. Checked
+    with a stubbed replay: newer row kept, both counts and both capture stamps recorded.
+    It takes effect at the next crawl or provenance backfill; records already on disk
+    hold no count for the older capture.
   - Phase 1b two-parser release **written and tested, not yet run on the whole frame**.
     `pipeline/src/parse_dom.py` is the independent DOM parser and
     `pipeline/src/results_weeks.py` replays each parsed page, keeps a week only when both
@@ -123,9 +142,15 @@ Updated: 12 December 2026.
 - [x] 1a `history.parquet` written from the cache by `pipeline/src/history_table.py`
       (81,357 rows from 494 events at the 12 December run); regenerate after each crawl pass
 - [ ] 1a provenance fields on every record, replay_url per row (v7 5d)
-- [ ] 1a `crawl_ledger` and `logs/crawl_*.md` per run (v7 5d)
+- [x] 1a `crawl_ledger` and `logs/crawl_*.md` per run (v7 5d): built 14 December
+      from the cache, no crawl. 3,383 ledger rows and one log for each of three crawl
+      days. Run `pipeline/src/crawl_ledger.py` again after each crawl day.
 - [ ] 1a every capture, several address patterns per event (v7 rule 4, `docs/brief-v7-deltas.md` 1.6)
-- [ ] 1a conflicting finisher counts for one Saturday flagged, not dropped
+- [x] 1a conflicting finisher counts for one Saturday flagged, not dropped
+      (v7 5d): 26 flags in `data/crawl_ledger/conflicts.csv`, all with the evidence
+      stated. The history merge now records new disagreements; older records hold no
+      count for the older capture. Open: 566 of 622 parsed pages are short of their own
+      marker count, which the two-parser check cannot see.
 - [x] 1a event-number continuity check: 492 of 494 events rise by exactly one number
       with no break. Two skip one number each (barnsley, oldham), one has a single row.
       No duplicate numbers, no falling dates, every page starts at run 1. Reported in
@@ -292,6 +317,10 @@ Phase 1 is still open.
 2. Run the whole-frame Phase 1b sweep
    (`PYTHONPATH=pipeline python3 -m src.results_coverage`), about 40 minutes of CDX
    queries plus replays, then write `results_weeks.parquet`.
+2b. Check the row filter on one archived results page: 566 of 622 parsed pages hold
+    fewer rows than their `Results-table-row` marker count. Find the cause before a
+    `results_weeks.parquet` row count is treated as a finisher count.
+2c. Re-run `pipeline/src/crawl_ledger.py` after each crawl day, and keep `logs/` current.
 3. Rebuild the frame from archived `events.json` copies and country events pages;
    crawl the closed and suspended events with the same pipeline.
 4. Build the IMS files, then run the IMS gap audit.

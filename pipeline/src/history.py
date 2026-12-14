@@ -296,6 +296,28 @@ def read_captures(record: dict[str, Any], found: list[tuple[str, str]], pepper: 
             if row["date"] not in merged:
                 # The newest capture wins, so the row keeps its own capture.
                 merged[row["date"]] = {**row, **prov}
+            else:
+                # The page of an older capture can give a different finisher
+                # count for the same Saturday. Keep the newer row, but record
+                # the disagreement instead of dropping it silently (v7 5d).
+                kept = merged[row["date"]]
+                if (
+                    row.get("finishers") is not None
+                    and kept.get("finishers") is not None
+                    and row["finishers"] != kept["finishers"]
+                ):
+                    found_conflicts = record.setdefault("conflicts", [])
+                    entry = {
+                        "date": row["date"],
+                        "number": row.get("number"),
+                        "kept_finishers": kept["finishers"],
+                        "kept_capture": kept.get("capture_timestamp"),
+                        "other_finishers": row["finishers"],
+                        "other_capture": prov["capture_timestamp"],
+                        "other_source_url": prov["source_url"],
+                    }
+                    if entry not in found_conflicts:
+                        found_conflicts.append(entry)
         # A complete page ends near its own capture date. If it does, older
         # captures cannot add anything newer, so stop after one read.
         try:

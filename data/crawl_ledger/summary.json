@@ -1,0 +1,73 @@
+{
+ "generated": "2026-12-14T19:34:19Z",
+ "network": "none: built from data/history/cache and data/results/cache",
+ "ledger_rows": 3383,
+ "ledger_by_source": {
+  "history": 2430,
+  "results": 953
+ },
+ "ledger_by_pattern": {
+  "history /results/eventhistory/": 2430,
+  "results /results/<date>/": 10,
+  "results /results/<other page>/": 301,
+  "results /results/<run number>/": 297,
+  "results /results/latestresults/": 320,
+  "results /results/weeklyresults/": 25
+ },
+ "ledger_fields": [
+  "source",
+  "event",
+  "country",
+  "pattern",
+  "newest_capture",
+  "last_run",
+  "last_run_basis",
+  "found",
+  "new",
+  "parsed",
+  "failed",
+  "not_attempted",
+  "status"
+ ],
+ "history_records": 2430,
+ "results_records": 604,
+ "history_status": {
+  "cdx failed": 106,
+  "no capture": 1683,
+  "no rows": 58,
+  "parsed": 583
+ },
+ "results_status": {
+  "cdx failed": 5,
+  "done": 374,
+  "found, none parsed": 55,
+  "no capture": 170
+ },
+ "captures_found": 4212,
+ "captures_parsed": 1205,
+ "captures_failed": 314,
+ "conflict_rows": 26,
+ "conflicts_by_kind": {
+  "history vs full results": 26
+ },
+ "conflicts_by_evidence": {
+  "rows short of markers": 26
+ },
+ "results_pages_parsed": 622,
+ "results_pages_short_of_markers": 566,
+ "duplicates_merged_agreeing": 3,
+ "history_flags": 26,
+ "history_capture_flags": 0,
+ "logs": [
+  "logs/crawl_2026-12-11.md",
+  "logs/crawl_2026-12-12.md",
+  "logs/crawl_2026-12-13.md"
+ ],
+ "limits": [
+  "The history cache keeps only the newest row per date. A disagreement between two history captures is recorded from 14 December 2026 onwards; records written earlier kept no count for the older capture, so their disagreements cannot be recovered.",
+  "This is the first ledger, so new equals found; a later run counts only captures added after it.",
+  "Most history records have no updated field; their last run comes from the file time.",
+  "The cache stores no request times, so the rate is the configured one.",
+  "A parsed full-results page can hold fewer rows than the page's own marker count."
+ ]
+}

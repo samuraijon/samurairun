@@ -2,6 +2,34 @@
 
 Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixed before analysis.
 
+## 14 December 2026
+
+### Crawl ledger, per-run logs and finisher flags, from the cache
+
+- New `pipeline/src/crawl_ledger.py`. It reads only the two caches on disk and makes no
+  request, so it can run while the sweep runs. Output: `data/crawl_ledger/ledger.csv`
+  (3,383 rows, one per event and address pattern: newest capture, last run, found, new,
+  parsed, failed, not attempted), `conflicts.csv`, `summary.json`, one
+  `logs/crawl_2026-12-DD.md` for each of the three crawl days, and `docs/crawl-ledger.md`
+  to explain them.
+- The address patterns are taken from the cached URLs, not from the page titles:
+  `/results/latestresults/`, `/results/<run number>/`, `/results/weeklyresults/`,
+  `/results/<date>/` (10 found, not yet replayed), and one row per event for the other
+  index pages the CDX query returned.
+- The flag found 26 event-dates whose finisher counts disagree, and a problem behind
+  them: 566 of the 622 parsed full-results pages hold more `Results-table-row` markers
+  than the parser kept. `src.harvest.parse_page` skips a row with no time or no position.
+  Each conflict row names its evidence, so these 26 are recorded as a parser shortfall,
+  not as a proven disagreement between two sources. The two-parser agreement check
+  (DAT-08) cannot detect this, because both parsers drop the same rows.
+- `pipeline/src/history.py` now records a finisher disagreement between two captures of
+  the same Saturday in `conflicts` on the cache record, and still keeps the newer row
+  (v7 5d). Checked with a stubbed replay: the newer count is kept, both counts and both
+  capture stamps are listed. Records already on disk kept no count for the older
+  capture, so their disagreements cannot be recovered.
+- `STATUS.md` is updated; the sweep is still running from the cache and was restarted
+  on 14 December after the pause at event 284.
+
 ## 13 December 2026
 
 ### Second parser and the two-parser weekly release
