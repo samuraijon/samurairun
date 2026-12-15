@@ -48,9 +48,10 @@ Updated: 14 December 2026.
     frontier in under a minute instead of re-walking the first 390 events; `cdx failed` is
     still retried. `--timeout 30` stops one dead capture from holding the run for three
     minutes a page. A timeout is recorded as a failed page, never as zero.
-  - State at 23:52 UTC on 14 Dec: event 394 of 2,430 walked, 651 events cached. The sweep
-    stalled between 19:46 and 23:49 while the session paused, at about 7 min per event
-    because of capture timeouts. No finish time is known yet.
+  - State at 09:34 UTC on 15 Dec: event 451 of 2,430 walked, 703 events cached, about 8 s
+    per event (roughly 4.4 h left if the chat stays open). The sweep stops when the
+    session pauses; start `bash pipeline/keep_crawl.sh` in the shared terminal to resume.
+    It reaches the frontier in seconds from the cache.
   - Phase 1a/1b ledger, per-run logs and finisher flags: **built from the cache on
     disk** on 14 December, with no crawl. New `pipeline/src/crawl_ledger.py` writes
     `data/crawl_ledger/ledger.csv` (3,383 rows, one per event and address pattern:
