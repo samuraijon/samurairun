@@ -2,6 +2,36 @@
 
 Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixed before analysis.
 
+## 18 December 2026
+
+### Paper v3: panel, models, figures, manuscript
+
+- Data: `pipeline/src/history_weather.py` (NASA POWER daily MERRA-2, 583/583 events cached
+  in `data/history/weather/`, beta wind converted to km/h) and `pipeline/src/paper_courses.py`
+  (93 GPX routes, 92 valid; OpenTopoData SRTM 30 m elevation cached in
+  `data/course_geo/elev/`). Substitutions logged: Open-Meteo archive and elevation hosts
+  returned HTTP 429 from the shared address, so ERA5 hourly weather, Open-Meteo elevation
+  and the ERA5-vs-Meteostat validation were not done. Details: `docs/sources-v3.md`.
+- Analysis: `pipeline/src/paper_analysis.py` writes `data/paper/results.json`,
+  `panel.parquet`, `missing.parquet` and `data/paper-analysis.log` (~80 s). Scope 2004-2019:
+  573 events, 89,316 Saturdays, 15,291,787 finishers; 2021+ kept descriptive (55 events).
+  Cleaning: MM:SS winner times on 63 events (17,009 rows) detected by median > 1500 s and
+  converted; 108 male + 126 female values outside 600-2400 s set missing. RQ1-RQ5, RQ7-RQ11
+  estimated; RQ3 medians, RQ6, RQ12 and the ERA5 validation recorded in `not_estimated`.
+  RQ11 attendance trend uses established events (age >= 2 years; 367 events) because year
+  and event age are collinear within event FE; all-weeks reported beside it. Australia DST
+  DiD added with non-DST states as controls (-12.29%, CI -16.56 to -7.8, n=2,447).
+- Figures: `pipeline/src/paper_figures.py` writes 8 PNGs and `figures/v3/manifest.csv`.
+- Manuscript: `paper/paper-v3.template.md` + `pipeline/src/paper_text.py` produce
+  `paper/paper-v3.md`, `paper/paper-v3.pdf` (fpdf2 with matplotlib's DejaVu font) and
+  `docs/results-v3.md`; numbers check in `qa/paper-v3-numbers.json` passes with 0
+  unresolved placeholders and 0 unmatched numeric tokens; main text 7,430 words (tables and
+  captions excluded), abstract 284 words. All numbers come from `results.json`.
+- Reports: `docs/sources-v3.md`, `phase1_report.md`.
+- Not done: RQ3 medians, RQ6, RQ12 (need full-results release / place joins), ERA5
+  validation, site paper page, Phase 7 referee passes; Phase 1a provenance backfill and
+  Phase 1b sweep still pending.
+
 ## 14 December 2026
 
 ### Crawl ledger, per-run logs and finisher flags, from the cache

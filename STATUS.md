@@ -5,10 +5,29 @@ Brief: **v7 controls** (`parkrun-paper-complete-brief-v7.md`, 11 December 2026).
 `docs/brief-v7-deltas.md`.
 Re-issued 11 December 2026, 135,480 bytes; read in full on 12 December. The only change
 found by reading is the fixed title in section 2.
-Updated: 14 December 2026.
+Updated: 18 December 2026.
 
 ## Now
 
+- Phase 6 / paper v3 (18 December 2026): **manuscript, figures and results written**.
+  `paper/paper-v3.md` (plus `.pdf` and `.template.md`) built by `pipeline/src/paper_text.py`
+  from `data/paper/results.json`; 8 figures in `figures/v3/` with manifest; digest
+  `docs/results-v3.md`; sources `docs/sources-v3.md`; `phase1_report.md`. Numbers check
+  passed (0 unresolved placeholders, 0 unmatched numeric tokens; main text 7,430 words
+  excluding tables and captions; abstract 284 words).
+  - Weather: NASA POWER daily MERRA-2 (Open-Meteo archive and elevation both returned
+    HTTP 429 from the shared address); 573/573 events, 89,316/89,316 scope rows. Hourly
+    ERA5 and the Meteostat validation were not run and are listed as not estimated.
+  - Courses: 93 measured, 92 valid, 37 matched to history, n=34 between-event (HC1).
+  - Cleaning: MM:SS winner times on 63 events / 17,009 rows converted; 108 male and 126
+    female out-of-range values set missing; wind m/s -> km/h.
+  - New results beside the earlier digest: Australia DST DiD -12.29% (CI -16.56 to -7.8;
+    65 treated vs 49 control events, 362 event-transitions); autumn RDiT +10.26% but the
+    jump is concentrated in week 0 and partly reverses, so light is reported as suggestive.
+  - Not estimated in v3: RQ3 medians, RQ6 place/deprivation/composition, RQ12 variable
+    soup, ERA5 validation (recorded in `results.json["not_estimated"]`).
+  - Site paper page (`src/paper/PaperV3.tsx`) not touched. Still open: Phase 1a provenance
+    backfill; Phase 1b cloud sweep and whole-frame `results_weeks` run.
 - Title, fixed 11 December 2026: "How weather, daylight, terrain and neighbourhood shape
   attendance and performance at parkrun worldwide across two decades: a secondary
   open-data analysis" (20 words). Café: the event page names the official café; Google

@@ -1,0 +1,26 @@
+{
+ "generated": "2026-12-18T18:38:26Z",
+ "source": "NASA POWER point API, MERRA-2 reanalysis (community=RE), daily product",
+ "licence": "NASA POWER open data (no key, no charge); attribution NASA Langley Research Center POWER Project",
+ "period": [
+  "20040101",
+  "20191231"
+ ],
+ "parameters": [
+  "T2M",
+  "T2M_MAX",
+  "T2M_MIN",
+  "T2MDEW",
+  "T2MWET",
+  "RH2M",
+  "PRECTOTCORR",
+  "WS10M",
+  "WS10M_MAX",
+  "ALLSKY_SFC_SW_DWN"
+ ],
+ "units": "T2M/T2M_MAX/T2M_MIN/T2MDEW/T2MWET degC; RH2M %; PRECTOTCORR mm/day; WS10M/WS10M_MAX m/s; ALLSKY_SFC_SW_DWN kWh/m2/day",
+ "note": "ERA5 via Open-Meteo (S8 in the brief) answered HTTP 429 (shared-address hourly limit) on 18 Dec 2026; MERRA-2 daily through NASA POWER is the substitute and the swap is logged in CHANGES.md",
+ "events_cached": 583,
+ "events_requested": 583,
+ "failed": {}
+}

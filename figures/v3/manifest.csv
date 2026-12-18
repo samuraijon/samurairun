@@ -1,0 +1,13 @@
+fig_id,title,rq,n_events,unit,level,file,status
+fig1,Figure 1. The network and what open data can see,coverage,all,"events, rows",between+coverage,figures/v3/fig1_coverage.png,included
+fig2,"Figure 2. What we measure, and where the variation lives","RQ7, sample",all,rows,both,figures/v3/fig2_variance.png,included
+fig3,Figure 3. What moves attendance and speed,"RQ1, RQ3",all,rows,within,figures/v3/fig3_effects.png,included
+fig4,"Figure 4. Weather: attendance, speed and unrecorded Saturdays","RQ1, RQ2, RQ3",all,rows,within,figures/v3/fig4_weather.png,included
+fig5,Figure 5. Season and light,RQ5,all,rows,within,figures/v3/fig5_season.png,included
+fig6,Figure 6. Courses and terrain,RQ4,"92 courses, 34 with panel rows",events,between,figures/v3/fig6_courses.png,included
+fig7,"Figure 7. Network dynamics: new neighbours, unrecorded Saturdays, trend","RQ2, RQ8, RQ11","138 treated events, all",rows/events,within,figures/v3/fig7_network.png,included
+fig8,Figure 8. After the restart (descriptive),RQ9,55 events,events,descriptive,figures/v3/fig8_post2021.png,included
+S1,Power curve,power,,,,,"not built: no simulation, minimum detectable effect not computed"
+S2,Age x sex median heatmap,composition,,,,,not built: needs the full-results release
+S3,Place gradient (deprivation),RQ6,,,,,dropped: no deprivation join for the history frame
+S4,Variable soup (SHAP),RQ12,,,,,dropped: place joins cover the v1 census sample only

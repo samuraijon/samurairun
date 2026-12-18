@@ -1,0 +1,18 @@
+{
+ "generated": "2026-12-18T18:59:54Z",
+ "placeholder_errors": [],
+ "unmatched_numeric_tokens": {},
+ "main_text_words": 7430,
+ "section_words": {
+  "2. Methods": 1793,
+  "3. Results": 3377,
+  "4. Discussion": 1504,
+  "5. Conclusion": 153
+ },
+ "main_text_target": [
+  6000,
+  8000
+ ],
+ "word_count_note": "main text between section 1 and Statements; markdown tables, image lines and figure captions excluded",
+ "passed": true
+}

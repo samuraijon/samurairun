@@ -45,3 +45,10 @@ data/history/cache/
 data/results/cache/
 data/results/weeks-cache/
 data/history/.salt
+
+# Paper v3 local caches and intermediate panels
+data/history/weather/
+data/paper/panel.parquet
+data/paper/missing.parquet
+data/history/crawl.pid
+data/routes/crawl.pid
