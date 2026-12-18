@@ -1269,7 +1269,11 @@ def main() -> int:
     # ---------------- weather validation (NASA POWER vs ERA5 and Meteostat stations) ----------------
     validation_path = OUT / "weather_validation.json"
     if validation_path.exists():
-        results["weather_validation"] = json.loads(validation_path.read_text())
+        wv = json.loads(validation_path.read_text())
+        if wv.get("sample", {}).get("events") and wv.get("nasa_vs_station"):
+            results["weather_validation"] = wv
+        else:
+            print("WARNING: weather_validation.json lacks sample/nasa_vs_station; skipped", flush=True)
 
     # ---------------- not estimated ----------------
     results["not_estimated"] = {

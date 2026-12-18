@@ -11,11 +11,10 @@ check of the weather inputs at 50 events.  This module:
 3. compares NASA POWER with the station record on the held Saturdays of those
    events in 2004-2019: correlation, bias, RMSE and 95% limits of agreement.
 
-An optional ERA5 fetch (`--era5`, from src.weather_era5) is present for a later
-run.  On 18 December 2026 Open-Meteo answered HTTP 429 (daily request limit)
-again before any of the 50 validation events could be fetched, so no ERA5
-comparison or ERA5 sensitivity model is produced now and the result file says
-so.
+An ERA5 comparison is not part of this module.  On 18 December 2026 Open-Meteo
+answered HTTP 429 (daily request limit) before any of the 50 validation events
+could be fetched; `src.weather_era5` holds the paused ERA5 fetcher for a later
+run, and the result file records the reason.
 
 Outputs:
     data/history/meteostat/selection.json          the 50 events and stations
@@ -48,8 +47,6 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from . import weather_era5
-
 ROOT = Path(__file__).resolve().parents[2]
 HISTORY = ROOT / "data" / "history"
 CACHE = HISTORY / "meteostat"
@@ -76,6 +73,10 @@ QUOTAS = {
     "Germany": 1,
 }
 YEARS = list(range(2004, 2020))
+# Meteostat `*_source` labels that are station or synoptic observations.  A value is
+# kept only when every source named for it is in this set, so forecast-model data
+# (`dwd_mosmix`, the Meteostat model) never enters the validation.
+OBS_SOURCES = {"ghcnd", "isd_lite", "metar", "dwd_poi"}
 ERA5_REASON = (
     "not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the "
     "shared address) before the 50 validation events could be fetched"
@@ -209,27 +210,37 @@ def load_selection() -> dict[str, Any]:
     return json.loads(SELECTION.read_text())
 
 
-def fetch_station_daily(selection: dict[str, Any]) -> tuple[int, int]:
+def fetch_station_daily(selection: dict[str, Any]) -> tuple[int, int, int]:
     """Download the daily files for every selected station and year (2004-2019)."""
     stations = sorted({row["station"] for row in selection["selection"]})
-    ok = fail = 0
+    ok = absent = failed = 0
     for i, station in enumerate(stations, 1):
         for year in YEARS:
             path = DAILY / station / f"{year}.csv.gz"
             url = DAILY_URL.format(year=year, station=station)
             if download(url, path, tries=2):
                 ok += 1
+            elif path.with_suffix(path.suffix + ".absent").exists():
+                # 404: this station-year has no daily file; missing, not zero
+                absent += 1
             else:
-                # 404 means this station-year has no daily file; that is missing, not zero
-                fail += 1
+                failed += 1
         if i % 10 == 0 or i == len(stations):
-            print(f"  stations {i}/{len(stations)}: files present {ok}, absent {fail}", flush=True)
-    return ok, fail
+            print(
+                f"  stations {i}/{len(stations)}: files present {ok}, absent {absent}, failed {failed}",
+                flush=True,
+            )
+    return ok, absent, failed
 
 
-def read_station(station: str) -> dict[str, dict[str, float | None]]:
-    """Daily station observations, 2004-2019.  Model-filled values are excluded."""
+def read_station(station: str) -> tuple[dict[str, dict[str, float | None]], int]:
+    """Daily station observations, 2004-2019.  Non-observation sources are excluded.
+
+    Returns (values by date, number of numeric values dropped because their source was
+    not an observation source).
+    """
     out: dict[str, dict[str, float | None]] = {}
+    dropped = 0
     for year in YEARS:
         path = DAILY / station / f"{year}.csv.gz"
         if not path.exists():
@@ -245,9 +256,13 @@ def read_station(station: str) -> dict[str, dict[str, float | None]]:
                 continue
             rec: dict[str, float | None] = {}
             for key, src_key in (("temp", "temp_source"), ("tmin", "tmin_source"), ("tmax", "tmax_source"), ("prcp", "prcp_source"), ("wspd", "wspd_source")):
-                src = (row.get(src_key) or "").strip().lower()
                 val = (row.get(key) or "").strip()
-                if not val or not src or "meteostat" in src or "model" in src:
+                if not val:
+                    rec[key] = None
+                    continue
+                tokens = set((row.get(src_key) or "").strip().lower().split())
+                if not tokens or not tokens <= OBS_SOURCES:
+                    dropped += 1
                     rec[key] = None
                     continue
                 try:
@@ -255,7 +270,7 @@ def read_station(station: str) -> dict[str, dict[str, float | None]]:
                 except ValueError:
                     rec[key] = None
             out[d] = rec
-    return out
+    return out, dropped
 
 
 def rnd(x: float, nd: int = 3) -> float:
@@ -293,8 +308,10 @@ def compute(selection: dict[str, Any]) -> dict[str, Any]:
     sub = panel[panel["slug"].isin(slugs) & panel["year"].between(2004, 2019)].copy()
 
     rows = []
+    dropped_total = 0
     for slug, meta in slugs.items():
-        station = read_station(meta["station"])
+        station, dropped = read_station(meta["station"])
+        dropped_total += dropped
         part = sub[sub["slug"] == slug]
         if part.empty:
             continue
@@ -330,38 +347,27 @@ def compute(selection: dict[str, Any]) -> dict[str, Any]:
         # ref = station; bias = NASA POWER - station
         nasa_station[name] = {"unit": unit, "label": LABELS[name], **pair_stats(merged[st_col].tolist(), merged[col].tolist())}
 
-    # optional ERA5 comparison, only when the cache holds ERA5 for the sample
-    era_rows = 0
-    for slug in slugs:
-        path = weather_era5.CACHE / f"{slug}.json"
-        if path.exists():
-            try:
-                rec = json.loads(path.read_text())
-                era_rows += len((rec.get("daily") or {}).get("time") or [])
-            except Exception:  # noqa: BLE001
-                pass
-    era5 = {
-        "available": era_rows > 0,
-        "events_fetched": sum(1 for s in slugs if weather_era5.valid(weather_era5.CACHE / f"{s}.json")),
-        "status": "fetched" if era_rows > 0 else ERA5_REASON,
-    }
-
     countries = pd.Series([r["country"] for r in selection["selection"]]).value_counts().to_dict()
+    ns = [v["n"] for v in nasa_station.values() if v.get("n")]
     result = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "sample": {
             "events": int(df["slug"].nunique()),
             "saturdays": int(len(merged)),
+            "n_min": min(ns) if ns else None,
+            "n_max": max(ns) if ns else None,
             "countries": dict(sorted(countries.items())),
             "countries_n": len(countries),
             "max_station_distance_km": MAX_DIST_KM,
             "median_station_distance_km": rnd(float(np.median([r["distance_km"] for r in selection["selection"]])), 2),
-            "station_source": "Meteostat daily station observations (data.meteostat.net); model-filled values excluded",
+            "excluded_non_observation_values": dropped_total,
+            "station_source": "Meteostat daily station observations (data.meteostat.net): GHCND, ISD-lite, METAR and DWD POI only; MOSMIX forecast values and the Meteostat model excluded",
+            "station_selection": "nearest station within 10 km whose daily inventory dates span 2004-01-01 to 2019-12-31; actual daily coverage is lower and varies by variable",
             "nasa_source": "NASA POWER daily MERRA-2 (the weather used in the models)",
-            "era5": era5,
         },
+        "era5_comparison": ERA5_REASON,
         "nasa_vs_station": nasa_station,
-        "note": "bias is NASA POWER minus the station value, in the variable's unit; r is Pearson correlation over Saturdays with both values present",
+        "note": "bias is NASA POWER minus the station value, in the variable's unit; r is Pearson correlation over Saturdays with both values present; n is the number of such Saturdays and differs by variable",
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=1) + "\n")
@@ -387,8 +393,8 @@ def main() -> int:
     if do_fetch:
         selection = load_selection()
         print(f"selection: {selection['events']} events", flush=True)
-        ok, fail = fetch_station_daily(selection)
-        print(f"station files: {ok} present, {fail} absent", flush=True)
+        ok, absent, failed = fetch_station_daily(selection)
+        print(f"station files: {ok} present, {absent} absent, {failed} failed", flush=True)
     if do_compute:
         selection = load_selection()
         res = compute(selection)

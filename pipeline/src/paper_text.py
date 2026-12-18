@@ -101,6 +101,17 @@ def fmt_num(v, spec: str) -> str:
     return format(v, spec)
 
 
+def _s10_coverage(res) -> str:
+    wv = res.get("weather_validation") or {}
+    sample = wv.get("sample") or {}
+    if not sample.get("events"):
+        return "validation sample: not built"
+    return (
+        f"validation sample: {sample['events']} events, {sample['saturdays']:,} held Saturdays; "
+        f"{sample.get('n_min', 0):,}-{sample.get('n_max', 0):,} Saturdays with both values, by variable"
+    )
+
+
 def table_sources(res) -> str:
     f = res["frame"]
     c = res["cleaning"]
@@ -111,7 +122,7 @@ def table_sources(res) -> str:
         ("S5", "Course lines (event-drawn Google My Maps, via archive)", "event", f"{res['rq4']['courses_measured']} lines measured, {res['rq4']['courses_valid']} pass validation", "course pages", "derived lines only"),
         ("S7", "SRTM 30 m elevation (OpenTopoData)", "10 m route points", f"{res['rq4']['courses_measured']} courses", "static", "NASA/USGS, public"),
         ("S8", "Daily reanalysis weather (NASA POWER, MERRA-2)", "event-date", f"{f['rows_with_weather']:,} rows, {f['events_with_weather']} events, {f['weather_share_scope_pct']}% of scope rows", "2004-2019", "NASA POWER open data; ERA5 via Open-Meteo returned HTTP 429 at the join and again at validation; checked against S10 at 50 events"),
-        ("S10", "Meteostat daily station records", "station-day", f"validation sample: {res.get('weather_validation', {}).get('sample', {}).get('events', 0)} events, {res.get('weather_validation', {}).get('sample', {}).get('saturdays', 0):,} Saturdays", "2004-2019", "Meteostat bulk data, open; observation sources only"),
+        ("S10", "Meteostat daily station records", "station-day", _s10_coverage(res), "2004-2019", "Meteostat bulk data, open; observation sources only (GHCND, ISD-lite, METAR, DWD POI); MOSMIX forecast and model values excluded"),
         ("S11", "Solar geometry (computed, NOAA equations) and IANA time zones", "event-date", f"{f['rows_with_weather']:,} rows", "2004-2019", "computed; tz database public domain"),
         ("S12-S14", "Census, deprivation, population joins", "event", "not used in this version (v1 census sample only)", "-", "-"),
         ("S42", "Event statistics block validation", "event", "not built", "-", "-"),
@@ -170,7 +181,10 @@ def table_models(res) -> str:
 def table_validation(res) -> str:
     wv = res.get("weather_validation") or {}
     if not wv:
-        return "| Variable | n | r | bias | RMSE | |---|---|---:|---:|---:|\n| not available | - | - | - | - |"
+        return (
+            "| Variable | n | r | Bias | RMSE | 95% limits of agreement |\n"
+            "|---|---:|---:|---:|---:|---|\n| not available | - | - | - | - | - |"
+        )
     ns = wv["nasa_vs_station"]
     out = [
         "| Variable | n | r | Bias | RMSE | 95% limits of agreement |",
@@ -276,7 +290,11 @@ def build_results_doc(res) -> str:
                 f"- NASA POWER vs station, {k}: n={v.get('n')}, r={v.get('r')}, bias={v.get('bias')}, "
                 f"rmse={v.get('rmse')}, limits={v.get('loa_low')} to {v.get('loa_high')}"
             )
-        L.append(f"- ERA5 comparison: {s.get('era5', {}).get('status')}")
+        L.append(
+            f"- Station-source filter: {s.get('excluded_non_observation_values', 0):,} numeric values "
+            "excluded across the station files because their source was not GHCND, ISD-lite, METAR or DWD POI (MOSMIX forecast / Meteostat model)."
+        )
+        L.append(f"- ERA5 comparison: {wv.get('era5_comparison', 'not run')}")
     L.append("\n## Not estimated in this version\n")
     for k, v in res["not_estimated"].items():
         L.append(f"- {k}: {v}")

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T22:16:25Z",
+ "generated": "2026-12-18T22:29:13Z",
  "placeholder_errors": [],
- "placeholders_used": 325,
+ "placeholders_used": 328,
  "placeholders": [
   "cleaning.female_secs_observed_max",
   "cleaning.female_secs_observed_min",
@@ -277,6 +277,7 @@
   "weather_validation.nasa_vs_station.precip.rmse:.2f",
   "weather_validation.nasa_vs_station.temp_max.r:.2f",
   "weather_validation.nasa_vs_station.temp_mean.bias:+.2f",
+  "weather_validation.nasa_vs_station.temp_mean.n:,",
   "weather_validation.nasa_vs_station.temp_mean.r:.2f",
   "weather_validation.nasa_vs_station.temp_mean.rmse:.2f",
   "weather_validation.nasa_vs_station.temp_min.r:.2f",
@@ -284,6 +285,8 @@
   "weather_validation.nasa_vs_station.wind_mean.r:.2f",
   "weather_validation.sample.countries_n",
   "weather_validation.sample.median_station_distance_km",
+  "weather_validation.sample.n_max:,",
+  "weather_validation.sample.n_min:,",
   "weather_validation.sample.saturdays:,"
  ],
  "unmatched_numeric_tokens": {},
@@ -292,11 +295,11 @@
  "residual_risk": "tables and captions are generated from results.json by this script but not token-scanned; number words without units are not checked",
  "abstract_words": 284,
  "abstract_limit": 300,
- "main_text_words": 7990,
+ "main_text_words": 8000,
  "section_words": {
-  "2. Methods": 1948,
-  "3. Results": 3735,
-  "4. Discussion": 1551,
+  "2. Methods": 1949,
+  "3. Results": 3753,
+  "4. Discussion": 1542,
   "5. Conclusion": 152
  },
  "main_text_target": [

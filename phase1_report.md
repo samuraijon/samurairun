@@ -44,12 +44,14 @@ Exact table: `docs/results-v3.md` (Table 2 in the paper).
   the content-hash backfill is pending (29,025 of 93,573 Saturdays carry a hash).
 - **Weather join**: 573/573 events, 89,316/89,316 rows (100%).
 - **Weather validation**: NASA POWER daily values compared with Meteostat station observations
-  at 50 events whose nearest station is within 10 km (43 stations, 8,577 held Saturdays,
-  8 countries, median station distance 6.44 km; observation sources only). Mean temperature
-  r = 0.977, bias -0.318 °C, RMSE 1.25 °C; minimum r = 0.890, maximum r = 0.958; rain
-  r = 0.580, RMSE 5.54 mm/day; mean wind r = 0.872, bias +2.853 km/h. Details in
-  `docs/sources-v3.md` and `data/paper/weather_validation.json`. An ERA5 comparison could not
-  be run because Open-Meteo answered HTTP 429 (daily request limit).
+  at 50 events whose nearest station is within 10 km and has a daily inventory covering
+  2004-2019 (43 stations, 8,577 held Saturdays, 8 countries, median station distance 6.44 km;
+  observation sources only, forecast-model values excluded). Between 3,157 and 6,099 of the
+  Saturdays have both values, by variable. Mean temperature r = 0.977, bias -0.317 °C, RMSE
+  1.25 °C; minimum r = 0.890, maximum r = 0.958; rain r = 0.580, RMSE 5.54 mm/day; mean wind
+  r = 0.872, bias +2.834 km/h. Details in `docs/sources-v3.md` and
+  `data/paper/weather_validation.json`. An ERA5 comparison could not be run because Open-Meteo
+  answered HTTP 429 (daily request limit).
 - **Solar geometry**: computed with NOAA equations at an assumed 09:00 local start; DST from
   IANA zones (`timezonefinder` + `zoneinfo`). Start time is not in the history page and
   is declared as a limitation.
@@ -89,8 +91,8 @@ Exact table: `docs/results-v3.md` (Table 2 in the paper).
   `src.paper_figures` (8 figures + manifest), `src.paper_text --pdf` (manuscript, tables,
   numbers check, PDF). `src.weather_era5` is ready for ERA5 when Open-Meteo is available.
 - Numbers check: every numeric token in `paper/paper-v3.md` (references excluded) traces to
-  `data/paper/results.json` or a design-constant whitelist; 0 unmatched tokens; 325 placeholders
-  resolved; main text 7,990 words (target 6,000-8,000, tables and captions excluded);
+  `data/paper/results.json` or a design-constant whitelist; 0 unmatched tokens; 328 placeholders
+  resolved; main text 8,000 words (target 6,000-8,000, tables and captions excluded);
   abstract 284 words (limit 300). Result file: `qa/paper-v3-numbers.json`.
 - Environment: `.venv` rebuilt with system site packages; added pyarrow, matplotlib,
   timezonefinder, markdown, fpdf2. NASA POWER and OpenTopoData caches are under `data/`.

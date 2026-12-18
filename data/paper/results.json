@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:16:25Z",
+ "generated": "2026-12-18T22:29:13Z",
  "version": "v3",
  "title": "How weather, daylight, terrain and neighbourhood shape attendance and performance at parkrun worldwide across two decades: a secondary open-data analysis",
  "scope": {
@@ -2048,10 +2048,12 @@
   "note": "content hash present when the parser version 1.1 parse wrote the row; provenance backfill is separate (STATUS.md)"
  },
  "weather_validation": {
-  "generated": "2026-12-18T22:16:23Z",
+  "generated": "2026-12-18T22:28:42Z",
   "sample": {
    "events": 50,
    "saturdays": 8577,
+   "n_min": 3157,
+   "n_max": 6099,
    "countries": {
     "Australia": 14,
     "Denmark": 2,
@@ -2065,86 +2067,84 @@
    "countries_n": 8,
    "max_station_distance_km": 10.0,
    "median_station_distance_km": 6.44,
-   "station_source": "Meteostat daily station observations (data.meteostat.net); model-filled values excluded",
-   "nasa_source": "NASA POWER daily MERRA-2 (the weather used in the models)",
-   "era5": {
-    "available": false,
-    "events_fetched": 0,
-    "status": "not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) before the 50 validation events could be fetched"
-   }
+   "excluded_non_observation_values": 11603,
+   "station_source": "Meteostat daily station observations (data.meteostat.net): GHCND, ISD-lite, METAR and DWD POI only; MOSMIX forecast values and the Meteostat model excluded",
+   "station_selection": "nearest station within 10 km whose daily inventory dates span 2004-01-01 to 2019-12-31; actual daily coverage is lower and varies by variable",
+   "nasa_source": "NASA POWER daily MERRA-2 (the weather used in the models)"
   },
+  "era5_comparison": "not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) before the 50 validation events could be fetched",
   "nasa_vs_station": {
    "temp_mean": {
     "unit": "degC",
     "label": "Mean temperature",
-    "n": 4401,
+    "n": 4361,
     "r": 0.977,
-    "bias": -0.318,
-    "sd_diff": 1.209,
-    "rmse": 1.25,
+    "bias": -0.317,
+    "sd_diff": 1.21,
+    "rmse": 1.251,
     "mae": 0.988,
-    "loa_low": -2.688,
-    "loa_high": 2.053,
-    "ref_mean": 11.663,
-    "other_mean": 11.345
+    "loa_low": -2.69,
+    "loa_high": 2.055,
+    "ref_mean": 11.647,
+    "other_mean": 11.33
    },
    "temp_min": {
     "unit": "degC",
     "label": "Minimum temperature",
-    "n": 5990,
+    "n": 5960,
     "r": 0.89,
-    "bias": 1.042,
-    "sd_diff": 2.76,
-    "rmse": 2.95,
-    "mae": 2.075,
-    "loa_low": -4.368,
-    "loa_high": 6.451,
+    "bias": 1.043,
+    "sd_diff": 2.763,
+    "rmse": 2.953,
+    "mae": 2.077,
+    "loa_low": -4.374,
+    "loa_high": 6.459,
     "ref_mean": 9.268,
-    "other_mean": 10.31
+    "other_mean": 10.311
    },
    "temp_max": {
     "unit": "degC",
     "label": "Maximum temperature",
-    "n": 6129,
+    "n": 6099,
     "r": 0.958,
-    "bias": -0.908,
-    "sd_diff": 2.098,
-    "rmse": 2.286,
-    "mae": 1.743,
+    "bias": -0.905,
+    "sd_diff": 2.1,
+    "rmse": 2.287,
+    "mae": 1.742,
     "loa_low": -5.021,
-    "loa_high": 3.205,
-    "ref_mean": 18.164,
-    "other_mean": 17.256
+    "loa_high": 3.211,
+    "ref_mean": 18.163,
+    "other_mean": 17.258
    },
    "precip": {
     "unit": "mm/day",
     "label": "Rain",
-    "n": 3162,
+    "n": 3157,
     "r": 0.58,
     "bias": -0.078,
-    "sd_diff": 5.535,
-    "rmse": 5.535,
-    "mae": 2.229,
-    "loa_low": -10.927,
-    "loa_high": 10.771,
-    "ref_mean": 2.44,
-    "other_mean": 2.362
+    "sd_diff": 5.539,
+    "rmse": 5.539,
+    "mae": 2.232,
+    "loa_low": -10.935,
+    "loa_high": 10.78,
+    "ref_mean": 2.442,
+    "other_mean": 2.365
    },
    "wind_mean": {
     "unit": "km/h",
     "label": "Mean wind",
-    "n": 3799,
+    "n": 3753,
     "r": 0.872,
-    "bias": 2.853,
-    "sd_diff": 4.163,
-    "rmse": 5.046,
-    "mae": 3.828,
-    "loa_low": -5.305,
-    "loa_high": 11.012,
-    "ref_mean": 16.162,
-    "other_mean": 19.015
+    "bias": 2.834,
+    "sd_diff": 4.156,
+    "rmse": 5.03,
+    "mae": 3.812,
+    "loa_low": -5.313,
+    "loa_high": 10.981,
+    "ref_mean": 16.202,
+    "other_mean": 19.036
    }
   },
-  "note": "bias is NASA POWER minus the station value, in the variable's unit; r is Pearson correlation over Saturdays with both values present"
+  "note": "bias is NASA POWER minus the station value, in the variable's unit; r is Pearson correlation over Saturdays with both values present; n is the number of such Saturdays and differs by variable"
  }
 }

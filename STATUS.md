@@ -14,13 +14,14 @@ Updated: 18 December 2026.
   from `data/paper/results.json`; 8 figures in `figures/v3/` with manifest; digest
   `docs/results-v3.md`; sources `docs/sources-v3.md`; `phase1_report.md`. Numbers check
   passed (0 unresolved placeholders, 0 unmatched numeric tokens, 0 number-words-with-units;
-  325 placeholders resolved; main text 7,990 words excluding tables and captions; abstract 284 words).
+  328 placeholders resolved; main text 8,000 words excluding tables and captions; abstract 284 words).
   - Weather validation added 18 December evening. `pipeline/src/weather_validate.py` compares
     NASA POWER daily values with Meteostat station observations at 50 events (station within
-    10 km, record 2004-2019, observation sources only; 43 stations, 8,577 held Saturdays,
-    8 countries, median distance 6.44 km). Mean temperature r = 0.977, bias -0.318 C, RMSE
-    1.25 C; minimum r = 0.890; maximum r = 0.958; rain r = 0.580, RMSE 5.54 mm/day; mean wind
-    r = 0.872, bias +2.853 km/h. New Results 3.4 and Table 3; sections renumbered 3.5-3.10.
+    10 km with daily inventory dates spanning 2004-2019; observation sources only, forecast-model
+    values excluded; 43 stations, 8,577 held Saturdays, 3,157-6,099 with both values by
+    variable, 8 countries, median distance 6.44 km). Mean temperature r = 0.977, bias -0.317 C,
+    RMSE 1.25 C; minimum r = 0.890; maximum r = 0.958; rain r = 0.580, RMSE 5.54 mm/day; mean
+    wind r = 0.872, bias +2.834 km/h. New Results 3.4 and Table 3; sections renumbered 3.5-3.10.
     ERA5 via Open-Meteo answered briefly and then hit its daily request limit (HTTP 429); 10
     ERA5 files are cached (`pipeline/src/weather_era5.py`, none in the validation sample) and
     the ERA5 comparison is logged as not estimated.

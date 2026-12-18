@@ -7,11 +7,14 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 ### Paper v3: weather validation against stations; cloud sweep snapshot (evening)
 
 - Weather validation: new `pipeline/src/weather_validate.py` selects 50 events with a Meteostat
-  station within 10 km (seed 7, country quotas: UK 20, AU 14, IE 5, ZA 5, DK 2, NZ 2, US 1, DE 1;
-  43 stations, median 6.44 km; 8,577 held Saturdays, 2004-2019). Station observations only
-  (model-filled values excluded). NASA POWER vs station: mean temperature r = 0.977, bias
-  -0.318 C, RMSE 1.25 C; min r = 0.890; max r = 0.958; rain r = 0.580, RMSE 5.54 mm/day; mean
-  wind r = 0.872, bias +2.853 km/h. Output `data/paper/weather_validation.json`, merged into
+  station within 10 km whose daily inventory covers 2004-2019 (seed 7, country quotas: UK 20,
+  AU 14, IE 5, ZA 5, DK 2, NZ 2, US 1, DE 1; 43 stations, median 6.44 km; 8,577 held Saturdays
+  2004-2019, of which 3,157-6,099 have both values by variable). Observation sources only:
+  a value is kept only when every source token is GHCND, ISD-lite, METAR or DWD POI; MOSMIX
+  forecast values and the Meteostat model are excluded (11,603 numeric values dropped across
+  the station files). NASA POWER vs station: mean temperature r = 0.977, bias -0.317 C, RMSE
+  1.25 C; min r = 0.890; max r = 0.958; rain r = 0.580, RMSE 5.54 mm/day; mean wind r = 0.872,
+  bias +2.834 km/h. Output `data/paper/weather_validation.json`, merged into
   `results.json["weather_validation"]`; station sample in `data/history/meteostat/selection.json`;
   Meteostat added as source S10 in Table 1. Station daily cache and station list are git-ignored.
 - ERA5: Open-Meteo answered a few requests and then hit its daily request limit (HTTP 429,
@@ -25,8 +28,14 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
   acknowledgements updated; fixed the duplicated phrase in 4.1 and the conclusion clause that
   overstated heat slowing; prose trimmed to stay inside the word window. Builder now strips
   "Section N" labels before the number scan and generates `table:validation`. Check: 0 unmet
-  placeholders, 0 unmatched numeric tokens, 0 number words, 325 placeholders, main text 7,990
+  placeholders, 0 unmatched numeric tokens, 0 number words, 328 placeholders, main text 8,000
   words (was 7,906), abstract 284 words; `paper-v3.md` and `paper-v3.pdf` rebuilt.
+- Review fixes after the same-day audit: MOSMIX forecast values excluded from the station
+  comparison (source whitelist); the manuscript now says the station inventory covers
+  2004-2019 and gives n per variable (3,157-6,099 of 8,577) instead of implying all 8,577
+  rows were compared; the dead ERA5 status branch and the `--era5` docstring claim were
+  removed from `weather_validate.py` (ERA5 status is one recorded reason string); empty-table
+  fallback fixed; `paper_analysis.py` now checks `weather_validation.json` before using it.
 - Phase 1b sweep: cloud run 5 started 17:49 UTC and is in progress. The `sweep-cache` branch
   held 1,328 of 2,430 events and 1,240 parsed pages at 17:49 UTC. Restored the cache locally from
   that branch (no archive request), ran `crawl_ledger` and `results_coverage --report-only`,

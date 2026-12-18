@@ -46,7 +46,7 @@ Table 1 lists each source and its status. Two features of the source plan change
 | S5 | Course lines (event-drawn Google My Maps, via archive) | event | 93 lines measured, 92 pass validation | course pages | derived lines only |
 | S7 | SRTM 30 m elevation (OpenTopoData) | 10 m route points | 93 courses | static | NASA/USGS, public |
 | S8 | Daily reanalysis weather (NASA POWER, MERRA-2) | event-date | 89,316 rows, 573 events, 100.0% of scope rows | 2004-2019 | NASA POWER open data; ERA5 via Open-Meteo returned HTTP 429 at the join and again at validation; checked against S10 at 50 events |
-| S10 | Meteostat daily station records | station-day | validation sample: 50 events, 8,577 Saturdays | 2004-2019 | Meteostat bulk data, open; observation sources only |
+| S10 | Meteostat daily station records | station-day | validation sample: 50 events, 8,577 held Saturdays; 3,157-6,099 Saturdays with both values, by variable | 2004-2019 | Meteostat bulk data, open; observation sources only (GHCND, ISD-lite, METAR, DWD POI); MOSMIX forecast and model values excluded |
 | S11 | Solar geometry (computed, NOAA equations) and IANA time zones | event-date | 89,316 rows | 2004-2019 | computed; tz database public domain |
 | S12-S14 | Census, deprivation, population joins | event | not used in this version (v1 census sample only) | - | - |
 | S42 | Event statistics block validation | event | not built | - | - |
@@ -75,7 +75,7 @@ Daily weather for each event's coordinates and each held Saturday in 2004–2019
 
 Weather enters the models in two forms: one standard deviation of each continuous variable, and indicators for freezing rain, a hot day, a wet day and a very windy day. For the unrecorded-Saturday analysis I also bin raw weather and fit a logistic curve for wind.
 
-The weather inputs are validated on 50 events, sampled within country quotas, whose nearest Meteostat station with a daily record covering 2004–2019 is within 10 km. Daily station observations (model-filled values excluded) are compared with NASA POWER on the held Saturdays of those events. ERA5 could not be compared because Open-Meteo again answered HTTP 429.
+The weather inputs are validated on 50 events, sampled within country quotas, whose nearest Meteostat station has a daily inventory covering 2004–2019 and lies within 10 km. Daily station observations (forecast-model values excluded) are compared with NASA POWER on the held Saturdays of those events. ERA5 could not be compared because Open-Meteo again answered HTTP 429.
 
 ### 2.5 Solar geometry and daylight saving
 
@@ -151,17 +151,17 @@ Winning times behave differently. For men's winning times, country explains 11.2
 
 ### 3.4 Validation of the weather data
 
-Table 3 compares NASA POWER with Meteostat station observations at the 50 validation events (8,577 held Saturdays). Mean temperature correlates r = 0.98, with a bias of -0.32 °C and an RMSE of 1.25 °C; minimum and maximum temperature correlate 0.89 and 0.96. Rain is noisier (r = 0.58, RMSE 5.54 mm/day), as expected for a point gauge against a grid value, and mean wind correlates 0.87, with NASA POWER higher by 2.9 km/h. Temperature is therefore well reproduced; rain and wind carry more measurement error. The 50 events span 8 countries and a median station distance of 6.44 km. An ERA5 comparison was not possible (HTTP 429; Section 2.4).
+Table 3 compares NASA POWER with Meteostat station observations at the 50 validation events. Mean temperature correlates r = 0.98 (n = 4,361), with a bias of -0.32 °C and an RMSE of 1.25 °C; minimum and maximum temperature correlate 0.89 and 0.96. Rain is noisier (r = 0.58, RMSE 5.54 mm/day), as expected for a point gauge against a grid value, and mean wind correlates 0.87, with NASA POWER higher by 2.8 km/h. Between 3,157 (rain) and 6,099 (maximum temperature) of the 8,577 held Saturdays have both values. Temperature is therefore well reproduced; rain and wind carry more measurement error. The 50 events span 8 countries (median station distance 6.44 km).
 
 | Variable | n | r | Bias | RMSE | 95% limits of agreement |
 |---|---:|---:|---:|---:|---|
-| Mean temperature (°C) | 4,401 | 0.98 | -0.32 | 1.25 | -2.69 to +2.05 |
-| Minimum temperature (°C) | 5,990 | 0.89 | +1.04 | 2.95 | -4.37 to +6.45 |
-| Maximum temperature (°C) | 6,129 | 0.96 | -0.91 | 2.29 | -5.02 to +3.21 |
-| Rain (mm/day) | 3,162 | 0.58 | -0.08 | 5.54 | -10.93 to +10.77 |
-| Mean wind (km/h) | 3,799 | 0.87 | +2.85 | 5.05 | -5.30 to +11.01 |
+| Mean temperature (°C) | 4,361 | 0.98 | -0.32 | 1.25 | -2.69 to +2.06 |
+| Minimum temperature (°C) | 5,960 | 0.89 | +1.04 | 2.95 | -4.37 to +6.46 |
+| Maximum temperature (°C) | 6,099 | 0.96 | -0.91 | 2.29 | -5.02 to +3.21 |
+| Rain (mm/day) | 3,157 | 0.58 | -0.08 | 5.54 | -10.94 to +10.78 |
+| Mean wind (km/h) | 3,753 | 0.87 | +2.83 | 5.03 | -5.31 to +10.98 |
 
-**Table 3.** Validation of NASA POWER daily weather against Meteostat station observations at 50 events, held Saturdays 2004–2019. Bias is NASA POWER minus the station value in the variable's unit; limits of agreement are the mean bias ± 1.96 SD of the daily difference.
+**Table 3.** Validation of NASA POWER daily weather against Meteostat station observations at 50 events, held Saturdays 2004–2019. n is the number of Saturdays with both a NASA POWER and a station value; bias is NASA POWER minus the station value in the variable's unit; limits of agreement are the mean bias ± 1.96 SD of the daily difference.
 
 ### 3.5 What moves attendance and speed
 
@@ -312,7 +312,7 @@ The fifth limitation is the post-restart description. 55 events carry rows from 
 
 ### 4.5 The case for an open parkrun dataset
 
-The most useful result of this phase may be methodological. A quarter of parkrun's event history can be assembled from public web captures with provenance, validation and reproducible code, and that quarter already supports well-identified within-event estimates. The remaining three quarters exist on the live site. An open release of event history and anonymised full results, with salted identifiers and no row-level data for children or named individuals, would let the questions in this paper be answered for the whole system. A research-access agreement would be a reasonable middle path. Until then, this panel shows both the reach and the ceiling of the archive route.
+The most useful result of this phase may be methodological. A quarter of parkrun's event history can be assembled from public web captures with provenance, validation and reproducible code, and that quarter already supports well-identified within-event estimates. The remaining three quarters exist on the live site. An open release of event history and anonymised full results, with salted identifiers and no row-level data for children or named individuals, would let the questions in this paper be answered for the whole system. Until then, this panel shows both the reach and the ceiling of the archive route.
 
 ### 4.6 Future work
 

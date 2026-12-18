@@ -64,7 +64,7 @@ Daily weather for each event's coordinates and each held Saturday in 2004–2019
 
 Weather enters the models in two forms: one standard deviation of each continuous variable, and indicators for freezing rain, a hot day, a wet day and a very windy day. For the unrecorded-Saturday analysis I also bin raw weather and fit a logistic curve for wind.
 
-The weather inputs are validated on 50 events, sampled within country quotas, whose nearest Meteostat station with a daily record covering 2004–2019 is within 10 km. Daily station observations (model-filled values excluded) are compared with NASA POWER on the held Saturdays of those events. ERA5 could not be compared because Open-Meteo again answered HTTP 429.
+The weather inputs are validated on 50 events, sampled within country quotas, whose nearest Meteostat station has a daily inventory covering 2004–2019 and lies within 10 km. Daily station observations (forecast-model values excluded) are compared with NASA POWER on the held Saturdays of those events. ERA5 could not be compared because Open-Meteo again answered HTTP 429.
 
 ### 2.5 Solar geometry and daylight saving
 
@@ -128,11 +128,11 @@ Winning times behave differently. For men's winning times, country explains {{rq
 
 ### 3.4 Validation of the weather data
 
-Table 3 compares NASA POWER with Meteostat station observations at the 50 validation events ({{weather_validation.sample.saturdays:,}} held Saturdays). Mean temperature correlates r = {{weather_validation.nasa_vs_station.temp_mean.r:.2f}}, with a bias of {{weather_validation.nasa_vs_station.temp_mean.bias:+.2f}} °C and an RMSE of {{weather_validation.nasa_vs_station.temp_mean.rmse:.2f}} °C; minimum and maximum temperature correlate {{weather_validation.nasa_vs_station.temp_min.r:.2f}} and {{weather_validation.nasa_vs_station.temp_max.r:.2f}}. Rain is noisier (r = {{weather_validation.nasa_vs_station.precip.r:.2f}}, RMSE {{weather_validation.nasa_vs_station.precip.rmse:.2f}} mm/day), as expected for a point gauge against a grid value, and mean wind correlates {{weather_validation.nasa_vs_station.wind_mean.r:.2f}}, with NASA POWER higher by {{weather_validation.nasa_vs_station.wind_mean.bias:.1f}} km/h. Temperature is therefore well reproduced; rain and wind carry more measurement error. The 50 events span {{weather_validation.sample.countries_n}} countries and a median station distance of {{weather_validation.sample.median_station_distance_km}} km. An ERA5 comparison was not possible (HTTP 429; Section 2.4).
+Table 3 compares NASA POWER with Meteostat station observations at the 50 validation events. Mean temperature correlates r = {{weather_validation.nasa_vs_station.temp_mean.r:.2f}} (n = {{weather_validation.nasa_vs_station.temp_mean.n:,}}), with a bias of {{weather_validation.nasa_vs_station.temp_mean.bias:+.2f}} °C and an RMSE of {{weather_validation.nasa_vs_station.temp_mean.rmse:.2f}} °C; minimum and maximum temperature correlate {{weather_validation.nasa_vs_station.temp_min.r:.2f}} and {{weather_validation.nasa_vs_station.temp_max.r:.2f}}. Rain is noisier (r = {{weather_validation.nasa_vs_station.precip.r:.2f}}, RMSE {{weather_validation.nasa_vs_station.precip.rmse:.2f}} mm/day), as expected for a point gauge against a grid value, and mean wind correlates {{weather_validation.nasa_vs_station.wind_mean.r:.2f}}, with NASA POWER higher by {{weather_validation.nasa_vs_station.wind_mean.bias:.1f}} km/h. Between {{weather_validation.sample.n_min:,}} (rain) and {{weather_validation.sample.n_max:,}} (maximum temperature) of the {{weather_validation.sample.saturdays:,}} held Saturdays have both values. Temperature is therefore well reproduced; rain and wind carry more measurement error. The 50 events span {{weather_validation.sample.countries_n}} countries (median station distance {{weather_validation.sample.median_station_distance_km}} km).
 
 {{table:validation}}
 
-**Table 3.** Validation of NASA POWER daily weather against Meteostat station observations at 50 events, held Saturdays 2004–2019. Bias is NASA POWER minus the station value in the variable's unit; limits of agreement are the mean bias ± 1.96 SD of the daily difference.
+**Table 3.** Validation of NASA POWER daily weather against Meteostat station observations at 50 events, held Saturdays 2004–2019. n is the number of Saturdays with both a NASA POWER and a station value; bias is NASA POWER minus the station value in the variable's unit; limits of agreement are the mean bias ± 1.96 SD of the daily difference.
 
 ### 3.5 What moves attendance and speed
 
@@ -276,7 +276,7 @@ The fifth limitation is the post-restart description. {{rq9.events_with_post_res
 
 ### 4.5 The case for an open parkrun dataset
 
-The most useful result of this phase may be methodological. A quarter of parkrun's event history can be assembled from public web captures with provenance, validation and reproducible code, and that quarter already supports well-identified within-event estimates. The remaining three quarters exist on the live site. An open release of event history and anonymised full results, with salted identifiers and no row-level data for children or named individuals, would let the questions in this paper be answered for the whole system. A research-access agreement would be a reasonable middle path. Until then, this panel shows both the reach and the ceiling of the archive route.
+The most useful result of this phase may be methodological. A quarter of parkrun's event history can be assembled from public web captures with provenance, validation and reproducible code, and that quarter already supports well-identified within-event estimates. The remaining three quarters exist on the live site. An open release of event history and anonymised full results, with salted identifiers and no row-level data for children or named individuals, would let the questions in this paper be answered for the whole system. Until then, this panel shows both the reach and the ceiling of the archive route.
 
 ### 4.6 Future work
 

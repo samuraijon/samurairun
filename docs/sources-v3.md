@@ -13,7 +13,7 @@ Updated 18 December 2026. Companion to `paper/paper-v3.md`, `data/paper/results.
 | S5 | Course lines (event-drawn Google My Maps, Internet Archive) | event | 93 measured, 92 valid | measured; run not used as a survey |
 | S7 | Elevation, SRTM 30 m via OpenTopoData | 10 m route points | 93 courses cached | public API, 1 request/s |
 | S8 | Weather, NASA POWER daily (MERRA-2) | event-date | 89,316 scope rows, 573 events, 100% of scope | **substituted** for Open-Meteo ERA5; validated against S10 at 50 events (Section "Weather validation") |
-| S10 | Meteostat daily station records (data.meteostat.net) | station-day | validation sample: 50 events, 43 stations, 8,577 Saturdays | observation sources only; used for validation only |
+| S10 | Meteostat daily station records (data.meteostat.net) | station-day | validation sample: 50 events, 43 stations, 8,577 held Saturdays; 3,157-6,099 with both values, by variable | observation sources only (GHCND, ISD-lite, METAR, DWD POI); used for validation only |
 | S11 | Solar geometry, NOAA equations; IANA zones via `timezonefinder` + `zoneinfo` | event-date | 89,316 rows | computed at assumed 09:00 local start |
 | S12-S14 | Census, deprivation, population joins | event | not used in v3 | older 398-event sample only |
 | S42 | Event statistics block validation | event | not built | - |
@@ -51,31 +51,37 @@ Written by `pipeline/src/weather_validate.py` (station comparison) and made from
 `data/paper/weather_validation.json`; sample selection is stored in
 `data/history/meteostat/selection.json`.
 
-- **Sample.** 50 events with a Meteostat station within 10 km whose daily inventory covers
-  2004-01-01 to 2019-12-31. 172 scope events had such a station. Random sample within
-  country quotas (seed 7): United Kingdom 20, Australia 14, Ireland 5, South Africa 5,
-  Denmark 2, New Zealand 2, United States 1, Germany 1. 43 distinct stations; median
-  station distance 6.44 km; 8,577 held Saturdays in 2004-2019.
+- **Sample.** 50 events with a Meteostat station within 10 km whose daily inventory dates
+  span 2004-01-01 to 2019-12-31 (inventory dates; actual daily coverage is lower and
+  differs by variable). 172 scope events had such a station. Random sample within country
+  quotas (seed 7): United Kingdom 20, Australia 14, Ireland 5, South Africa 5, Denmark 2,
+  New Zealand 2, United States 1, Germany 1. 43 distinct stations; median station distance
+  6.44 km; 8,577 held Saturdays in 2004-2019, of which 3,157 (rain) to 6,099 (maximum
+  temperature) have both a NASA POWER and a station value.
 - **Station data.** Meteostat bulk daily files `data.meteostat.net/daily/<year>/<station>.csv.gz`,
-  2004-2019 (636 station-year files present, 52 absent with HTTP 404). Only observation
-  sources are kept: a value is dropped when its `*_source` field is empty or names the
-  Meteostat model. Units: °C, mm/day, km/h.
+  2004-2019 (636 station-year files present, 52 absent with HTTP 404). Only station or
+  synoptic observation sources are kept: a value is used only when every token in its
+  `*_source` field is GHCND, ISD-lite, METAR or DWD POI. Values with `dwd_mosmix` (a forecast
+  model), the Meteostat model or an unknown source are dropped: 11,603 numeric values across
+  the 43 station files. Units: °C, mm/day, km/h.
 - **Comparison on held Saturdays** (bias = NASA POWER minus station; n differs by variable
   because station coverage differs):
 
 | Variable | n | r | Bias | RMSE | 95% limits of agreement |
 |---|---:|---:|---:|---:|---|
-| Mean temperature (°C) | 4,401 | 0.977 | -0.318 | 1.25 | -2.69 to +2.05 |
-| Minimum temperature (°C) | 5,990 | 0.890 | +1.042 | 2.95 | -4.37 to +6.45 |
-| Maximum temperature (°C) | 6,129 | 0.958 | -0.908 | 2.29 | -5.02 to +3.21 |
-| Rain (mm/day) | 3,162 | 0.580 | -0.078 | 5.54 | -10.93 to +10.77 |
-| Mean wind (km/h) | 3,799 | 0.872 | +2.853 | 5.05 | -5.30 to +11.01 |
+| Mean temperature (°C) | 4,361 | 0.977 | -0.317 | 1.25 | -2.69 to +2.06 |
+| Minimum temperature (°C) | 5,960 | 0.890 | +1.043 | 2.95 | -4.37 to +6.46 |
+| Maximum temperature (°C) | 6,099 | 0.958 | -0.905 | 2.29 | -5.02 to +3.21 |
+| Rain (mm/day) | 3,157 | 0.580 | -0.078 | 5.54 | -10.94 to +10.78 |
+| Mean wind (km/h) | 3,753 | 0.872 | +2.834 | 5.03 | -5.31 to +10.98 |
 
 - **Reading.** Temperature, the central weather input, is reproduced well on these events.
   Daily rain is noisy (a point gauge against a grid value) and mean wind is higher in NASA
   POWER than at the stations by about 3 km/h. The sample is not random: events were chosen
   because a station lies within 10 km, and most are in the United Kingdom and Australia.
-  The validation checks daily values, not morning conditions at the start time.
+  Coverage differs by variable (3,157 to 6,099 of 8,577 Saturdays), and the validation
+  checks daily values, not morning conditions at the start time. These numbers are also
+  rendered from the JSON in `docs/results-v3.md`; that file is the automatic copy.
 - **Not run.** ERA5 versus station, NASA POWER versus ERA5, and ERA5 sensitivity models:
   Open-Meteo returned HTTP 429 (daily request limit) before any validation event was fetched.
 

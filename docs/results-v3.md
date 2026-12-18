@@ -1,6 +1,6 @@
 # Paper v3 results
 
-Generated 2026-12-18T22:16:25Z by `pipeline/src/paper_analysis.py`. Every value in `data/paper/results.json`; this file is a reading copy.
+Generated 2026-12-18T22:29:13Z by `pipeline/src/paper_analysis.py`. Every value in `data/paper/results.json`; this file is a reading copy.
 
 ## Frame and cleaning
 
@@ -168,11 +168,12 @@ Temperature spline: min at 0.0 C (-0.170 log points), max at 26.0 C (0.205); p n
 ## Weather validation (50 events with a Meteostat station within 10 km)
 
 Sample: 50 events, 8,577 Saturdays; countries {'Australia': 14, 'Denmark': 2, 'Germany': 1, 'Ireland': 5, 'New Zealand': 2, 'South Africa': 5, 'United Kingdom': 20, 'United States': 1}; median station distance 6.44 km.
-- NASA POWER vs station, temp_mean: n=4401, r=0.977, bias=-0.318, rmse=1.25, limits=-2.688 to 2.053
-- NASA POWER vs station, temp_min: n=5990, r=0.89, bias=1.042, rmse=2.95, limits=-4.368 to 6.451
-- NASA POWER vs station, temp_max: n=6129, r=0.958, bias=-0.908, rmse=2.286, limits=-5.021 to 3.205
-- NASA POWER vs station, precip: n=3162, r=0.58, bias=-0.078, rmse=5.535, limits=-10.927 to 10.771
-- NASA POWER vs station, wind_mean: n=3799, r=0.872, bias=2.853, rmse=5.046, limits=-5.305 to 11.012
+- NASA POWER vs station, temp_mean: n=4361, r=0.977, bias=-0.317, rmse=1.251, limits=-2.69 to 2.055
+- NASA POWER vs station, temp_min: n=5960, r=0.89, bias=1.043, rmse=2.953, limits=-4.374 to 6.459
+- NASA POWER vs station, temp_max: n=6099, r=0.958, bias=-0.905, rmse=2.287, limits=-5.021 to 3.211
+- NASA POWER vs station, precip: n=3157, r=0.58, bias=-0.078, rmse=5.539, limits=-10.935 to 10.78
+- NASA POWER vs station, wind_mean: n=3753, r=0.872, bias=2.834, rmse=5.03, limits=-5.313 to 10.981
+- Station-source filter: 11,603 numeric values excluded across the station files because their source was not GHCND, ISD-lite, METAR or DWD POI (MOSMIX forecast / Meteostat model).
 - ERA5 comparison: not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) before the 50 validation events could be fetched
 
 ## Not estimated in this version
