@@ -10,7 +10,7 @@
 
 ## Abstract
 
-parkrun is a weekly, free, timed five-kilometre event held in 20 countries, yet two decades of its event-level record have not been assembled for open analysis. I took the 2,430 events in the public event index and parsed the event history pages of 583 of them (24%) from Internet Archive captures. The resulting file holds 93,573 Saturdays and 16,180,020 finisher records. After I excluded 2020 and the suspension period, the analysis panel covers 89,316 Saturdays at 573 events and 15,291,787 finishers; rows from 2021 onward are used for description only. Daily weather comes from NASA POWER reanalysis; solar geometry is computed from NOAA equations at an assumed 09:00 start. Models use event, year and week-of-year fixed effects with event-clustered standard errors.
+parkrun is a weekly, free, timed five-kilometre event held in 20 countries, yet two decades of its event-level record have not been assembled for open analysis. I took the 2,430 events in the public event index and parsed the event history pages of 583 of them (24%) from Internet Archive captures. The resulting file holds 93,573 Saturdays and 16,180,020 finisher records. After I excluded 2020 and the suspension period, the analysis panel covers 89,316 Saturdays at 573 events and 15,291,787 finishers; rows from 2021 onward are used for description only. Daily weather comes from NASA POWER reanalysis, checked against Meteostat station records at 50 events; solar geometry is computed from NOAA equations at an assumed 09:00 start. Models use event, year and week-of-year fixed effects with event-clustered standard errors.
 
 Within events, attendance is 5.8% higher per standard deviation of mean temperature and -5.96% lower per SD of rain, with a strongly non-linear temperature curve. Winning times slow in the cold and, for women, improve with warmth up to about 17 °C; for men they fall across the observed range to 26 °C. About 2.65% of Saturdays are missing from the history pages, and the share is highest in freezing rain and strong wind. In Australia, a clocks-forward change is followed by lower attendance than in states that do not change clocks (-12.29%), though school holidays may contribute. A new event within 10 km is followed by a change of -5.17% in finishers in its first month. Established events grew by 12.55% per year between 2004 and 2019. Place, deprivation and full-results questions are not estimated and are reported as gaps.
 
@@ -36,7 +36,7 @@ The paper has four aims. The first is to describe the panel: how many events hav
 
 The frame is every event listed in parkrun's public event index in its current form, 2,430 events in 20 countries. The index is a static public file. History pages list each held Saturday with finishers, volunteers and the male and female winning times. Full results pages list every finisher with position, identifier, time and sometimes age group and club. Course routes are the lines that event teams draw on Google My Maps and link from their course pages.
 
-Table 1 lists each source and its status. Two features of the source plan changed during this phase. First, Open-Meteo, which was to supply ERA5 hourly weather and elevation, refused requests from the shared analysis address with HTTP status 429. I therefore substituted NASA POWER daily reanalysis (MERRA-2) for weather and OpenTopoData SRTM 30 m elevation for height. The substitution is disclosed wherever weather is reported, and the planned ERA5-versus-station validation is listed as not estimated in the results file. Second, the full-results sweep is still running on the archive, so this version uses the history pages only.
+Table 1 lists each source and its status. Two features of the source plan changed during this phase. First, Open-Meteo, which was to supply ERA5 hourly weather and elevation, refused requests from the shared analysis address with HTTP status 429 when the join ran. I therefore used NASA POWER daily reanalysis (MERRA-2) for weather and OpenTopoData SRTM 30 m elevation for height. The weather substitution was tested against Meteostat station records at 50 events (Section 2.4). Second, the full-results sweep is still running on the archive, so this version uses the history pages only.
 
 | Source | What it gives | Level | Coverage | Period | Licence / status |
 |---|---|---|---|---|---|
@@ -45,7 +45,8 @@ Table 1 lists each source and its status. Two features of the source plan change
 | S2 | Full results pages (Phase 1b sweep) | event-date | not used in this version; sweep in progress on the archive | 2020-2026 captures | archive snapshots |
 | S5 | Course lines (event-drawn Google My Maps, via archive) | event | 93 lines measured, 92 pass validation | course pages | derived lines only |
 | S7 | SRTM 30 m elevation (OpenTopoData) | 10 m route points | 93 courses | static | NASA/USGS, public |
-| S8 | Daily reanalysis weather (NASA POWER, MERRA-2) | event-date | 89,316 rows, 573 events, 100.0% of scope rows | 2004-2019 | NASA POWER open data; ERA5 via Open-Meteo returned HTTP 429 and the swap is logged |
+| S8 | Daily reanalysis weather (NASA POWER, MERRA-2) | event-date | 89,316 rows, 573 events, 100.0% of scope rows | 2004-2019 | NASA POWER open data; ERA5 via Open-Meteo returned HTTP 429 at the join and again at validation; checked against S10 at 50 events |
+| S10 | Meteostat daily station records | station-day | validation sample: 50 events, 8,577 Saturdays | 2004-2019 | Meteostat bulk data, open; observation sources only |
 | S11 | Solar geometry (computed, NOAA equations) and IANA time zones | event-date | 89,316 rows | 2004-2019 | computed; tz database public domain |
 | S12-S14 | Census, deprivation, population joins | event | not used in this version (v1 census sample only) | - | - |
 | S42 | Event statistics block validation | event | not built | - | - |
@@ -56,13 +57,13 @@ Table 1 lists each source and its status. Two features of the source plan change
 
 History pages were acquired from the Internet Archive only: for each event the crawler walked captures newest first and stopped at the first successful one. The acquisition is logged with a crawler ledger. Each record is meant to carry six provenance fields (source URL, capture timestamp, archive request URL, fetch time, content hash and parser version); the content-hash backfill is unfinished, so some rows still lack a hash, and `STATUS.md` records the count. History pages are read by one parser; the two-parser agreement rule (DAT-08) applies to full-results weeks, which this version does not use. In total, 583 of the 2,430 frame events (24%) returned a parsed history page. The rest failed for reasons in the crawl ledger: no capture, a capture older than the history page, or an unreadable layout.
 
-Counts in this paper are summed over rows that record them: 3 in-scope rows carry no finisher count (3 in the whole history file) and 1210 rows carry no volunteer count. Missing counts are left missing and are never treated as zero.
+Counts in this paper are summed over rows that record them: 3 in-scope rows carry no finisher count and 1210 rows carry no volunteer count. Missing counts are left missing and are never treated as zero.
 
 The union of parsed weeks is 93573 event-Saturdays, spanning 2004-10-02 to 2024-03-16. A row has an event key, a date, finishers, volunteers, male and female winning times, and the salted winner identifiers. Across the whole history file the rows contain 16180020 finisher records, 1287679 volunteer records and 93375 weeks with both winning times.
 
 ### 2.3 The analysis window and the cleaning rules
 
-The analysis panel covers 2004 to 2019. Weeks in 2020 and the suspension period are excluded, because events were stopped and then restarted under restrictions that changed the meaning of attendance. Rows from 2021 onward exist only for the events whose history pages include post-restart weeks; they are described in Section 3.9 and are never pooled with the main panel. The 2004–2019 panel has 89316 Saturdays at 573 events.
+The analysis panel covers 2004 to 2019. Weeks in 2020 and the suspension period are excluded, because events were stopped and then restarted under restrictions that changed the meaning of attendance. Rows from 2021 onward exist only for the events whose history pages include post-restart weeks; they are described in Section 3.10 and are never pooled with the main panel. The 2004–2019 panel has 89316 Saturdays at 573 events.
 
 Three cleaning rules, written into code, follow. First, in 63 events the winning time fields store minutes and seconds as four digits, so that 1827 means 18:27 and not 1827 seconds. For each event the median raw value was compared with a threshold of 1500 seconds, and events above it were converted by reading the digits as minutes and seconds. This affected 17,009 rows. Second, winning times outside a valid window of 600–2400 seconds (10:00 to 40:00) were set to missing; this removed 108 male and 126 female values, mostly sentinels such as 3599. After cleaning, observed times range from 600 to 2215 seconds for men and from 714 to 2388 seconds for women. Third, wind speed from the weather source was converted from metres per second to kilometres per hour, and the event's start time was set at 09:00 local time because the history pages do not carry a start time. Clock time changes were taken from the IANA time zone of each course point through the `zoneinfo` module, so daylight saving is handled correctly by date and place.
 
@@ -72,7 +73,9 @@ Year and event age are collinear within events: an event fixed effect cannot sep
 
 Daily weather for each event's coordinates and each held Saturday in 2004–2019 was taken from NASA POWER's daily reanalysis product. The variables are mean, maximum and minimum air temperature at two metres, dew point, wet-bulb temperature, relative humidity, precipitation, mean and maximum wind speed, and all-sky surface shortwave radiation. A total of 89316 panel rows at 573 events were joined, 100% of scope rows. Weather is a daily value at the event location, not an hourly value at the start time, so it measures the day rather than the morning.
 
-Weather enters the models in two forms. The continuous form uses one standard deviation of each variable, so that coefficients compare like with like. The indicator form uses thresholds that matter to people and to event teams: freezing rain, a hot day, a wet day and a very windy day. For the unrecorded-Saturday analysis I also bin the raw weather and fit a logistic curve for wind, so that the shape of the relationship can be read rather than only its slope.
+Weather enters the models in two forms: one standard deviation of each continuous variable, and indicators for freezing rain, a hot day, a wet day and a very windy day. For the unrecorded-Saturday analysis I also bin raw weather and fit a logistic curve for wind.
+
+The weather inputs are validated on 50 events, sampled within country quotas, whose nearest Meteostat station with a daily record covering 2004–2019 is within 10 km. Daily station observations (model-filled values excluded) are compared with NASA POWER on the held Saturdays of those events. ERA5 could not be compared because Open-Meteo again answered HTTP 429.
 
 ### 2.5 Solar geometry and daylight saving
 
@@ -108,7 +111,7 @@ All results come from one file, `data/paper/results.json`, written by `pipeline/
 
 ### 3.1 The sample
 
-Table 2 describes the analysis panel by country and in total. The analysis panel holds 89,316 Saturdays at 573 events; 89,311 Saturdays at 571 events enter the full weather model, after rows with missing finishers and two one-week events drop out. The median event has 139 Saturdays in the panel, 120 finishers per held week, a men's winning time of 1090 seconds and a women's winning time of 1307 seconds. The typical event is therefore a five-kilometre run with a field of a little over a hundred and winning times of about 18 and 22 minutes. The United Kingdom dominates the count with 311 events and 54524 Saturdays, followed by Australia with 125 events. 10 countries have at least one event with a parsed history page in the analysis window; the rest of the frame's 20 countries either have no history page parsed or only post-2020 rows.
+Table 2 describes the analysis panel by country and in total. The analysis panel holds 89,316 Saturdays at 573 events; 89,311 Saturdays at 571 events enter the full weather model, after rows with missing finishers and two one-week events drop out. The median event has 139 Saturdays in the panel, 120 finishers per held week, a men's winning time of 1090 seconds and a women's winning time of 1307 seconds. The United Kingdom dominates the count with 311 events and 54524 Saturdays, followed by Australia with 125 events. 10 countries have at least one event with a parsed history page in the analysis window; the rest of the frame's 20 countries either have no history page parsed or only post-2020 rows.
 
 | Country | Events | Saturdays | Weeks per event (median) | Years | Median finishers | Median winning time, men | Median winning time, women | Unrecorded Saturdays |
 |---|---:|---:|---:|---|---:|---:|---:|---:|
@@ -130,7 +133,7 @@ Table 2 describes the analysis panel by country and in total. The analysis panel
 
 Figure 1 shows the funnel from frame to panel and the distribution of missing Saturdays. Of 2,430 frame events, 583 returned a parsed history page, a coverage of 24%. The remaining three quarters of the frame are not in this version: their history pages were not found in the archive, were captured before the history layout existed, or did not parse. This is the first and largest limitation of the paper. It is unlikely to be random: the panel is concentrated in the United Kingdom, Australia and Ireland and in the early years.
 
-Within the events that were parsed, coverage of held Saturdays is high. Of 91,748 Saturdays where a parsed event was in scope and expected to hold an event, 2,432 were unrecorded (2.65%). Some of these are cancellation weeks: Christmas Day and New Year's Day, when many events do not run, are excluded from this count, but other holidays and bad-weather cancellations are not. The unrecorded rate varies by weather in the way Section 3.5 describes.
+Within the events that were parsed, coverage of held Saturdays is high. Of 91,748 Saturdays where a parsed event was in scope and expected to hold an event, 2,432 were unrecorded (2.65%). Some of these are cancellation weeks: Christmas Day and New Year's Day, when many events do not run, are excluded from this count, but other holidays and bad-weather cancellations are not. The unrecorded rate varies by weather in the way Section 3.6 describes.
 
 ![Figure 1](../figures/v3/fig1_coverage.png)
 
@@ -146,9 +149,23 @@ Winning times behave differently. For men's winning times, country explains 11.2
 
 *Figure 2. Variance decomposition of the log of finishers and of men's and women's winning times, 2004–2019.*
 
-### 3.4 What moves attendance and speed
+### 3.4 Validation of the weather data
 
-Table 3 collects the main model estimates and Figure 3 plots them. Within event, year and week of the year, finishers change by 5.8% per standard deviation of mean temperature (q < 0.001), -5.96% per SD of rain (q < 0.001), -2.18% per SD of maximum wind (q < 0.001) and 2.13% per SD of sunshine (q < 0.001). Humidity is close to zero at -0.32% and not distinguishable from zero (p = 0.288). The sunshine coefficient is consistent with clear dry days rather than with an independent effect of light on attendance.
+Table 3 compares NASA POWER with Meteostat station observations at the 50 validation events (8,577 held Saturdays). Mean temperature correlates r = 0.98, with a bias of -0.32 °C and an RMSE of 1.25 °C; minimum and maximum temperature correlate 0.89 and 0.96. Rain is noisier (r = 0.58, RMSE 5.54 mm/day), as expected for a point gauge against a grid value, and mean wind correlates 0.87, with NASA POWER higher by 2.9 km/h. Temperature is therefore well reproduced; rain and wind carry more measurement error. The 50 events span 8 countries and a median station distance of 6.44 km. An ERA5 comparison was not possible (HTTP 429; Section 2.4).
+
+| Variable | n | r | Bias | RMSE | 95% limits of agreement |
+|---|---:|---:|---:|---:|---|
+| Mean temperature (°C) | 4,401 | 0.98 | -0.32 | 1.25 | -2.69 to +2.05 |
+| Minimum temperature (°C) | 5,990 | 0.89 | +1.04 | 2.95 | -4.37 to +6.45 |
+| Maximum temperature (°C) | 6,129 | 0.96 | -0.91 | 2.29 | -5.02 to +3.21 |
+| Rain (mm/day) | 3,162 | 0.58 | -0.08 | 5.54 | -10.93 to +10.77 |
+| Mean wind (km/h) | 3,799 | 0.87 | +2.85 | 5.05 | -5.30 to +11.01 |
+
+**Table 3.** Validation of NASA POWER daily weather against Meteostat station observations at 50 events, held Saturdays 2004–2019. Bias is NASA POWER minus the station value in the variable's unit; limits of agreement are the mean bias ± 1.96 SD of the daily difference.
+
+### 3.5 What moves attendance and speed
+
+Table 4 collects the main model estimates and Figure 3 plots them. Within event, year and week of the year, finishers change by 5.8% per standard deviation of mean temperature (q < 0.001), -5.96% per SD of rain (q < 0.001), -2.18% per SD of maximum wind (q < 0.001) and 2.13% per SD of sunshine (q < 0.001). Humidity is close to zero at -0.32% and not distinguishable from zero (p = 0.288). The sunshine coefficient is consistent with clear dry days rather than with an independent effect of light on attendance.
 
 The single-factor models, in which each weather variable is entered alone, give larger coefficients for every variable: 6.9% for temperature, -6.86% for rain, -4.32% for wind, -5.67% for humidity and 7.91% for sunshine. These models compare warm Saturdays with cold ones without holding rain or wind fixed, and weather variables travel together. The full model is the one I rely on; the gap between the two shows how sensitive single-variable weather comparisons are to what else is in the model.
 
@@ -160,13 +177,13 @@ Volunteer numbers move in the same direction as finishers but less strongly: tem
 
 *Figure 3. Main within-event estimates. Top: percentage change in finishers per standard deviation of each weather variable. Bottom: change in winning time in seconds per standard deviation, for men and women.*
 
-### 3.5 Weather, missing Saturdays and winning times
+### 3.6 Weather, missing Saturdays and winning times
 
-**Unrecorded Saturdays.** Figure 4 shows the weather model for the unrecorded-Saturday indicator. Freezing rain adds 3.73 percentage points to the probability that a Saturday has no recorded result (q < 0.001), a very windy day adds 2.22 points (q < 0.001), and a wet day adds 0.93 points (q < 0.001). A hot day is associated with -2.34 points (q < 0.01). In raw shares, 7.05% of freezing-rain Saturdays are unrecorded against 2.36% of other Saturdays; the share is 5.6% when maximum wind reaches 50 km/h, 3.11% at 40–50 km/h and 2.41% below 30 km/h. Days at or above 35 °C have the lowest unrecorded share, 0.95%. Extreme heat is a hot-day attendance effect (Section 3.4), not a data-recording effect.
+**Unrecorded Saturdays.** Figure 4 shows the weather model for the unrecorded-Saturday indicator. Freezing rain adds 3.73 percentage points to the probability that a Saturday has no recorded result (q < 0.001), a very windy day adds 2.22 points (q < 0.001), and a wet day adds 0.93 points (q < 0.001). A hot day is associated with -2.34 points (q < 0.01). In raw shares, 7.05% of freezing-rain Saturdays are unrecorded against 2.36% of other Saturdays; the share is 5.6% when maximum wind reaches 50 km/h, 3.11% at 40–50 km/h and 2.41% below 30 km/h. Days at or above 35 °C have the lowest unrecorded share, 0.95%. Extreme heat is a hot-day attendance effect (Section 3.5), not a data-recording effect.
 
 Some of these Saturdays are events that did not run; others ran without an archivable result page or with an incomplete capture. The history page cannot tell the two apart, and I do not claim that it can. The pattern shows that missingness is not random with respect to weather: it rises in the conditions that make running and volunteering harder. The logistic wind curve rises from a base rate of 2.65% to 2.95% at 40 km/h and reaches its maximum of 4.19% at the top of the observed range (84 km/h). The curve never crosses 5% or 20% within the observed range, and the maximum is not a threshold at which parkrun stops.
 
-**Winning times.** The weather coefficients for winning times are in Table 3. Men's winning times are 3.28 s slower per SD of rain (q < 0.001), 3.59 s slower per SD of wind (q < 0.001) and -3.35 s faster per SD of mean temperature (q < 0.001); humidity adds 1.69 s (p < 0.001) and sunshine is not distinguishable from zero. For women the temperature coefficient is larger in size, -4.36 s per SD (q < 0.001), rain adds 5.19 s, wind adds 5.09 s and humidity adds 2.03 s per SD (all p < 0.01). A standard deviation of mean temperature is roughly five degrees.
+**Winning times.** The weather coefficients for winning times are in Table 4. Men's winning times are 3.28 s slower per SD of rain (q < 0.001), 3.59 s slower per SD of wind (q < 0.001) and -3.35 s faster per SD of mean temperature (q < 0.001); humidity adds 1.69 s (p < 0.001) and sunshine is not distinguishable from zero. For women the temperature coefficient is larger in size, -4.36 s per SD (q < 0.001), rain adds 5.19 s, wind adds 5.09 s and humidity adds 2.03 s per SD (all p < 0.01). A standard deviation of mean temperature is roughly five degrees.
 
 The temperature curves for winning times differ by sex. Relative to 10 °C, the men's curve shows a difference of 13.7 s at 0 °C, -8.1 s at 20 °C and -10.4 s at 25 °C, where negative values mean faster times; it falls across the whole grid and reaches its minimum at 26 °C, the warm edge. For women the difference is 29.7 s at 0 °C, the minimum is at 17 °C, and the difference at 25 °C is -0.7 s (non-linearity p < 0.001 in both). Over the range covered by these events, warmth up to the mid-twenties is not a performance penalty for winners; the grid stops at 26 °C and these events are mostly in temperate countries, so the hot side of the curve is not observed for winners.
 
@@ -185,9 +202,9 @@ These are winning times, set by a handful of fast runners and describing them, n
 | winning time, women | full | -4.36 s (<0.001) | +5.19 s (<0.001) | +5.09 s (<0.001) | +2.03 s (0.001) | +0.80 s (0.279) | 89,121 | 571 |
 | winning time, women | single factor | -4.44 s (<0.001) | +6.76 s (<0.001) | +6.56 s (<0.001) | +4.76 s (<0.001) | -5.27 s (<0.001) | 89,121 | 571 |
 
-**Table 3.** Weather coefficients for finishers and winning times, 2004–2019. Cells give the percentage change (finishers) or seconds (winning times) per standard deviation, with the p-value in brackets. Full models include all five weather variables; single-factor models enter each variable alone. Each model has event, year and week-of-year fixed effects.
+**Table 4.** Weather coefficients for finishers and winning times, 2004–2019. Cells give the percentage change (finishers) or seconds (winning times) per standard deviation, with the p-value in brackets. Full models include all five weather variables; single-factor models enter each variable alone. Each model has event, year and week-of-year fixed effects.
 
-### 3.6 Season, daylight and clock changes
+### 3.7 Season, daylight and clock changes
 
 #### Season
 
@@ -213,7 +230,7 @@ I therefore describe the light evidence as suggestive, not settled. The cross-ev
 
 *Figure 5. Season and light. Top: week-of-year attendance index for northern events at 50° latitude or more and southern events. Bottom left: week-of-year attendance in January and December. Bottom right: event-level slope of attendance on daylight hours against latitude.*
 
-### 3.7 Courses, terrain and corners
+### 3.8 Courses, terrain and corners
 
 Courses vary in length, climb and corner density across the 92 valid routes. The median length is 4998 m, close to the nominal 5 km. Climb is skewed: the median is 12 m per km, with a 10th percentile of 6 and a 90th percentile of 17.7. Corner density (turns of 45° or more) has a median of 1.3 per km, with a 10th percentile of 0.4 and a 90th percentile of 3.6.
 
@@ -225,7 +242,7 @@ Course terrain is unrelated to field size in the course model: with the log of m
 
 *Figure 6. Course geometry and terrain. Top left: distribution of climb per km. Top right: distribution of corner density. Bottom: partial relationships of winning times with climb and corner density, adjusting for field size.*
 
-### 3.8 Network dynamics: new neighbours, winning concentration and growth
+### 3.9 Network dynamics: new neighbours, winning concentration and growth
 
 **A new event nearby.** Figure 7 shows the local network analysis. 138 events had a new neighbour open within 10 km; the median distance between the pair was 7.41 km and 113 neighbours could be used in the model. In the first 4 weeks after the new event opened, finishers at the existing event changed by -5.17% relative to the 4 weeks before (CI -8.23% to -2.02%; p = 0.002). In weeks 5–12 the difference is -0.52% (p = 0.799), in weeks 13–26 2.03% (p = 0.445), in weeks 27–52 1.98% (p = 0.488) and in the second year 3.11% (p = 0.460). The distant pre-period, weeks −8 to −5, shows a difference of -2.97% (p = 0.092), which is small enough to suggest that the first-month dip is not just a continuation of a pre-existing downward trend, though it is not a formal test of parallel trends.
 
@@ -243,9 +260,9 @@ Winning times show no comparable trend. Among established events the men's winni
 
 *Figure 7. Network and growth. Top left: event-study estimate of the change in finishers at an existing event after a new event opens within 10 km. Top right: distribution of the top winner's share of wins. Bottom left: established-event attendance relative to 2006. Bottom right: median sex gap in winning times by country.*
 
-### 3.9 After the restart, 2021–2024 (descriptive only)
+### 3.10 After the restart, 2021–2024 (descriptive only)
 
-55 events on history pages carry rows from after the restart, 2,903 Saturdays in total, from 2021 to 2024-03-16. These events are 9.4% of the parsed events, and they are not representative: they are events whose current history page happens to include post-restart weeks, which were overwhelmingly captured more recently than the main panel. Forty-two of the 55 events also have a 2019 baseline. For those, the median ratio of post-restart finishers to the 2019 level is 0.791, a fall of about a fifth, with a median of 238.1 finishers before and 186.6 after. 92.9% of the events with a baseline were below it after the restart. The falls are consistent with the reductions in activity reported by parkrunners during the pandemic (Quirk and Haake, 2022), though the selected sample does not allow a population estimate. Figure 8 shows the pattern. These numbers describe a small, selected set of events. They are not an estimate of the system-wide recovery, and I make no claim about 2021 and later beyond them.
+55 events on history pages carry rows from after the restart, 2,903 Saturdays in total, from 2021 to 2024-03-16. These events are 9.4% of the parsed events, and they are not representative: they are events whose current history page happens to include post-restart weeks, which were overwhelmingly captured more recently than the main panel. Forty-two of the 55 events also have a 2019 baseline. For those, the median ratio of post-restart finishers to the 2019 level is 0.791, a fall of about a fifth, with a median of 238.1 finishers before and 186.6 after. 92.9% of the events with a baseline were below it after the restart. The falls are consistent with the reductions in activity reported by parkrunners during the pandemic (Quirk and Haake, 2022), though the selected sample does not allow a population estimate. Figure 8 shows the pattern. These numbers describe a small, selected set of events, not the system-wide recovery.
 
 ![Figure 8](../figures/v3/fig8_post2021.png)
 
@@ -257,7 +274,7 @@ Winning times show no comparable trend. Among established events the men's winni
 
 ### 4.1 Principal findings
 
-I assembled an event-Saturday panel forI assembled an event-Saturday panel for 2,430 parkrun events from the public index and parsed the history pages of 583 of them, a quarter of the frame, from Internet Archive captures. The resulting file holds 93,573 Saturdays and 16,180,020 finisher records, and its 2004–2019 analysis window holds 89,316 Saturdays and 15,291,787 finishers at 573 events. To my knowledge it is the first open event-level panel of parkrun at this scale.
+I assembled an event-Saturday panel for 2,430 parkrun events from the public index and parsed the history pages of 583 of them, a quarter of the frame, from Internet Archive captures. The resulting file holds 93,573 Saturdays and 16,180,020 finisher records, and its 2004–2019 analysis window holds 89,316 Saturdays and 15,291,787 finishers at 573 events. To my knowledge it is the first open event-level panel of parkrun at this scale.
 
 The results answer some questions cleanly and leave others open. Within events, warmth raises attendance and rain and wind lower it; the temperature relationship is non-linear, with a cold penalty that steepens towards freezing and no warm penalty within the observed range. Winning times slow in the cold and in rain and wind; for women the temperature curve is U-shaped with a minimum at 17 °C, while for men times fall up to the 26 °C edge of the grid. Missing Saturdays are not random: freezing rain, strong wind and wet days all raise the probability that a Saturday has no recorded result, while hot days lower it. New Year is the sharpest short-run calendar feature, with a dip in week 1 and a surge in weeks 2–5, on top of a seasonal amplitude that is larger still. A new event within 10 km is followed by a -5.17% change in the older event's field for one month, and no lasting gap. Established events grew by about 12.55% a year from 2006 to 2019, while their winning times and the sex gap in winning times did not trend.
 
@@ -277,13 +294,13 @@ Three claims are well supported. First, within-event weather effects are robust 
 
 Three claims are suggestive but not settled. First, the light effect: the clocks-back and Australian estimates agree in sign, but the two clocks-change pools mix countries and dates, the Australian estimate is large and potentially confounded by school holidays, and the cross-event daylight slopes do not fit a simple high-latitude story. Second, the course effects: climb and corner density are associated with slower winning times in a small between-event sample, at the 30° corner threshold the estimate is not significant, and course and runner selection cannot be separated. Third, the new-neighbour dip: it is well identified for the events whose neighbours have parsed history pages, but the design sees only part of the exposure and the sample of treated events is modest.
 
-Several questions are not answered at all in this version. The median-time and distribution questions (RQ3 medians) need the full-results release, because winners are not the field. Place, deprivation and composition (RQ6) need the full-results release and the census and area joins. The multi-variable specification search (RQ12) needs the same joins for the whole frame, not the 398-event census sample. The ERA5-versus-stations weather validation was not run because the planned weather host was unavailable. These are recorded in the results file under `not_estimated`.
+Several questions are not answered in this version. The median-time and distribution questions (RQ3 medians) need the full-results release, because winners are not the field. Place, deprivation and composition (RQ6) need the full-results release and the census and area joins. The multi-variable specification search (RQ12) needs the same joins for the whole frame, not the 398-event census sample. These are recorded in the results file under `not_estimated`.
 
 ### 4.4 Limitations
 
 The largest limitation is coverage. Only 24% of the frame's events have a parsed history page. The missing three quarters are unlikely to be a random subset: the events that are missing are those whose pages were not archived, were captured before the history layout, or did not parse, and the panel over-represents the United Kingdom, Australia and Ireland and the early years. Every share and mean in this paper is therefore a share or mean of the covered quarter of the frame. I describe the panel as a panel of 573 events, not as parkrun worldwide.
 
-The second limitation is time. The history page does not carry the start time, so solar geometry is computed at 09:00 local time. The weather is a daily reanalysis value at the event coordinates, not an hourly station record at the start. Daily maximum temperature and daily rain are coarser than a morning observation. Degrees of latitude and the start-time assumption both add measurement error to the light variables.
+The second limitation is time. The history page does not carry the start time, so solar geometry is computed at 09:00 local time. The weather is a daily reanalysis value at the event coordinates, not an hourly station record at the start. Daily maximum temperature and daily rain are coarser than a morning observation. The weather validation covers 50 events. Degrees of latitude and the start-time assumption both add measurement error to the light variables.
 
 Third, the history page records winners only, and winners are a small, self-selected group. Finishers and volunteers are counts of participations, not unique people. Missing Saturdays mix cancellations, unposted results and archive gaps, and the page cannot distinguish them.
 
@@ -295,17 +312,17 @@ The fifth limitation is the post-restart description. 55 events carry rows from 
 
 ### 4.5 The case for an open parkrun dataset
 
-The most useful result of this phase may be methodological. A quarter of parkrun's event history can be assembled from public web captures with provenance, validation and reproducible code, and that quarter already supports well-identified within-event estimates. The remaining three quarters exist on the live site. An open release of event history and anonymised full results, with salted identifiers and no row-level data for children or named individuals, would let the questions in this paper be answered for the whole system. A research-access agreement would be a reasonable middle path. Until then, history pages and the Internet Archive remain the only open route, and this panel shows both their reach and their ceiling.
+The most useful result of this phase may be methodological. A quarter of parkrun's event history can be assembled from public web captures with provenance, validation and reproducible code, and that quarter already supports well-identified within-event estimates. The remaining three quarters exist on the live site. An open release of event history and anonymised full results, with salted identifiers and no row-level data for children or named individuals, would let the questions in this paper be answered for the whole system. A research-access agreement would be a reasonable middle path. Until then, this panel shows both the reach and the ceiling of the archive route.
 
 ### 4.6 Future work
 
-Four pieces of work would complete the paper. First, finish the full-results sweep on the archive, which runs as a self-resuming cloud job, and add median finish times, age and sex composition and place. Second, build place joins for the whole frame, with population, area type and a deprivation index, so that RQ6 and RQ12 can be estimated. Third, widen history coverage from the parsed quarter to the whole frame. Fourth, replace daily weather with hourly records at the start time where available, and run the ERA5-versus-stations validation this phase could not run. Each item is scoped in the project's data plan; none needs simulated data, only patience with public sources.
+Four pieces of work would complete the paper. First, finish the full-results sweep on the archive and add median finish times, age and sex composition and place. Second, build place joins for the whole frame, with population, area type and a deprivation index, so that RQ6 and RQ12 can be estimated. Third, widen history coverage from the parsed quarter to the whole frame. Fourth, replace daily weather with hourly records at the start time where available.
 
 ---
 
 ## 5. Conclusion
 
-I built a two-decade, event-Saturday panel of parkrun from public archive captures and joined it to reanalysis weather, computed solar geometry and measured course routes. Within events and weeks of the year, attendance rises with temperature up to the mid-twenties and falls with rain and wind; winning times are slowest in the cold and in the heat and fastest near 10 °C; missing Saturdays cluster in freezing rain and strong wind; New Year brings a dip and then a surge; a new event within 10 km costs its older neighbour a few finishers for a month and no more; and established events grew by about 12.55% a year without their winning times trending. The panel covers a quarter of parkrun events and cannot yet answer the place and full-results questions. Those gaps are stated, not filled. An open release of the whole history would let the next version close them.
+I built a two-decade, event-Saturday panel of parkrun from public archive captures and joined it to reanalysis weather, computed solar geometry and measured course routes. Within events and weeks of the year, attendance rises with temperature up to the mid-twenties and falls with rain and wind; winning times are slowest in the cold, with little warm penalty up to the mid-twenties; missing Saturdays cluster in freezing rain and strong wind; New Year brings a dip and then a surge; a new event within 10 km costs its older neighbour a few finishers for a month and no more; and established events grew by about 12.55% a year without their winning times trending. The panel covers a quarter of parkrun events and cannot yet answer the place and full-results questions. Those gaps are stated, not filled. An open release of the whole history would let the next version close them.
 
 ---
 
@@ -323,7 +340,7 @@ I built a two-decade, event-Saturday panel of parkrun from public archive captur
 
 **Use of AI.** The author used an AI coding assistant for code development and for language editing, and checked all outputs, code and numbers.
 
-**Acknowledgements.** parkrun publishes event history pages openly, and the Internet Archive, NASA POWER and OpenTopoData make their data available at no cost. The author thanks the parkrun volunteers and event teams whose weekly work generates these records.
+**Acknowledgements.** parkrun publishes event history pages openly, and the Internet Archive, NASA POWER, Open-Meteo, Meteostat and OpenTopoData make their data available at no cost. The author thanks the parkrun volunteers and event teams whose weekly work generates these records.
 
 ---
 
@@ -365,4 +382,4 @@ Wiltshire, G. and Stevinson, C. (2018). Exploring the role of social capital in 
 
 ## Data sources
 
-parkrun public event index (`events.json`), event history pages and course pages as captured by the Internet Archive. NASA POWER daily reanalysis (MERRA-2) via the POWER API. OpenTopoData SRTM 30 m elevation service. NOAA solar equations. IANA time zone database via `timezonefinder` and Python `zoneinfo`.
+parkrun public event index (`events.json`), event history pages and course pages as captured by the Internet Archive. NASA POWER daily reanalysis (MERRA-2) via the POWER API. Open-Meteo ERA5 archive and Meteostat daily station records for the weather validation. OpenTopoData SRTM 30 m elevation service. NOAA solar equations. IANA time zone database via `timezonefinder` and Python `zoneinfo`.

@@ -1,0 +1,21 @@
+{
+ "generated": "2026-12-18T22:21:22Z",
+ "source": "Open-Meteo archive API, ERA5 reanalysis, daily aggregates",
+ "licence": "Open-Meteo open data (CC BY 4.0); ERA5 (Copernicus Climate Change Service)",
+ "period": [
+  "2004-01-01",
+  "2019-12-31"
+ ],
+ "parameters": [
+  "temperature_2m_mean",
+  "temperature_2m_max",
+  "temperature_2m_min",
+  "relative_humidity_2m_mean",
+  "precipitation_sum",
+  "wind_speed_10m_max",
+  "shortwave_radiation_sum"
+ ],
+ "events_cached": 10,
+ "events_requested": 583,
+ "note": "fetch stopped when Open-Meteo answered HTTP 429 (daily request limit, X-RateLimit-Window 86400, Retry-After about 6,400 s) on 18 Dec 2026; these ERA5 files are not used in paper v3 (weather validation uses Meteostat stations at 50 events, where 0 ERA5 files were cached)"
+}

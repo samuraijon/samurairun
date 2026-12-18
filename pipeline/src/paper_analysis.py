@@ -585,7 +585,7 @@ def main() -> int:
         "cleaning": panel.attrs.get("cleaning", {}),
         "sources": {
             "history": "Internet Archive captures of parkrun event history pages (583 events, parsed by history-1.1)",
-            "weather": "NASA POWER daily MERRA-2 reanalysis, 2004-2019 (ERA5 via Open-Meteo answered HTTP 429 on 18 Dec 2026; substitution logged)",
+            "weather": "NASA POWER daily MERRA-2 reanalysis, 2004-2019 (ERA5 via Open-Meteo answered HTTP 429 when the join ran; NASA POWER is checked against Meteostat stations at 50 events, see weather_validation; an ERA5 comparison stayed blocked by HTTP 429)",
             "light": "computed solar geometry (NOAA equations) at 09:00 local time; DST from the IANA time zone database",
             "courses": "event-drawn Google My Maps lines in data/routes; elevation SRTM 30 m via OpenTopoData",
             "meta": meta,
@@ -1266,12 +1266,18 @@ def main() -> int:
         "note": "content hash present when the parser version 1.1 parse wrote the row; provenance backfill is separate (STATUS.md)",
     }
 
+    # ---------------- weather validation (NASA POWER vs ERA5 and Meteostat stations) ----------------
+    validation_path = OUT / "weather_validation.json"
+    if validation_path.exists():
+        results["weather_validation"] = json.loads(validation_path.read_text())
+
     # ---------------- not estimated ----------------
     results["not_estimated"] = {
         "rq6_place": "not estimated in this version: the history backbone carries no composition outcomes (female share, first-timer share) and no within-country deprivation index; the full-results release and place joins are pending",
         "rq12_variable_soup": "not estimated in this version: the place joins cover the 398-event v1 census sample, not the 2,430-event frame",
         "rq3_median": "median finish times not estimated: they need the whole-frame full-results release (Phase 1b sweep in progress); winning times come from the history pages",
-        "er5_meteostat": "ERA5 vs Meteostat station validation not run",
+        "era5_vs_station": "not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) at the join and again at validation; the NASA POWER weather used in the models is validated against Meteostat station records at 50 events instead",
+        "era5_hourly": "hourly ERA5 at the 09:00 start time not fetched; weather values are daily",
     }
 
     (OUT / "results.json").write_text(json.dumps(results, indent=1, default=str))

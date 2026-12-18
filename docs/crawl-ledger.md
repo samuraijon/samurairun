@@ -1,6 +1,6 @@
 # Crawl ledger, crawl logs and finisher-count flags
 
-Generated 2026-12-14T19:34:19Z by `pipeline/src/crawl_ledger.py` from the cache on disk.
+Generated 2026-12-18T22:05:05Z by `pipeline/src/crawl_ledger.py` from the cache on disk.
 No request was made to build it, so it is safe to run while a crawl runs.
 
 ## Files
@@ -24,10 +24,10 @@ No request was made to build it, so it is safe to run while a crawl runs.
 
 ## What the finisher flags show
 
-- Flags: 26 event-dates.
-- By evidence: {"rows short of markers": 26}.
-- By kind: {"history vs full results": 26}.
-- Saturdays found through more than one full-results page that agreed: 3.
+- Flags: 37 event-dates.
+- By evidence: {"rows short of markers": 37}.
+- By kind: {"history vs full results": 37}.
+- Saturdays found through more than one full-results page that agreed: 4.
 
 `two history captures` means the history merge found two different finisher counts for one
 Saturday. The newer capture kept its row; the older count is listed, not dropped.

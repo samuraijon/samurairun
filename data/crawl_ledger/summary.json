@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-14T19:34:19Z",
+ "generated": "2026-12-18T22:05:05Z",
  "network": "none: built from data/history/cache and data/results/cache",
- "ledger_rows": 3383,
+ "ledger_rows": 4470,
  "ledger_by_source": {
   "history": 2430,
-  "results": 953
+  "results": 2040
  },
  "ledger_by_pattern": {
   "history /results/eventhistory/": 2430,
-  "results /results/<date>/": 10,
-  "results /results/<other page>/": 301,
-  "results /results/<run number>/": 297,
-  "results /results/latestresults/": 320,
-  "results /results/weeklyresults/": 25
+  "results /results/<date>/": 22,
+  "results /results/<other page>/": 642,
+  "results /results/<run number>/": 634,
+  "results /results/latestresults/": 690,
+  "results /results/weeklyresults/": 52
  },
  "ledger_fields": [
   "source",
@@ -30,7 +30,7 @@
   "status"
  ],
  "history_records": 2430,
- "results_records": 604,
+ "results_records": 1328,
  "history_status": {
   "cdx failed": 106,
   "no capture": 1683,
@@ -38,30 +38,33 @@
   "parsed": 583
  },
  "results_status": {
-  "cdx failed": 5,
-  "done": 374,
-  "found, none parsed": 55,
-  "no capture": 170
+  "cdx failed": 38,
+  "done": 763,
+  "found, none parsed": 154,
+  "no capture": 373
  },
- "captures_found": 4212,
- "captures_parsed": 1205,
- "captures_failed": 314,
- "conflict_rows": 26,
+ "captures_found": 8332,
+ "captures_parsed": 1823,
+ "captures_failed": 698,
+ "conflict_rows": 37,
  "conflicts_by_kind": {
-  "history vs full results": 26
+  "history vs full results": 37
  },
  "conflicts_by_evidence": {
-  "rows short of markers": 26
+  "rows short of markers": 37
  },
- "results_pages_parsed": 622,
- "results_pages_short_of_markers": 566,
- "duplicates_merged_agreeing": 3,
- "history_flags": 26,
+ "results_pages_parsed": 1240,
+ "results_pages_short_of_markers": 1114,
+ "duplicates_merged_agreeing": 4,
+ "history_flags": 37,
  "history_capture_flags": 0,
  "logs": [
   "logs/crawl_2026-12-11.md",
   "logs/crawl_2026-12-12.md",
-  "logs/crawl_2026-12-13.md"
+  "logs/crawl_2026-12-13.md",
+  "logs/crawl_2026-12-14.md",
+  "logs/crawl_2026-12-15.md",
+  "logs/crawl_2026-12-18.md"
  ],
  "limits": [
   "The history cache keeps only the newest row per date. A disagreement between two history captures is recorded from 14 December 2026 onwards; records written earlier kept no count for the older capture, so their disagreements cannot be recovered.",

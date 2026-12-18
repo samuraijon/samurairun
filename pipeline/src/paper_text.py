@@ -15,7 +15,7 @@ Placeholder forms:
     {{rq1.full.temp_mean.pct_per_sd}}        value as stored
     {{rq1.full.temp_mean.beta:+.2f}}         python format spec after ':'
     {{pct:rq1.temp_curve.min_value}}         100*(exp(v)-1) as % with one decimal
-    {{table:sources}} / {{table:sample}} / {{table:models}}   generated markdown tables
+    {{table:sources}} / {{table:sample}} / {{table:models}} / {{table:validation}}   generated markdown tables
 
 Checks (exit code 1 on failure):
     1. every placeholder resolves;
@@ -110,7 +110,8 @@ def table_sources(res) -> str:
         ("S2", "Full results pages (Phase 1b sweep)", "event-date", "not used in this version; sweep in progress on the archive", "2020-2026 captures", "archive snapshots"),
         ("S5", "Course lines (event-drawn Google My Maps, via archive)", "event", f"{res['rq4']['courses_measured']} lines measured, {res['rq4']['courses_valid']} pass validation", "course pages", "derived lines only"),
         ("S7", "SRTM 30 m elevation (OpenTopoData)", "10 m route points", f"{res['rq4']['courses_measured']} courses", "static", "NASA/USGS, public"),
-        ("S8", "Daily reanalysis weather (NASA POWER, MERRA-2)", "event-date", f"{f['rows_with_weather']:,} rows, {f['events_with_weather']} events, {f['weather_share_scope_pct']}% of scope rows", "2004-2019", "NASA POWER open data; ERA5 via Open-Meteo returned HTTP 429 and the swap is logged"),
+        ("S8", "Daily reanalysis weather (NASA POWER, MERRA-2)", "event-date", f"{f['rows_with_weather']:,} rows, {f['events_with_weather']} events, {f['weather_share_scope_pct']}% of scope rows", "2004-2019", "NASA POWER open data; ERA5 via Open-Meteo returned HTTP 429 at the join and again at validation; checked against S10 at 50 events"),
+        ("S10", "Meteostat daily station records", "station-day", f"validation sample: {res.get('weather_validation', {}).get('sample', {}).get('events', 0)} events, {res.get('weather_validation', {}).get('sample', {}).get('saturdays', 0):,} Saturdays", "2004-2019", "Meteostat bulk data, open; observation sources only"),
         ("S11", "Solar geometry (computed, NOAA equations) and IANA time zones", "event-date", f"{f['rows_with_weather']:,} rows", "2004-2019", "computed; tz database public domain"),
         ("S12-S14", "Census, deprivation, population joins", "event", "not used in this version (v1 census sample only)", "-", "-"),
         ("S42", "Event statistics block validation", "event", "not built", "-", "-"),
@@ -163,6 +164,34 @@ def table_models(res) -> str:
         s3 = rq3["single"][sex]
         out.append(f"| {lab} | full | " + " | ".join(cell(f3[k], "s") for k, _ in labels) + f" | {f3['n']:,} | {f3['events']} |")
         out.append(f"| {lab} | single factor | " + " | ".join(cell(s3[k], "s") for k, _ in labels) + f" | {f3['n']:,} | {f3['events']} |")
+    return "\n".join(out)
+
+
+def table_validation(res) -> str:
+    wv = res.get("weather_validation") or {}
+    if not wv:
+        return "| Variable | n | r | bias | RMSE | |---|---|---:|---:|---:|\n| not available | - | - | - | - |"
+    ns = wv["nasa_vs_station"]
+    out = [
+        "| Variable | n | r | Bias | RMSE | 95% limits of agreement |",
+        "|---|---:|---:|---:|---:|---|",
+    ]
+    names = [
+        ("temp_mean", "Mean temperature (°C)"),
+        ("temp_min", "Minimum temperature (°C)"),
+        ("temp_max", "Maximum temperature (°C)"),
+        ("precip", "Rain (mm/day)"),
+        ("wind_mean", "Mean wind (km/h)"),
+    ]
+    for key, label in names:
+        b = ns.get(key) or {}
+        if not b.get("n"):
+            out.append(f"| {label} | - | - | - | - | - |")
+            continue
+        out.append(
+            f"| {label} | {b['n']:,} | {b['r']:.2f} | {b['bias']:+.2f} | {b['rmse']:.2f} | "
+            f"{b['loa_low']:+.2f} to {b['loa_high']:+.2f} |"
+        )
     return "\n".join(out)
 
 
@@ -237,6 +266,17 @@ def build_results_doc(res) -> str:
     L.append(f"- women's winning time, established: {r11['female_trend']}")
     L.append(f"- sex gap: {r11['sex_gap']}; trend {r11.get('sex_gap_trend_secs_per_year')}")
     L.append(f"- sex gap by country (median seconds): {r11.get('sex_gap_by_country')}")
+    wv = res.get("weather_validation")
+    if wv:
+        L.append("\n## Weather validation (50 events with a Meteostat station within 10 km)\n")
+        s = wv["sample"]
+        L.append(f"Sample: {s['events']} events, {s['saturdays']:,} Saturdays; countries {s['countries']}; median station distance {s.get('median_station_distance_km')} km.")
+        for k, v in wv["nasa_vs_station"].items():
+            L.append(
+                f"- NASA POWER vs station, {k}: n={v.get('n')}, r={v.get('r')}, bias={v.get('bias')}, "
+                f"rmse={v.get('rmse')}, limits={v.get('loa_low')} to {v.get('loa_high')}"
+            )
+        L.append(f"- ERA5 comparison: {s.get('era5', {}).get('status')}")
     L.append("\n## Not estimated in this version\n")
     for k, v in res["not_estimated"].items():
         L.append(f"- {k}: {v}")
@@ -245,7 +285,7 @@ def build_results_doc(res) -> str:
 
 def render(template: str, res: dict) -> tuple[str, list[str]]:
     errors: list[str] = []
-    tables = {"sources": table_sources(res), "sample": table_sample(res), "models": table_models(res)}
+    tables = {"sources": table_sources(res), "sample": table_sample(res), "models": table_models(res), "validation": table_validation(res)}
 
     def repl(m):
         token = m.group(1)
@@ -327,6 +367,7 @@ def main() -> int:
         prose_lines.append(line)
     prose = "\n".join(prose_lines)
     prose = re.sub(r"\d{1,2}:\d{2}(?::\d{2})?", " ", prose)  # clock times like 09:00
+    prose = re.sub(r"Section \d+(?:\.\d+)?", "Section", prose)  # section labels
     prose = re.sub(r"DAT-\d+", "DAT", prose)  # rule label
     tokens = re.findall(r"-?\d+(?:[.,]\d+)*", prose)
     unmatched = {}

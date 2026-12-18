@@ -1,6 +1,6 @@
 # Paper v3 results
 
-Generated 2026-12-18T19:18:35Z by `pipeline/src/paper_analysis.py`. Every value in `data/paper/results.json`; this file is a reading copy.
+Generated 2026-12-18T22:16:25Z by `pipeline/src/paper_analysis.py`. Every value in `data/paper/results.json`; this file is a reading copy.
 
 ## Frame and cleaning
 
@@ -160,14 +160,25 @@ Temperature spline: min at 0.0 C (-0.170 log points), max at 26.0 C (0.205); p n
 
 - finishers, established events: {'per_year': 12.55, 'ci_low': 10.92, 'ci_high': 14.19, 'p': 6.079381736593662e-44, 'n': 40603, 'events': 367, 'unit': 'pct', 'pct_10y': 226.0, 'note': 'established events only (at least 2 years since the first held Saturday); event FE, week-of-year FE; cluster by event'}
 - finishers, all weeks: {'per_year': 21.93, 'ci_low': 20.04, 'ci_high': 23.86, 'p': 3.914967865187079e-93, 'n': 89313, 'events': 573, 'unit': 'pct', 'pct_10y': 626.6}
-- men's winning time, established: {'per_year': -0.38, 'ci_low': -1.42, 'ci_high': 0.65, 'p': 0.46694867924104977, 'n': 40546, 'events': 367, 'unit': 'secs'}
+- men's winning time, established: {'per_year': -0.38, 'ci_low': -1.42, 'ci_high': 0.65, 'p': 0.4669486792410498, 'n': 40546, 'events': 367, 'unit': 'secs'}
 - women's winning time, established: {'per_year': -1.06, 'ci_low': -2.53, 'ci_high': 0.41, 'p': 0.15776819519395643, 'n': 40516, 'events': 367, 'unit': 'secs'}
 - sex gap: {'median_secs': 206.0, 'mean_secs': 212.9, 'n': 89123}; trend {'beta': -0.659717, 'ci_low': -1.977307, 'ci_high': 0.657873, 'p': 0.3270574893483591, 'n': 40516}
 - sex gap by country (median seconds): {'United Kingdom': {'median_secs': 203.0, 'weeks': 54476}, 'Australia': {'median_secs': 196.0, 'weeks': 17981}, 'Ireland': {'median_secs': 211.0, 'weeks': 5577}, 'South Africa': {'median_secs': 250.0, 'weeks': 5036}, 'New Zealand': {'median_secs': 200.0, 'weeks': 3094}, 'Denmark': {'median_secs': 268.0, 'weeks': 2226}, 'United States': {'median_secs': 227.0, 'weeks': 549}}
+
+## Weather validation (50 events with a Meteostat station within 10 km)
+
+Sample: 50 events, 8,577 Saturdays; countries {'Australia': 14, 'Denmark': 2, 'Germany': 1, 'Ireland': 5, 'New Zealand': 2, 'South Africa': 5, 'United Kingdom': 20, 'United States': 1}; median station distance 6.44 km.
+- NASA POWER vs station, temp_mean: n=4401, r=0.977, bias=-0.318, rmse=1.25, limits=-2.688 to 2.053
+- NASA POWER vs station, temp_min: n=5990, r=0.89, bias=1.042, rmse=2.95, limits=-4.368 to 6.451
+- NASA POWER vs station, temp_max: n=6129, r=0.958, bias=-0.908, rmse=2.286, limits=-5.021 to 3.205
+- NASA POWER vs station, precip: n=3162, r=0.58, bias=-0.078, rmse=5.535, limits=-10.927 to 10.771
+- NASA POWER vs station, wind_mean: n=3799, r=0.872, bias=2.853, rmse=5.046, limits=-5.305 to 11.012
+- ERA5 comparison: not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) before the 50 validation events could be fetched
 
 ## Not estimated in this version
 
 - rq6_place: not estimated in this version: the history backbone carries no composition outcomes (female share, first-timer share) and no within-country deprivation index; the full-results release and place joins are pending
 - rq12_variable_soup: not estimated in this version: the place joins cover the 398-event v1 census sample, not the 2,430-event frame
 - rq3_median: median finish times not estimated: they need the whole-frame full-results release (Phase 1b sweep in progress); winning times come from the history pages
-- er5_meteostat: ERA5 vs Meteostat station validation not run
+- era5_vs_station: not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) at the join and again at validation; the NASA POWER weather used in the models is validated against Meteostat station records at 50 events instead
+- era5_hourly: hourly ERA5 at the 09:00 start time not fetched; weather values are daily

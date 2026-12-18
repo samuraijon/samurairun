@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T19:18:35Z",
+ "generated": "2026-12-18T22:16:25Z",
  "placeholder_errors": [],
- "placeholders_used": 313,
+ "placeholders_used": 325,
  "placeholders": [
   "cleaning.female_secs_observed_max",
   "cleaning.female_secs_observed_min",
@@ -17,7 +17,6 @@
   "frame.events_with_weather",
   "frame.finishers",
   "frame.finishers:,",
-  "frame.finishers_missing_rows",
   "frame.first_date",
   "frame.frame_countries",
   "frame.frame_events:,",
@@ -272,20 +271,33 @@
   "table2.10.weeks_median",
   "table:models",
   "table:sample",
-  "table:sources"
+  "table:sources",
+  "table:validation",
+  "weather_validation.nasa_vs_station.precip.r:.2f",
+  "weather_validation.nasa_vs_station.precip.rmse:.2f",
+  "weather_validation.nasa_vs_station.temp_max.r:.2f",
+  "weather_validation.nasa_vs_station.temp_mean.bias:+.2f",
+  "weather_validation.nasa_vs_station.temp_mean.r:.2f",
+  "weather_validation.nasa_vs_station.temp_mean.rmse:.2f",
+  "weather_validation.nasa_vs_station.temp_min.r:.2f",
+  "weather_validation.nasa_vs_station.wind_mean.bias:.1f",
+  "weather_validation.nasa_vs_station.wind_mean.r:.2f",
+  "weather_validation.sample.countries_n",
+  "weather_validation.sample.median_station_distance_km",
+  "weather_validation.sample.saturdays:,"
  ],
  "unmatched_numeric_tokens": {},
  "number_words_with_units": [],
  "number_check_scope": "prose from Abstract to Statements (markdown tables, headings, figure captions and table captions excluded; clock times stripped); values from results.json (0-4 dp, integer rounding, exp() percentage transform), calendar years, or DESIGN_WHITELIST",
  "residual_risk": "tables and captions are generated from results.json by this script but not token-scanned; number words without units are not checked",
- "abstract_words": 276,
+ "abstract_words": 284,
  "abstract_limit": 300,
- "main_text_words": 7906,
+ "main_text_words": 7990,
  "section_words": {
-  "2. Methods": 1937,
-  "3. Results": 3603,
-  "4. Discussion": 1609,
-  "5. Conclusion": 153
+  "2. Methods": 1948,
+  "3. Results": 3735,
+  "4. Discussion": 1551,
+  "5. Conclusion": 152
  },
  "main_text_target": [
   6000,

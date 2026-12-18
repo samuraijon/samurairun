@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:18:35Z",
+ "generated": "2026-12-18T22:16:25Z",
  "version": "v3",
  "title": "How weather, daylight, terrain and neighbourhood shape attendance and performance at parkrun worldwide across two decades: a secondary open-data analysis",
  "scope": {
@@ -64,7 +64,7 @@
  },
  "sources": {
   "history": "Internet Archive captures of parkrun event history pages (583 events, parsed by history-1.1)",
-  "weather": "NASA POWER daily MERRA-2 reanalysis, 2004-2019 (ERA5 via Open-Meteo answered HTTP 429 on 18 Dec 2026; substitution logged)",
+  "weather": "NASA POWER daily MERRA-2 reanalysis, 2004-2019 (ERA5 via Open-Meteo answered HTTP 429 when the join ran; NASA POWER is checked against Meteostat stations at 50 events, see weather_validation; an ERA5 comparison stayed blocked by HTTP 429)",
   "light": "computed solar geometry (NOAA equations) at 09:00 local time; DST from the IANA time zone database",
   "courses": "event-drawn Google My Maps lines in data/routes; elevation SRTM 30 m via OpenTopoData",
   "meta": {
@@ -84,7 +84,7 @@
     "se": 0.003471,
     "ci_low": 0.059928,
     "ci_high": 0.073536,
-    "p": 7.408580524636642e-64,
+    "p": 7.408580524635865e-64,
     "pct_per_sd": 6.9,
     "sd": 6.389,
     "n": 89311,
@@ -97,7 +97,7 @@
     "se": 0.00223,
     "ci_low": -0.07549,
     "ci_high": -0.066747,
-    "p": 7.88991402794566e-129,
+    "p": 7.889914027944273e-129,
     "pct_per_sd": -6.86,
     "sd": 4.532,
     "n": 89311,
@@ -110,7 +110,7 @@
     "se": 0.001967,
     "ci_low": -0.048062,
     "ci_high": -0.040352,
-    "p": 1.4006204205882597e-80,
+    "p": 1.4006204205897647e-80,
     "pct_per_sd": -4.32,
     "sd": 10.817,
     "n": 89311,
@@ -136,7 +136,7 @@
     "se": 0.00293,
     "ci_low": 0.070372,
     "ci_high": 0.081859,
-    "p": 9.728434929681492e-99,
+    "p": 9.728434929682164e-99,
     "pct_per_sd": 7.91,
     "sd": 2.263,
     "n": 89311,
@@ -151,7 +151,7 @@
     "se": 0.003327,
     "ci_low": 0.04984,
     "ci_high": 0.062882,
-    "p": 1.9545598403953803e-52,
+    "p": 1.9545598403958455e-52,
     "pct_per_sd": 5.8,
     "q": 0.0
    },
@@ -161,7 +161,7 @@
     "se": 0.002154,
     "ci_low": -0.065722,
     "ci_high": -0.057279,
-    "p": 5.268787453989657e-112,
+    "p": 5.268787454022461e-112,
     "pct_per_sd": -5.96,
     "q": 0.0
    },
@@ -171,7 +171,7 @@
     "se": 0.001587,
     "ci_low": -0.025124,
     "ci_high": -0.018904,
-    "p": 6.428785931242622e-38,
+    "p": 6.428785931250571e-38,
     "pct_per_sd": -2.18,
     "q": 0.0
    },
@@ -181,7 +181,7 @@
     "se": 0.002984,
     "ci_low": -0.009019,
     "ci_high": 0.002678,
-    "p": 0.28846698530875337,
+    "p": 0.28846698530873643,
     "pct_per_sd": -0.32,
     "q": 0.28847
    },
@@ -191,7 +191,7 @@
     "se": 0.003331,
     "ci_low": 0.014519,
     "ci_high": 0.027576,
-    "p": 5.310743722779178e-10,
+    "p": 5.310743722782871e-10,
     "pct_per_sd": 2.13,
     "q": 0.0
    }
@@ -241,7 +241,7 @@
     -0.04807,
     -0.03172,
     -0.01569,
-    0.0,
+    -0.0,
     0.01536,
     0.03039,
     0.04507,
@@ -289,12 +289,12 @@
     0.03436
    ],
    "reference_c": 10.0,
-   "p_nonlinear": 3.8152049330774405e-102,
+   "p_nonlinear": 3.815204933078639e-102,
    "value_at_0": -0.17039,
    "ci_at_0": 0.02543,
    "value_at_5": -0.08168,
    "ci_at_5": 0.00956,
-   "value_at_10": 0.0,
+   "value_at_10": -0.0,
    "ci_at_10": 0.0,
    "value_at_15": 0.07342,
    "ci_at_15": 0.01053,
@@ -307,7 +307,7 @@
    "min_at_c": 0.0,
    "min_value": -0.17039,
    "linear_beta": 0.014542,
-   "linear_p": 1.0917115737824487e-73
+   "linear_p": 1.0917115737822642e-73
   },
   "volunteers_full": {
    "n": 88101,
@@ -323,28 +323,28 @@
     "precip": {
      "beta": -0.007829,
      "se": 0.001027,
-     "p": 1.0279916306641075e-13,
+     "p": 1.0279916306640778e-13,
      "ci_low": -0.009842,
      "ci_high": -0.005817
     },
     "wind_max": {
      "beta": -0.00268,
      "se": 0.001007,
-     "p": 0.008035537568335456,
+     "p": 0.008035537568335359,
      "ci_low": -0.004654,
      "ci_high": -0.000705
     },
     "humidity": {
      "beta": 0.000259,
      "se": 0.00173,
-     "p": 0.8810951725541725,
+     "p": 0.8810951725541806,
      "ci_low": -0.003133,
      "ci_high": 0.00365
     },
     "radiation": {
      "beta": -0.001282,
      "se": 0.00185,
-     "p": 0.4886322765537163,
+     "p": 0.48863227655371616,
      "ci_low": -0.004907,
      "ci_high": 0.002344
     }
@@ -362,7 +362,7 @@
     "se_pp": 0.098,
     "ci_low_pp": -0.625,
     "ci_high_pp": -0.242,
-    "p": 1.0988994171537726e-05,
+    "p": 1.0988994171537761e-05,
     "n": 91746,
     "events": 571,
     "q": 1e-05
@@ -372,7 +372,7 @@
     "se_pp": 0.103,
     "ci_low_pp": -0.869,
     "ci_high_pp": -0.465,
-    "p": 2.1304168503080375e-10,
+    "p": 2.1304168503080026e-10,
     "n": 91746,
     "events": 571,
     "q": 0.0
@@ -392,7 +392,7 @@
     "se_pp": 0.077,
     "ci_low_pp": 0.235,
     "ci_high_pp": 0.535,
-    "p": 6.989998195645084e-07,
+    "p": 6.989998195645061e-07,
     "n": 91746,
     "events": 571,
     "q": 0.0
@@ -404,7 +404,7 @@
     "beta_pp": 3.734,
     "ci_low_pp": 2.74,
     "ci_high_pp": 4.728,
-    "p": 6.307974698906931e-13,
+    "p": 6.307974698906697e-13,
     "q": 0.0
    },
    "hot_day": {
@@ -420,7 +420,7 @@
     "beta_pp": 0.928,
     "ci_low_pp": 0.709,
     "ci_high_pp": 1.146,
-    "p": 6.331047693543839e-16,
+    "p": 6.331047693543902e-16,
     "q": 0.0
    },
    "very_windy": {
@@ -428,7 +428,7 @@
     "beta_pp": 2.224,
     "ci_low_pp": 1.097,
     "ci_high_pp": 3.351,
-    "p": 0.00012287971280328664,
+    "p": 0.00012287971280328601,
     "q": 0.00012
    }
   },
@@ -646,7 +646,7 @@
      "se": 0.426156,
      "ci_low": -5.035054,
      "ci_high": -3.364521,
-     "p": 2.9092878991626946e-21,
+     "p": 2.90928789916287e-21,
      "n": 89203,
      "events": 571,
      "q": 0.0
@@ -656,7 +656,7 @@
      "se": 0.243993,
      "ci_low": 4.284518,
      "ci_high": 5.24097,
-     "p": 2.2917261998929407e-65,
+     "p": 2.291726199893063e-65,
      "n": 89203,
      "events": 571,
      "q": 0.0
@@ -676,7 +676,7 @@
      "se": 0.359034,
      "ci_low": 3.711745,
      "ci_high": 5.119156,
-     "p": 5.382730316697764e-31,
+     "p": 5.382730316697921e-31,
      "n": 89203,
      "events": 571,
      "q": 0.0
@@ -686,7 +686,7 @@
      "se": 0.395761,
      "ci_low": -5.942562,
      "ci_high": -4.391177,
-     "p": 2.876733353012182e-34,
+     "p": 2.876733353011826e-34,
      "n": 89203,
      "events": 571,
      "q": 0.0
@@ -708,7 +708,7 @@
      "se": 0.413886,
      "ci_low": 5.952874,
      "ci_high": 7.575306,
-     "p": 1.6014330069992094e-49,
+     "p": 1.6014330069993585e-49,
      "n": 89121,
      "events": 571,
      "q": 0.0
@@ -718,7 +718,7 @@
      "se": 0.452906,
      "ci_low": 5.668498,
      "ci_high": 7.443889,
-     "p": 1.1372214032617979e-40,
+     "p": 1.1372214032616825e-40,
      "n": 89121,
      "events": 571,
      "q": 0.0
@@ -728,7 +728,7 @@
      "se": 0.556341,
      "ci_low": 3.670939,
      "ci_high": 5.851794,
-     "p": 1.0637102552991213e-16,
+     "p": 1.0637102552990652e-16,
      "n": 89121,
      "events": 571,
      "q": 0.0
@@ -750,14 +750,14 @@
     "temp_mean": {
      "beta": -3.349142,
      "se": 0.396286,
-     "p": 2.41216776697366e-16,
+     "p": 2.412167766973711e-16,
      "ci_low": -4.125864,
      "ci_high": -2.572421
     },
     "precip": {
      "beta": 3.280946,
      "se": 0.261242,
-     "p": 4.131975847733092e-32,
+     "p": 4.131975847733339e-32,
      "ci_low": 2.768911,
      "ci_high": 3.792981
     },
@@ -771,14 +771,14 @@
     "humidity": {
      "beta": 1.687296,
      "se": 0.448788,
-     "p": 0.00018768990090444566,
+     "p": 0.0001876899009044452,
      "ci_low": 0.807671,
      "ci_high": 2.566921
     },
     "radiation": {
      "beta": -0.66804,
      "se": 0.478936,
-     "p": 0.16360655157495277,
+     "p": 0.16360655157495496,
      "ci_low": -1.606754,
      "ci_high": 0.270674
     },
@@ -789,7 +789,7 @@
     "temp_mean": {
      "beta": -4.359371,
      "se": 0.618883,
-     "p": 5.406652081105325e-12,
+     "p": 5.406652081105945e-12,
      "ci_low": -5.572382,
      "ci_high": -3.14636
     },
@@ -803,21 +803,21 @@
     "wind_max": {
      "beta": 5.08653,
      "se": 0.449802,
-     "p": 6.853388403461281e-27,
+     "p": 6.853388403461375e-27,
      "ci_low": 4.204918,
      "ci_high": 5.968142
     },
     "humidity": {
      "beta": 2.026484,
      "se": 0.61457,
-     "p": 0.001036603658214441,
+     "p": 0.0010366036582144754,
      "ci_low": 0.821926,
      "ci_high": 3.231042
     },
     "radiation": {
      "beta": 0.800701,
      "se": 0.739511,
-     "p": 0.2793799726450096,
+     "p": 0.27937997264501346,
      "ci_low": -0.648741,
      "ci_high": 2.250143
     },
@@ -869,7 +869,7 @@
      3.54293,
      2.30121,
      1.12033,
-     0.0,
+     -0.0,
      -1.06098,
      -2.06378,
      -3.0096,
@@ -917,12 +917,12 @@
      4.34904
     ],
     "reference_c": 10.0,
-    "p_nonlinear": 7.553481606704988e-24,
+    "p_nonlinear": 7.553481606705319e-24,
     "value_at_0": 13.72412,
     "ci_at_0": 4.21946,
     "value_at_5": 6.19946,
     "ci_at_5": 1.42208,
-    "value_at_10": 0.0,
+    "value_at_10": -0.0,
     "ci_at_10": 0.0,
     "value_at_15": -4.73502,
     "ci_at_15": 1.39432,
@@ -935,7 +935,7 @@
     "min_at_c": 26.0,
     "min_value": -10.74342,
     "linear_beta": -0.947958,
-    "linear_p": 2.1147979211067972e-22,
+    "linear_p": 2.1147979211066663e-22,
     "q_nonlinear": 0.0
    },
    "female": {
@@ -1029,7 +1029,7 @@
      6.73992
     ],
     "reference_c": 10.0,
-    "p_nonlinear": 4.2115750920924044e-20,
+    "p_nonlinear": 4.211575092093782e-20,
     "value_at_0": 29.71026,
     "ci_at_0": 7.68887,
     "value_at_5": 11.22579,
@@ -1047,7 +1047,7 @@
     "min_at_c": 17.0,
     "min_value": -4.19192,
     "linear_beta": -1.056138,
-    "linear_p": 5.339812071849812e-12,
+    "linear_p": 5.339812071849907e-12,
     "q_nonlinear": 0.0
    }
   }
@@ -1444,7 +1444,7 @@
     "se": 0.003633,
     "ci_low": 0.049884,
     "ci_high": 0.064126,
-    "p": 2.2048117619311706e-46,
+    "p": 2.2048117619312706e-46,
     "pct_per_sd": 5.87,
     "n": 89311,
     "events": 571,
@@ -1455,7 +1455,7 @@
     "se": 0.003469,
     "ci_low": 0.046553,
     "ci_high": 0.060152,
-    "p": 6.738699048705612e-45,
+    "p": 6.738699048707046e-45,
     "pct_per_sd": 5.48,
     "n": 89311,
     "events": 571,
@@ -1575,7 +1575,7 @@
     "beta": -0.053127,
     "ci_low": -0.085847,
     "ci_high": -0.020407,
-    "p": 0.0018074042168560172,
+    "p": 0.0018074042168572963,
     "pct": -5.17,
     "ci_low_pct": -8.23,
     "ci_high_pct": -2.02
@@ -1584,7 +1584,7 @@
     "beta": -0.005231,
     "ci_low": -0.045493,
     "ci_high": 0.035031,
-    "p": 0.7993828869102635,
+    "p": 0.7993828869102892,
     "pct": -0.52,
     "ci_low_pct": -4.45,
     "ci_high_pct": 3.57
@@ -1593,7 +1593,7 @@
     "beta": 0.020071,
     "ci_low": -0.031326,
     "ci_high": 0.071467,
-    "p": 0.44535660699023444,
+    "p": 0.44535660699027296,
     "pct": 2.03,
     "ci_low_pct": -3.08,
     "ci_high_pct": 7.41
@@ -1602,7 +1602,7 @@
     "beta": 0.019585,
     "ci_low": -0.035583,
     "ci_high": 0.074753,
-    "p": 0.48771818540032735,
+    "p": 0.48771818540033796,
     "pct": 1.98,
     "ci_low_pct": -3.5,
     "ci_high_pct": 7.76
@@ -1611,7 +1611,7 @@
     "beta": 0.030637,
     "ci_low": -0.050478,
     "ci_high": 0.111752,
-    "p": 0.46038753013078326,
+    "p": 0.46038753013081435,
     "pct": 3.11,
     "ci_low_pct": -4.92,
     "ci_high_pct": 11.82
@@ -1620,7 +1620,7 @@
     "beta": -0.030105,
     "ci_low": -0.064896,
     "ci_high": 0.004685,
-    "p": 0.0921493054475434,
+    "p": 0.09214930544755268,
     "pct": -2.97,
     "ci_low_pct": -6.28,
     "ci_high_pct": 0.47
@@ -1822,7 +1822,7 @@
    "per_year": -0.38,
    "ci_low": -1.42,
    "ci_high": 0.65,
-   "p": 0.46694867924104977,
+   "p": 0.4669486792410498,
    "n": 40546,
    "events": 367,
    "unit": "secs"
@@ -1831,7 +1831,7 @@
    "per_year": -6.06,
    "ci_low": -7.75,
    "ci_high": -4.37,
-   "p": 5.790370861196046e-12,
+   "p": 5.790370861196097e-12,
    "n": 89123,
    "events": 573,
    "unit": "secs"
@@ -1892,7 +1892,8 @@
   "rq6_place": "not estimated in this version: the history backbone carries no composition outcomes (female share, first-timer share) and no within-country deprivation index; the full-results release and place joins are pending",
   "rq12_variable_soup": "not estimated in this version: the place joins cover the 398-event v1 census sample, not the 2,430-event frame",
   "rq3_median": "median finish times not estimated: they need the whole-frame full-results release (Phase 1b sweep in progress); winning times come from the history pages",
-  "er5_meteostat": "ERA5 vs Meteostat station validation not run"
+  "era5_vs_station": "not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) at the join and again at validation; the NASA POWER weather used in the models is validated against Meteostat station records at 50 events instead",
+  "era5_hourly": "hourly ERA5 at the 09:00 start time not fetched; weather values are daily"
  },
  "table2": [
   {
@@ -2045,5 +2046,105 @@
   "rows_with_replay_url_pct": null,
   "parser_version": "history-1.1",
   "note": "content hash present when the parser version 1.1 parse wrote the row; provenance backfill is separate (STATUS.md)"
+ },
+ "weather_validation": {
+  "generated": "2026-12-18T22:16:23Z",
+  "sample": {
+   "events": 50,
+   "saturdays": 8577,
+   "countries": {
+    "Australia": 14,
+    "Denmark": 2,
+    "Germany": 1,
+    "Ireland": 5,
+    "New Zealand": 2,
+    "South Africa": 5,
+    "United Kingdom": 20,
+    "United States": 1
+   },
+   "countries_n": 8,
+   "max_station_distance_km": 10.0,
+   "median_station_distance_km": 6.44,
+   "station_source": "Meteostat daily station observations (data.meteostat.net); model-filled values excluded",
+   "nasa_source": "NASA POWER daily MERRA-2 (the weather used in the models)",
+   "era5": {
+    "available": false,
+    "events_fetched": 0,
+    "status": "not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) before the 50 validation events could be fetched"
+   }
+  },
+  "nasa_vs_station": {
+   "temp_mean": {
+    "unit": "degC",
+    "label": "Mean temperature",
+    "n": 4401,
+    "r": 0.977,
+    "bias": -0.318,
+    "sd_diff": 1.209,
+    "rmse": 1.25,
+    "mae": 0.988,
+    "loa_low": -2.688,
+    "loa_high": 2.053,
+    "ref_mean": 11.663,
+    "other_mean": 11.345
+   },
+   "temp_min": {
+    "unit": "degC",
+    "label": "Minimum temperature",
+    "n": 5990,
+    "r": 0.89,
+    "bias": 1.042,
+    "sd_diff": 2.76,
+    "rmse": 2.95,
+    "mae": 2.075,
+    "loa_low": -4.368,
+    "loa_high": 6.451,
+    "ref_mean": 9.268,
+    "other_mean": 10.31
+   },
+   "temp_max": {
+    "unit": "degC",
+    "label": "Maximum temperature",
+    "n": 6129,
+    "r": 0.958,
+    "bias": -0.908,
+    "sd_diff": 2.098,
+    "rmse": 2.286,
+    "mae": 1.743,
+    "loa_low": -5.021,
+    "loa_high": 3.205,
+    "ref_mean": 18.164,
+    "other_mean": 17.256
+   },
+   "precip": {
+    "unit": "mm/day",
+    "label": "Rain",
+    "n": 3162,
+    "r": 0.58,
+    "bias": -0.078,
+    "sd_diff": 5.535,
+    "rmse": 5.535,
+    "mae": 2.229,
+    "loa_low": -10.927,
+    "loa_high": 10.771,
+    "ref_mean": 2.44,
+    "other_mean": 2.362
+   },
+   "wind_mean": {
+    "unit": "km/h",
+    "label": "Mean wind",
+    "n": 3799,
+    "r": 0.872,
+    "bias": 2.853,
+    "sd_diff": 4.163,
+    "rmse": 5.046,
+    "mae": 3.828,
+    "loa_low": -5.305,
+    "loa_high": 11.012,
+    "ref_mean": 16.162,
+    "other_mean": 19.015
+   }
+  },
+  "note": "bias is NASA POWER minus the station value, in the variable's unit; r is Pearson correlation over Saturdays with both values present"
  }
 }

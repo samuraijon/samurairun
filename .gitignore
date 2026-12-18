@@ -52,3 +52,6 @@ data/paper/panel.parquet
 data/paper/missing.parquet
 data/history/crawl.pid
 data/routes/crawl.pid
+data/history/weather_era5/
+data/history/meteostat/daily/
+data/history/meteostat/stations-lite.json.gz

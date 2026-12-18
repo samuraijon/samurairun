@@ -1,0 +1,100 @@
+{
+ "generated": "2026-12-18T22:16:23Z",
+ "sample": {
+  "events": 50,
+  "saturdays": 8577,
+  "countries": {
+   "Australia": 14,
+   "Denmark": 2,
+   "Germany": 1,
+   "Ireland": 5,
+   "New Zealand": 2,
+   "South Africa": 5,
+   "United Kingdom": 20,
+   "United States": 1
+  },
+  "countries_n": 8,
+  "max_station_distance_km": 10.0,
+  "median_station_distance_km": 6.44,
+  "station_source": "Meteostat daily station observations (data.meteostat.net); model-filled values excluded",
+  "nasa_source": "NASA POWER daily MERRA-2 (the weather used in the models)",
+  "era5": {
+   "available": false,
+   "events_fetched": 0,
+   "status": "not run: Open-Meteo archive API answered HTTP 429 (daily request limit of the shared address) before the 50 validation events could be fetched"
+  }
+ },
+ "nasa_vs_station": {
+  "temp_mean": {
+   "unit": "degC",
+   "label": "Mean temperature",
+   "n": 4401,
+   "r": 0.977,
+   "bias": -0.318,
+   "sd_diff": 1.209,
+   "rmse": 1.25,
+   "mae": 0.988,
+   "loa_low": -2.688,
+   "loa_high": 2.053,
+   "ref_mean": 11.663,
+   "other_mean": 11.345
+  },
+  "temp_min": {
+   "unit": "degC",
+   "label": "Minimum temperature",
+   "n": 5990,
+   "r": 0.89,
+   "bias": 1.042,
+   "sd_diff": 2.76,
+   "rmse": 2.95,
+   "mae": 2.075,
+   "loa_low": -4.368,
+   "loa_high": 6.451,
+   "ref_mean": 9.268,
+   "other_mean": 10.31
+  },
+  "temp_max": {
+   "unit": "degC",
+   "label": "Maximum temperature",
+   "n": 6129,
+   "r": 0.958,
+   "bias": -0.908,
+   "sd_diff": 2.098,
+   "rmse": 2.286,
+   "mae": 1.743,
+   "loa_low": -5.021,
+   "loa_high": 3.205,
+   "ref_mean": 18.164,
+   "other_mean": 17.256
+  },
+  "precip": {
+   "unit": "mm/day",
+   "label": "Rain",
+   "n": 3162,
+   "r": 0.58,
+   "bias": -0.078,
+   "sd_diff": 5.535,
+   "rmse": 5.535,
+   "mae": 2.229,
+   "loa_low": -10.927,
+   "loa_high": 10.771,
+   "ref_mean": 2.44,
+   "other_mean": 2.362
+  },
+  "wind_mean": {
+   "unit": "km/h",
+   "label": "Mean wind",
+   "n": 3799,
+   "r": 0.872,
+   "bias": 2.853,
+   "sd_diff": 4.163,
+   "rmse": 5.046,
+   "mae": 3.828,
+   "loa_low": -5.305,
+   "loa_high": 11.012,
+   "ref_mean": 16.162,
+   "other_mean": 19.015
+  }
+ },
+ "note": "bias is NASA POWER minus the station value, in the variable's unit; r is Pearson correlation over Saturdays with both values present"
+}

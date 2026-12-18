@@ -4,6 +4,38 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 ## 18 December 2026
 
+### Paper v3: weather validation against stations; cloud sweep snapshot (evening)
+
+- Weather validation: new `pipeline/src/weather_validate.py` selects 50 events with a Meteostat
+  station within 10 km (seed 7, country quotas: UK 20, AU 14, IE 5, ZA 5, DK 2, NZ 2, US 1, DE 1;
+  43 stations, median 6.44 km; 8,577 held Saturdays, 2004-2019). Station observations only
+  (model-filled values excluded). NASA POWER vs station: mean temperature r = 0.977, bias
+  -0.318 C, RMSE 1.25 C; min r = 0.890; max r = 0.958; rain r = 0.580, RMSE 5.54 mm/day; mean
+  wind r = 0.872, bias +2.853 km/h. Output `data/paper/weather_validation.json`, merged into
+  `results.json["weather_validation"]`; station sample in `data/history/meteostat/selection.json`;
+  Meteostat added as source S10 in Table 1. Station daily cache and station list are git-ignored.
+- ERA5: Open-Meteo answered a few requests and then hit its daily request limit (HTTP 429,
+  `X-RateLimit-Window: 86400`, Retry-After about 6,400 s); `pipeline/src/weather_era5.py` is
+  written and ready, 10 ERA5 event files are cached (none in the validation sample), and the
+  ERA5 comparison and ERA5 sensitivity models are recorded as not run in `results.json[
+  "not_estimated"]` and `docs/sources-v3.md`. No simulated values were used.
+- Manuscript: new Results subsection 3.4 "Validation of the weather data" with Table 3;
+  old 3.4-3.9 renumbered 3.5-3.10 and in-text section refs updated; sample table stays Table 2,
+  models table becomes Table 4; Methods 2.1/2.4, Limitations, 4.3, 4.6, data sources and
+  acknowledgements updated; fixed the duplicated phrase in 4.1 and the conclusion clause that
+  overstated heat slowing; prose trimmed to stay inside the word window. Builder now strips
+  "Section N" labels before the number scan and generates `table:validation`. Check: 0 unmet
+  placeholders, 0 unmatched numeric tokens, 0 number words, 325 placeholders, main text 7,990
+  words (was 7,906), abstract 284 words; `paper-v3.md` and `paper-v3.pdf` rebuilt.
+- Phase 1b sweep: cloud run 5 started 17:49 UTC and is in progress. The `sweep-cache` branch
+  held 1,328 of 2,430 events and 1,240 parsed pages at 17:49 UTC. Restored the cache locally from
+  that branch (no archive request), ran `crawl_ledger` and `results_coverage --report-only`,
+  refreshed `data/crawl_ledger/`, `logs/crawl_2026-12-14/15/18.md`, `data/results/coverage.json`
+  and `docs/results-coverage.md`. 1,114 of 1,240 parsed pages have fewer parsed rows than
+  `Results-table-row` markers (16,019 rows in all); cause still to check.
+- Still open: provenance backfill (needs the archive crawler, so waits for the cloud sweep);
+  whole-frame `results_weeks`; row-filter check; ERA5 comparison; IMS files.
+
 ### Paper v3: panel, models, figures, manuscript
 
 - Data: `pipeline/src/history_weather.py` (NASA POWER daily MERRA-2, 583/583 events cached

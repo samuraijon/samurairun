@@ -14,7 +14,16 @@ Updated: 18 December 2026.
   from `data/paper/results.json`; 8 figures in `figures/v3/` with manifest; digest
   `docs/results-v3.md`; sources `docs/sources-v3.md`; `phase1_report.md`. Numbers check
   passed (0 unresolved placeholders, 0 unmatched numeric tokens, 0 number-words-with-units;
-  313 placeholders resolved; main text 7,906 words excluding tables and captions; abstract 276 words).
+  325 placeholders resolved; main text 7,990 words excluding tables and captions; abstract 284 words).
+  - Weather validation added 18 December evening. `pipeline/src/weather_validate.py` compares
+    NASA POWER daily values with Meteostat station observations at 50 events (station within
+    10 km, record 2004-2019, observation sources only; 43 stations, 8,577 held Saturdays,
+    8 countries, median distance 6.44 km). Mean temperature r = 0.977, bias -0.318 C, RMSE
+    1.25 C; minimum r = 0.890; maximum r = 0.958; rain r = 0.580, RMSE 5.54 mm/day; mean wind
+    r = 0.872, bias +2.853 km/h. New Results 3.4 and Table 3; sections renumbered 3.5-3.10.
+    ERA5 via Open-Meteo answered briefly and then hit its daily request limit (HTTP 429); 10
+    ERA5 files are cached (`pipeline/src/weather_era5.py`, none in the validation sample) and
+    the ERA5 comparison is logged as not estimated.
   Audit pass (one reviewer, 18 Dec) fixed: FE wording vs code (RQ1/RQ3/light rerun with
   event FE + year + week-of-year dummies); RQ11 index relabelled to base year 2006;
   DST pools described truthfully (countries/dates pooled); 45-degree corner measure;
@@ -23,7 +32,8 @@ Updated: 18 December 2026.
   tightened (whitelist cut, prose-only scope, placeholder count recorded).
   - Weather: NASA POWER daily MERRA-2 (Open-Meteo archive and elevation both returned
     HTTP 429 from the shared address); 573/573 events, 89,316/89,316 scope rows. Hourly
-    ERA5 and the Meteostat validation were not run and are listed as not estimated.
+    ERA5 was not fetched; the NASA POWER vs Meteostat station check at 50 events was added
+    later on 18 December (above), and the ERA5 comparison is listed as not estimated.
   - Courses: 93 measured, 92 valid, 37 matched to history, n=34 between-event (HC1).
   - Cleaning: MM:SS winner times on 63 events / 17,009 rows converted; 108 male and 126
     female out-of-range values set missing; wind m/s -> km/h.
@@ -31,7 +41,8 @@ Updated: 18 December 2026.
     65 treated vs 49 control events, 362 event-transitions); autumn RDiT +10.26% but the
     jump is concentrated in week 0 and partly reverses, so light is reported as suggestive.
   - Not estimated in v3: RQ3 medians, RQ6 place/deprivation/composition, RQ12 variable
-    soup, ERA5 validation (recorded in `results.json["not_estimated"]`).
+    soup, ERA5 comparison and ERA5 sensitivity models, hourly ERA5 (recorded in
+    `results.json["not_estimated"]`). NASA POWER vs Meteostat stations is done.
   - Site paper page (`src/paper/PaperV3.tsx`) not touched. Still open: Phase 1a provenance
     backfill; Phase 1b cloud sweep and whole-frame `results_weeks` run.
 - Title, fixed 11 December 2026: "How weather, daylight, terrain and neighbourhood shape
@@ -55,6 +66,14 @@ Updated: 18 December 2026.
   - Phase 1b seed sample of 300 of 2,430 events (seed 12), captures from 2020 on: 1,771
     distinct full-results addresses found, 304 pages parsed across 178 events. By country
     and year: `docs/results-coverage.md`, from `pipeline/src/results_coverage.py`.
+  - 18 December evening: cloud run 5 started at 17:49 UTC and is in progress (350-minute limit;
+    it saves the cache to `sweep-cache` and starts run 6 when it ends). The `sweep-cache`
+    branch held **1,328 of 2,430 events** walked and **1,240 parsed pages** at 17:49 UTC. The
+    local results cache was lost when the chat paused and was restored from that branch (a
+    git fetch, no archive request); `crawl_ledger` and `results_coverage --report-only` were
+    run on the restored cache, refreshing `data/crawl_ledger/`, `logs/crawl_2026-12-14/15/18.md`,
+    `data/results/coverage.json` and `docs/results-coverage.md`. No local crawler runs while
+    the cloud job walks the archive (one crawler at a time).
   - Phase 1b whole-frame sweep **running, restarted again**. The first process was lost
     when the session paused on 12 December at 19:17, at event 193 of 2,430. The second was
     lost the same way at event 284 (log stopped 13 December, 01:18; cache 552 events). It
@@ -369,15 +388,20 @@ Phase 1 is still open.
 
 ## Next action
 
-1. Run `PYTHONPATH=pipeline python3 -m src.history --backfill-provenance` alone, one
-   crawler, until the remaining 65,871 rows carry a hash. Then re-run
-   `src.history_table` and `src.history_coverage`.
+1. Wait for the cloud sweep to finish, then run the whole-frame `results_weeks` release
+   (`PYTHONPATH=pipeline .venv/bin/python -m src.results_weeks`) once no cloud job is crawling.
+   When the cloud cache holds no event left to walk, fetch `sweep-cache` and rerun
+   `src.results_coverage --report-only` and `src.crawl_ledger`.
+1b. Run `PYTHONPATH=pipeline python3 -m src.history --backfill-provenance` alone, one
+   crawler, until the remaining 65,871 rows carry a hash (after the cloud sweep ends; the
+   archive allows one crawler at a time). Then re-run `src.history_table` and `src.history_coverage`.
 2. Run the whole-frame Phase 1b sweep
    (`PYTHONPATH=pipeline python3 -m src.results_coverage`), about 40 minutes of CDX
    queries plus replays, then write `results_weeks.parquet`.
-2b. Check the row filter on one archived results page: 566 of 622 parsed pages hold
-    fewer rows than their `Results-table-row` marker count. Find the cause before a
-    `results_weeks.parquet` row count is treated as a finisher count.
+2b. Check the row filter on one archived results page: 1,114 of 1,240 parsed pages in the
+    cloud cache hold fewer rows than their `Results-table-row` marker count (16,019 rows in
+    all). Find the cause before a `results_weeks.parquet` row count is treated as a finished
+    count. Needs one archive replay, so do it when no sweep is running.
 2c. Re-run `pipeline/src/crawl_ledger.py` after each crawl day, and keep `logs/` current.
 3. Rebuild the frame from archived `events.json` copies and country events pages;
    crawl the closed and suspended events with the same pipeline.

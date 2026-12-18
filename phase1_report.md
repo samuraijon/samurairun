@@ -43,6 +43,13 @@ Exact table: `docs/results-v3.md` (Table 2 in the paper).
   (`parse_history`); v3 does not claim a two-parser check for them. Provenance fields:
   the content-hash backfill is pending (29,025 of 93,573 Saturdays carry a hash).
 - **Weather join**: 573/573 events, 89,316/89,316 rows (100%).
+- **Weather validation**: NASA POWER daily values compared with Meteostat station observations
+  at 50 events whose nearest station is within 10 km (43 stations, 8,577 held Saturdays,
+  8 countries, median station distance 6.44 km; observation sources only). Mean temperature
+  r = 0.977, bias -0.318 °C, RMSE 1.25 °C; minimum r = 0.890, maximum r = 0.958; rain
+  r = 0.580, RMSE 5.54 mm/day; mean wind r = 0.872, bias +2.853 km/h. Details in
+  `docs/sources-v3.md` and `data/paper/weather_validation.json`. An ERA5 comparison could not
+  be run because Open-Meteo answered HTTP 429 (daily request limit).
 - **Solar geometry**: computed with NOAA equations at an assumed 09:00 local start; DST from
   IANA zones (`timezonefinder` + `zoneinfo`). Start time is not in the history page and
   is declared as a limitation.
@@ -62,7 +69,8 @@ Exact table: `docs/results-v3.md` (Table 2 in the paper).
   upper bound (salted hashes, no name-frequency correction).
 - **Known data limits**: 2021+ descriptive only; history coverage 24.0% of the frame and not
   random; post-restart sample selected; Open-Meteo 429 forced NASA POWER (MERRA-2) weather
-  and OpenTopoData elevation.
+  and OpenTopoData elevation; the station check of NASA POWER covers 50 events chosen for
+  station proximity and daily values, not hourly conditions at the start.
 
 ## 4. Privacy scan
 
@@ -76,13 +84,14 @@ Exact table: `docs/results-v3.md` (Table 2 in the paper).
 ## 5. Reproducibility
 
 - Commands: `PYTHONPATH=pipeline .venv/bin/python -m src.history_weather` (NASA POWER),
+  `src.weather_validate --fetch` and `--compute` (Meteostat station validation),
   `src.paper_courses` (GPX + SRTM), `src.paper_analysis` (panel, models, results.json),
   `src.paper_figures` (8 figures + manifest), `src.paper_text --pdf` (manuscript, tables,
-  numbers check, PDF).
+  numbers check, PDF). `src.weather_era5` is ready for ERA5 when Open-Meteo is available.
 - Numbers check: every numeric token in `paper/paper-v3.md` (references excluded) traces to
-  `data/paper/results.json` or a design-constant whitelist; 0 unmatched tokens; 313 placeholders
-  resolved; main text 7,906 words (target 6,000-8,000, tables and captions excluded);
-  abstract 276 words (limit 300). Result file: `qa/paper-v3-numbers.json`.
+  `data/paper/results.json` or a design-constant whitelist; 0 unmatched tokens; 325 placeholders
+  resolved; main text 7,990 words (target 6,000-8,000, tables and captions excluded);
+  abstract 284 words (limit 300). Result file: `qa/paper-v3-numbers.json`.
 - Environment: `.venv` rebuilt with system site packages; added pyarrow, matplotlib,
   timezonefinder, markdown, fpdf2. NASA POWER and OpenTopoData caches are under `data/`.
 
@@ -90,8 +99,10 @@ Exact table: `docs/results-v3.md` (Table 2 in the paper).
 
 - Phase 1a provenance backfill: 29,025 of 94,896 rows carry a content hash; run
   `PYTHONPATH=pipeline python3 -m src.history --backfill-provenance` when no sweep is crawling.
-- Phase 1b whole-frame full-results sweep: cloud workflow running; results_weeks whole-frame
-  run pending. Needed for RQ3 medians, RQ6 and RQ12.
-- ERA5 vs Meteostat weather validation: not run (Open-Meteo unavailable).
+- Phase 1b whole-frame full-results sweep: cloud workflow running (1,328 of 2,430 events in the
+  cache at 17:49 UTC on 18 December); results_weeks whole-frame run pending. Needed for RQ3
+  medians, RQ6 and RQ12.
+- ERA5 comparison: not run (Open-Meteo answered HTTP 429, daily request limit, again at
+  validation); NASA POWER versus Meteostat stations done instead at 50 events.
 - Site paper page (`src/paper/PaperV3.tsx`) untouched; paper deliverable is
   `paper/paper-v3.md` + `paper/paper-v3.pdf`.
