@@ -1,7 +1,7 @@
 ---
 id: REG-05
 title: Document register
-version: 1.2
+version: 1.3
 status: approved
 owner: Project owner
 approver: Project owner
@@ -24,6 +24,7 @@ two directions.
 |---|---|---|---|---|
 | QM-01 | Quality manual | 1.0 | Project owner | 2027-12-07 |
 | QM-02 | Quality policy | 1.0 | Project owner | 2027-12-07 |
+| QM-03 | Integrated management system manual | 1.0 | Project owner | 2027-12-18 |
 
 ## Level 2 — procedures
 
@@ -90,6 +91,9 @@ two directions.
 | REG-10 | Competence matrix | 1.0 | Project owner | 2027-06-07 |
 | REG-11 | Change log | 1.0 | Project owner | 2027-06-07 |
 | REG-12 | Traceability matrix | 1.0 | Project owner | 2027-06-07 |
+| REG-13 | Data protection impact assessment | 1.0 | Project owner | 2027-12-18 |
+| REG-14 | Records of processing activities | 1.0 | Project owner | 2027-12-18 |
+| REG-15 | Data retention and destruction schedule (v3/v7 stores) | 1.0 | Project owner | 2027-12-18 |
 
 ## Forms
 
@@ -154,3 +158,4 @@ two directions.
 | 1.0 | 2026-12-07 | Project owner | Register created with 2 manual documents, 18 procedures, 18 work instructions, 12 registers, 25 forms |
 | 1.1 | 2026-12-11 | Project owner | Added QP-19 to QP-21 for the v3 brief (variable audit; figures and tables; writing and numbers) and the AUD-2026-02 plan |
 | 1.2 | 2026-12-11 | Project owner | Added the AUD-2026-03 design system audit record |
+| 1.3 | 2026-12-18 | Project owner | Added QM-03 (IMS manual) and REG-13 to REG-15 (DPIA, records of processing, data retention schedule) |

@@ -53,6 +53,16 @@ list `tools/qa-qms.mjs` validates.
 | T22 | Panel and salt destroyed 12 months after publication | REG-06 | QP-18, WI-14 | Destruction certificate (F-23 attachment) | Audit check |
 | T23 | No redistribution of results pages | D-002, D-003 | QP-13 | Release artefact list | `qa-qms` |
 | T24 | Papers state that no Board approval was sought | D-001 | QP-13, QP-16 | Data statement | Audit check |
+| T27 | IMS aligned with ISO 9001, ISO/IEC 25012, ISO/IEC 27001:2022 Annex A subset, ISO/IEC 29100, ISO/IEC 20889 and FAIR; never certified | SEC-01 | QM-03 | `qms/ims-manual.md` | `qa-qms` |
+| T28 | Statement of applicability lists all 93 Annex A controls with status and reason | SEC-02 | QM-03 | `qms/statement-of-applicability.csv` | `ims_check.py`, inspection |
+| T29 | Asset register classifies raw cache Confidential and derived release Public, with owner per asset | SEC-03 | QM-03 | `qms/information-asset-register.csv` | `ims_check.py` |
+| T30 | Access to raw cache and key limited to the owner; secrets never in files or chat | SEC-04, SEC-05, SEC-07 | QP-09, QP-18 | Asset register AST-03, AST-15; `docs/environment.md` | `ims_check.py`, inspection |
+| T31 | Deletion and masking: no cleartext names; cache deletion date and key destruction recorded | SEC-06 | QP-18, WI-14 | `qms/retention-schedule.md`, F-10 | inspection |
+| T32 | Backups, pinned dependencies and no secrets in code | SEC-08 | QP-11 | GitHub remote; lockfile; `docs/environment.md` | inspection |
+| T33 | Data-quality scorecard scores each dataset against the ISO/IEC 25012 characteristics that apply | DQ-01 | QP-10, QP-19 | `qms/data-quality-scorecard.csv` | `ims_check.py` |
+| T34 | DPIA, records of processing, retention schedule and key destruction present and current | PRV-13, PRV-15 | QP-18 | REG-13, REG-14, REG-15 | inspection |
+| T35 | Coverage reported per dataset; missing data never filled or zero | DQ-03 | QP-10 | Coverage docs, `data/paper/results.json` | `qa-paper` |
+| T36 | Random re-fetch sample matches source at 99% or better, mismatches explained | DQ-02 | QP-15 | AUD-2026-02 plan | Audit check |
 
 ## Coverage of ISO 9001:2015 clauses
 

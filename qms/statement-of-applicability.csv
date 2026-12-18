@@ -1,0 +1,94 @@
+control_id,theme,control_title,status,reason_or_application,linked_document
+A.5.1,Organizational,Policies for information security,Adopted,"Quality and information-security policy in qms/policy.md and qms/ims-manual.md, approved by the owner","QM-02, QM-03"
+A.5.2,Organizational,Information security roles and responsibilities,Adopted,Single project owner holds every role; RACI in REG-04 names owner and independent auditor,REG-04
+A.5.3,Organizational,Segregation of duties,Excluded,Single-operator project; no staff to separate; independent audit and machine gates give the second check,QP-15
+A.5.4,Organizational,Management responsibilities,Adopted,Owner accountable for policy and risk; management review MR-2026-Q4 records decisions,"QP-16, MR-2026-Q4"
+A.5.5,Organizational,Contact with authorities,Partly adopted,No regulator contact to date; breach path to the ICO set out in WI-16 and F-23,WI-16
+A.5.6,Organizational,Contact with special interest groups,Excluded,Small research project; no security forum membership; position reviewed yearly,QM-03
+A.5.7,Organizational,Threat intelligence,Excluded,No threat-intelligence function; static public site and local caches need no feed,QM-03
+A.5.8,Organizational,Information security in project management,Adopted,"Privacy, licence and security checks at each design gate (QP-08, F-13); IMS review in this manual","QP-08, QM-03"
+A.5.9,Organizational,Inventory of information and other associated assets,Adopted,"Asset register qms/information-asset-register.csv covers every store, owner and class",information-asset-register.csv
+A.5.10,Organizational,Acceptable use of information and other associated assets,Adopted,Rules in qms/ims-manual.md section 6; no live parkrun requests (D-002); no personal use of data,"QM-03, D-002"
+A.5.11,Organizational,Return of assets,Excluded,No employees or contractors; project-end deletion is covered by the retention schedule,retention-schedule.md
+A.5.12,Organizational,Classification of information,Adopted,"Four classes: Public, Internal, Confidential, Restricted; defined in the manual and applied in the asset register","QM-03, information-asset-register.csv"
+A.5.13,Organizational,Labelling of information,Partly adopted,Register rows and file names carry the class; local caches carry no label inside the file,information-asset-register.csv
+A.5.14,Organizational,Information transfer,Partly adopted,Secrets passed only through environment or project secrets; no personal data sent by email or chat,"SEC-07, qms/ims-manual.md"
+A.5.15,Organizational,Access control,Adopted,Access limited to the project owner through the owner's accounts; no shared accounts,"QM-03, SEC-04"
+A.5.16,Organizational,Identity management,Partly adopted,"One identity per service (GitHub, cloud VM); no central identity provider for a single owner",SEC-07
+A.5.17,Organizational,Authentication information,Adopted,"Secrets in a password manager or project secrets, never in files or logs; token values never printed",SEC-07
+A.5.18,Organizational,Access rights,Partly adopted,Single owner holds all rights; rights reviewed when the project ends; no periodic review record yet,retention-schedule.md
+A.5.19,Organizational,Information security in supplier relationships,Adopted,Supplier register REG-09; terms and licences recorded in REG-02 before use,"REG-09, REG-02"
+A.5.20,Organizational,Addressing information security within supplier agreements,Partly adopted,Open-data providers have no negotiated agreement; their published terms are recorded and followed,REG-02
+A.5.21,Organizational,Managing information security in the ICT supply chain,Excluded,No ICT supply chain beyond commodity cloud and open-source libraries tracked in the lockfile,REG-09
+A.5.22,Organizational,"Monitoring, review and change management of supplier services",Partly adopted,"API blocks and changes are logged (Open-Meteo HTTP 429, Internet Archive throttling) and written into STATUS and CHANGES","CHANGES.md, STATUS.md"
+A.5.23,Organizational,Information security for use of cloud services,Adopted,GitHub Actions and cloud VM use only project secrets; no secret in workflow files; cloud jobs touch archive pages and hashed rows only,"SEC-05, SEC-07"
+A.5.24,Organizational,Information security incident management planning and preparation,Adopted,Incident procedure QP-18 and WI-16 with record F-23,"QP-18, WI-16"
+A.5.25,Organizational,Assessment and decision on information security events,Adopted,Triage steps and breach test in WI-16,WI-16
+A.5.26,Organizational,Response to information security incidents,Adopted,"Response, containment and notification steps in WI-16; no incident has occurred","WI-16, F-23"
+A.5.27,Organizational,Learning from information security incidents,Partly adopted,"Lessons go to NCR/CAPA and CHANGES; no incident has occurred, so the step is untested",QP-14
+A.5.28,Organizational,Collection of evidence,Excluded,No forensic evidence collection expected; small research project,WI-16
+A.5.29,Organizational,Information security during disruption,Partly adopted,Data are reproducible from caches and the archive; a lost session or VM is rebuilt from the repo,docs/environment.md
+A.5.30,Organizational,ICT readiness for business continuity,Partly adopted,Code and results are held on GitHub; recovery targets are not defined,SEC-08
+A.5.31,Organizational,"Legal, statutory, regulatory and contractual requirements",Adopted,Legal register REG-02 with a dated position per instrument,REG-02
+A.5.32,Organizational,Intellectual property rights,Adopted,"Licence register, per-source attribution, licence_check.py; parkrun terms respected (no page reproduction)","REG-02, licence_check.py"
+A.5.33,Organizational,Protection of records,Adopted,QMS records and releases kept under git; retention rules in REG-06 and retention-schedule.md,"REG-06, retention-schedule.md"
+A.5.34,Organizational,Privacy and protection of PII,Adopted,"DPIA, records of processing, retention schedule and data minimisation at ingest","dpia.md, records-of-processing.md"
+A.5.35,Organizational,Independent review of information security,Adopted,Independent audit passes in QP-15; AUD-2026-01 and AUD-2026-03 done; IMS gap audit planned,"QP-15, REG-08"
+A.5.36,Organizational,"Compliance with policies, rules and standards for information security",Partly adopted,qms/checks and qa-qms.mjs enforce document and privacy rules; no separate compliance function,tools/qa-qms.mjs
+A.5.37,Organizational,Documented operating procedures,Adopted,"Procedures QP-01 to QP-21, work instructions WI-01 to WI-18, run commands in phase1_report.md",REG-05
+A.6.1,People,Screening,Excluded,No employees or contractors; single owner,QM-03
+A.6.2,People,Terms and conditions of employment,Excluded,No employment relationship,QM-03
+A.6.3,People,"Information security awareness, education and training",Partly adopted,Owner works from the brief and ISO references; no formal training record exists,REG-10
+A.6.4,People,Disciplinary process,Excluded,No employees; a single owner means no disciplinary process applies,QM-03
+A.6.5,People,Responsibilities after termination or change of employment,Excluded,No employees; project-end deletion is in the retention schedule,retention-schedule.md
+A.6.6,People,Confidentiality or non-disclosure agreements,Excluded,No staff; all data are public records read from the archive,QM-03
+A.6.7,People,Remote working,Partly adopted,Owner works on a cloud VM and personal device; security expectations stated in the manual; no separate remote-working policy,qm/ims-manual.md
+A.6.8,People,Information security event reporting,Partly adopted,Owner reports through NCR/audit records and GitHub issues; no staff channel,QP-14
+A.7.1,Physical,Physical security perimeter,Excluded,No office or server room; work is on a hosted cloud VM and personal device,QM-03
+A.7.2,Physical,Physical entry,Excluded,No physical premises hold project data,QM-03
+A.7.3,Physical,"Securing offices, rooms and facilities",Excluded,No project premises,QM-03
+A.7.4,Physical,Physical security monitoring,Excluded,No project premises,QM-03
+A.7.5,Physical,Protecting against physical and environmental threats,Partly adopted,Cloud provider protects the VM host; data are reproducible from the repo and archive,SEC-08
+A.7.6,Physical,Working in secure areas,Excluded,No secure areas under project control,QM-03
+A.7.7,Physical,Clear desk and clear screen,Partly adopted,"Owner keeps secrets off screen and out of files; no shared workspace, so no formal check",SEC-07
+A.7.8,Physical,Equipment siting and protection,Excluded,No project-owned equipment; personal devices only,QM-03
+A.7.9,Physical,Security of assets off-premises,Partly adopted,Confidential data stay on the cloud VM and owner's device; no removable media,QM-03
+A.7.10,Physical,Storage media,Partly adopted,No removable media used; local caches deleted under the retention schedule,retention-schedule.md
+A.7.11,Physical,Supporting utilities,Excluded,No server room or utilities under project control,QM-03
+A.7.12,Physical,Cabling security,Excluded,No project cabling,QM-03
+A.7.13,Physical,Equipment maintenance,Excluded,No project-owned equipment,QM-03
+A.7.14,Physical,Secure disposal or re-use of equipment,Partly adopted,Local copies deleted by WI-14; hosted VM is discarded by the provider at session end,"WI-14, retention-schedule.md"
+A.8.1,Technological,User endpoint devices,Partly adopted,Owner's device and browser reach the repo and cloud VM; no device-management tooling,SEC-07
+A.8.2,Technological,Privileged access rights,Adopted,Only the owner holds admin rights; tokens scoped and stored in project secrets,SEC-07
+A.8.3,Technological,Information access restriction,Adopted,Caches are local and git-ignored; export allowlist guard blocks runner-level fields,"PRV-11, pipeline/src/export_web.py"
+A.8.4,Technological,Access to source code,Adopted,Repository write access is the owner's; code and paper artefacts are public on release,SEC-04
+A.8.5,Technological,Secure authentication,Adopted,Owner accounts use strong authentication; no shared credentials,SEC-07
+A.8.6,Technological,Capacity management,Excluded,No service capacity under project control; datasets fit local disk,QM-03
+A.8.7,Technological,Protection against malware,Partly adopted,Platform protections on GitHub and the cloud VM; no separate endpoint policy,SEC-07
+A.8.8,Technological,Management of technical vulnerabilities,Partly adopted,Dependencies installed from the lockfile only; no scheduled vulnerability scan,docs/environment.md
+A.8.9,Technological,Configuration management,Adopted,Git version control; pinned environment; configuration and commands recorded,"QP-11, docs/environment.md"
+A.8.10,Technological,Information deletion,Adopted,Deletion rules and methods in the retention schedule and WI-14,"retention-schedule.md, WI-14"
+A.8.11,Technological,Data masking,Adopted,Names hashed at ingest; releases carry aggregates only; privacy_scan.py checks outputs,"QP-09, privacy_scan.py"
+A.8.12,Technological,Data leakage prevention,Partly adopted,Export allowlist guard and .gitignore keep caches and salt out of the repo; no network DLP,"PRV-11, .gitignore"
+A.8.13,Technological,Information backup,Adopted,"Code, QMS records and results are on GitHub; caches are rebuilt from the archive if lost",SEC-08
+A.8.14,Technological,Redundancy of information processing facilities,Partly adopted,"GitHub and the cloud VM are hosted; local caches are a single copy, rebuilt from the archive",SEC-08
+A.8.15,Technological,Logging,Partly adopted,"Crawl logs in logs/, cloud job logs in Actions, provenance fields per row; no central log store","logs/, docs/crawl-ledger.md"
+A.8.16,Technological,Monitoring activities,Partly adopted,Cloud run status and checks are read by the owner; no continuous monitoring,STATUS.md
+A.8.17,Technological,Clock synchronization,Adopted,All timestamps are UTC from platform clocks (NTP),"logs/, provenance fields"
+A.8.18,Technological,Use of privileged utility programs,Excluded,No privileged utilities are used,QM-03
+A.8.19,Technological,Installation of software on operational systems,Partly adopted,Software installed from the pinned lockfile in an ephemeral VM; no production OS,docs/environment.md
+A.8.20,Technological,Networks security,Excluded,No network infrastructure under project control,QM-03
+A.8.21,Technological,Security of network services,Partly adopted,"HTTPS/TLS to GitHub, Internet Archive and APIs, managed by the providers",SEC-07
+A.8.22,Technological,Segregation of networks,Excluded,No project network to segregate,QM-03
+A.8.23,Technological,Web filtering,Excluded,No staff or shared network to filter,QM-03
+A.8.24,Technological,Use of cryptography,Partly adopted,"Salted SHA-256 name keys today; HMAC-SHA-256 with an environment key (SEC-07, v7 P) is an open change","PRV-09, SEC-07"
+A.8.25,Technological,Secure development life cycle,Adopted,"Design gates, version control, tests, audits and change record in QP-08 and QP-12","QP-08, QP-12"
+A.8.26,Technological,Application security requirements,Partly adopted,"Requirements registers include privacy, security and data-quality rows checked at gates",qms/requirements-v7.csv
+A.8.27,Technological,Secure system architecture and engineering principles,Adopted,"Local pipeline, no server or database, least data held, reproducible from caches",docs/environment.md
+A.8.28,Technological,Secure coding,Partly adopted,Owner code plus independent audit; privacy guard tested behaviourally; no formal coding standard,tools/qa-qms.mjs
+A.8.29,Technological,Security testing in development and acceptance,Partly adopted,Unit tests and qa-* gates run before releases; no penetration test,qms/checks/
+A.8.30,Technological,Outsourced development,Excluded,No outsourced development,QM-03
+A.8.31,Technological,"Separation of development, test and production environments",Partly adopted,Ephemeral cloud VM and local .venv; same owner; no formal environment separation,docs/environment.md
+A.8.32,Technological,Change management,Adopted,"Git commits, CHANGES.md and change records; QP-11","QP-11, CHANGES.md"
+A.8.33,Technological,Test information,Partly adopted,Tests use public or stubbed data; no person-level data copied into test sets,pipeline/tests/
+A.8.34,Technological,Protection of information systems during audit testing,Partly adopted,Auditors read the repo and run checks; audit does not edit source data,QP-15

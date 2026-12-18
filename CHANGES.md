@@ -4,6 +4,24 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 ## 18 December 2026
 
+### IMS files built (v7 Q, late evening)
+
+- New `qms/ims-manual.md` (QM-03): scope, alignment with ISO 9001:2015, ISO/IEC 25012,
+  ISO/IEC 27001:2022 Annex A subset, ISO/IEC 29100, ISO/IEC 20889 and FAIR; states
+  "aligned with, not certified"; asset classes, open gaps, review triggers.
+- New `qms/statement-of-applicability.csv`: all 93 Annex A:2022 controls with status and
+  reason (32 adopted, 35 partly adopted, 26 excluded).
+- New `qms/information-asset-register.csv`: 17 assets (AST-01 to AST-17) with owner, class,
+  retention and backup; raw history cache Confidential, paper release Public, secrets Restricted.
+- New `qms/dpia.md` (REG-13), `qms/records-of-processing.md` (REG-14),
+  `qms/retention-schedule.md` (REG-15, extends REG-06 with v3/v7 stores, trigger and
+  deletion-record rule, current status: no destruction yet), `qms/data-quality-scorecard.csv`
+  (8 datasets, ISO/IEC 25012 characteristics, ratings 1-4 with evidence and actions).
+- New `qms/checks/ims_check.py` (34 checks, passes); `REG-05` v1.3 lists QM-03 and
+  REG-13 to REG-15; `REG-12` gains T27-T36 for the IMS requirements; `qms/README.md` and
+  `qms/checks/README.md` point to the new files. `node tools/qa-qms.mjs` passes.
+- No paper or data file changed. IMS gap audit, CAPA and re-audit remain open.
+
 ### Paper v3: weather validation against stations; cloud sweep snapshot (evening)
 
 - Weather validation: new `pipeline/src/weather_validate.py` selects 50 events with a Meteostat

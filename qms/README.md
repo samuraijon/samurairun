@@ -74,6 +74,19 @@ It runs alongside the existing gates: `qa-claims`, `qa-coverage`,
 Records are created when a process runs. An empty folder is a statement that
 the process has not yet run, not a gap in the documentation.
 
+## Integrated management system (v7 Q)
+
+| Document | What it covers |
+| --- | --- |
+| `ims-manual.md` (QM-03) | Scope, alignment with ISO 9001, ISO/IEC 25012, ISO/IEC 27001:2022 Annex A subset, ISO/IEC 29100, ISO/IEC 20889 and FAIR; never certified |
+| `statement-of-applicability.csv` | All 93 Annex A:2022 controls with status (32 adopted, 35 partly adopted, 26 excluded) and reason |
+| `information-asset-register.csv` | 17 assets with owner, class, retention and backup |
+| `dpia.md` (REG-13) | Data protection impact assessment and open HMAC action |
+| `records-of-processing.md` (REG-14) | Controller, activities P1-P4, lawful basis, recipients |
+| `retention-schedule.md` (REG-15) | Retention and destruction rules for v3/v7 stores; extends REG-06 |
+| `data-quality-scorecard.csv` | Eight datasets scored against ISO/IEC 25012 with evidence and gaps |
+| `checks/ims_check.py` | Automated check of the IMS files |
+
 ## Cadence
 
 | When | What | Procedure |

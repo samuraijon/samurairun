@@ -44,6 +44,13 @@ Updated: 18 December 2026.
   - Not estimated in v3: RQ3 medians, RQ6 place/deprivation/composition, RQ12 variable
     soup, ERA5 comparison and ERA5 sensitivity models, hourly ERA5 (recorded in
     `results.json["not_estimated"]`). NASA POWER vs Meteostat stations is done.
+  - IMS files (v7 Q) built 18 December late evening: `qms/ims-manual.md` (QM-03),
+    `qms/statement-of-applicability.csv` (93 Annex A controls; 32 adopted, 35 partly
+    adopted, 26 excluded), `qms/information-asset-register.csv` (17 assets),
+    `qms/dpia.md` (REG-13), `qms/records-of-processing.md` (REG-14),
+    `qms/retention-schedule.md` (REG-15) and `qms/data-quality-scorecard.csv`
+    (8 datasets). New check `qms/checks/ims_check.py` passes; `node tools/qa-qms.mjs`
+    passes; REG-05 v1.3 and REG-12 T27-T36 updated. IMS gap audit still open.
   - Site paper page (`src/paper/PaperV3.tsx`) not touched. Still open: Phase 1a provenance
     backfill; Phase 1b cloud sweep and whole-frame `results_weeks` run.
 - Title, fixed 11 December 2026: "How weather, daylight, terrain and neighbourhood shape
@@ -370,12 +377,17 @@ Updated: 18 December 2026.
 
 ### Integrated management system (v7 Q)
 
-- [ ] `qms/ims-manual.md`: scope and policy over quality, security and privacy
-- [ ] `qms/statement-of-applicability.csv`
-- [ ] `qms/information-asset-register.csv`
-- [ ] `qms/dpia.md` and `qms/records-of-processing.md`
-- [ ] `qms/retention-schedule.md`
-- [ ] `qms/data-quality-scorecard.csv`
+- [x] `qms/ims-manual.md`: scope and policy over quality, security and privacy
+      (built 18 December, QM-03)
+- [x] `qms/statement-of-applicability.csv` (93 controls: 32 adopted, 35 partly adopted,
+      26 excluded)
+- [x] `qms/information-asset-register.csv` (17 assets; raw cache Confidential, release
+      Public, secrets Restricted)
+- [x] `qms/dpia.md` and `qms/records-of-processing.md` (REG-13, REG-14)
+- [x] `qms/retention-schedule.md` (REG-15, extends REG-06; deletion dates wait on final
+      publication)
+- [x] `qms/data-quality-scorecard.csv` (8 datasets, ISO/IEC 25012, ratings 1-4)
+      All six built 18 December; `qms/checks/ims_check.py` passes and `qa-qms.mjs` passes.
 - [ ] IMS gap audit, CAPA, re-audit to no open majors
 - [ ] "Quality and validation" page text brought up to date
 
@@ -406,7 +418,7 @@ Phase 1 is still open.
 2c. Re-run `pipeline/src/crawl_ledger.py` after each crawl day, and keep `logs/` current.
 3. Rebuild the frame from archived `events.json` copies and country events pages;
    crawl the closed and suspended events with the same pipeline.
-4. Build the IMS files, then run the IMS gap audit.
+4. Run the IMS gap audit (files built 18 December), log CAPA, re-audit to no open majors.
 5. Write `phase1_report.md`, then run AUD-2026-02 in a separate session and close
    every major before Phase 2.
 6. Author: sign-off on the design sheet (`#/style`); decisions on the Google Places
