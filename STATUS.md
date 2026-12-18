@@ -61,6 +61,11 @@ Updated: 14 December 2026.
     `sweep-cache` caps the chain at 24 cloud runs. The daily schedule starts only once
     the file is on `main`. Do not run the chat supervisor while a cloud job runs: one
     crawler at a time.
+  - Each cloud run checks itself: it writes a status table (events cached, events left,
+    done) to its Actions summary page; after asking for the next run it waits up to
+    two minutes for a queued run and fails if none appears; when the guard finds no
+    event left it posts a GitHub issue, `Results sweep complete`, with the coverage
+    numbers (once).
   - State at 09:34 UTC on 15 Dec: event 451 of 2,430 walked, 703 events cached, about 8 s
     per event (roughly 4.4 h left if the chat stays open). The sweep stops when the
     session pauses; start `bash pipeline/keep_crawl.sh` in the shared terminal to resume.

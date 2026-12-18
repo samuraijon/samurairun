@@ -4,6 +4,13 @@ name: Results sweep (Phase 1b)
 # sandbox.  The cache is kept on the `sweep-cache` branch between runs, so a
 # job that hits the time limit loses nothing: the next run carries on from the
 # cache.  One job at a time, because the archive refuses two crawlers.
+#
+# The run checks itself:
+#   - every run writes a small status table to its GitHub Actions summary page;
+#   - after asking for the next run, it waits up to two minutes for that run to
+#     appear in the queue and fails if it does not;
+#   - when the guard finds no event left to walk, it posts the coverage summary
+#     as a GitHub issue named "Results sweep complete" (once).
 
 on:
   workflow_dispatch:
@@ -19,6 +26,7 @@ on:
 permissions:
   contents: write   # save the cache to the sweep-cache branch
   actions: write    # start the next run when work remains
+  issues: write     # post the completion summary
 
 concurrency:
   group: results-sweep
@@ -83,6 +91,9 @@ jobs:
       - name: Save cache and report to sweep-cache branch
         id: save
         if: always()
+        env:
+          MISSING: ${{ steps.left.outputs.missing }}
+          DONE: ${{ steps.left.outputs.done }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -101,6 +112,16 @@ jobs:
             git push origin sweep-cache --force
           fi
           echo "runs=$n" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Results sweep status"
+            echo ""
+            echo "| Item | Value |"
+            echo "|---|---|"
+            echo "| Cloud run | $n |"
+            echo "| Events cached | $(ls data/results/cache 2>/dev/null | wc -l) |"
+            echo "| Events left to walk | ${MISSING:-?} |"
+            echo "| Sweep complete | ${DONE:-?} |"
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Start the next run if work remains
         # A job stops at 350 minutes.  If events are still left after this run,
@@ -122,3 +143,98 @@ jobs:
             cat /tmp/dispatch.out
             exit 1
           fi
+
+      - name: Confirm the next run is queued
+        # The check for the next link in the chain.  It waits up to two minutes
+        # for a queued sweep run other than this one and fails the job if none
+        # appears, so a broken chain shows as a red run, not silence.
+        if: always() && steps.left.outputs.done != 'yes' && steps.save.outputs.runs != '' && fromJSON(steps.save.outputs.runs) < 24
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.parse, urllib.request
+
+          token = os.environ["GH_TOKEN"]
+          repo = os.environ["GITHUB_REPOSITORY"]
+          ref = os.environ["GITHUB_REF_NAME"]
+          me = os.environ["GITHUB_RUN_ID"]
+          query = urllib.parse.urlencode({"branch": ref, "per_page": 10})
+          found = None
+          for attempt in range(12):          # up to 2 minutes
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{repo}/actions/runs?{query}",
+                  headers={"Authorization": f"Bearer {token}",
+                           "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  runs = json.load(response).get("workflow_runs", [])
+              for run in runs:
+                  if (str(run["id"]) != me
+                          and run.get("name", "").startswith("Results sweep")
+                          and run.get("status") in ("queued", "pending", "waiting", "in_progress")):
+                      found = run
+                      break
+              if found:
+                  break
+              time.sleep(10)
+          if not found:
+              raise SystemExit("ERROR: no next run is queued. Open the Actions tab and press Run workflow.")
+          print(f"next run queued: {found['id']} ({found['status']}) {found['html_url']}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as fh:
+              fh.write(f"\nNext run queued: [{found['id']}]({found['html_url']}) ({found['status']})\n")
+          PY
+
+      - name: Report completion
+        # When the guard finds no event left to walk, write the coverage summary
+        # here and post it as an issue once, so the result reaches you without
+        # anyone opening the Actions tab.
+        if: always() && steps.left.outputs.done == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+
+          token = os.environ["GH_TOKEN"]
+          repo = os.environ["GITHUB_REPOSITORY"]
+          try:
+              cov = json.load(open("data/results/coverage.json"))
+          except Exception:
+              cov = {}
+          cached = len(os.listdir("data/results/cache")) if os.path.isdir("data/results/cache") else 0
+          report = (
+              "The Phase 1b full-results sweep has walked every event in the frame.\n\n"
+              f"- Events cached: {cached}\n"
+              f"- Report generated: {cov.get('generated', 'n/a')}\n"
+              f"- Frame events: {cov.get('frame_events', 'n/a')}\n"
+              f"- Events with a capture: {cov.get('events_with_capture', 'n/a')}\n"
+              f"- Events with a parsed page: {cov.get('events_with_parsed', 'n/a')}\n"
+              f"- Addresses found: {cov.get('addresses_found', 'n/a')}\n"
+              f"- Pages parsed: {cov.get('pages_parsed', 'n/a')}\n\n"
+              "The cache, `data/results/coverage.json` and `docs/results-coverage.md` are on the "
+              "`sweep-cache` branch.\n"
+          )
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as fh:
+              fh.write("\n" + report)
+
+          def call(url, data=None):
+              req = urllib.request.Request(url, data=data, headers={
+                  "Authorization": f"Bearer {token}",
+                  "Accept": "application/vnd.github+json",
+                  "Content-Type": "application/json"})
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  return json.load(response)
+
+          title = "Results sweep complete"
+          try:
+              issues = call(f"https://api.github.com/repos/{repo}/issues?state=all&per_page=100")
+              existing = [i for i in issues if i.get("title") == title and "pull_request" not in i]
+              if existing:
+                  print("completion issue already exists:", existing[0]["html_url"])
+              else:
+                  issue = call(f"https://api.github.com/repos/{repo}/issues",
+                               json.dumps({"title": title, "body": report}).encode())
+                  print("completion issue:", issue["html_url"])
+          except Exception as exc:
+              print("could not open the completion issue:", exc)
+          PY
