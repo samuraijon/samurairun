@@ -10,8 +10,9 @@
 | Frame: public event index | 2,430 | - | 20 countries |
 | History pages parsed from Internet Archive | 583 (24.0%) | 93,573 | 2004-10-02 to 2024-03-16 |
 | Analysis window 2004-2019 | 573 | 89,316 | 2020 and suspension excluded |
-| Scope with weather and finishers | 573 | 89,316 | 100% weather join |
-| Finishers 2004-2019 | - | 15,291,787 | 16,180,020 over the full history file |
+| Scope with weather | 573 | 89,316 | 100% weather join |
+| Full weather model (RQ1/RQ3) | 571 | 89,311 | 3 rows lack finishers; 2 one-week events drop out |
+| Finishers 2004-2019 | - | 15,291,787 | summed over rows with a recorded count (3 scope rows missing); 16,180,020 over the full history file |
 | Post-restart rows (2021+) | 55 | 2,903 | descriptive only; 42 with a 2019 baseline |
 
 Countries in the analysis panel (events, 2004-2019): United Kingdom 311, Australia 125,
@@ -38,17 +39,25 @@ Exact table: `docs/results-v3.md` (Table 2 in the paper).
 ## 3. Validation
 
 - **DAT-08 two-parser rule.** In force for full-results weeks; not exercised by v3 because
-  the panel uses history pages. The history parser agreement is checked in the crawl
-  phase (two layouts, see `STATUS.md`).
+  the panel uses history pages. History pages are read by a single parser
+  (`parse_history`); v3 does not claim a two-parser check for them. Provenance fields:
+  the content-hash backfill is pending (29,025 of 93,573 Saturdays carry a hash).
 - **Weather join**: 573/573 events, 89,316/89,316 rows (100%).
 - **Solar geometry**: computed with NOAA equations at an assumed 09:00 local start; DST from
   IANA zones (`timezonefinder` + `zoneinfo`). Start time is not in the history page and
   is declared as a limitation.
-- **Model checks**: within-event weather models are reported as single-factor and full
-  (all five weather variables) with Benjamini-Hochberg q-values. Temperature curves use a
-  five-knot spline vs 10 C reference (p_nonlinear reported). Course models use HC1 robust SE.
-  DST uses RDiT around the transition Saturday (event-by-transition FE, running week,
-  post) and an Australia DiD with non-DST states as controls (65 treated, 49 control events).
+- **Model checks**: attendance and winning-time models include event FE (within
+  estimator), year dummies and week-of-year dummies, SEs clustered by event; reported as
+  single-factor and full (all five weather variables) with Benjamini-Hochberg q-values.
+  Temperature curves use a five-knot spline vs 10 C reference (p_nonlinear reported):
+  attendance lowest at 0 C and highest at 26 C (grid edges); men's winning-time curve
+  falls across the grid to 26 C, women's minimum at 17 C. RQ2, RQ8 and RQ11 use event FE
+  with year and week-of-year terms. Course models are between-event OLS with country
+  dummies and HC1 SEs on events with >= 20 held weeks (n=34); main corner density is the
+  45-degree measure, 30/60-degree thresholds are male-only sensitivity checks. DST uses
+  pooled clocks-back / clocks-forward RDiT around the transition Saturday
+  (event-by-transition FE, running week, post) and an Australia DiD with non-DST states
+  as controls (65 treated, 49 control events).
 - **Sensitivity**: 30 and 60 degree corner thresholds; RQ10 multi-event win share flagged as an
   upper bound (salted hashes, no name-frequency correction).
 - **Known data limits**: 2021+ descriptive only; history coverage 24.0% of the frame and not
@@ -71,9 +80,9 @@ Exact table: `docs/results-v3.md` (Table 2 in the paper).
   `src.paper_figures` (8 figures + manifest), `src.paper_text --pdf` (manuscript, tables,
   numbers check, PDF).
 - Numbers check: every numeric token in `paper/paper-v3.md` (references excluded) traces to
-  `data/paper/results.json` or a design-constant whitelist; 0 unmatched tokens; main text
-  7,430 words (target 6,000-8,000); abstract 284 words (limit 300). Result file:
-  `qa/paper-v3-numbers.json`.
+  `data/paper/results.json` or a design-constant whitelist; 0 unmatched tokens; 313 placeholders
+  resolved; main text 7,906 words (target 6,000-8,000, tables and captions excluded);
+  abstract 276 words (limit 300). Result file: `qa/paper-v3-numbers.json`.
 - Environment: `.venv` rebuilt with system site packages; added pyarrow, matplotlib,
   timezonefinder, markdown, fpdf2. NASA POWER and OpenTopoData caches are under `data/`.
 

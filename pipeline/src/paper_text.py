@@ -47,16 +47,13 @@ QA = ROOT / "qa" / "paper-v3-numbers.json"
 # Numbers that are part of the design, dates, units, section/figure/reference
 # labels or DOIs, not results.  Everything else must trace to results.json.
 DESIGN_WHITELIST = {
-    "2004", "2019", "2020", "2021", "2022", "2023", "2024", "2026",  # dates and scope
-    "0.001", "0.01", "0.05", "0.10", "0.5", "1.5", "2.5", "3.5",  # thresholds and half-years
-    "1827", "1500", "3599", "500",  # illustrative examples in the text (time formats and a round field size)
-    "5", "10", "30", "50", "100", "60", "25", "0", "1", "2", "3", "4", "6", "7", "8", "9", "11", "12",
-    "09:00", "10:00", "40:00", "24", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23",
-    "26", "27", "28", "29", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42",
-    "43", "44", "45", "46", "47", "48", "49", "51", "52", "53", "54", "55", "56", "57", "58", "59",
-    "62", "63", "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "76", "77",
-    "78", "79", "80", "81", "82", "83", "84", "85", "86", "87", "88", "89", "90", "91", "92", "93",
-    "94", "95", "96", "97", "98", "99",
+    # structural labels and units that are not results: section, table, figure and
+    # RQ numbers; kilometres, metres, degrees and percentages used as design terms;
+    # time-format examples and the valid time window; p/q decision thresholds.
+    "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12",
+    "15", "20", "30", "40", "45", "50", "60",
+    "500", "600", "1500", "1827", "2400", "3599",
+    "0.001", "0.01", "0.05",
 }
 
 
@@ -113,7 +110,7 @@ def table_sources(res) -> str:
         ("S2", "Full results pages (Phase 1b sweep)", "event-date", "not used in this version; sweep in progress on the archive", "2020-2026 captures", "archive snapshots"),
         ("S5", "Course lines (event-drawn Google My Maps, via archive)", "event", f"{res['rq4']['courses_measured']} lines measured, {res['rq4']['courses_valid']} pass validation", "course pages", "derived lines only"),
         ("S7", "SRTM 30 m elevation (OpenTopoData)", "10 m route points", f"{res['rq4']['courses_measured']} courses", "static", "NASA/USGS, public"),
-        ("S8", "Daily reanalysis weather (NASA POWER, MERRA-2)", "event-date", f"{f['rows_with_weather']:,} rows, {f['events_with_weather']} events, 100% of scope rows", "2004-2019", "NASA POWER open data; ERA5 via Open-Meteo returned HTTP 429 and the swap is logged"),
+        ("S8", "Daily reanalysis weather (NASA POWER, MERRA-2)", "event-date", f"{f['rows_with_weather']:,} rows, {f['events_with_weather']} events, {f['weather_share_scope_pct']}% of scope rows", "2004-2019", "NASA POWER open data; ERA5 via Open-Meteo returned HTTP 429 and the swap is logged"),
         ("S11", "Solar geometry (computed, NOAA equations) and IANA time zones", "event-date", f"{f['rows_with_weather']:,} rows", "2004-2019", "computed; tz database public domain"),
         ("S12-S14", "Census, deprivation, population joins", "event", "not used in this version (v1 census sample only)", "-", "-"),
         ("S42", "Event statistics block validation", "event", "not built", "-", "-"),
@@ -136,7 +133,7 @@ def table_sample(res) -> str:
             sec = int(round(sec))
             return f"{sec // 60}:{sec % 60:02d}"
         out.append(
-            f"| {r['country']} | {r['events']} | {r['saturdays']:,} | {int(r['weeks_median'])} | {r['first_year']}-{r['last_year']} | {int(r['median_finishers'])} | {hms(r['median_male_secs'])} | {hms(r['median_female_secs'])} | {r['unrecorded_pct']}% |"
+            f"| {r['country']} | {r['events']} | {r['saturdays']:,} | {r['weeks_median']:,.0f} | {r['first_year']}-{r['last_year']} | {r['median_finishers']:,.0f} | {hms(r['median_male_secs'])} | {hms(r['median_female_secs'])} | {r['unrecorded_pct']}% |"
         )
     return "\n".join(out)
 
@@ -180,6 +177,7 @@ def build_results_doc(res) -> str:
     L.append("")
     for k, v in res["cleaning"].items():
         L.append(f"- {k}: {v}")
+    L.append("\nModel notes: RQ1, RQ3 and RQ5 light models use event fixed effects (within-event estimator), year dummies and week-of-year dummies, with SEs clustered by event. RQ2, RQ8 and RQ11 use event FE with year and week-of-year terms as stated in the code. RQ4 is between-event OLS with country dummies and HC1 SEs, events with >= 20 held weeks.\n")
     L.append("\n## RQ1 attendance (within event)\n")
     L.append(table_models(res))
     L.append(f"\nTemperature spline: min at {r1['temp_curve']['min_at_c']} C ({r1['temp_curve']['min_value']:.3f} log points), max at {r1['temp_curve']['max_at_c']} C ({r1['temp_curve']['max_value']:.3f}); p non-linear {r1['temp_curve']['p_nonlinear']:.3g}.")
@@ -190,7 +188,9 @@ def build_results_doc(res) -> str:
     for k, v in r2["indicators"].items():
         L.append(f"- {k}: {v['beta_pp']:+.3f} pp (share {v['share_pct']}%, p={v['p']:.3g}, q={v['q']:.3g})")
     L.append("- bins: " + "; ".join(f"{k} {v['unrecorded_pct']}% (n={v['n']:,})" for k, v in r2["bins"].items()))
-    L.append(f"- logistic wind curve: base {r2['wind_curve'].get('base_rate_pct')}%, at 40 km/h {r2['wind_curve'].get('prob_at_40_pct')}%, max {r2['wind_curve'].get('max_prob_pct')}%; crosses 5% at {r2['wind_curve'].get('wind_at_5pct')}")
+    wc = r2["wind_curve"]
+    nn = lambda v: "not reached" if v is None else v  # noqa: E731
+    L.append(f"- logistic wind curve: base {wc.get('base_rate_pct')}%, at 40 km/h {wc.get('prob_at_40_pct')}%, max {wc.get('max_prob_pct')}%; wind at 5%: {nn(wc.get('wind_at_5pct'))}; wind at 20%: {nn(wc.get('wind_at_20pct'))}")
     L.append("\n## RQ3 winning times (within event)\n")
     L.append(table_models(res))
     for sex in ("male", "female"):
@@ -235,7 +235,7 @@ def build_results_doc(res) -> str:
     L.append(f"- finishers, all weeks: {r11['finishers_trend_all']}")
     L.append(f"- men's winning time, established: {r11['male_trend']}")
     L.append(f"- women's winning time, established: {r11['female_trend']}")
-    L.append(f"- sex gap: {r11['sex_gap']}; trend {r11.get('sex_gap_trend')}")
+    L.append(f"- sex gap: {r11['sex_gap']}; trend {r11.get('sex_gap_trend_secs_per_year')}")
     L.append(f"- sex gap by country (median seconds): {r11.get('sex_gap_by_country')}")
     L.append("\n## Not estimated in this version\n")
     for k, v in res["not_estimated"].items():
@@ -287,8 +287,14 @@ def render(template: str, res: dict) -> tuple[str, list[str]]:
             return f"{v:g}"
         return str(v)
 
-    text = re.sub(r"\{\{([^{}]+)\}\}", repl, template)
-    return text, errors
+    used: list[str] = []
+
+    def repl_track(m):
+        used.append(m.group(1))
+        return repl(m)
+
+    text = re.sub(r"\{\{([^{}]+)\}\}", repl_track, template)
+    return text, errors, used
 
 
 def words(text: str) -> int:
@@ -298,20 +304,31 @@ def words(text: str) -> int:
 def main() -> int:
     res = json.loads(RESULTS.read_text())
     template = TEMPLATE.read_text()
-    text, errors = render(template, res)
+    text, errors, used_placeholders = render(template, res)
     OUT_MD.write_text(text)
     DOCS.write_text(build_results_doc(res))
 
-    # number check
+    # number check: prose only (abstract through statements). Markdown tables are
+    # generated by this script from results.json; headings, figure captions and
+    # table lines are display items and are not scanned. Every number in prose must
+    # be a value from results.json (any rounding or derived percentage), a calendar
+    # year, or a design constant from the whitelist.
     allowed: set[str] = set(DESIGN_WHITELIST)
     collect_numbers(res, allowed)
-    # strip references and template-only markers (figure paths, DOIs) before scanning
-    body = text.split("## References")[0]
+    body = text[text.index("## Abstract"):text.index("## References")]
     body = re.sub(r"^\[\^?\d+\]:.*$", "", body, flags=re.M)
     body = re.sub(r"doi\.org/[^\s)]+", "", body)
-    body = re.sub(r"figures/v3/[^\s)]+", "", body)
     body = re.sub(r"10\.\d{4,9}/[^\s)]+", "", body)
-    tokens = re.findall(r"-?\d+(?:[.,]\d+)*", body)
+    prose_lines = []
+    for line in body.split("\n"):
+        st = line.strip()
+        if not st or st.startswith("#") or st.startswith("|") or st.startswith("![") or st.startswith("*Figure") or st.startswith("**Table"):
+            continue
+        prose_lines.append(line)
+    prose = "\n".join(prose_lines)
+    prose = re.sub(r"\d{1,2}:\d{2}(?::\d{2})?", " ", prose)  # clock times like 09:00
+    prose = re.sub(r"DAT-\d+", "DAT", prose)  # rule label
+    tokens = re.findall(r"-?\d+(?:[.,]\d+)*", prose)
     unmatched = {}
     for tok in tokens:
         norm = tok.replace(",", "").rstrip(".")
@@ -319,8 +336,10 @@ def main() -> int:
         if any(v in allowed for v in variants):
             continue
         if re.fullmatch(r"\d{4}", norm) and 1900 <= int(norm) <= 2030:
-            continue  # calendar years (references, dates)
+            continue  # calendar years
         unmatched[norm] = unmatched.get(norm, 0) + 1
+    wordnum = re.findall(r"\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand)\s+(?:runners|finishers|events|countries|points|percentage points|per cent|percent|Saturdays|weeks|seconds|minutes|kilometres)\b", prose, flags=re.I)
+    wordnum = sorted(set(m.lower() for m in wordnum))
 
     # word count: between "## 1. Introduction" and "## Statements", excluding
     # markdown tables, image lines and figure captions (display items)
@@ -333,6 +352,8 @@ def main() -> int:
             keep.append(line)
         return "\n".join(keep)
 
+    ma = re.search(r"^## Abstract\n(.*?)^---", text, flags=re.S | re.M)
+    abstract_words = words(ma.group(1)) if ma else None
     m = re.search(r"^## 1\. Introduction(.*?)^## Statements", text, flags=re.S | re.M)
     main_words = words(text_only(m.group(1))) if m else None
     sec_counts = {}
@@ -347,20 +368,29 @@ def main() -> int:
     qa = {
         "generated": res["generated"],
         "placeholder_errors": errors,
+        "placeholders_used": len(used_placeholders),
+        "placeholders": sorted(set(used_placeholders)),
         "unmatched_numeric_tokens": unmatched,
+        "number_words_with_units": wordnum,
+        "number_check_scope": "prose from Abstract to Statements (markdown tables, headings, figure captions and table captions excluded; clock times stripped); values from results.json (0-4 dp, integer rounding, exp() percentage transform), calendar years, or DESIGN_WHITELIST",
+        "residual_risk": "tables and captions are generated from results.json by this script but not token-scanned; number words without units are not checked",
+        "abstract_words": abstract_words,
+        "abstract_limit": 300,
         "main_text_words": main_words,
         "section_words": sec_counts,
         "main_text_target": [6000, 8000],
         "word_count_note": "main text between section 1 and Statements; markdown tables, image lines and figure captions excluded",
-        "passed": (not errors) and main_words is not None and 6000 <= main_words <= 8000,
+        "passed": (not errors) and (not unmatched) and (not wordnum) and main_words is not None and 6000 <= main_words <= 8000 and abstract_words is not None and abstract_words <= 300,
     }
     QA.write_text(json.dumps(qa, indent=1))
-    print(f"wrote {OUT_MD} ({words(text)} words total); main text {main_words} words")
+    print(f"wrote {OUT_MD} ({words(text)} words total); main text {main_words} words; abstract {abstract_words} words")
     print("section words:", sec_counts)
     if errors:
         print("PLACEHOLDER ERRORS:", errors[:10])
     if unmatched:
         print("UNMATCHED NUMBERS:", dict(sorted(unmatched.items(), key=lambda kv: -kv[1])[:20]))
+    if wordnum:
+        print("NUMBER WORDS WITH UNITS:", wordnum)
     print("passed:", qa["passed"])
 
     # PDF (optional dependency)

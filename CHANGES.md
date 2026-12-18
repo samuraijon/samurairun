@@ -28,6 +28,22 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
   unresolved placeholders and 0 unmatched numeric tokens; main text 7,430 words (tables and
   captions excluded), abstract 284 words. All numbers come from `results.json`.
 - Reports: `docs/sources-v3.md`, `phase1_report.md`.
+- Audit fixes (18 December, after one auditor pass): RQ1/RQ3/volunteer/light models rerun
+  with event FE + year dummies + week-of-year dummies (were event-by-month + year); numbers
+  in text/figures updated from results.json (attendance temp +5.80%/SD, rain -5.96%, wind
+  -2.18%; men's winning-time temp -3.35 s/SD with curve minimum at 26 C grid edge, women's
+  -4.36 s/SD minimum at 17 C; light 5.87/5.48/5.29%). RQ11 per-year index renamed
+  `pct_vs_base` with base year 2006 (`finishers_by_year_base_year`); Fig. 7 label fixed.
+  Cleaning keys renamed (`observed_min/max`, `valid_min/max_secs`), totals summed with
+  `skipna` and missing-row counts stored (3 finisher rows in scope, 1,210 volunteer rows).
+  Manuscript corrected: provenance/parser statements, DST pooled-sample description,
+  45-degree corner measure and male-only threshold checks, RQ4 country FE and >=20-week
+  filter, 571/573 model-sample wording, 9.4% denominator, missing Table 3 (models table is
+  Table 3), 2006 baseline, singletons, double negatives, H4 subheadings, numbers formatted.
+  Builder: fixed `docs/results-v3.md` sex-gap key and `None` for unreached wind thresholds;
+  numbers check tightened (small design whitelist, prose-only scan, placeholder list and
+  count, number-word scan, abstract<=300 check) and passes: 0 unmatched, 0 number words,
+  main text 7,906 words, abstract 276 words.
 - Not done: RQ3 medians, RQ6, RQ12 (need full-results release / place joins), ERA5
   validation, site paper page, Phase 7 referee passes; Phase 1a provenance backfill and
   Phase 1b sweep still pending.

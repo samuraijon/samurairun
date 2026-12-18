@@ -488,9 +488,11 @@ def add_derived(panel: pd.DataFrame) -> pd.DataFrame:
         p[c] = np.where(p["slug"].isin(mm_events), conv, v)
         bad = p[c].notna() & ((p[c] < 600) | (p[c] > 2400))
         cleaning[f"{c}_out_of_range"] = int(bad.sum())
-        cleaning[f"{c}_range_min"] = float(p.loc[~bad, c].min())
-        cleaning[f"{c}_range_max"] = float(p.loc[~bad, c].max())
         p.loc[bad, c] = np.nan
+        cleaning[f"{c}_observed_min"] = float(p[c].min())
+        cleaning[f"{c}_observed_max"] = float(p[c].max())
+    cleaning["valid_min_secs"] = 600
+    cleaning["valid_max_secs"] = 2400
     p["wind_max"] = p["wind_max"] * 3.6
     p["wind_mean"] = p["wind_mean"] * 3.6
     launch = p.groupby("slug")["date"].transform("min")
@@ -546,9 +548,12 @@ def main() -> int:
         "saturdays": int(len(panel)),
         "scope_saturdays": int(len(scope)),
         "scope_events": int(scope["slug"].nunique()),
-        "finishers": int(panel["finishers"].fillna(0).sum()),
-        "scope_finishers": int(scope["finishers"].fillna(0).sum()),
-        "volunteers": int(panel["volunteers"].fillna(0).sum()),
+        "finishers": int(panel["finishers"].sum(skipna=True)),
+        "scope_finishers": int(scope["finishers"].sum(skipna=True)),
+        "volunteers": int(panel["volunteers"].sum(skipna=True)),
+        "finishers_missing_rows": int(panel["finishers"].isna().sum()),
+        "scope_finishers_missing_rows": int(scope["finishers"].isna().sum()),
+        "volunteers_missing_rows": int(panel["volunteers"].isna().sum()),
         "weeks_both_winners": int((panel["male_secs"].notna() & panel["female_secs"].notna()).sum()),
         "events_with_weather": int(scope.dropna(subset=["temp_mean"])["slug"].nunique()),
         "rows_with_weather": int(scope["temp_mean"].notna().sum()),
@@ -601,7 +606,7 @@ def main() -> int:
         "radiation": "all-sky shortwave radiation",
     }
     for v in weather_vars:
-        m = fe_ols(a, "log_finishers", [f"z_{v}"], absorb="event_month", dummies=("year",), cluster="slug")
+        m = fe_ols(a, "log_finishers", [f"z_{v}"], absorb="slug", dummies=("year", "woy"), cluster="slug")
         c = m["coef"][f"z_{v}"]
         rq1["single"][v] = {
             "label": labels[v],
@@ -614,7 +619,7 @@ def main() -> int:
     q = bh(pvals)
     for k, qv in zip(keys, q):
         rq1["single"][k]["q"] = rnd(qv, 5)
-    mfull = fe_ols(a, "log_finishers", [f"z_{v}" for v in weather_vars], absorb="event_month", dummies=("year",), cluster="slug")
+    mfull = fe_ols(a, "log_finishers", [f"z_{v}" for v in weather_vars], absorb="slug", dummies=("year", "woy"), cluster="slug")
     for v in weather_vars:
         c = mfull["coef"][f"z_{v}"]
         rq1["full"][v] = {"label": labels[v], "beta": c["beta"], "se": c["se"], "ci_low": c["ci_low"], "ci_high": c["ci_high"], "p": c["p"], "pct_per_sd": rnd(100 * (math.exp(c["beta"]) - 1), 2)}
@@ -625,12 +630,12 @@ def main() -> int:
     rq1["full_n"] = mfull["n"]
     rq1["full_events"] = mfull["events"]
     grid = np.arange(0.0, 27.0, 1.0)
-    rq1["temp_curve"] = fe_spline(a.dropna(subset=["temp_mean"]), "log_finishers", "temp_mean", absorb="event_month", dummies=("year",), cluster="slug", grid=grid)
+    rq1["temp_curve"] = fe_spline(a.dropna(subset=["temp_mean"]), "log_finishers", "temp_mean", absorb="slug", dummies=("year", "woy"), cluster="slug", grid=grid)
     results["rq1"] = rq1
 
     # ---------------- RQ1 secondary: volunteers ----------------
     av = a.dropna(subset=["log_volunteers"])
-    mv = fe_ols(av, "log_volunteers", [f"z_{v}" for v in weather_vars], absorb="event_month", dummies=("year",), cluster="slug")
+    mv = fe_ols(av, "log_volunteers", [f"z_{v}" for v in weather_vars], absorb="slug", dummies=("year", "woy"), cluster="slug")
     results["rq1"]["volunteers_full"] = {"n": mv["n"], "events": mv["events"], "coef": {v: mv["coef"][f"z_{v}"] for v in weather_vars}}
 
     # ---------------- RQ3: weather and winning times (within event) ----------------
@@ -642,17 +647,17 @@ def main() -> int:
         rq3["single"][sex] = {}
         pv, ks = [], []
         for v in weather_vars:
-            m = fe_ols(sub, col, [f"z_{v}"], absorb="event_month", dummies=("year",), cluster="slug")
+            m = fe_ols(sub, col, [f"z_{v}"], absorb="slug", dummies=("year", "woy"), cluster="slug")
             c = m["coef"][f"z_{v}"]
             rq3["single"][sex][v] = {"beta": c["beta"], "se": c["se"], "ci_low": c["ci_low"], "ci_high": c["ci_high"], "p": c["p"], "n": m["n"], "events": m["events"]}
             pv.append(c["p"]); ks.append(v)
         qs = bh(pv)
         for k, qv in zip(ks, qs):
             rq3["single"][sex][k]["q"] = rnd(qv, 5)
-        mf = fe_ols(sub, col, [f"z_{v}" for v in weather_vars], absorb="event_month", dummies=("year",), cluster="slug")
+        mf = fe_ols(sub, col, [f"z_{v}" for v in weather_vars], absorb="slug", dummies=("year", "woy"), cluster="slug")
         rq3["full"][sex] = {v: mf["coef"][f"z_{v}"] for v in weather_vars}
         rq3["full"][sex]["n"] = mf["n"]; rq3["full"][sex]["events"] = mf["events"]
-        rq3["temp_curve"][sex] = fe_spline(sub, col, "temp_mean", absorb="event_month", dummies=("year",), cluster="slug", grid=grid)
+        rq3["temp_curve"][sex] = fe_spline(sub, col, "temp_mean", absorb="slug", dummies=("year", "woy"), cluster="slug", grid=grid)
         # pooled BH over both sexes
     allp = [rq3["single"][s][v]["p"] for s in ("male", "female") for v in weather_vars]
     qall = bh(allp)
@@ -817,7 +822,7 @@ def main() -> int:
     # within-event light models
     rq5["light_models"] = {}
     for v in ["daylight_hours", "sun_elevation_start", "from_sunrise_min"]:
-        m = fe_ols(a, "log_finishers", [f"z_{v}"], absorb="event_month", dummies=("year",), cluster="slug")
+        m = fe_ols(a, "log_finishers", [f"z_{v}"], absorb="slug", dummies=("year", "woy"), cluster="slug")
         c = m["coef"][f"z_{v}"]
         rq5["light_models"][v] = {"beta": c["beta"], "se": c["se"], "ci_low": c["ci_low"], "ci_high": c["ci_high"], "p": c["p"], "pct_per_sd": rnd(100 * (math.exp(c["beta"]) - 1), 2), "n": m["n"], "events": m["events"]}
     pv = [rq5["light_models"][v]["p"] for v in rq5["light_models"]]
@@ -1104,7 +1109,16 @@ def main() -> int:
     rq11["finishers_trend"] = trend(s2_est, "log_finishers", "pct")
     rq11["finishers_trend"]["note"] = "established events only (at least 2 years since the first held Saturday); event FE, week-of-year FE; cluster by event"
     my = fe_ols(s2_est, "log_finishers", [], absorb="slug", dummies=("year", "woy"), cluster="slug")
-    rq11["finishers_by_year"] = {int(y): {"pct_vs_2004": rnd(100 * (math.exp(my["coef"][f"year_{y}"]["beta"]) - 1), 1) if y > 2004 else 0.0, "ci_low_pct": rnd(100 * (math.exp(my["coef"][f"year_{y}"]["ci_low"]) - 1), 1) if y > 2004 else 0.0, "ci_high_pct": rnd(100 * (math.exp(my["coef"][f"year_{y}"]["ci_high"]) - 1), 1) if y > 2004 else 0.0} for y in sorted(s2_est["year"].unique()) if (y == 2004 or f"year_{y}" in my["coef"])}
+    by_year = {}
+    for y in sorted(int(v) for v in s2_est["year"].unique()):
+        key = f"year_{y}"
+        if key in my["coef"]:
+            cy = my["coef"][key]
+            by_year[y] = {"pct_vs_base": rnd(100 * (math.exp(cy["beta"]) - 1), 1), "ci_low_pct": rnd(100 * (math.exp(cy["ci_low"]) - 1), 1), "ci_high_pct": rnd(100 * (math.exp(cy["ci_high"]) - 1), 1)}
+        else:
+            by_year[y] = {"pct_vs_base": 0.0, "ci_low_pct": 0.0, "ci_high_pct": 0.0, "base_year": True}
+    rq11["finishers_by_year"] = by_year
+    rq11["finishers_by_year_base_year"] = int(min(by_year))
     rq11["n_events_by_year"] = {int(y): int(v) for y, v in scope.groupby("year")["slug"].nunique().items()}
     rq11["n_established_events_by_year"] = {int(y): int(v) for y, v in s2_est.groupby("year")["slug"].nunique().items()}
     rq11["established_events"] = int(s2_est["slug"].nunique())

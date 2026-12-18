@@ -13,8 +13,14 @@ Updated: 18 December 2026.
   `paper/paper-v3.md` (plus `.pdf` and `.template.md`) built by `pipeline/src/paper_text.py`
   from `data/paper/results.json`; 8 figures in `figures/v3/` with manifest; digest
   `docs/results-v3.md`; sources `docs/sources-v3.md`; `phase1_report.md`. Numbers check
-  passed (0 unresolved placeholders, 0 unmatched numeric tokens; main text 7,430 words
-  excluding tables and captions; abstract 284 words).
+  passed (0 unresolved placeholders, 0 unmatched numeric tokens, 0 number-words-with-units;
+  313 placeholders resolved; main text 7,906 words excluding tables and captions; abstract 276 words).
+  Audit pass (one reviewer, 18 Dec) fixed: FE wording vs code (RQ1/RQ3/light rerun with
+  event FE + year + week-of-year dummies); RQ11 index relabelled to base year 2006;
+  DST pools described truthfully (countries/dates pooled); 45-degree corner measure;
+  cleaning window 600-2400 s; missing Table 3 renumbered; provenance and single-parser
+  wording; totals summed over observed rows; 3 uncited refs now cited; numbers check
+  tightened (whitelist cut, prose-only scope, placeholder count recorded).
   - Weather: NASA POWER daily MERRA-2 (Open-Meteo archive and elevation both returned
     HTTP 429 from the shared address); 573/573 events, 89,316/89,316 scope rows. Hourly
     ERA5 and the Meteostat validation were not run and are listed as not estimated.

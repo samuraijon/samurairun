@@ -352,10 +352,10 @@ def fig7(res):
     rq11 = res["rq11"]
     by = rq11.get("finishers_by_year", {})
     yrs = sorted(int(y) for y in by)
-    ax.errorbar(yrs, [by[str(y)]["pct_vs_2004"] if str(y) in by else by[y]["pct_vs_2004"] for y in yrs], yerr=[[by[str(y)]["pct_vs_2004"] - by[str(y)]["ci_low_pct"] if str(y) in by else by[y]["pct_vs_2004"] - by[y]["ci_low_pct"] for y in yrs], [by[str(y)]["ci_high_pct"] - (by[str(y)]["pct_vs_2004"] if str(y) in by else by[y]["pct_vs_2004"]) for y in yrs]], fmt="o-", color=TEAL, ecolor=GREY, capsize=2.5, ms=4, lw=1.5)
+    ax.errorbar(yrs, [by[str(y)]["pct_vs_base"] if str(y) in by else by[y]["pct_vs_base"] for y in yrs], yerr=[[by[str(y)]["pct_vs_base"] - by[str(y)]["ci_low_pct"] if str(y) in by else by[y]["pct_vs_base"] - by[y]["ci_low_pct"] for y in yrs], [by[str(y)]["ci_high_pct"] - (by[str(y)]["pct_vs_base"] if str(y) in by else by[y]["pct_vs_base"]) for y in yrs]], fmt="o-", color=TEAL, ecolor=GREY, capsize=2.5, ms=4, lw=1.5)
     ax.axhline(0, color="#555", lw=0.7)
     ax.set_xlabel("year")
-    ax.set_ylabel("finishers vs 2004 (%), established events")
+    ax.set_ylabel("finishers vs 2006 (%), established events")
     panel_label(ax, "c", "Attendance trend, event FE")
     fig.suptitle("Figure 7. Network dynamics: new neighbours, unrecorded Saturdays, trend", x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0, 1, 0.94))

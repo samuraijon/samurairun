@@ -43,14 +43,23 @@ Updated 18 December 2026. Companion to `paper/paper-v3.md`, `data/paper/results.
 
 - Winning times stored as MM:SS digits (e.g. 1827 = 18:27) on 63 events, 17,009 rows:
   detected per event by median raw value > 1500 s, converted.
-- Winning times outside 600-2400 s treated as missing: 108 male, 126 female values removed.
+- Winning times outside the valid window 600-2400 s set to missing: 108 male, 126 female values removed. Observed ranges after cleaning: men 600-2215 s, women 714-2388 s.
 - Scope: 2004-2019 only (2020 and suspension excluded); 2021+ rows kept for description only.
 - Calendar week: `((dayofyear - 1) // 7) + 1`.
 
+## Model notes
+
+- Attendance, winning time and light models: event fixed effects (within estimator), year
+dummies and week-of-year dummies; SEs clustered by event; Benjamini-Hochberg q-values per family.
+- RQ2, RQ8: event fixed effects with year and week-of-year terms; RQ11: event FE, week-of-year FE,
+  year as a linear trend. RQ4: between-event OLS with country dummies and HC1 SEs, events with
+  at least 20 held weeks (n=34); corner density is the 45-degree measure.
+- RQ11 per-year index uses 2006 as base year (first year of the established-event sample).
+
 ## Reference DOIs
 
-All references cited in the paper were checked to resolve through OpenAlex on 18 December
-2026 (Crossref API itself returned HTTP 429 on two attempts).
+All 16 references are cited in the paper and were checked to resolve through OpenAlex on
+18 December 2026 (Crossref API itself returned HTTP 429 on two attempts).
 
 - Callaway & Sant'Anna 2021 — 10.1016/j.jeconom.2020.12.001
 - Ely et al. 2007 — 10.1249/mss.0b013e31802d3aba
@@ -61,7 +70,7 @@ All references cited in the paper were checked to resolve through OpenAlex on 18
 - Mantzios et al. 2022 — 10.1249/MSS.0000000000002769
 - Minetti et al. 2002 — 10.1152/japplphysiol.01177.2001
 - Morris & Scott 2019 — 10.1080/18387357.2018.1509011
-- Mundlak 1978 — 10.2307/1913646 (cited in methods background; listed in references)
+- Mundlak 1978 — 10.2307/1913646 (cited for the within-event estimator)
 - Quirk & Haake 2022 — 10.1093/heapro/daac012
 - Reece et al. 2022 — 10.1186/s12889-022-12546-w
 - Schneider et al. 2019 — 10.1101/19004143 (medRxiv preprint; labelled)
