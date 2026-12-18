@@ -1,0 +1,91 @@
+name: Results sweep (Phase 1b)
+
+# Runs the whole-frame full-results sweep on a GitHub machine, not in a chat
+# sandbox.  The cache is kept on the `sweep-cache` branch between runs, so a
+# job that hits the time limit loses nothing: the next run carries on from the
+# cache.  One job at a time, because the archive refuses two crawlers.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"   # once a day; does nothing when the sweep is complete
+
+permissions:
+  contents: write
+
+concurrency:
+  group: results-sweep
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350          # GitHub stops a job at 6 h; save before that
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore cache from sweep-cache branch
+        run: |
+          if git fetch origin sweep-cache 2>/dev/null; then
+            git checkout FETCH_HEAD -- data/results/cache || echo "no cache path on the branch yet"
+            echo "restored $(ls data/results/cache 2>/dev/null | wc -l) cached events"
+          else
+            echo "no sweep-cache branch yet; starting from an empty cache"
+          fi
+
+      - name: Check if anything is left to walk
+        id: left
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, sys
+          sys.path.insert(0, "pipeline")
+          from src import results_coverage as rc
+          missing = []
+          for site in rc.frame():
+              path = rc.CACHE / f"{site['slug']}.json"
+              if not path.exists():
+                  missing.append(site["slug"])
+                  continue
+              try:
+                  rec = json.loads(path.read_text())
+              except Exception:
+                  missing.append(site["slug"])
+                  continue
+              if rec.get("from") != rc.FROM or rec.get("status") not in rc.REUSE:
+                  missing.append(site["slug"])
+          print(f"missing={len(missing)}")
+          print("done=" + ("yes" if not missing else "no"))
+          PY
+        # rc.REUSE includes `found, none parsed` only with --resume, and the
+        # sweep below runs with --resume.  `cdx failed` stays in the missing
+        # list, so a failed index query is always tried again.
+
+      - name: Sweep (resumable, one request a second)
+        if: steps.left.outputs.done != 'yes'
+        run: |
+          PYTHONPATH=pipeline python3 -m src.results_coverage \
+            --per-event 4 --resume --timeout 30 \
+            --log data/results/sweep-cloud.log
+
+      - name: Save cache and report to sweep-cache branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B sweep-cache
+          git add -f data/results/cache 2>/dev/null || true
+          for f in data/results/coverage.json docs/results-coverage.md data/results/sweep.json data/results/sweep-cloud.log; do
+            [ -f "$f" ] && git add -f "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "nothing new to save"
+          else
+            git commit -m "Save results sweep cache ($(ls data/results/cache | wc -l) events)"
+            git push origin sweep-cache --force
+          fi

@@ -48,6 +48,14 @@ Updated: 14 December 2026.
     frontier in under a minute instead of re-walking the first 390 events; `cdx failed` is
     still retried. `--timeout 30` stops one dead capture from holding the run for three
     minutes a page. A timeout is recorded as a failed page, never as zero.
+  - Cloud sweep (15 Dec): `.github/workflows/results-sweep.yml` runs the same sweep on a
+    GitHub Actions machine, so it does not stop when a chat pauses. The cache, the
+    coverage report and the cloud sweep log are saved to the `sweep-cache` branch after
+    every run and restored at the start of the next one. One job at a time (`concurrency`),
+    350-minute job limit, so a long run pauses and the next run carries on. A step skips
+    the sweep when no event is left to walk; `cdx failed` is always walked again.
+    Started by `workflow_dispatch`; the daily schedule starts only once the file is on
+    `main`. Do not run the chat supervisor while a cloud job runs: one crawler at a time.
   - State at 09:34 UTC on 15 Dec: event 451 of 2,430 walked, 703 events cached, about 8 s
     per event (roughly 4.4 h left if the chat stays open). The sweep stops when the
     session pauses; start `bash pipeline/keep_crawl.sh` in the shared terminal to resume.
