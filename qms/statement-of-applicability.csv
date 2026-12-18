@@ -15,20 +15,20 @@ A.5.13,Organizational,Labelling of information,Partly adopted,Register rows and 
 A.5.14,Organizational,Information transfer,Partly adopted,Secrets passed only through environment or project secrets; no personal data sent by email or chat,"SEC-07, qms/ims-manual.md"
 A.5.15,Organizational,Access control,Adopted,Access limited to the project owner through the owner's accounts; no shared accounts,"QM-03, SEC-04"
 A.5.16,Organizational,Identity management,Partly adopted,"One identity per service (GitHub, cloud VM); no central identity provider for a single owner",SEC-07
-A.5.17,Organizational,Authentication information,Adopted,"Secrets in a password manager or project secrets, never in files or logs; token values never printed",SEC-07
+A.5.17,Organizational,Authentication information,Partly adopted,Secrets passed through environment or project secrets and never written to files or logs; key custody record F-10 is an unfilled template (open gap),"SEC-07, F-10"
 A.5.18,Organizational,Access rights,Partly adopted,Single owner holds all rights; rights reviewed when the project ends; no periodic review record yet,retention-schedule.md
 A.5.19,Organizational,Information security in supplier relationships,Adopted,Supplier register REG-09; terms and licences recorded in REG-02 before use,"REG-09, REG-02"
 A.5.20,Organizational,Addressing information security within supplier agreements,Partly adopted,Open-data providers have no negotiated agreement; their published terms are recorded and followed,REG-02
 A.5.21,Organizational,Managing information security in the ICT supply chain,Excluded,No ICT supply chain beyond commodity cloud and open-source libraries tracked in the lockfile,REG-09
 A.5.22,Organizational,"Monitoring, review and change management of supplier services",Partly adopted,"API blocks and changes are logged (Open-Meteo HTTP 429, Internet Archive throttling) and written into STATUS and CHANGES","CHANGES.md, STATUS.md"
-A.5.23,Organizational,Information security for use of cloud services,Adopted,GitHub Actions and cloud VM use only project secrets; no secret in workflow files; cloud jobs touch archive pages and hashed rows only,"SEC-05, SEC-07"
+A.5.23,Organizational,Information security for use of cloud services,Adopted,GitHub Actions and cloud VM use only project secrets; no secret in workflow files; cloud jobs handle archive pages and page metadata without clear-text names,"SEC-05, SEC-07"
 A.5.24,Organizational,Information security incident management planning and preparation,Adopted,Incident procedure QP-18 and WI-16 with record F-23,"QP-18, WI-16"
 A.5.25,Organizational,Assessment and decision on information security events,Adopted,Triage steps and breach test in WI-16,WI-16
 A.5.26,Organizational,Response to information security incidents,Adopted,"Response, containment and notification steps in WI-16; no incident has occurred","WI-16, F-23"
 A.5.27,Organizational,Learning from information security incidents,Partly adopted,"Lessons go to NCR/CAPA and CHANGES; no incident has occurred, so the step is untested",QP-14
 A.5.28,Organizational,Collection of evidence,Excluded,No forensic evidence collection expected; small research project,WI-16
 A.5.29,Organizational,Information security during disruption,Partly adopted,Data are reproducible from caches and the archive; a lost session or VM is rebuilt from the repo,docs/environment.md
-A.5.30,Organizational,ICT readiness for business continuity,Partly adopted,Code and results are held on GitHub; recovery targets are not defined,SEC-08
+A.5.30,Organizational,ICT readiness for business continuity,Partly adopted,Code and records are versioned in git with a GitHub remote; recent commits await the owner's push; recovery targets are not defined,SEC-08
 A.5.31,Organizational,"Legal, statutory, regulatory and contractual requirements",Adopted,Legal register REG-02 with a dated position per instrument,REG-02
 A.5.32,Organizational,Intellectual property rights,Adopted,"Licence register, per-source attribution, licence_check.py; parkrun terms respected (no page reproduction)","REG-02, licence_check.py"
 A.5.33,Organizational,Protection of records,Adopted,QMS records and releases kept under git; retention rules in REG-06 and retention-schedule.md,"REG-06, retention-schedule.md"
@@ -42,7 +42,7 @@ A.6.3,People,"Information security awareness, education and training",Partly ado
 A.6.4,People,Disciplinary process,Excluded,No employees; a single owner means no disciplinary process applies,QM-03
 A.6.5,People,Responsibilities after termination or change of employment,Excluded,No employees; project-end deletion is in the retention schedule,retention-schedule.md
 A.6.6,People,Confidentiality or non-disclosure agreements,Excluded,No staff; all data are public records read from the archive,QM-03
-A.6.7,People,Remote working,Partly adopted,Owner works on a cloud VM and personal device; security expectations stated in the manual; no separate remote-working policy,qm/ims-manual.md
+A.6.7,People,Remote working,Partly adopted,Owner works on a cloud VM and personal device; security expectations stated in the manual; no separate remote-working policy,qms/ims-manual.md
 A.6.8,People,Information security event reporting,Partly adopted,Owner reports through NCR/audit records and GitHub issues; no staff channel,QP-14
 A.7.1,Physical,Physical security perimeter,Excluded,No office or server room; work is on a hosted cloud VM and personal device,QM-03
 A.7.2,Physical,Physical entry,Excluded,No physical premises hold project data,QM-03
@@ -60,7 +60,7 @@ A.7.13,Physical,Equipment maintenance,Excluded,No project-owned equipment,QM-03
 A.7.14,Physical,Secure disposal or re-use of equipment,Partly adopted,Local copies deleted by WI-14; hosted VM is discarded by the provider at session end,"WI-14, retention-schedule.md"
 A.8.1,Technological,User endpoint devices,Partly adopted,Owner's device and browser reach the repo and cloud VM; no device-management tooling,SEC-07
 A.8.2,Technological,Privileged access rights,Adopted,Only the owner holds admin rights; tokens scoped and stored in project secrets,SEC-07
-A.8.3,Technological,Information access restriction,Adopted,Caches are local and git-ignored; export allowlist guard blocks runner-level fields,"PRV-11, pipeline/src/export_web.py"
+A.8.3,Technological,Information access restriction,Adopted,Caches with parsed rows are local and git-ignored; the sweep-cache branch holds page metadata only; export allowlist guard blocks runner-level fields,"PRV-11, pipeline/src/export_web.py"
 A.8.4,Technological,Access to source code,Adopted,Repository write access is the owner's; code and paper artefacts are public on release,SEC-04
 A.8.5,Technological,Secure authentication,Adopted,Owner accounts use strong authentication; no shared credentials,SEC-07
 A.8.6,Technological,Capacity management,Excluded,No service capacity under project control; datasets fit local disk,QM-03
@@ -70,7 +70,7 @@ A.8.9,Technological,Configuration management,Adopted,Git version control; pinned
 A.8.10,Technological,Information deletion,Adopted,Deletion rules and methods in the retention schedule and WI-14,"retention-schedule.md, WI-14"
 A.8.11,Technological,Data masking,Adopted,Names hashed at ingest; releases carry aggregates only; privacy_scan.py checks outputs,"QP-09, privacy_scan.py"
 A.8.12,Technological,Data leakage prevention,Partly adopted,Export allowlist guard and .gitignore keep caches and salt out of the repo; no network DLP,"PRV-11, .gitignore"
-A.8.13,Technological,Information backup,Adopted,"Code, QMS records and results are on GitHub; caches are rebuilt from the archive if lost",SEC-08
+A.8.13,Technological,Information backup,Adopted,"Code, QMS records and results are versioned in git with a GitHub remote (push on owner's request); caches are rebuilt from the archive if lost",SEC-08
 A.8.14,Technological,Redundancy of information processing facilities,Partly adopted,"GitHub and the cloud VM are hosted; local caches are a single copy, rebuilt from the archive",SEC-08
 A.8.15,Technological,Logging,Partly adopted,"Crawl logs in logs/, cloud job logs in Actions, provenance fields per row; no central log store","logs/, docs/crawl-ledger.md"
 A.8.16,Technological,Monitoring activities,Partly adopted,Cloud run status and checks are read by the owner; no continuous monitoring,STATUS.md

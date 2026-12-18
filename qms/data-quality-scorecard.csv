@@ -1,76 +1,76 @@
 dataset_id,dataset,characteristic,rating,evidence,gap_or_action
 DS-01,History panel (event-date rows; 2004-2019 scope),completeness,2,"583 of 2,430 frame events parsed (24.0%); 573 events and 89,316 scope Saturdays in the analysis window; missing Saturdays are unknown, never zero",Close frame gap for closed and suspended events (v7 1a.1)
 DS-01,History panel (event-date rows; 2004-2019 scope),accuracy,3,"Single parser parse_history; event-number continuity clean for 492 of 494 events, two skip one number; external check against statistics blocks open (S19/S42)",Add statistics-block or two-parser cross-check
-DS-01,History panel (event-date rows; 2004-2019 scope),consistency,3,"Run numbers rise by one except two events; 26 conflicting finisher-count flags in data/crawl_ledger/conflicts.csv",Review conflict flags when captures are replayed
-DS-01,History panel (event-date rows; 2004-2019 scope),credibility,2,"Coverage is not random; no representativeness claim; captured-subset sensitivity stated",Keep coverage funnel in every paper
+DS-01,History panel (event-date rows; 2004-2019 scope),consistency,3,"Run numbers rise by one except two events; 37 conflict flags in data/crawl_ledger/conflicts.csv (history pages vs full-results pages, all rows short of markers)",Review conflict flags when captures are replayed
+DS-01,History panel (event-date rows; 2004-2019 scope),credibility,2,Coverage is not random; no representativeness claim; captured-subset sensitivity stated,Keep coverage funnel in every paper
 DS-01,History panel (event-date rows; 2004-2019 scope),currentness,3,"Captures from 2004 to 2024-03-16; 55 events reach post-2021 Saturdays, so post-2021 results are descriptive only",None before frame supplement
-DS-01,History panel (event-date rows; 2004-2019 scope),accessibility,4,"history.parquet and history.csv on disk; data dictionary and coverage report published",None
+DS-01,History panel (event-date rows; 2004-2019 scope),accessibility,4,history.parquet and history.csv on disk; data dictionary and coverage report published,None
 DS-01,History panel (event-date rows; 2004-2019 scope),compliance,4,"Archive only, no live parkrun requests (D-002); aggregates only in releases",None
-DS-01,History panel (event-date rows; 2004-2019 scope),confidentiality,3,"Held locally and git-ignored; names replaced by 16-char salted keys; no cleartext names found",Move to HMAC-SHA-256 with environment key (v7 P)
-DS-01,History panel (event-date rows; 2004-2019 scope),precision,4,"ISO dates and times to the second; count fields are integers",None
+DS-01,History panel (event-date rows; 2004-2019 scope),confidentiality,3,Held locally and git-ignored; names replaced by 16-char salted keys; no cleartext names found,Move to HMAC-SHA-256 with environment key (v7 P)
+DS-01,History panel (event-date rows; 2004-2019 scope),precision,4,ISO dates and times to the second; count fields are integers,None
 DS-01,History panel (event-date rows; 2004-2019 scope),traceability,2,"29,025 of 94,896 rows carry content_hash; provenance backfill pending (65,871 rows); capture URL and timestamp per row",Run backfill when no sweep is crawling
 DS-01,History panel (event-date rows; 2004-2019 scope),understandability,4,"docs/data-dictionary.md, docs/history-coverage.md, phase1_report.md",None
-DS-01,History panel (event-date rows; 2004-2019 scope),portability,4,"Parquet and CSV",None
+DS-01,History panel (event-date rows; 2004-2019 scope),portability,4,Parquet and CSV,None
 DS-01,History panel (event-date rows; 2004-2019 scope),recoverability,3,"Raw caches are local only; rebuilt from the Internet Archive if lost, at archive rate",Accept rebuild risk or add a backup copy
 DS-02,"Full-results sweep (Phase 1b, partial)",completeness,1,"1,328 of 2,430 events walked and 1,240 parsed pages at 17:49 UTC on 18 Dec; cloud run 5 in progress","Finish sweep, then build results_weeks.parquet"
 DS-02,"Full-results sweep (Phase 1b, partial)",accuracy,2,"1,114 of 1,240 parsed pages hold fewer rows than Results-table-row markers (16,019 rows); parser skips rows with no time or position; cause not yet confirmed on a page",Check the row filter on an archived page after the sweep
-DS-02,"Full-results sweep (Phase 1b, partial)",consistency,2,"DAT-08 two-parser check (parse_dom.py) written and tested on four pages; not run on the whole frame",Run results_weeks after the sweep ends
-DS-02,"Full-results sweep (Phase 1b, partial)",credibility,2,"Capture availability differs by country and year; coverage published by country-year",Report coverage and selection with any use
-DS-02,"Full-results sweep (Phase 1b, partial)",currentness,3,"Captures from 2020 to 2026; newest capture per page recorded",None
-DS-02,"Full-results sweep (Phase 1b, partial)",compliance,4,"Archive only; parsed rows kept to two-parser agreement before release",None
-DS-02,"Full-results sweep (Phase 1b, partial)",confidentiality,2,"Parsed rows hold pseudonymous keys; cache local and on sweep-cache branch; no release yet",Keep branch access restricted to the owner; release aggregates only
+DS-02,"Full-results sweep (Phase 1b, partial)",consistency,2,DAT-08 two-parser check (parse_dom.py) written and tested on four pages; not run on the whole frame,Run results_weeks after the sweep ends
+DS-02,"Full-results sweep (Phase 1b, partial)",credibility,2,Capture availability differs by country and year; coverage published by country-year,Report coverage and selection with any use
+DS-02,"Full-results sweep (Phase 1b, partial)",currentness,3,Captures from 2020 to 2026; newest capture per page recorded,None
+DS-02,"Full-results sweep (Phase 1b, partial)",compliance,4,Archive only; parsed rows kept to two-parser agreement before release,None
+DS-02,"Full-results sweep (Phase 1b, partial)",confidentiality,2,Sweep-cache branch holds page metadata only (no names or keys); parsed rows would stay local and Confidential; no release yet,Keep branch access restricted to the owner; release aggregates only
 DS-02,"Full-results sweep (Phase 1b, partial)",traceability,2,"Capture URL, timestamp, hash, replay URL and parser version per parsed page; ledger rows per event and address pattern; row-filter gap open",Resolve row filter and record two-parser agreement per week
 DS-02,"Full-results sweep (Phase 1b, partial)",availability,2,"Depends on cloud workflow and Internet Archive rate limits (HTTP 429, connection refusals)",Chain continues automatically; capped at 24 cloud runs
 DS-03,"Daily weather, NASA POWER (MERRA-2)",completeness,4,"573 of 573 events and 89,316 of 89,316 scope rows have weather",None
-DS-03,"Daily weather, NASA POWER (MERRA-2)",accuracy,3,"Against Meteostat stations at 50 events: mean temperature r = 0.977, bias -0.317 C, RMSE 1.25 C; rain r = 0.580, RMSE 5.54 mm/day; wind bias +2.834 km/h","Treat rain and wind effects as noisier; hourly comparison not run"
+DS-03,"Daily weather, NASA POWER (MERRA-2)",accuracy,3,"Against Meteostat stations at 50 events: mean temperature r = 0.977, bias -0.317 C, RMSE 1.25 C; rain r = 0.580, RMSE 5.54 mm/day; wind bias +2.834 km/h",Treat rain and wind effects as noisier; hourly comparison not run
 DS-03,"Daily weather, NASA POWER (MERRA-2)",consistency,4,"One request shape per event-date, cached responses, fixed units (wind converted m/s to km/h)",None
 DS-03,"Daily weather, NASA POWER (MERRA-2)",credibility,3,"Reanalysis grid value, not a course measurement; validation sample selected for station proximity and daily values only",State as limitation; ERA5 comparison blocked by Open-Meteo 429
-DS-03,"Daily weather, NASA POWER (MERRA-2)",currentness,4,"Covers 2004-2019 scope dates completely",None
-DS-03,"Daily weather, NASA POWER (MERRA-2)",accessibility,4,"Cached JSON on disk; joined columns in panel and results.json",None
-DS-03,"Daily weather, NASA POWER (MERRA-2)",compliance,4,"Open NASA POWER data; source listed in Table 1 and docs/sources-v3.md",None
+DS-03,"Daily weather, NASA POWER (MERRA-2)",currentness,4,Covers 2004-2019 scope dates completely,None
+DS-03,"Daily weather, NASA POWER (MERRA-2)",accessibility,4,Cached JSON on disk; joined columns in panel and results.json,None
+DS-03,"Daily weather, NASA POWER (MERRA-2)",compliance,4,Open NASA POWER data; source listed in Table 1 and docs/sources-v3.md,None
 DS-03,"Daily weather, NASA POWER (MERRA-2)",confidentiality,4,"Environmental data, no personal data",None
-DS-03,"Daily weather, NASA POWER (MERRA-2)",precision,3,"Daily grid means; spatial resolution 0.5 x 0.625 degrees; no hourly values",Hourly ERA5 fetch remains paused
+DS-03,"Daily weather, NASA POWER (MERRA-2)",precision,3,Daily grid means; spatial resolution 0.5 x 0.625 degrees; no hourly values,Hourly ERA5 fetch remains paused
 DS-03,"Daily weather, NASA POWER (MERRA-2)",traceability,4,"Cache file, data/history/weather-meta.json, results.json and sources doc trace every value",None
-DS-04,Meteostat station validation (50 events),completeness,3,"50 events, 43 stations, 8,577 held Saturdays; both values present for 3,157 (rain) to 6,099 (maximum temperature) Saturdays","Coverage varies with station reporting; state n per variable"
+DS-04,Meteostat station validation (50 events),completeness,3,"50 events, 43 stations, 8,577 held Saturdays; both values present for 3,157 (rain) to 6,099 (maximum temperature) Saturdays",Coverage varies with station reporting; state n per variable
 DS-04,Meteostat station validation (50 events),accuracy,4,"Station observation sources only (GHCND, ISD-lite, METAR, DWD POI); 11,603 non-observation values excluded; metrics computed from code",None
-DS-04,Meteostat station validation (50 events),consistency,4,"Single source whitelist and one script; repeated run reproduces the JSON",None
+DS-04,Meteostat station validation (50 events),consistency,4,Single source whitelist and one script; repeated run reproduces the JSON,None
 DS-04,Meteostat station validation (50 events),credibility,3,"Sample chosen for station proximity and is not random; daily values only, not morning conditions at start time",State as limitation (done)
-DS-04,Meteostat station validation (50 events),currentness,4,"Station years 2004-2019",None
-DS-04,Meteostat station validation (50 events),accessibility,4,"data/paper/weather_validation.json and data/history/meteostat/selection.json; table in paper and docs/results-v3.md",None
-DS-04,Meteostat station validation (50 events),compliance,4,"Meteostat open data; source S10 in Table 1",None
-DS-04,Meteostat station validation (50 events),confidentiality,4,"No personal data",None
-DS-04,Meteostat station validation (50 events),traceability,3,"Selection and result committed; daily station files git-ignored and downloadable from data.meteostat.net",Re-fetch station files with src.weather_validate --fetch
+DS-04,Meteostat station validation (50 events),currentness,4,Station years 2004-2019,None
+DS-04,Meteostat station validation (50 events),accessibility,4,data/paper/weather_validation.json and data/history/meteostat/selection.json; table in paper and docs/results-v3.md,None
+DS-04,Meteostat station validation (50 events),compliance,4,Meteostat open data; source S10 in Table 1,None
+DS-04,Meteostat station validation (50 events),confidentiality,4,No personal data,None
+DS-04,Meteostat station validation (50 events),traceability,3,Selection and result committed; daily station files git-ignored and downloadable from data.meteostat.net,Re-fetch station files with src.weather_validate --fetch
 DS-04,Meteostat station validation (50 events),understandability,4,"docs/sources-v3.md and docs/results-v3.md define bias direction, n and units",None
 DS-05,Solar geometry and daylight,completeness,4,"Solar position computed for 89,316 scope rows",None
-DS-05,Solar geometry and daylight,accuracy,2,"Assumes a 09:00 local start; history pages do not give start time; DST from IANA zones","Parse start time per event and date (v7 N, S41)"
-DS-05,Solar geometry and daylight,consistency,4,"One NOAA-equation implementation; timezonefinder plus zoneinfo",None
-DS-05,Solar geometry and daylight,credibility,2,"Light variables carry start-time assumption error; stated as a limitation",None before start-time parsing
-DS-05,Solar geometry and daylight,compliance,4,"Computed values; IANA tz database public domain",None
-DS-05,Solar geometry and daylight,confidentiality,4,"No personal data",None
-DS-05,Solar geometry and daylight,precision,3,"Minute-level sunrise and daylight with assumed start",Improve when start time is parsed
-DS-05,Solar geometry and daylight,traceability,4,"Computed in paper_analysis.py from panel dates; definitions in paper Section 2 and sources doc",None
-DS-05,Solar geometry and daylight,understandability,4,"Definition in docs/sources-v3.md and paper methods",None
+DS-05,Solar geometry and daylight,accuracy,2,Assumes a 09:00 local start; history pages do not give start time; DST from IANA zones,"Parse start time per event and date (v7 N, S41)"
+DS-05,Solar geometry and daylight,consistency,4,One NOAA-equation implementation; timezonefinder plus zoneinfo,None
+DS-05,Solar geometry and daylight,credibility,2,Light variables carry start-time assumption error; stated as a limitation,None before start-time parsing
+DS-05,Solar geometry and daylight,compliance,4,Computed values; IANA tz database public domain,None
+DS-05,Solar geometry and daylight,confidentiality,4,No personal data,None
+DS-05,Solar geometry and daylight,precision,3,Minute-level sunrise and daylight with assumed start,Improve when start time is parsed
+DS-05,Solar geometry and daylight,traceability,4,Computed in paper_analysis.py from panel dates; definitions in paper Section 2 and sources doc,None
+DS-05,Solar geometry and daylight,understandability,4,Definition in docs/sources-v3.md and paper methods,None
 DS-06,"Course geometry (93 measured, 92 valid)",completeness,2,"93 courses measured, 92 pass validation, 37 matched to history panel, 34 in between-event models",Expand course coverage where route pages exist
-DS-06,"Course geometry (93 measured, 92 valid)",accuracy,3,"Length check on drawn line; 45-degree corner measure; 30 and 60 degree thresholds as sensitivity",None
-DS-06,"Course geometry (93 measured, 92 valid)",consistency,3,"Validation rules applied identically; results in docs/course-validation.md",None
-DS-06,"Course geometry (93 measured, 92 valid)",credibility,2,"Lines are hand-drawn by event volunteers; elevation from 30 m SRTM",None
+DS-06,"Course geometry (93 measured, 92 valid)",accuracy,3,Length check on drawn line; 45-degree corner measure; 30 and 60 degree thresholds as sensitivity,None
+DS-06,"Course geometry (93 measured, 92 valid)",consistency,3,Validation rules applied identically; results in docs/course-validation.md,None
+DS-06,"Course geometry (93 measured, 92 valid)",credibility,2,Lines are hand-drawn by event volunteers; elevation from 30 m SRTM,None
 DS-06,"Course geometry (93 measured, 92 valid)",compliance,3,"Only derived lines and metrics; raw KML not committed; OSM ODbL position recorded, legal review pending",Legal read before publishing any OSM-derived table
-DS-06,"Course geometry (93 measured, 92 valid)",confidentiality,4,"Environmental data",None
-DS-06,"Course geometry (93 measured, 92 valid)",precision,3,"Lines resampled at 10 m; SRTM 30 m elevation",None
-DS-06,"Course geometry (93 measured, 92 valid)",traceability,4,"Metrics in results.json; derivation in paper_courses.py and docs/course-validation.md",None
+DS-06,"Course geometry (93 measured, 92 valid)",confidentiality,4,Environmental data,None
+DS-06,"Course geometry (93 measured, 92 valid)",precision,3,Lines resampled at 10 m; SRTM 30 m elevation,None
+DS-06,"Course geometry (93 measured, 92 valid)",traceability,4,Metrics in results.json; derivation in paper_courses.py and docs/course-validation.md,None
 DS-07,"Paper v3 outputs (results.json, figures, manuscript)",completeness,3,"All sections written; RQ3 medians, RQ6, RQ12 and ERA5 comparison listed as not estimated in results.json",Close gaps when sweep and place joins finish
 DS-07,"Paper v3 outputs (results.json, figures, manuscript)",accuracy,4,"Numbers check passes: 328 placeholders, 0 unmatched numeric tokens, 0 number words; main text 8,000 words, abstract 284",None
 DS-07,"Paper v3 outputs (results.json, figures, manuscript)",consistency,3,"Tables and captions generated from results.json; number scan excludes generated table text, so table cells rely on the generator",Add a table-cell token check
 DS-07,"Paper v3 outputs (results.json, figures, manuscript)",credibility,3,"Limitations state non-random archive coverage, start-time assumption and post-2021 selection",None
-DS-07,"Paper v3 outputs (results.json, figures, manuscript)",currentness,4,"Built 18 December 2026 from the current panel and results.json",Rebuild after any data change
+DS-07,"Paper v3 outputs (results.json, figures, manuscript)",currentness,4,Built 18 December 2026 from the current panel and results.json,Rebuild after any data change
 DS-07,"Paper v3 outputs (results.json, figures, manuscript)",accessibility,4,"Markdown, PDF, JSON and digest in docs/results-v3.md",None
-DS-07,"Paper v3 outputs (results.json, figures, manuscript)",compliance,4,"No simulated data; no page reproduction; statements as brief v7 H and M",None
-DS-07,"Paper v3 outputs (results.json, figures, manuscript)",confidentiality,4,"Event-level aggregates only; privacy scan clean",None
-DS-07,"Paper v3 outputs (results.json, figures, manuscript)",precision,4,"Rounding rules fixed in paper_text.py",None
+DS-07,"Paper v3 outputs (results.json, figures, manuscript)",compliance,4,No simulated data; no page reproduction; statements as brief v7 H and M,None
+DS-07,"Paper v3 outputs (results.json, figures, manuscript)",confidentiality,4,Event-level aggregates only; privacy scan clean,None
+DS-07,"Paper v3 outputs (results.json, figures, manuscript)",precision,4,Rounding rules fixed in paper_text.py,None
 DS-07,"Paper v3 outputs (results.json, figures, manuscript)",traceability,4,"qa/paper-v3-numbers.json, figures manifest, docs/results-v3.md",None
-DS-08,"Crawl ledger, logs and provenance records",completeness,3,"One ledger row per event and address pattern; per-day logs; snapshot refreshed 18 Dec 17:49 UTC",Refresh after each cloud run
+DS-08,"Crawl ledger, logs and provenance records",completeness,3,One ledger row per event and address pattern; per-day logs; snapshot refreshed 18 Dec 17:49 UTC,Refresh after each cloud run
 DS-08,"Crawl ledger, logs and provenance records",accuracy,3,"Built from cache on disk, no crawl; counts agree across coverage, ledger and logs in the 18 Dec audit",None
 DS-08,"Crawl ledger, logs and provenance records",consistency,3,"Ledger, coverage report and logs agree; conflicts flagged rather than dropped",None
-DS-08,"Crawl ledger, logs and provenance records",currentness,3,"Current to the 17:49 UTC cache snapshot; run 5 in progress",Refresh when run 5 ends
-DS-08,"Crawl ledger, logs and provenance records",traceability,3,"Each ledger row names newest capture and last run; conflict rows name their evidence",None
-DS-08,"Crawl ledger, logs and provenance records",understandability,4,"docs/crawl-ledger.md explains every column and flag",None
+DS-08,"Crawl ledger, logs and provenance records",currentness,3,Current to the 17:49 UTC cache snapshot; run 5 in progress,Refresh when run 5 ends
+DS-08,"Crawl ledger, logs and provenance records",traceability,3,Each ledger row names newest capture and last run; conflict rows name their evidence,None
+DS-08,"Crawl ledger, logs and provenance records",understandability,4,docs/crawl-ledger.md explains every column and flag,None

@@ -79,7 +79,7 @@ the process has not yet run, not a gap in the documentation.
 | Document | What it covers |
 | --- | --- |
 | `ims-manual.md` (QM-03) | Scope, alignment with ISO 9001, ISO/IEC 25012, ISO/IEC 27001:2022 Annex A subset, ISO/IEC 29100, ISO/IEC 20889 and FAIR; never certified |
-| `statement-of-applicability.csv` | All 93 Annex A:2022 controls with status (32 adopted, 35 partly adopted, 26 excluded) and reason |
+| `statement-of-applicability.csv` | All 93 Annex A:2022 controls with status (31 adopted, 36 partly adopted, 26 excluded) and reason |
 | `information-asset-register.csv` | 17 assets with owner, class, retention and backup |
 | `dpia.md` (REG-13) | Data protection impact assessment and open HMAC action |
 | `records-of-processing.md` (REG-14) | Controller, activities P1-P4, lawful basis, recipients |

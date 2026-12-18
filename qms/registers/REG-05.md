@@ -1,7 +1,7 @@
 ---
 id: REG-05
 title: Document register
-version: 1.3
+version: 1.4
 status: approved
 owner: Project owner
 approver: Project owner
@@ -147,6 +147,7 @@ two directions.
 | CAPA-002 | dataset_id chain in the pipeline | `qms/records/ncr/CAPA-002.md` |
 | NCR-003 | 2025 collection blocked by archive throttling | `qms/records/ncr/NCR-003.md` |
 | CAPA-003 | Route collection through approved archive bulk access | `qms/records/ncr/CAPA-003.md` |
+| NCR-004 | DPIA written after the v3 analysis ran | `qms/records/ncr/NCR-004.md` |
 | MR-2026-Q4 | Management review, Q4 2026 | `qms/records/reviews/MR-2026-Q4.md` |
 | REL-2026-12-07 | Release record and gate hashes | `qms/records/releases/REL-2026-12-07.md` |
 | REL-2026-12-08 | Site v1.0 release, market view completed | `qms/records/releases/REL-2026-12-08.md` |
@@ -159,3 +160,4 @@ two directions.
 | 1.1 | 2026-12-11 | Project owner | Added QP-19 to QP-21 for the v3 brief (variable audit; figures and tables; writing and numbers) and the AUD-2026-02 plan |
 | 1.2 | 2026-12-11 | Project owner | Added the AUD-2026-03 design system audit record |
 | 1.3 | 2026-12-18 | Project owner | Added QM-03 (IMS manual) and REG-13 to REG-15 (DPIA, records of processing, data retention schedule) |
+| 1.4 | 2026-12-18 | Project owner | Added NCR-004 (DPIA timing) after the IMS review |

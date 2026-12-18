@@ -45,12 +45,16 @@ Updated: 18 December 2026.
     soup, ERA5 comparison and ERA5 sensitivity models, hourly ERA5 (recorded in
     `results.json["not_estimated"]`). NASA POWER vs Meteostat stations is done.
   - IMS files (v7 Q) built 18 December late evening: `qms/ims-manual.md` (QM-03),
-    `qms/statement-of-applicability.csv` (93 Annex A controls; 32 adopted, 35 partly
+    `qms/statement-of-applicability.csv` (93 Annex A controls; 31 adopted, 36 partly
     adopted, 26 excluded), `qms/information-asset-register.csv` (17 assets),
     `qms/dpia.md` (REG-13), `qms/records-of-processing.md` (REG-14),
     `qms/retention-schedule.md` (REG-15) and `qms/data-quality-scorecard.csv`
     (8 datasets). New check `qms/checks/ims_check.py` passes; `node tools/qa-qms.mjs`
-    passes; REG-05 v1.3 and REG-12 T27-T36 updated. IMS gap audit still open.
+    passes; REG-05 v1.4 and REG-12 T27-T36 updated. Review fixes: AST-04 sweep cache
+    reclassified Internal (page metadata only); A.5.17 partly adopted, so SoA counts are
+    31 adopted, 36 partly adopted, 26 excluded; `.salt` set to mode 600; NCR-004 opened
+    because the DPIA was written after the v3 analysis; no secret scanner yet; F-10
+    custody record unfilled; recent commits not pushed. IMS gap audit still open.
   - Site paper page (`src/paper/PaperV3.tsx`) not touched. Still open: Phase 1a provenance
     backfill; Phase 1b cloud sweep and whole-frame `results_weeks` run.
 - Title, fixed 11 December 2026: "How weather, daylight, terrain and neighbourhood shape
@@ -379,7 +383,7 @@ Updated: 18 December 2026.
 
 - [x] `qms/ims-manual.md`: scope and policy over quality, security and privacy
       (built 18 December, QM-03)
-- [x] `qms/statement-of-applicability.csv` (93 controls: 32 adopted, 35 partly adopted,
+- [x] `qms/statement-of-applicability.csv` (93 controls: 31 adopted, 36 partly adopted,
       26 excluded)
 - [x] `qms/information-asset-register.csv` (17 assets; raw cache Confidential, release
       Public, secrets Restricted)

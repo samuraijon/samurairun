@@ -15,8 +15,9 @@ related: [QM-03, REG-02, REG-14, REG-15, QP-09, QP-18]
 
 Written 18 December 2026 under v7 Q and PRV-13. Positions are recorded, not legal
 advice; where REG-02 marks a legal question as pending, the conservative reading is
-applied. Written after the v3 analysis ran on aggregate event-level rows; this DPIA
-records that position and sets the conditions for any person-level work.
+applied. The DPIA was written after the v3 analysis ran on aggregate event-level
+rows; that timing departure from PRV-13 is recorded as NCR-004, and this DPIA sets
+the conditions for any person-level work.
 
 ## 1. What the processing is
 
@@ -30,7 +31,8 @@ Archive. From these it builds:
    on full-results pages when the sweep release is built): a keyed hash of the
    recorded name, kept locally with event-date and time. The raw name is not
    stored. A cross-event key can link repeat appearances, so it is pseudonymous,
-   not anonymous (ISO/IEC 20889 sense).
+   not anonymous (ISO/IEC 20889 sense). The cloud sweep branch holds page metadata
+   only (no names, keys or rows); parsed rows stay local.
 
 No special-category data is sought. No person is contacted. No attempt is made to
 identify a runner behind a key.
@@ -61,8 +63,8 @@ Likelihood and severity scored 1–5; score = L × S.
 | ID | Risk | L | S | Score | Mitigation | Residual |
 | --- | --- | --- | --- | --- | --- | --- |
 | DP-1 | Re-identification of a repeat winner from cross-event name keys | 2 | 5 | 10 | Keys never released; aggregates only; collision rate stated as an upper bound; k rule history recorded | Low (2) |
-| DP-2 | Small-event aggregate points to one person (for example a unique winning time) | 2 | 4 | 8 | No person rows; winner tables use aggregates and random UUIDs on the site (v7 X); paper quotes distributions not individuals | Low (2) |
-| DP-3 | Clear-text names or keys leak through a log, commit, cache or chat | 2 | 5 | 10 | Names hashed at parse time; caches and `.salt` git-ignored; secret scan before release; token values never printed | Low (2) |
+| DP-2 | Small-event aggregate points to one person (for example a unique winning time) | 2 | 4 | 8 | No person rows; paper reports distributions not individuals; a site winners board with random per-event UUIDs (v7 X) is planned but not yet built, and no hash or key is shown | Low (2) |
+| DP-3 | Clear-text names or keys leak through a log, commit, cache or chat | 2 | 5 | 10 | Names hashed at parse time; caches and `.salt` git-ignored; token values never printed; no automated secret scanner exists yet (open gap SEC-05) | Low–medium (4) |
 | DP-4 | Local cache or salt lost in a breach or copied off the machine | 2 | 4 | 8 | Cache kept local and confidential; no cleartext names; key destruction rule; no removable media | Low (2) |
 | DP-5 | A hashed key is reversed by hashing a name list (plain salted SHA-256) | 3 | 4 | 12 | Salt kept local; keys 16 hex chars; v7 P requires HMAC-SHA-256 with an environment key; migration is an open action (A.8.24) | Medium (6) until migration |
 | DP-6 | Function creep: a later analysis publishes runner-level rows | 2 | 5 | 10 | D-003 forbids it; export allowlist guard tested; release gate QP-13 | Low (2) |

@@ -30,8 +30,8 @@ covers the programme; positions are recorded, not legal advice.
 
 | ID | Purpose | Data subjects | Personal data | Source | Recipients | Retention |
 | --- | --- | --- | --- | --- | --- | --- |
-| P1 | Build event-level history panel and archive caches | Parkrun finishers named as winners on archived event history pages; finishers on full-results pages | Recorded name (replaced at parse time by a 16-char salted hash), finishing time, event, date, run number; no club, age, barcode or contact data | Archived parkrun pages on the Internet Archive | None (local only; cloud sweep holds hashed rows on the protected cache branch) | 12 months after final publication (`qms/retention-schedule.md`) |
-| P2 | Full-results sweep for the Phase 1b panel | Parkrun finishers listed on archived full-results pages | Recorded name (hashed at parse), time, position, event, date, gender category as published | Archived parkrun pages on the Internet Archive | None (local and sweep cache only) | 12 months after final publication |
+| P1 | Build event-level history panel and archive caches | Parkrun finishers named as winners on archived event history pages; finishers on full-results pages | Recorded name (replaced at parse time by a 16-char salted hash), finishing time, event, date, run number; no club, age, barcode or contact data | Archived parkrun pages on the Internet Archive | None (local only; the cloud sweep branch holds page metadata only, no names or keys) | 12 months after final publication (`qms/retention-schedule.md`) |
+| P2 | Full-results sweep for the Phase 1b panel | Parkrun finishers listed on archived full-results pages | Recorded name (hashed at parse), time, position, event, date, gender category as published | Archived parkrun pages on the Internet Archive | None (parsed rows local only; the cloud sweep branch holds page metadata only) | 12 months after final publication |
 | P3 | Analysis and publication (paper, figures, site) | None beyond P1/P2; outputs are event-level aggregates | Aggregates only; no runner-level row, hash or identifier | Derived from P1/P2 | Public (paper, figures, docs, site) | Permanent (aggregates) |
 | P4 | Quality, audit and provenance records | None (operational records) | Capture URLs, timestamps, content hashes, run logs | Derived from archive captures and crawl logs | Public (ledger, logs) | Permanent |
 
@@ -47,7 +47,7 @@ no consent is relied on; no Research Board approval is claimed (D-001).
 
 | Party | Role | Data seen | Location and safeguard |
 | --- | --- | --- | --- |
-| GitHub | Code, workflow and branch hosting | Repository content; sweep cache branch holds hashed rows and page metadata; project secrets held in Actions secrets | GitHub terms; branch access controlled by the owner; no clear-text names |
+| GitHub | Code, workflow and branch hosting | Repository content as pushed by the owner; sweep-cache branch holds page metadata only (no names, keys or rows); project secrets in Actions secrets; recent commits await push | GitHub terms; no clear-text names or personal data in pushed content |
 | Cloud session provider | Ephemeral compute for analysis and cloud runs | Working copies during a session | Session destroyed at end; no secret in files |
 | Internet Archive | Source only (not a processor) | None sent to it | Read-only requests |
 
@@ -58,8 +58,9 @@ terms apply; this transfer position is recorded and legal review is pending.
 ## 5. Security measures
 
 1. Names hashed at ingest; no clear-text names in files, logs or caches.
-2. Local caches and key material git-ignored; secrets in a password manager or
-   project secrets only.
+2. Local caches and key material git-ignored; salt file mode 600 since 18 December
+   2026; secrets in project secrets or environment variables only; key custody
+   template F-10 not yet filled (open gap).
 3. Export allowlist guard blocks runner-level fields; aggregates only in releases.
 4. Access limited to the project owner; audit is read-only.
 5. Deletion and key destruction under `qms/retention-schedule.md` and WI-14.

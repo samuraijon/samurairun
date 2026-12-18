@@ -36,7 +36,7 @@ may be described as certified.
 | --- | --- | --- |
 | ISO 9001:2015 | Quality management: document control, design gates, competency, audit, review, improvement | `qms/QM-01-quality-manual.md`, `qms/policy.md`, REG-05, REG-12 |
 | ISO/IEC 25012 | Data quality characteristics for every dataset | `qms/data-quality-scorecard.csv`, QP-10, QP-19 |
-| ISO/IEC 27001:2022 Annex A | Proportionate subset of 93 information-security controls (32 adopted, 35 partly adopted, 26 excluded) | `qms/statement-of-applicability.csv` |
+| ISO/IEC 27001:2022 Annex A | Proportionate subset of 93 information-security controls (31 adopted, 36 partly adopted, 26 excluded) | `qms/statement-of-applicability.csv` |
 | ISO/IEC 29100 | Privacy framework: consent/legitimate basis, minimisation, purpose limitation, retention | `qms/dpia.md`, `qms/records-of-processing.md`, `qms/retention-schedule.md` |
 | ISO/IEC 20889 | Terms for de-identification and pseudonymisation: hashes are pseudonymous, not anonymous | `docs/person-tracking.md`, `qms/records-of-processing.md` |
 | FAIR | Findable, accessible, interoperable, reusable data and metadata | `docs/data-dictionary.md`, `data/paper/results.json`, `docs/results-v3.md` |
@@ -77,8 +77,8 @@ AST-17). Each has an owner and one class:
 | Class | Meaning | Assets |
 | --- | --- | --- |
 | Public | Safe to publish; aggregates, code, documentation | 6 |
-| Internal | Working data not for release as is (open-source caches, derived course files) | 6 |
-| Confidential | Pseudonymous or raw archive data; local or access-controlled only | 3 |
+| Internal | Working data not for release as is (open-source caches, page metadata, derived course files) | 7 |
+| Confidential | Pseudonymous or raw archive rows; local only | 2 |
 | Restricted | Secrets and key material; never in the repository or chat | 2 |
 
 The raw history cache (AST-01) is **Confidential** and held locally; the derived
@@ -96,13 +96,15 @@ release (`data/paper/results.json`, paper, figures, docs) is **Public** (SEC-03)
 5. No runner-level row, hash or lookup leaves the internal stores; the export
    allowlist guard (`pipeline/src/export_web.py`) enforces this at release.
 6. Cloud jobs (GitHub Actions sweep, cloud VM) run the same rules as local work and
-   keep secrets out of workflow files.
+   keep secrets out of workflow files; the sweep-cache branch holds page metadata
+   only, with no names, keys or rows.
 
 ## 7. Data lifecycle and privacy
 
 1. **Collect**: archived pages only, minimum fields (WI-04, WI-03).
-2. **De-identify**: names replaced at parse time by a keyed hash; key custody in
-   F-10 and `docs/person-tracking.md`.
+2. **De-identify**: names replaced at parse time by a keyed hash; the local salt
+   file is mode 600 since 18 December 2026, custody template F-10 is not yet
+   filled (open gap), and `docs/person-tracking.md` explains the limits.
 3. **Store**: local caches and parquet files under the retention schedule.
 4. **Use**: event-level analysis; aggregates in every output.
 5. **Release**: results, figures and paper after checks pass (QP-13).
@@ -116,9 +118,9 @@ The DPIA is `qms/dpia.md`; the record of processing is
 ## 8. Data quality
 
 `qms/data-quality-scorecard.csv` scores eight datasets (DS-01 to DS-08) against the
-ISO/IEC 25012 characteristics that apply, on a 1–4 scale defined in the scorecard
-header: 4 met with evidence, 3 met with a minor gap, 2 partly met with an open
-action, 1 not met. Ratings are supported by evidence and each gap names an action.
+ISO/IEC 25012 characteristics that apply, on this 1–4 scale: 4 met with evidence,
+3 met with a minor gap, 2 partly met with an open action, 1 not met. Ratings are
+supported by evidence and each gap names an action.
 Known weak spots are stated, not hidden:
 
 - history panel completeness 24.0% of the frame (rating 2) and provenance hash
@@ -130,7 +132,7 @@ Known weak spots are stated, not hidden:
 ## 9. Statement of applicability
 
 `qms/statement-of-applicability.csv` lists all 93 ISO/IEC 27001:2022 Annex A
-controls, each with a status and a one-line reason: **32 adopted, 35 partly
+controls, each with a status and a one-line reason: **31 adopted, 36 partly
 adopted, 26 excluded**. Exclusions cover controls that need staff, premises or
 infrastructure the project does not have (for example A.5.3 segregation of duties,
 A.6.4 disciplinary process, A.7.1 physical security perimeter, A.8.20 network
@@ -143,7 +145,8 @@ of scope, supplier or data source.
 Suppliers are listed in REG-09: Internet Archive (source), NASA POWER and Meteostat
 (weather), Open-Meteo (paused, HTTP 429), GitHub (code and workflow host) and the
 cloud session provider. Terms and licences are in REG-02. Cloud jobs handle archive
-metadata and hashed rows only; secrets come from project or workflow secrets.
+pages and page metadata only (no names or keys); secrets come from project or
+workflow secrets.
 
 ## 11. Incidents, nonconformities and improvement
 
@@ -177,7 +180,12 @@ a change to parkrun terms, or the yearly review date.
 | Gap | Requirement | Action | Owner |
 | --- | --- | --- | --- |
 | Salted SHA-256 name keys in parsers; HMAC-SHA-256 with environment key not yet implemented | PRV-09, SEC-07 | Re-key hashes in one controlled run; add key_id | Project owner |
-| Provenance hash backfill: 29,025 of 94,896 rows carry a hash | PRV-05, v7 5d | Run backfill when archive is idle | Project owner |
+| Provenance hash backfill: 29,025 of 94,896 rows carry a hash | DAT-33, DAT-34 (v7 5d) | Run backfill when archive is idle | Project owner |
+| Local cache and `.salt` permissions were default (644); salt set to mode 600 on 18 Dec 2026, cache directories not yet restricted | SEC-04 | Record modes in F-10 and asset register; restrict cache directory | Project owner |
+| No automated secret scanner in the repository; checks are manual and `.gitignore` based | SEC-05 | Add a secret scan check before release | Project owner |
+| DPIA written 18 Dec 2026 after the v3 analysis ran; PRV-13 asks for a DPIA before analysis | PRV-13 | Recorded as NCR-004; DPIA reviewed before each new data source or phase | Project owner |
+| Key custody record F-10 is an unfilled template; key sits in a local salt file | SEC-07, PRV-15 | Fill F-10 (key id, dates, custody); move key to password manager with HMAC migration | Project owner |
+| Recent git commits are local only and await the owner's push to GitHub | SEC-08 | Push when the owner asks | Project owner |
 | Full-results sweep partial; whole-frame two-parser release not built | DAT-08, DAT-30 | Finish cloud sweep; run results_weeks | Project owner |
 | Row-filter question: 1,114 of 1,240 parsed pages short of markers | DAT-08 | Check one archived page after sweep | Project owner |
 | ERA5 comparison and hourly weather not fetched (Open-Meteo 429) | v7 1d | Run when quota resets; recorded as not estimated | Project owner |
