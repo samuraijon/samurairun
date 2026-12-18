@@ -7,6 +7,12 @@ name: Results sweep (Phase 1b)
 
 on:
   workflow_dispatch:
+  push:
+    # A push that changes this file starts a run.  This keeps the token from
+    # needing the Actions permission.  `sweep-cache` is not listed, so the
+    # cache commit at the end of a run cannot start another run.
+    branches: [main, "freebuff/**"]
+    paths: [".github/workflows/results-sweep.yml"]
   schedule:
     - cron: "17 3 * * *"   # once a day; does nothing when the sweep is complete
 
