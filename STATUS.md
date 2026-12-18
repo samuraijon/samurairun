@@ -54,8 +54,13 @@ Updated: 14 December 2026.
     every run and restored at the start of the next one. One job at a time (`concurrency`),
     350-minute job limit, so a long run pauses and the next run carries on. A step skips
     the sweep when no event is left to walk; `cdx failed` is always walked again.
-    Started by `workflow_dispatch`; the daily schedule starts only once the file is on
-    `main`. Do not run the chat supervisor while a cloud job runs: one crawler at a time.
+    Started by `workflow_dispatch`, or by a push that changes the workflow file. When a
+    run ends with events left, its last step starts the next run by itself
+    (`workflow_dispatch` with the run's own token, `actions: write`), so the chain
+    continues until no event is left. A counter in `data/results/cloud-runs.txt` on
+    `sweep-cache` caps the chain at 24 cloud runs. The daily schedule starts only once
+    the file is on `main`. Do not run the chat supervisor while a cloud job runs: one
+    crawler at a time.
   - State at 09:34 UTC on 15 Dec: event 451 of 2,430 walked, 703 events cached, about 8 s
     per event (roughly 4.4 h left if the chat stays open). The sweep stops when the
     session pauses; start `bash pipeline/keep_crawl.sh` in the shared terminal to resume.
