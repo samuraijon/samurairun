@@ -28,6 +28,10 @@ permissions:
   actions: write    # start the next run when work remains
   issues: write     # post the completion summary
 
+# cancel-in-progress stays false: the end-of-run dispatch queues the next run
+# while the current one finishes.  A one-time true commit was pushed on
+# 19 Dec 2026 to cancel an old single-worker run; do not set true here for a
+# normal run, because it would cancel the running sweep at dispatch time.
 concurrency:
   group: results-sweep
   cancel-in-progress: false

@@ -23,8 +23,10 @@ Updated: 19 December 2026.
   token cannot cancel runs (HTTP 403), so a one-commit `cancel-in-progress: true` push
   stopped old run 6 at 00:36 UTC (its save step kept the cache at 1,612 events) and the
   next commit restored `false`. Run 10 is walking on the six-worker code since 00:36 UTC
-  (`a7d768d`); the restore step now also restores `cloud-runs.txt`, so the 24-run cap
-  counts correctly.
+  (`a7d768d`); it still has the old restore step, so it will save `cloud run 1`. From its
+  successor onward the restore step also restores `cloud-runs.txt`, so the 24-run cap
+  counts those runs (runs before the fix are not counted). Speed gain is not yet measured
+  until run 10 saves or ends.
   ERA5 via Open-Meteo is quota-bound: 7 daily variables over 5,844 days cost about 292
   weighted calls per event, so the free tier (5,000/hour, 10,000/day) allows about 17
   events/hour and 34/day. 24 event files are cached (4 in the validation sample); the
@@ -445,8 +447,8 @@ Phase 1 is still open.
 
 ## Next action
 
-1. Wait for the cloud sweep to finish (run 10 walking with the six-worker code since 00:36
-   UTC), then run the whole-frame `results_weeks` release
+1. Wait for cloud run 10 and its successor chain to finish (run 10 walking with the
+   six-worker code since 00:36 UTC), then run the whole-frame `results_weeks` release
    (`PYTHONPATH=pipeline .venv/bin/python -m src.results_weeks`) once no cloud job is crawling.
    When the cloud cache holds no event left to walk, fetch `sweep-cache` and rerun
    `src.results_coverage --report-only` and `src.crawl_ledger`.

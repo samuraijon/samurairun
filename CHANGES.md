@@ -50,7 +50,9 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
   (`workflow_dispatch`, `a7d768d`) started at 00:36:51 UTC on the six-worker code.
 - Restore step now also restores `data/results/cloud-runs.txt` from `sweep-cache` (or writes
   0). Before, it checked out only the cache directory, so the 24-run chain cap counted from
-  zero in every run. Commit `38ce7a4`.
+  zero in every run. Commit `38ce7a4`; run 10 still carries the old restore step (it will
+  save `cloud run 1`), so the counter applies from its successor onward and excludes
+  earlier runs. A workflow comment now records why `cancel-in-progress` must stay false.
 - No paper or results number changed.
 
 ### Secret scanner and pre-commit hook (SEC-05, PRV-09)
