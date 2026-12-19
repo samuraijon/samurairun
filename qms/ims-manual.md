@@ -1,11 +1,11 @@
 ---
 id: QM-03
 title: Integrated management system manual
-version: 1.0
+version: 1.1
 status: approved
 owner: Project owner
 approver: Project owner
-effective: 2026-12-18
+effective: 2026-12-19
 next_review: 2027-12-18
 clauses: [4.4, 5.2, 7.5, 8.1, 9.1]
 related: [QM-01, QM-02, REG-01, REG-02, REG-05, REG-13, REG-14, REG-15, QP-15, QP-18]
@@ -143,8 +143,8 @@ of scope, supplier or data source.
 ## 10. Suppliers and cloud services
 
 Suppliers are listed in REG-09: Internet Archive (source), NASA POWER and Meteostat
-(weather), Open-Meteo (paused, HTTP 429), GitHub (code and workflow host) and the
-cloud session provider. Terms and licences are in REG-02. Cloud jobs handle archive
+(weather), Open-Meteo (paused: weighted API quota, free tier allows about 34 events
+a day), GitHub (code and workflow host) and the cloud session provider. Terms and licences are in REG-02. Cloud jobs handle archive
 pages and page metadata only (no names or keys); secrets come from project or
 workflow secrets.
 
@@ -170,19 +170,22 @@ owner.
   controls, every asset has an owner and a class, scorecard ratings in range.
 - `qms/checks/privacy_scan.py`, `licence_check.py`, `numbers.py` and
   `traceability.py` guard outputs.
+- `python3 qms/checks/secret_scan.py` (PRV-09, SEC-05) scans tracked files and
+  staged content for secrets; `qms/hooks/pre-commit` runs it on commit when
+  `core.hooksPath` is set. A log of each run is kept in `logs/`.
 - The IMS gap audit is planned; open gaps are listed below and carried in STATUS.md.
 
 Review triggers: a new data source, a new publication route, a security incident,
 a change to parkrun terms, or the yearly review date.
 
-## 14. Open gaps (18 December 2026)
+## 14. Open gaps (19 December 2026)
 
 | Gap | Requirement | Action | Owner |
 | --- | --- | --- | --- |
 | Salted SHA-256 name keys in parsers; HMAC-SHA-256 with environment key not yet implemented | PRV-09, SEC-07 | Re-key hashes in one controlled run; add key_id | Project owner |
 | Provenance hash backfill: 29,025 of 94,896 rows carry a hash | DAT-33, DAT-34 (v7 5d) | Run backfill when archive is idle | Project owner |
 | Local cache and `.salt` permissions were default (644); salt set to mode 600 on 18 Dec 2026, cache directories not yet restricted | SEC-04 | Record modes in F-10 and asset register; restrict cache directory | Project owner |
-| No automated secret scanner in the repository; checks are manual and `.gitignore` based | SEC-05 | Add a secret scan check before release | Project owner |
+| Secret scanner (`qms/checks/secret_scan.py`) and pre-commit hook (`qms/hooks/pre-commit`) added 19 Dec 2026; hook not enabled in the cloud clone (`core.hooksPath` unset), so commits there rely on running the scan by hand. The scan does not cover git history or chat logs | SEC-05 | Enable `git config core.hooksPath qms/hooks` on each clone; run the scan before each commit or release | Project owner |
 | DPIA written 18 Dec 2026 after the v3 analysis ran; PRV-13 asks for a DPIA before analysis | PRV-13 | Recorded as NCR-004; DPIA reviewed before each new data source or phase | Project owner |
 | Key custody record F-10 is an unfilled template; key sits in a local salt file | SEC-07, PRV-15 | Fill F-10 (key id, dates, custody); move key to password manager with HMAC migration | Project owner |
 | Recent git commits are local only and await the owner's push to GitHub | SEC-08 | Push when the owner asks | Project owner |
@@ -206,3 +209,4 @@ a change to parkrun terms, or the yearly review date.
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
 | 1.0 | 2026-12-18 | Project owner | First IMS manual with v7 Q alignment, asset classes, SoA summary, scorecard and open gaps |
+| 1.1 | 2026-12-19 | Project owner | Secret scanner and hook recorded (SEC-05); Open-Meteo quota wording; open gaps dated 19 Dec 2026 |

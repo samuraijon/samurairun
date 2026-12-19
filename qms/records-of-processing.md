@@ -1,11 +1,11 @@
 ---
 id: REG-14
 title: Records of processing activities
-version: 1.0
+version: 1.1
 status: approved
 owner: Project owner
 approver: Project owner
-effective: 2026-12-18
+effective: 2026-12-19
 next_review: 2027-12-18
 clauses: [7.5, 8.5.3]
 related: [QM-03, REG-02, REG-13, REG-15, QP-09, QP-18]
@@ -60,7 +60,10 @@ terms apply; this transfer position is recorded and legal review is pending.
 1. Names hashed at ingest; no clear-text names in files, logs or caches.
 2. Local caches and key material git-ignored; salt file mode 600 since 18 December
    2026; secrets in project secrets or environment variables only; key custody
-   template F-10 not yet filled (open gap).
+   template F-10 not yet filled (open gap). A secret scan
+   (`qms/checks/secret_scan.py`) checks tracked and staged files and fails on
+   key-material file names; the pre-commit hook `qms/hooks/pre-commit` runs it on
+   commit when enabled.
 3. Export allowlist guard blocks runner-level fields; aggregates only in releases.
 4. Access limited to the project owner; audit is read-only.
 5. Deletion and key destruction under `qms/retention-schedule.md` and WI-14.
@@ -80,3 +83,4 @@ logged in the next release note.
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
 | 1.0 | 2026-12-18 | Project owner | First record of processing activities (P1–P4) |
+| 1.1 | 2026-12-19 | Project owner | Security measures note the secret scanner and pre-commit hook |

@@ -1,11 +1,11 @@
 ---
 id: REG-13
 title: Data protection impact assessment
-version: 1.0
+version: 1.1
 status: approved
 owner: Project owner
 approver: Project owner
-effective: 2026-12-18
+effective: 2026-12-19
 next_review: 2027-12-18
 clauses: [6.1, 8.5.3]
 related: [QM-03, REG-02, REG-14, REG-15, QP-09, QP-18]
@@ -64,7 +64,7 @@ Likelihood and severity scored 1–5; score = L × S.
 | --- | --- | --- | --- | --- | --- | --- |
 | DP-1 | Re-identification of a repeat winner from cross-event name keys | 2 | 5 | 10 | Keys never released; aggregates only; collision rate stated as an upper bound; k rule history recorded | Low (2) |
 | DP-2 | Small-event aggregate points to one person (for example a unique winning time) | 2 | 4 | 8 | No person rows; paper reports distributions not individuals; a site winners board with random per-event UUIDs (v7 X) is planned but not yet built, and no hash or key is shown | Low (2) |
-| DP-3 | Clear-text names or keys leak through a log, commit, cache or chat | 2 | 5 | 10 | Names hashed at parse time; caches and `.salt` git-ignored; token values never printed; no automated secret scanner exists yet (open gap SEC-05) | Low–medium (4) |
+| DP-3 | Clear-text names or keys leak through a log, commit, cache or chat | 2 | 5 | 10 | Names hashed at parse time; caches and `.salt` git-ignored; token values never printed; automated secret scan (`qms/checks/secret_scan.py`) checks tracked and staged files and fails on key-material file names; pre-commit hook added 19 Dec 2026 (enable once per clone) | Low–medium (4); history and chat not scanned |
 | DP-4 | Local cache or salt lost in a breach or copied off the machine | 2 | 4 | 8 | Cache kept local and confidential; no cleartext names; key destruction rule; no removable media | Low (2) |
 | DP-5 | A hashed key is reversed by hashing a name list (plain salted SHA-256) | 3 | 4 | 12 | Salt kept local; keys 16 hex chars; v7 P requires HMAC-SHA-256 with an environment key; migration is an open action (A.8.24) | Medium (6) until migration |
 | DP-6 | Function creep: a later analysis publishes runner-level rows | 2 | 5 | 10 | D-003 forbids it; export allowlist guard tested; release gate QP-13 | Low (2) |
@@ -96,3 +96,4 @@ source, a person-level release proposal, or a change to parkrun terms appears.
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
 | 1.0 | 2026-12-18 | Project owner | First v7 DPIA: processing map, 9 risks, outcome and open HMAC action |
+| 1.1 | 2026-12-19 | Project owner | DP-3 mitigation updated: secret scanner and pre-commit hook added; history and chat remain unscanned |

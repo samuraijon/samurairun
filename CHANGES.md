@@ -45,6 +45,31 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
   as not run.
 - No paper or results number changed.
 
+### Secret scanner and pre-commit hook (SEC-05, PRV-09)
+
+- New `qms/checks/secret_scan.py`: scans every tracked file and the staged version of every
+  added or changed file in the git repository; skips binary files; fails on token patterns
+  (GitHub, AWS, Google, Slack, Anthropic, OpenAI-style, private-key blocks), on
+  key-material file names (`.env`, `.salt`, `secrets.*`, `*.pem`, `*.key`) and on the
+  exact value of `github_token`, `GITHUB_TOKEN`, `GH_TOKEN` or `OPEN_METEO_API_KEY` when
+  set in the environment. A matched value is never printed. Run on 19 December: PASS,
+  2,873 text files checked of 3,730 tracked/staged paths (857 binary skipped), 1
+  environment value checked. Test repositories: clean pass; fake token fail without
+  printing the token; tracked `.env` fail; token only in the staged version fail. Log
+  `logs/secret-scan-2026-12-19.md`.
+- New `qms/hooks/pre-commit` runs the scan on commit; enable once per clone with
+  `git config core.hooksPath qms/hooks`. Not enabled in the cloud clone (recorded open
+  gap). The scan covers current tracked and staged content only, not git history or chat
+  logs.
+- `qms/checks/ims_check.py` checks that the scanner and hook exist and that the hook calls
+  the scanner; `qms/checks/README.md` lists the check and the hook; `qms/dpia.md` DP-3 and
+  `qms/records-of-processing.md` update the mitigation; `qms/ims-manual.md` removes the
+  scanner gap, adds the hook-enable gap and updates the Open-Meteo supplier wording;
+  `qms/registers/REG-05.md` v1.5 records QM-03, REG-13 and REG-14 v1.1. Checks pass:
+  `secret_scan.py`, `ims_check.py`, `qa-qms.mjs`, `privacy_scan.py`. HMAC migration,
+  F-10 key custody, ERA5 quota and the IMS gap audit remain open. No paper or results
+  number changed.
+
 ## 18 December 2026
 
 ### IMS files built (v7 Q, late evening)

@@ -1,0 +1,6 @@
+#!/bin/sh
+# PRV-09, SEC-05: run the secret scan on every commit.
+# Enable once per clone from the repository root:
+#   git config core.hooksPath qms/hooks
+# The scan reads tracked files and the staged version of changed files.
+exec python3 qms/checks/secret_scan.py

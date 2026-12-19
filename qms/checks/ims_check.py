@@ -134,6 +134,15 @@ ret = (QMS / "retention-schedule.md").read_text(encoding="utf-8")
 check("final publication" in ret and "No destruction has taken place" in ret, "retention schedule states the trigger and current status")
 check((QMS / "records/ncr/NCR-004.md").exists(), "NCR-004 for the late DPIA is recorded")
 
+# 8. secret scanner (SEC-05, PRV-09) present and wired to a pre-commit hook
+scanner = QMS / "checks" / "secret_scan.py"
+hook = QMS / "hooks" / "pre-commit"
+check(scanner.exists(), "secret scanner qms/checks/secret_scan.py exists")
+check(
+    hook.exists() and "secret_scan.py" in hook.read_text(encoding="utf-8"),
+    "pre-commit hook qms/hooks/pre-commit runs the secret scanner",
+)
+
 print()
 if failures:
     print(f"{len(failures)} IMS CHECK(S) FAILED")

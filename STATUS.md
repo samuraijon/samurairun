@@ -28,6 +28,16 @@ Updated: 19 December 2026.
   full 583-event panel (about 170,000 calls) is not feasible on the free tier. The fetcher
   now paces requests to 4,500 weighted calls an hour by default and stops cleanly on a long
   429. No paper or results number changed.
+- Secret scanner added 19 December: `qms/checks/secret_scan.py` (PRV-09, SEC-05) scans
+  tracked files and staged content for token patterns, key-material file names and the
+  value of token environment variables (never printed). Run: PASS, 2,873 text files
+  checked of 3,730 tracked/staged paths, 857 binary skipped, 1 environment value
+  checked; test repositories caught a fake token (value not printed), a tracked `.env`
+  and a staged-only token. Pre-commit hook `qms/hooks/pre-commit` calls it; enable once
+  per clone with `git config core.hooksPath qms/hooks` (not enabled in the cloud clone;
+  recorded gap). Log `logs/secret-scan-2026-12-19.md`. DPIA DP-3, records of
+  processing, IMS manual, REG-05 v1.5 and `ims_check.py` updated. HMAC migration, F-10
+  custody and the IMS gap audit remain open.
 
 - Phase 6 / paper v3 (18 December 2026): **manuscript, figures and results written**.
   `paper/paper-v3.md` (plus `.pdf` and `.template.md`) built by `pipeline/src/paper_text.py`
@@ -73,7 +83,8 @@ Updated: 19 December 2026.
     passes; REG-05 v1.4 and REG-12 T27-T36 updated. Review fixes: AST-04 sweep cache
     reclassified Internal (page metadata only); A.5.17 partly adopted, so SoA counts are
     31 adopted, 36 partly adopted, 26 excluded; `.salt` set to mode 600; NCR-004 opened
-    because the DPIA was written after the v3 analysis; no secret scanner yet; F-10
+    because the DPIA was written after the v3 analysis; no secret scanner yet (added
+    19 December, see above); F-10
     custody record unfilled; recent commits not pushed. IMS gap audit still open.
   - Site paper page (`src/paper/PaperV3.tsx`) not touched. Still open: Phase 1a provenance
     backfill; Phase 1b cloud sweep and whole-frame `results_weeks` run.
@@ -413,6 +424,8 @@ Updated: 19 December 2026.
       publication)
 - [x] `qms/data-quality-scorecard.csv` (8 datasets, ISO/IEC 25012, ratings 1-4)
       All six built 18 December; `qms/checks/ims_check.py` passes and `qa-qms.mjs` passes.
+- [x] Secret scanner `qms/checks/secret_scan.py` and pre-commit hook `qms/hooks/pre-commit`
+      (19 December; passes; hook needs `git config core.hooksPath qms/hooks` per clone)
 - [ ] IMS gap audit, CAPA, re-audit to no open majors
 - [ ] "Quality and validation" page text brought up to date
 
