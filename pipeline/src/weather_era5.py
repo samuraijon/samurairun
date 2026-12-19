@@ -15,7 +15,10 @@ temperature, mean relative humidity, precipitation sum, maximum 10 m wind
 speed, and shortwave radiation sum.
 
 The cache is `data/history/weather_era5/<slug>.json`; a complete file is
-reused.  One request a second, three workers.
+reused.  The shared start rate is set by `ERA5_GAP` seconds between request
+starts (default 0.35 s); `ERA5_WORKERS` sets how many replies may be in flight
+(default 3).  Sixteen years of daily values take tens of seconds per reply,
+so more workers overlap that wait.
 
 Usage:
     PYTHONPATH=pipeline python3 -m src.weather_era5             # fetch what is missing
@@ -55,8 +58,10 @@ VARS = (
     "wind_speed_10m_max",
     "shortwave_radiation_sum",
 )
-WORKERS = 3
-GAP = 0.35
+import os
+
+WORKERS = int(os.environ.get("ERA5_WORKERS", "3"))
+GAP = float(os.environ.get("ERA5_GAP", "0.35"))
 TIMEOUT = 120
 EXPECTED_DAYS = 5844  # 2004-01-01 to 2019-12-31 inclusive
 UA = "samurai-run-paper/1.0 (research; weather validation)"
