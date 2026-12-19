@@ -30,7 +30,7 @@ permissions:
 
 concurrency:
   group: results-sweep
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   sweep:
