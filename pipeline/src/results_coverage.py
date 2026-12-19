@@ -123,6 +123,7 @@ def kind_of(url: str) -> str:
 
 REUSE = ("done", "no capture", "found, none parsed")
 RETRYABLE_HTTP = (0, 429, 500, 502, 503, 504)
+MAX_ATTEMPTS = 3  # walks of one event before a transient failure is final
 
 
 def retryable_page(page: dict[str, Any]) -> bool:
@@ -135,26 +136,41 @@ def retryable_page(page: dict[str, Any]) -> bool:
         return False
 
 
+def _attempts(record: dict[str, Any]) -> int:
+    try:
+        return max(1, int(record.get("attempts") or 1))
+    except (TypeError, ValueError):
+        return 1
+
+
 def is_walked(record: dict[str, Any], resume: bool = True) -> bool:
     """True when a cached record needs no more requests in this frame.
 
-    `done` and `no capture` are final.  `found, none parsed` is final only
-    when no page failed for a transient reason; otherwise the next run tries
-    the event again.  `cdx failed` and `replay failed` are never final.
+    `done` and `no capture` are final.  `found, none parsed` is final when no
+    page failed for a transient reason.  `found, none parsed` with such a page,
+    `replay failed` and `cdx failed` are tried again on the next run, up to
+    MAX_ATTEMPTS walks; after that the last status stands so the sweep can end.
+    Records written before attempts were counted count as one walk.
     """
     if record.get("from") != FROM:
         return False
     status = record.get("status")
     if status in ("done", "no capture"):
         return True
-    if not resume or status not in REUSE:
+    if not resume:
         return False
-    return not any(retryable_page(page) for page in record.get("pages") or [])
+    if status in ("cdx failed", "replay failed"):
+        return _attempts(record) >= MAX_ATTEMPTS
+    if status not in REUSE:
+        return False
+    if any(retryable_page(page) for page in record.get("pages") or []):
+        return _attempts(record) >= MAX_ATTEMPTS
+    return True
 
 
 def _write(path: Path, record: dict[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
+    tmp = path.with_name(path.name + ".tmp")
     tmp.write_text(json.dumps(record, separators=(",", ":")))
     tmp.replace(path)
 
@@ -171,6 +187,7 @@ def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: i
         "found": [],
         "pages": [],
         "status": "no capture",
+        "attempts": 1,
         "updated": None,
     }
     if path.exists():
@@ -180,44 +197,49 @@ def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: i
                 return prior
             record = prior
             record["pages"] = []
-            record["found"] = []
+            record["found"] = list(prior.get("found") or [])
+            record["attempts"] = _attempts(prior) + 1
         except Exception:
             pass
 
-    target = f"https://{domain}/{slug}/results/*"
-    query = urllib.parse.urlencode(
-        [
-            ("url", target),
-            ("output", "json"),
-            ("from", FROM),
-            ("filter", "statuscode:200"),
-            ("collapse", "urlkey"),
-            ("fl", "timestamp,original"),
-            ("limit", "500"),
-        ]
-    )
-    status, body = get(f"{CDX}?{query}")
-    if status != 200:
-        record["status"] = "cdx failed"
-        record["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        _write(path, record)
-        return record
-    table: list[list[str]] = []
-    if body.strip():
-        try:
-            table = json.loads(body)[1:]
-        except json.JSONDecodeError:
-            table = []
-    found = [
-        {"capture": str(row[0]), "url": str(row[1]), "kind": kind_of(str(row[1]))}
-        for row in table
-    ]
-    record["found"] = found
+    # A re-walk of an event with a known address list reuses it, so a failed or
+    # empty index query cannot erase addresses found on an earlier walk.
+    found: list[dict[str, str]] = list(record.get("found") or [])
     if not found:
-        record["status"] = "no capture"
-        record["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        _write(path, record)
-        return record
+        target = f"https://{domain}/{slug}/results/*"
+        query = urllib.parse.urlencode(
+            [
+                ("url", target),
+                ("output", "json"),
+                ("from", FROM),
+                ("filter", "statuscode:200"),
+                ("collapse", "urlkey"),
+                ("fl", "timestamp,original"),
+                ("limit", "500"),
+            ]
+        )
+        status, body = get(f"{CDX}?{query}")
+        if status != 200:
+            record["status"] = "cdx failed"
+            record["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            _write(path, record)
+            return record
+        table: list[list[str]] = []
+        if body.strip():
+            try:
+                table = json.loads(body)[1:]
+            except json.JSONDecodeError:
+                table = []
+        found = [
+            {"capture": str(row[0]), "url": str(row[1]), "kind": kind_of(str(row[1]))}
+            for row in table
+        ]
+        record["found"] = found
+        if not found:
+            record["status"] = "no capture"
+            record["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            _write(path, record)
+            return record
 
     # Newest capture per address, newest addresses first, capped per event.
     newest: dict[str, dict[str, str]] = {}
@@ -259,7 +281,7 @@ def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: i
 
     if any(p.get("verdict") == "parsed" for p in record["pages"]):
         record["status"] = "done"
-    elif any(retryable_page(p) for p in record["pages"]):
+    elif any(retryable_page(p) for p in record["pages"]) and _attempts(record) < MAX_ATTEMPTS:
         record["status"] = "replay failed"
     else:
         record["status"] = "found, none parsed"
@@ -274,6 +296,21 @@ def frame() -> list[dict[str, Any]]:
     out = sites()
     for site in out:
         site["country"] = name.get(site["slug"]) or site.get("country") or "unknown"
+    return out
+
+
+def missing_slugs() -> list[str]:
+    """Frame slugs whose cache record still needs a walk under the resume rules."""
+    out: list[str] = []
+    for site in frame():
+        path = CACHE / f"{site['slug']}.json"
+        try:
+            record = json.loads(path.read_text())
+        except Exception:  # noqa: BLE001
+            out.append(site["slug"])
+            continue
+        if not is_walked(record, resume=True):
+            out.append(site["slug"])
     return out
 
 
@@ -479,19 +516,13 @@ def main(argv: list[str] | None = None) -> int:
             return record
 
         total = len(rows)
-        if args.workers <= 1:
-            for i, site in enumerate(rows, 1):
-                run_one(site)
-                if i % 25 == 0 or i == total:
-                    print(f"{i}/{total} events done", flush=True)
-        else:
-            done_count = 0
-            with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
-                futures = [pool.submit(run_one, site) for site in rows]
-                for _ in as_completed(futures):
-                    done_count += 1
-                    if done_count % 25 == 0 or done_count == total:
-                        print(f"{done_count}/{total} events done", flush=True)
+        done_count = 0
+        with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+            futures = [pool.submit(run_one, site) for site in rows]
+            for _ in as_completed(futures):
+                done_count += 1
+                if done_count % 25 == 0 or done_count == total:
+                    print(f"{done_count}/{total} events done", flush=True)
     return report()
 
 

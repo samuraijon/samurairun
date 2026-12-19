@@ -49,7 +49,7 @@ jobs:
         run: |
           if git fetch origin sweep-cache 2>/dev/null; then
             git checkout FETCH_HEAD -- data/results/cache || echo "no cache path on the branch yet"
-            echo "restored $(ls data/results/cache 2>/dev/null | wc -l) cached events"
+            echo "restored $(ls data/results/cache/*.json 2>/dev/null | wc -l) cached events"
           else
             echo "no sweep-cache branch yet; starting from an empty cache"
           fi
@@ -58,29 +58,18 @@ jobs:
         id: left
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, sys
+          import sys
           sys.path.insert(0, "pipeline")
           from src import results_coverage as rc
-          missing = []
-          for site in rc.frame():
-              path = rc.CACHE / f"{site['slug']}.json"
-              if not path.exists():
-                  missing.append(site["slug"])
-                  continue
-              try:
-                  rec = json.loads(path.read_text())
-              except Exception:
-                  missing.append(site["slug"])
-                  continue
-              if not rc.is_walked(rec, resume=True):
-                  missing.append(site["slug"])
+          missing = rc.missing_slugs()
           print(f"missing={len(missing)}")
           print("done=" + ("yes" if not missing else "no"))
           PY
-        # rc.is_walked reuses `done`, `no capture` and `found, none parsed`
-        # with --resume (the sweep below runs with --resume).  `cdx failed`,
+        # rc.missing_slugs uses rc.is_walked with --resume (the sweep below
+        # runs with --resume): `done` and `no capture` are final; `cdx failed`,
         # `replay failed` and `found, none parsed` records with a timed-out or
-        # 429/5xx page stay in the missing list, so failures are tried again.
+        # 429/5xx page stay in the list until MAX_ATTEMPTS (3) walks, so the
+        # chain can still end when a capture stays dead.
 
       - name: Sweep (resumable, workers overlap slow replies, one request start a second)
         if: steps.left.outputs.done != 'yes'
@@ -109,7 +98,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "nothing new to save"
           else
-            git commit -m "Save results sweep cache ($(ls data/results/cache | wc -l) events, cloud run $n)"
+            git commit -m "Save results sweep cache ($(ls data/results/cache/*.json 2>/dev/null | wc -l) events, cloud run $n)"
             git push origin sweep-cache --force
           fi
           echo "runs=$n" >> "$GITHUB_OUTPUT"
@@ -119,7 +108,7 @@ jobs:
             echo "| Item | Value |"
             echo "|---|---|"
             echo "| Cloud run | $n |"
-            echo "| Events cached | $(ls data/results/cache 2>/dev/null | wc -l) |"
+            echo "| Events cached | $(ls data/results/cache/*.json 2>/dev/null | wc -l) |"
             echo "| Events left to walk | ${MISSING:-?} |"
             echo "| Sweep complete | ${DONE:-?} |"
           } >> "$GITHUB_STEP_SUMMARY"

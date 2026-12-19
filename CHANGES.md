@@ -7,33 +7,42 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 ### Results sweep speedup; ERA5 quota measured (early morning)
 
 - Cloud run 5 ended at 23:40 UTC on 18 December (350-minute limit) and saved the cache to
-  `sweep-cache`: **1,612 of 2,430 events** walked (1,328 before), 1,240 parsed pages. Run 6
-  started at 23:40 UTC. Cache mix: 909 done, 472 no capture, 189 `found, none parsed`, 42
-  `cdx failed`. Of the 3,593 cached pages, 224 had timed out (`http 0`), 576 had no date.
+  `sweep-cache`: **1,612 of 2,430 events** walked (1,328 before), 2,299 pages replayed of
+  which 1,472 parsed. Run 6 started at 23:40 UTC. Cache mix: 909 done, 472 no capture, 189
+  `found, none parsed`, 42 `cdx failed`. Of the 2,299 pages, 576 had no date, 224 had timed
+  out (`http 0`), and 27 answered 404/403/503/202 or were unusable.
 - Cause of the slow runs: a single worker waited three 30 s tries on each dead replay (the 224
   timeouts alone are about 5.6 hours), and 61 `found, none parsed` records with a timed-out,
   429 or 5xx page plus 42 `cdx failed` records were reused as finished by `--resume`, so a
   transient failure was frozen instead of retried.
 - `pipeline/src/results_coverage.py`: new `--workers` option with a lock-protected shared
-  start limiter (still one request start a second); atomic cache writes; new status
-  `replay failed` when no page parsed and at least one page failed for a transient reason; new
-  `is_walked()` keeps `replay failed`, `cdx failed` and `found, none parsed` records with a
-  transient page out of the reuse set. Checked with stubbed requests: parallel main path, a
-  `replay failed` event is retried, a `done` event is reused. On the 1,612-event cache the
-  workflow guard now reports 921 missing (818 not yet walked, 61 transient, 42 cdx failed)
-  where it reported 818 before.
+  start limiter (still one request start a second) and one executor path; atomic cache
+  writes; new status `replay failed` when no page parsed and at least one page failed for a
+  transient reason; new `is_walked()` retries `replay failed`, `cdx failed` and
+  `found, none parsed` records with a transient page, capped at 3 walks so the chain can
+  end; new `missing_slugs()` used by the workflow guard. A re-walk reuses the known address
+  list, so a failed or empty index query cannot erase it. Checked with stubbed requests:
+  retry cap, preserved address list on an empty CDX answer, parallel main path, a `replay
+  failed` event retried, a `done` event reused. On the 1,612-event cache the guard reports
+  921 missing (818 not yet walked, 61 transient, 42 cdx failed); the old guard reported 860
+  (818 + 42 cdx failed).
 - Workflow `.github/workflows/results-sweep.yml`: sweep passes `--workers 6` (six replies in
-  flight under the one-a-second limiter), guard calls `rc.is_walked`; timeout and 350-minute
-  limit unchanged. Branch pushed (`d905f4f..5f32f45`), so cloud run 7 is pending on the new
-  code; run 6 finishes first and its saved cache is what run 7 restores.
+  flight under the one-a-second limiter), guard calls `rc.missing_slugs()`, cached-event
+  counts list `*.json` only; timeout and 350-minute limit unchanged. Branch pushed
+  (`d905f4f..5f32f45`), so a queued run is on the new code (run 7 pending at 00:11 UTC; run
+  6's end-of-run dispatch may replace that pending run with a later run on the same code,
+  which restores run 6's saved cache).
 - ERA5 fetch (Open-Meteo): Open-Meteo counts weighted API calls. One event (7 daily variables
   x 5,844 days) costs max(1, (7/10) x (5844/14)) = 292.2 calls; free tier 5,000/hour and
   10,000/day allows about 17 events/hour and 34/day. A 12-worker burst hit HTTP 429 on the
   hourly window (`X-RateLimit-Limit: 5000`, `Remaining: 0`, Retry-After 2,786 s) after 24
   files were cached, 4 of them in the 50-event validation sample. The fetcher was stopped;
-  the full history panel (583 events, about 170,000 calls) would take weeks on the free tier.
-  `ERA5_WORKERS`/`ERA5_GAP` added to `pipeline/src/weather_era5.py`; no paper or `results.json`
-  change, and the ERA5 comparison stays recorded as not run.
+  the full history panel (583 events, about 170,000 calls) needs about 17 days at the daily
+  cap and is not feasible on the free tier. `pipeline/src/weather_era5.py` now paces requests
+  to `ERA5_HOURLY_BUDGET` weighted calls an hour (default 4,500), stops cleanly when a 429
+  asks for a wait over 5 minutes, and records the quota fields in its metadata; no API key
+  support is built in. No paper or `results.json` change; the ERA5 comparison stays recorded
+  as not run.
 - No paper or results number changed.
 
 ## 18 December 2026

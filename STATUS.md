@@ -11,19 +11,23 @@ Updated: 19 December 2026.
 
 - 19 December early morning: results sweep speeded up and ERA5 quota measured.
   Cloud run 5 saved the cache at 23:40 UTC on 18 December: **1,612 of 2,430 events** walked
-  (909 done, 472 no capture, 189 found none parsed, 42 cdx failed), 1,240 parsed pages;
-  run 6 started at 23:40 UTC. `results_coverage.py` and the workflow now use six workers
-  under one shared start-a-second limiter (slow and dead replays overlap instead of
-  blocking the run), write cache files atomically, mark an event whose pages all timed
-  out or answered 429/5xx as `replay failed`, and retry `replay failed`, `cdx failed` and
-  `found, none parsed` records with such a page (61 + 42 in the saved cache) instead of
-  reusing them. On the saved cache the guard reports 921 missing (818 unwalked, 61
-  transient, 42 cdx failed). Branch pushed; cloud run 7 is pending on the new code.
+  (909 done, 472 no capture, 189 found none parsed, 42 cdx failed), 2,299 pages replayed
+  of which 1,472 parsed (576 no date, 224 timed out, 27 other); run 6 started at 23:40 UTC.
+  `results_coverage.py` and the workflow now use six workers under one shared
+  start-a-second limiter (slow and dead replays overlap instead of blocking the run), write
+  cache files atomically, mark an event whose pages all timed out or answered 429/5xx as
+  `replay failed`, keep the known address list on a re-walk, and retry `replay failed`,
+  `cdx failed` and `found, none parsed` records with such a page (61 + 42 in the saved
+  cache) up to 3 walks instead of reusing them. On the saved cache the guard reports 921
+  missing (818 unwalked, 61 transient, 42 cdx failed; the old guard reported 860). Branch
+  pushed; a successor run is queued on the new code (run 7 pending at 00:11 UTC; run 6's
+  end dispatch may replace it with a later run on the same code).
   ERA5 via Open-Meteo is quota-bound: 7 daily variables over 5,844 days cost about 292
   weighted calls per event, so the free tier (5,000/hour, 10,000/day) allows about 17
-  events/hour and 34/day.   24 event files are cached (4 in the validation sample); the
-  full 583-event panel (about 170,000 calls) is not feasible on the free tier. No paper
-  or results number changed.
+  events/hour and 34/day. 24 event files are cached (4 in the validation sample); the
+  full 583-event panel (about 170,000 calls) is not feasible on the free tier. The fetcher
+  now paces requests to 4,500 weighted calls an hour by default and stops cleanly on a long
+  429. No paper or results number changed.
 
 - Phase 6 / paper v3 (18 December 2026): **manuscript, figures and results written**.
   `paper/paper-v3.md` (plus `.pdf` and `.template.md`) built by `pipeline/src/paper_text.py`
@@ -95,9 +99,9 @@ Updated: 19 December 2026.
     distinct full-results addresses found, 304 pages parsed across 178 events. By country
     and year: `docs/results-coverage.md`, from `pipeline/src/results_coverage.py`.
   - 18 December evening to 19 December: cloud run 5 started at 17:49 UTC and ended at the
-    350-minute limit at 23:40 UTC, saving **1,612 of 2,430 events** walked and **1,240 parsed
-    pages** to `sweep-cache`; run 6 started at 23:40 UTC, and run 7 is queued on the worker
-    code pushed at 00:11 UTC. The
+    350-minute limit at 23:40 UTC, saving **1,612 of 2,430 events** walked and **2,299 pages
+    replayed (1,472 parsed)** to `sweep-cache`; run 6 started at 23:40 UTC, and a successor
+    run is queued on the worker code pushed at 00:11 UTC. The
     local results cache was lost when the chat paused and was restored from that branch (a
     git fetch, no archive request); `crawl_ledger` and `results_coverage --report-only` were
     run on the restored cache, refreshing `data/crawl_ledger/`, `logs/crawl_2026-12-14/15/18.md`,
@@ -422,8 +426,8 @@ Phase 1 is still open.
 
 ## Next action
 
-1. Wait for the cloud sweep to finish (run 6 walking the 18 December code; run 7 queued on
-   the six-worker code with retry of failed replays), then run the whole-frame `results_weeks` release
+1. Wait for the cloud sweep to finish (run 6 walking the 18 December code; a successor run
+   queued on the six-worker code with retry of failed replays), then run the whole-frame `results_weeks` release
    (`PYTHONPATH=pipeline .venv/bin/python -m src.results_weeks`) once no cloud job is crawling.
    When the cloud cache holds no event left to walk, fetch `sweep-cache` and rerun
    `src.results_coverage --report-only` and `src.crawl_ledger`.

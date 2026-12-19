@@ -15,18 +15,19 @@ temperature, mean relative humidity, precipitation sum, maximum 10 m wind
 speed, and shortwave radiation sum.
 
 The cache is `data/history/weather_era5/<slug>.json`; a complete file is
-reused.  The shared start rate is set by `ERA5_GAP` seconds between request
-starts (default 0.35 s); `ERA5_WORKERS` sets how many replies may be in flight
-(default 3).  Sixteen years of daily values take tens of seconds per reply,
-so more workers overlap that wait.
+reused.  `ERA5_WORKERS` sets how many replies may be in flight (default 3);
+`ERA5_GAP` is the minimum seconds between request starts (default 0.35 s).
 
 Open-Meteo counts weighted API calls, not HTTP requests: one event (7 daily
 variables x 5,844 days) costs max(1, (7/10) * (5844/14)) = 292.2 calls.  The free
 tier allows 5,000 calls an hour and 10,000 a day, so about 17 events an hour and
-34 a day; a full history panel (583 events, about 170,000 calls) needs weeks on
-the free tier.  On 19 December 2026 a 12-worker burst hit the hourly limit after
-24 files were cached; the fetcher was stopped.  Use it for a small sample, or
-with an API key, and pace requests within the 5,000/hour budget.
+34 a day; a full history panel (583 events, about 170,000 calls) cannot be
+fetched on the free tier.  Requests are spaced to `ERA5_HOURLY_BUDGET` weighted
+calls an hour (default 4,500, leaving headroom; 0 turns pacing off), and a run
+stops cleanly when Open-Meteo asks for a wait longer than 5 minutes, keeping
+the files already cached.  On 19 December 2026 a 12-worker burst hit the hourly
+limit after 24 files were cached; the fetcher was stopped.  Use it for a small
+sample only; no API key support is built in.
 
 Usage:
     PYTHONPATH=pipeline python3 -m src.weather_era5             # fetch what is missing
@@ -68,13 +69,18 @@ VARS = (
     "shortwave_radiation_sum",
 )
 
-WORKERS = int(os.environ.get("ERA5_WORKERS", "3"))
-GAP = float(os.environ.get("ERA5_GAP", "0.35"))
 TIMEOUT = 120
 EXPECTED_DAYS = 5844  # 2004-01-01 to 2019-12-31 inclusive
+# Open-Meteo weights API calls: max(1, (V/10) * max(1, D/14)) per location.
+CALLS_PER_EVENT = max(1.0, (len(VARS) / 10.0) * max(1.0, EXPECTED_DAYS / 14.0))  # 292.2
+WORKERS = int(os.environ.get("ERA5_WORKERS", "3"))
+HOURLY_BUDGET = float(os.environ.get("ERA5_HOURLY_BUDGET", "4500"))  # weighted calls/hour; 0 = no pacing
+PACING_GAP = 3600.0 * CALLS_PER_EVENT / HOURLY_BUDGET if HOURLY_BUDGET > 0 else 0.0
+GAP = max(float(os.environ.get("ERA5_GAP", "0.35")), PACING_GAP)
 UA = "samurai-run-paper/1.0 (research; weather validation)"
 _lock = threading.Lock()
 _next = [0.0]
+_stop = threading.Event()
 
 
 def wait_slot() -> None:
@@ -82,9 +88,11 @@ def wait_slot() -> None:
         now = time.monotonic()
         slot = max(now, _next[0])
         _next[0] = slot + GAP
-    pause = slot - time.monotonic()
-    if pause > 0:
-        time.sleep(pause)
+    while not _stop.is_set():
+        pause = slot - time.monotonic()
+        if pause <= 0:
+            return
+        time.sleep(min(pause, 1.0))
 
 
 def load_events() -> dict[str, dict]:
@@ -127,7 +135,11 @@ def fetch(slug: str, ev: dict) -> tuple[str, str]:
         return slug, "cached"
     last = ""
     for attempt in range(4):
+        if _stop.is_set():
+            return slug, "skipped (quota stop)"
         wait_slot()
+        if _stop.is_set():
+            return slug, "skipped (quota stop)"
         try:
             req = urllib.request.Request(url_for(ev), headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
@@ -146,15 +158,19 @@ def fetch(slug: str, ev: dict) -> tuple[str, str]:
                 "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "request_url": url_for(ev),
             }
-            tmp = path.with_suffix(".tmp")
+            tmp = path.with_name(path.name + ".tmp")
             tmp.write_text(json.dumps(rec, separators=(",", ":")))
             tmp.replace(path)
             return slug, "fetched"
         except urllib.error.HTTPError as exc:
             last = f"http {exc.code}"
             if exc.code == 429:
-                wait = int(exc.headers.get("Retry-After") or 30)
-                time.sleep(min(wait, 90))
+                raw = exc.headers.get("Retry-After") if exc.headers else None
+                wait = int(raw) if raw and str(raw).strip().isdigit() else 30
+                if wait > 300:
+                    _stop.set()
+                    return slug, f"failed (http 429, retry after {wait}s)"
+                time.sleep(wait)
             else:
                 time.sleep(2 * (attempt + 1))
         except Exception as exc:  # noqa: BLE001
@@ -195,6 +211,8 @@ def main() -> int:
                 cached += 1
             elif status == "fetched":
                 done += 1
+            elif status.startswith("skipped"):
+                pass
             else:
                 failed += 1
                 print(f"FAILED {slug}: {status}", flush=True)
@@ -204,6 +222,20 @@ def main() -> int:
                     f"elapsed={time.time()-started:.0f}s",
                     flush=True,
                 )
+            if _stop.is_set():
+                print(
+                    f"stopped on Open-Meteo rate limit after {i}/{len(todo)}; "
+                    f"cached={cached} fetched={done} failed={failed}",
+                    flush=True,
+                )
+                pool.shutdown(wait=False, cancel_futures=True)
+                break
+    note = "fetched for the weather validation; the paper models use NASA POWER MERRA-2 daily values"
+    if _stop.is_set():
+        note += (
+            f"; stopped on Open-Meteo rate limit (weighted {CALLS_PER_EVENT:.1f} calls per event, "
+            f"hourly budget {HOURLY_BUDGET:g}; free tier 5,000/hour and 10,000/day)"
+        )
     meta = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "Open-Meteo archive API, ERA5 reanalysis, daily aggregates",
@@ -212,8 +244,11 @@ def main() -> int:
         "parameters": list(VARS),
         "events_cached": sum(1 for s in todo if valid(CACHE / f"{s}.json")),
         "events_requested": len(todo),
+        "calls_per_event": round(CALLS_PER_EVENT, 1),
+        "hourly_budget_calls": HOURLY_BUDGET,
+        "stopped_on_rate_limit": _stop.is_set(),
         "failed": {s: st for s, st in results.items() if st.startswith("failed")},
-        "note": "fetched for the weather validation; the paper models use NASA POWER MERRA-2 daily values",
+        "note": note,
     }
     META.write_text(json.dumps(meta, indent=1))
     print(f"done: {meta['events_cached']} of {len(todo)} events cached; failed {len(meta['failed'])}", flush=True)

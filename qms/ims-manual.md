@@ -188,7 +188,7 @@ a change to parkrun terms, or the yearly review date.
 | Recent git commits are local only and await the owner's push to GitHub | SEC-08 | Push when the owner asks | Project owner |
 | Full-results sweep partial; whole-frame two-parser release not built | DAT-08, DAT-30 | Finish cloud sweep; run results_weeks | Project owner |
 | Row-filter question: 1,114 of 1,240 parsed pages short of markers | DAT-08 | Check one archived page after sweep | Project owner |
-| ERA5 comparison and hourly weather not fetched (Open-Meteo 429) | v7 1d | Run when quota resets; recorded as not estimated | Project owner |
+| ERA5 comparison and hourly weather not fetched: Open-Meteo weighted quota (about 292 calls per event; free tier allows about 34 events/day), so a full-panel ERA5 check is not feasible there | v7 1d | Keep recorded as not estimated; small sample only if needed | Project owner |
 | Start time assumed 09:00, not parsed | v7 N, S41 | Parse start time per event and date | Project owner |
 | Retention end dates wait on final publication date | SEC-06, PRV-15 | Set dates at publication; log destruction | Project owner |
 | IMS gap audit, CAPA and re-audit | v7 Q | Independent audit pass, then close majors | Project owner |

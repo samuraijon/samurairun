@@ -12,7 +12,7 @@ DS-01,History panel (event-date rows; 2004-2019 scope),traceability,2,"29,025 of
 DS-01,History panel (event-date rows; 2004-2019 scope),understandability,4,"docs/data-dictionary.md, docs/history-coverage.md, phase1_report.md",None
 DS-01,History panel (event-date rows; 2004-2019 scope),portability,4,Parquet and CSV,None
 DS-01,History panel (event-date rows; 2004-2019 scope),recoverability,3,"Raw caches are local only; rebuilt from the Internet Archive if lost, at archive rate",Accept rebuild risk or add a backup copy
-DS-02,"Full-results sweep (Phase 1b, partial)",completeness,1,"1,328 of 2,430 events walked and 1,240 parsed pages at 17:49 UTC on 18 Dec; cloud run 5 in progress","Finish sweep, then build results_weeks.parquet"
+DS-02,"Full-results sweep (Phase 1b, partial)",completeness,1,"1,612 of 2,430 events walked, 2,299 pages replayed (1,472 parsed) at 23:40 UTC on 18 Dec; cloud run 6 in progress","Finish sweep, then build results_weeks.parquet"
 DS-02,"Full-results sweep (Phase 1b, partial)",accuracy,2,"1,114 of 1,240 parsed pages hold fewer rows than Results-table-row markers (16,019 rows); parser skips rows with no time or position; cause not yet confirmed on a page",Check the row filter on an archived page after the sweep
 DS-02,"Full-results sweep (Phase 1b, partial)",consistency,2,DAT-08 two-parser check (parse_dom.py) written and tested on four pages; not run on the whole frame,Run results_weeks after the sweep ends
 DS-02,"Full-results sweep (Phase 1b, partial)",credibility,2,Capture availability differs by country and year; coverage published by country-year,Report coverage and selection with any use
