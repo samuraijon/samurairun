@@ -72,20 +72,21 @@ jobs:
               except Exception:
                   missing.append(site["slug"])
                   continue
-              if rec.get("from") != rc.FROM or rec.get("status") not in rc.REUSE:
+              if not rc.is_walked(rec, resume=True):
                   missing.append(site["slug"])
           print(f"missing={len(missing)}")
           print("done=" + ("yes" if not missing else "no"))
           PY
-        # rc.REUSE includes `found, none parsed` only with --resume, and the
-        # sweep below runs with --resume.  `cdx failed` stays in the missing
-        # list, so a failed index query is always tried again.
+        # rc.is_walked reuses `done`, `no capture` and `found, none parsed`
+        # with --resume (the sweep below runs with --resume).  `cdx failed`,
+        # `replay failed` and `found, none parsed` records with a timed-out or
+        # 429/5xx page stay in the missing list, so failures are tried again.
 
-      - name: Sweep (resumable, one request a second)
+      - name: Sweep (resumable, workers overlap slow replies, one request start a second)
         if: steps.left.outputs.done != 'yes'
         run: |
           PYTHONPATH=pipeline python3 -m src.results_coverage \
-            --per-event 4 --resume --timeout 30 \
+            --per-event 4 --resume --timeout 30 --workers 6 \
             --log data/results/sweep-cloud.log
 
       - name: Save cache and report to sweep-cache branch

@@ -15,12 +15,15 @@ module sweeps the frame from 2020 onwards:
 
 Every count in `docs/results-coverage.md` comes from the cache. An event with
 no capture is missing, not zero. The cache is resumable and one request a
-second: the archive refuses a faster crawl.
+second: the archive refuses a faster crawl. Workers overlap slow and dead
+responses while a shared limiter keeps the request start rate at one a second.
 
 A finished walk of an event is stored with status `done`, `no capture` or
 `found, none parsed`. `--resume` reuses all three, so a restart after a pause
-costs seconds for the events already walked. `cdx failed` is always tried
-again, because a failure is not a result.
+costs seconds for the events already walked. `cdx failed` and `replay failed`
+(a page timed out or answered 429/5xx and nothing parsed) are always tried
+again, because a failure is not a result. A `found, none parsed` record with
+such a page is also tried again.
 
 Usage::
 
@@ -37,10 +40,12 @@ import json
 import random
 import re
 import statistics
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -68,11 +73,13 @@ class Limit:
     def __init__(self, per_second: float) -> None:
         self.gap = 1.0 / max(0.1, per_second)
         self.next = 0.0
+        self.lock = threading.Lock()
 
     def wait(self) -> None:
-        now = time.monotonic()
-        slot = max(now, self.next)
-        self.next = slot + self.gap
+        with self.lock:
+            now = time.monotonic()
+            slot = max(now, self.next)
+            self.next = slot + self.gap
         pause = slot - time.monotonic()
         if pause > 0:
             time.sleep(pause)
@@ -115,6 +122,41 @@ def kind_of(url: str) -> str:
 
 
 REUSE = ("done", "no capture", "found, none parsed")
+RETRYABLE_HTTP = (0, 429, 500, 502, 503, 504)
+
+
+def retryable_page(page: dict[str, Any]) -> bool:
+    """A page that failed for a transient reason: timeout, 429 or 5xx."""
+    if page.get("verdict") == "http 0":
+        return True
+    try:
+        return int(page.get("http") or 0) in RETRYABLE_HTTP
+    except (TypeError, ValueError):
+        return False
+
+
+def is_walked(record: dict[str, Any], resume: bool = True) -> bool:
+    """True when a cached record needs no more requests in this frame.
+
+    `done` and `no capture` are final.  `found, none parsed` is final only
+    when no page failed for a transient reason; otherwise the next run tries
+    the event again.  `cdx failed` and `replay failed` are never final.
+    """
+    if record.get("from") != FROM:
+        return False
+    status = record.get("status")
+    if status in ("done", "no capture"):
+        return True
+    if not resume or status not in REUSE:
+        return False
+    return not any(retryable_page(page) for page in record.get("pages") or [])
+
+
+def _write(path: Path, record: dict[str, Any]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(record, separators=(",", ":")))
+    tmp.replace(path)
 
 
 def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: int = 60) -> dict[str, Any]:
@@ -134,10 +176,7 @@ def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: i
     if path.exists():
         try:
             prior = json.loads(path.read_text())
-            walked = prior.get("status") in ("done", "no capture") or (
-                resume and prior.get("status") in REUSE
-            )
-            if prior.get("from") == FROM and walked:
+            if is_walked(prior, resume):
                 return prior
             record = prior
             record["pages"] = []
@@ -161,8 +200,7 @@ def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: i
     if status != 200:
         record["status"] = "cdx failed"
         record["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(record, separators=(",", ":")))
+        _write(path, record)
         return record
     table: list[list[str]] = []
     if body.strip():
@@ -178,8 +216,7 @@ def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: i
     if not found:
         record["status"] = "no capture"
         record["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(record, separators=(",", ":")))
+        _write(path, record)
         return record
 
     # Newest capture per address, newest addresses first, capped per event.
@@ -220,10 +257,14 @@ def sweep(site: dict[str, Any], per_event: int, resume: bool = False, timeout: i
             page["verdict"] = "unusable"
         record["pages"].append(page)
 
-    record["status"] = "done" if any(p.get("verdict") == "parsed" for p in record["pages"]) else "found, none parsed"
+    if any(p.get("verdict") == "parsed" for p in record["pages"]):
+        record["status"] = "done"
+    elif any(retryable_page(p) for p in record["pages"]):
+        record["status"] = "replay failed"
+    else:
+        record["status"] = "found, none parsed"
     record["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(record, separators=(",", ":")))
+    _write(path, record)
     return record
 
 
@@ -388,6 +429,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="reuse events already walked in this frame; cdx failed is retried")
     parser.add_argument("--timeout", type=int, default=60,
                         help="seconds to wait for one replay before a retry")
+    parser.add_argument("--workers", type=int, default=1,
+                        help="parallel events in flight; the shared limiter keeps the rate")
     args = parser.parse_args(argv)
     if args.report_only:
         return report()
@@ -410,20 +453,45 @@ def main(argv: list[str] | None = None) -> int:
     )
     log_path = ROOT / args.log
     log_path.parent.mkdir(parents=True, exist_ok=True)
+    lock = threading.Lock()
     with log_path.open("a") as log:
-        log.write(f"\n# run {datetime.now(timezone.utc).isoformat()} sample={args.sample}\n")
-        for done, site in enumerate(rows, 1):
+        log.write(f"\n# run {datetime.now(timezone.utc).isoformat()} sample={args.sample} workers={args.workers}\n")
+
+        def record_line(site: dict[str, Any], record: dict[str, Any]) -> None:
+            parsed = sum(1 for page in record.get("pages") or [] if page.get("verdict") == "parsed")
+            line = f"{site['slug']:24s} {record['status']:18s} found={len(record.get('found') or []):3d} parsed={parsed:2d}"
+            with lock:
+                print(line, flush=True)
+                log.write(line + "\n")
+                log.flush()
+
+        def run_one(site: dict[str, Any]) -> dict[str, Any] | None:
             try:
                 record = sweep(site, args.per_event, resume=args.resume, timeout=args.timeout)
             except Exception as exc:  # noqa: BLE001
-                print(f"{done}/{len(rows)} {site['slug']:24s} failed {str(exc)[:80]}", flush=True)
-                log.write(f"{done}/{len(rows)} {site['slug']} failed {str(exc)[:120]}\n")
-                continue
-            parsed = sum(1 for page in record.get("pages") or [] if page.get("verdict") == "parsed")
-            line = f"{done}/{len(rows)} {site['slug']:24s} {record['status']:18s} found={len(record.get('found') or []):3d} parsed={parsed:2d}"
-            print(line, flush=True)
-            log.write(line + "\n")
-            log.flush()
+                with lock:
+                    line = f"{site['slug']} failed {str(exc)[:120]}"
+                    print(line, flush=True)
+                    log.write(line + "\n")
+                    log.flush()
+                return None
+            record_line(site, record)
+            return record
+
+        total = len(rows)
+        if args.workers <= 1:
+            for i, site in enumerate(rows, 1):
+                run_one(site)
+                if i % 25 == 0 or i == total:
+                    print(f"{i}/{total} events done", flush=True)
+        else:
+            done_count = 0
+            with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+                futures = [pool.submit(run_one, site) for site in rows]
+                for _ in as_completed(futures):
+                    done_count += 1
+                    if done_count % 25 == 0 or done_count == total:
+                        print(f"{done_count}/{total} events done", flush=True)
     return report()
 
 
