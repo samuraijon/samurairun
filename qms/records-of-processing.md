@@ -61,9 +61,9 @@ terms apply; this transfer position is recorded and legal review is pending.
 2. Local caches and key material git-ignored; salt file mode 600 since 18 December
    2026; secrets in project secrets or environment variables only; key custody
    template F-10 not yet filled (open gap). A secret scan
-   (`qms/checks/secret_scan.py`) checks tracked and staged files and fails on
-   key-material file names; the pre-commit hook `qms/hooks/pre-commit` runs it on
-   commit when enabled.
+   (`qms/checks/secret_scan.py`) checks git index content (tracked and staged
+   files) and fails on key-material file names; the pre-commit hook
+   `qms/hooks/pre-commit` runs it on commit when enabled.
 3. Export allowlist guard blocks runner-level fields; aggregates only in releases.
 4. Access limited to the project owner; audit is read-only.
 5. Deletion and key destruction under `qms/retention-schedule.md` and WI-14.

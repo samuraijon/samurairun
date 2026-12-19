@@ -18,7 +18,7 @@ node tools/qa-design.mjs
 | --- | --- | --- |
 | `licence_check.py` | SRC-01, SRC-06 | Every source row has a status, a licence and an attribution string |
 | `privacy_scan.py` | PRV-01, PRV-05, PRV-08 | No identifier field name, no barcode-shaped token, no cell below 10 in released files |
-| `secret_scan.py` | PRV-09, SEC-05 | No token, key or key-material file in tracked or staged content; scans token patterns and the value of token environment variables without printing it; log in `logs/secret-scan-YYYY-MM-DD.md` |
+| `secret_scan.py` | PRV-09, SEC-05 | No token, key or key-material file in git index content (tracked and staged files); scans token patterns and the value of token environment variables without printing it; run log kept by hand in `logs/secret-scan-YYYY-MM-DD.md` |
 | `numbers.py` | TXT-01, TXT-02, TXT-07 | Every number in the text resolves to `results.json`; DOI list resolves |
 | `traceability.py` | FIG-03, FIG-06, REP-08 | Every figure, table and download has a traceability row with n and level |
 | `ims_check.py` | SEC-01, SEC-02, SEC-03, DQ-01 | IMS files present; 93 Annex A controls with status and reason; every asset owner and class; scorecard covers DS-01 to DS-08 with ratings 1-4 |
@@ -46,5 +46,6 @@ per clone from the repository root:
 git config core.hooksPath qms/hooks
 ```
 
-The scan checks tracked files and staged content. It does not scan git history,
-ignored local caches or chat logs. Run it by hand when the hook is not enabled.
+The scan checks git index content (tracked and staged files). It does not scan
+unstaged edits, untracked files, git history, ignored local caches or chat logs.
+Run it by hand when the hook is not enabled.

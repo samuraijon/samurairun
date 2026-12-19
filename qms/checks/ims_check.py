@@ -135,13 +135,23 @@ check("final publication" in ret and "No destruction has taken place" in ret, "r
 check((QMS / "records/ncr/NCR-004.md").exists(), "NCR-004 for the late DPIA is recorded")
 
 # 8. secret scanner (SEC-05, PRV-09) present and wired to a pre-commit hook
+import os
+import subprocess
+
 scanner = QMS / "checks" / "secret_scan.py"
 hook = QMS / "hooks" / "pre-commit"
 check(scanner.exists(), "secret scanner qms/checks/secret_scan.py exists")
 check(
     hook.exists() and "secret_scan.py" in hook.read_text(encoding="utf-8"),
-    "pre-commit hook qms/hooks/pre-commit runs the secret scanner",
+    "pre-commit hook script qms/hooks/pre-commit calls the secret scanner",
 )
+check(os.access(hook, os.X_OK), "pre-commit hook script is executable")
+try:
+    proc = subprocess.run(["git", "config", "--get", "core.hooksPath"], cwd=ROOT, capture_output=True, text=True)
+    hooks_path = proc.stdout.strip() if proc.returncode == 0 else ""
+except Exception:  # noqa: BLE001
+    hooks_path = ""
+print(f"INFO  core.hooksPath is {hooks_path or 'unset'}: hook is {'enabled' if hooks_path == 'qms/hooks' else 'not enabled'} in this clone")
 
 print()
 if failures:

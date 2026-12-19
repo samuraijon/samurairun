@@ -47,22 +47,29 @@ Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixe
 
 ### Secret scanner and pre-commit hook (SEC-05, PRV-09)
 
-- New `qms/checks/secret_scan.py`: scans every tracked file and the staged version of every
-  added or changed file in the git repository; skips binary files; fails on token patterns
-  (GitHub, AWS, Google, Slack, Anthropic, OpenAI-style, private-key blocks), on
-  key-material file names (`.env`, `.salt`, `secrets.*`, `*.pem`, `*.key`) and on the
-  exact value of `github_token`, `GITHUB_TOKEN`, `GH_TOKEN` or `OPEN_METEO_API_KEY` when
-  set in the environment. A matched value is never printed. Run on 19 December: PASS,
-  2,873 text files checked of 3,730 tracked/staged paths (857 binary skipped), 1
-  environment value checked. Test repositories: clean pass; fake token fail without
-  printing the token; tracked `.env` fail; token only in the staged version fail. Log
+- New `qms/checks/secret_scan.py`: scans every blob in the git index (tracked files and
+  the staged version of added or changed files); unstaged edits and untracked files are
+  not scanned, so the result matches a commit. Skips binary files (UTF-16 text with a
+  byte order mark is decoded and scanned); fails on token patterns (GitHub, AWS, Google,
+  Slack, Anthropic, OpenAI `sk-`/`sk-proj-`/`sk-svcacct-`/`sk-admin-`, private-key
+  blocks), on key-material file names (`.env` except templates, `.salt`, `.netrc`,
+  `.git-credentials`, `.pgpass`, `.npmrc`, `.pypirc`, `id_rsa`/`id_dsa`/`id_ecdsa`/
+  `id_ed25519`, `secrets.*`, `*.pem`, `*.key`) and on the exact value of `github_token`,
+  `GITHUB_TOKEN`, `GH_TOKEN` or `OPEN_METEO_API_KEY` when set in the environment. A
+  matched value is never printed. Run on 19 December: PASS, 2,876 text files checked of
+  3,733 index paths (857 binary skipped), 1 environment value checked. Test
+  repositories: clean pass; fake token fail without printing it; tracked `.env` fail;
+  token staged but not in the working tree fail; token only unstaged pass; fake
+  `sk-proj-` key, `id_rsa` name and UTF-16 text with a token fail. Log
   `logs/secret-scan-2026-12-19.md`.
 - New `qms/hooks/pre-commit` runs the scan on commit; enable once per clone with
   `git config core.hooksPath qms/hooks`. Not enabled in the cloud clone (recorded open
   gap). The scan covers current tracked and staged content only, not git history or chat
   logs.
-- `qms/checks/ims_check.py` checks that the scanner and hook exist and that the hook calls
-  the scanner; `qms/checks/README.md` lists the check and the hook; `qms/dpia.md` DP-3 and
+- `qms/checks/ims_check.py` checks that the scanner and hook exist, that the hook calls
+  the scanner and is executable, and prints whether `core.hooksPath` enables the hook in
+  this clone (unset here; shown as INFO, recorded as gap); `qms/checks/README.md` lists
+  the check and the hook; `qms/dpia.md` DP-3 and
   `qms/records-of-processing.md` update the mitigation; `qms/ims-manual.md` removes the
   scanner gap, adds the hook-enable gap and updates the Open-Meteo supplier wording;
   `qms/registers/REG-05.md` v1.5 records QM-03, REG-13 and REG-14 v1.1. Checks pass:

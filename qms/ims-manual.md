@@ -170,9 +170,10 @@ owner.
   controls, every asset has an owner and a class, scorecard ratings in range.
 - `qms/checks/privacy_scan.py`, `licence_check.py`, `numbers.py` and
   `traceability.py` guard outputs.
-- `python3 qms/checks/secret_scan.py` (PRV-09, SEC-05) scans tracked files and
-  staged content for secrets; `qms/hooks/pre-commit` runs it on commit when
-  `core.hooksPath` is set. A log of each run is kept in `logs/`.
+- `python3 qms/checks/secret_scan.py` (PRV-09, SEC-05) scans git index content
+  (tracked and staged files) for secrets and never prints a matched value;
+  `qms/hooks/pre-commit` runs it on commit when `core.hooksPath` is set. Run
+  logs are written by hand in `logs/secret-scan-YYYY-MM-DD.md`.
 - The IMS gap audit is planned; open gaps are listed below and carried in STATUS.md.
 
 Review triggers: a new data source, a new publication route, a security incident,
@@ -185,7 +186,7 @@ a change to parkrun terms, or the yearly review date.
 | Salted SHA-256 name keys in parsers; HMAC-SHA-256 with environment key not yet implemented | PRV-09, SEC-07 | Re-key hashes in one controlled run; add key_id | Project owner |
 | Provenance hash backfill: 29,025 of 94,896 rows carry a hash | DAT-33, DAT-34 (v7 5d) | Run backfill when archive is idle | Project owner |
 | Local cache and `.salt` permissions were default (644); salt set to mode 600 on 18 Dec 2026, cache directories not yet restricted | SEC-04 | Record modes in F-10 and asset register; restrict cache directory | Project owner |
-| Secret scanner (`qms/checks/secret_scan.py`) and pre-commit hook (`qms/hooks/pre-commit`) added 19 Dec 2026; hook not enabled in the cloud clone (`core.hooksPath` unset), so commits there rely on running the scan by hand. The scan does not cover git history or chat logs | SEC-05 | Enable `git config core.hooksPath qms/hooks` on each clone; run the scan before each commit or release | Project owner |
+| Secret scanner (`qms/checks/secret_scan.py`) and pre-commit hook (`qms/hooks/pre-commit`) added 19 Dec 2026; hook not enabled in the cloud clone (`core.hooksPath` unset), so commits there rely on running the scan by hand. The scan covers git index content only (not unstaged edits, untracked files, git history or chat logs) | SEC-05 | Enable `git config core.hooksPath qms/hooks` on each clone; run the scan before each commit or release | Project owner |
 | DPIA written 18 Dec 2026 after the v3 analysis ran; PRV-13 asks for a DPIA before analysis | PRV-13 | Recorded as NCR-004; DPIA reviewed before each new data source or phase | Project owner |
 | Key custody record F-10 is an unfilled template; key sits in a local salt file | SEC-07, PRV-15 | Fill F-10 (key id, dates, custody); move key to password manager with HMAC migration | Project owner |
 | Recent git commits are local only and await the owner's push to GitHub | SEC-08 | Push when the owner asks | Project owner |

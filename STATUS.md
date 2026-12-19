@@ -29,15 +29,17 @@ Updated: 19 December 2026.
   now paces requests to 4,500 weighted calls an hour by default and stops cleanly on a long
   429. No paper or results number changed.
 - Secret scanner added 19 December: `qms/checks/secret_scan.py` (PRV-09, SEC-05) scans
-  tracked files and staged content for token patterns, key-material file names and the
-  value of token environment variables (never printed). Run: PASS, 2,873 text files
-  checked of 3,730 tracked/staged paths, 857 binary skipped, 1 environment value
-  checked; test repositories caught a fake token (value not printed), a tracked `.env`
-  and a staged-only token. Pre-commit hook `qms/hooks/pre-commit` calls it; enable once
-  per clone with `git config core.hooksPath qms/hooks` (not enabled in the cloud clone;
-  recorded gap). Log `logs/secret-scan-2026-12-19.md`. DPIA DP-3, records of
-  processing, IMS manual, REG-05 v1.5 and `ims_check.py` updated. HMAC migration, F-10
-  custody and the IMS gap audit remain open.
+  git index content (tracked and staged files; not unstaged edits or untracked files)
+  for token patterns, key-material file names and the value of token environment
+  variables (never printed). Run: PASS, 2,876 text files checked of 3,733 index paths,
+  857 binary skipped, 1 environment value checked; test repositories caught a fake
+  token, an `sk-proj-` key, `id_rsa`, a tracked `.env`, a staged-only token and a
+  UTF-16 token (values not printed) and passed an unstaged token. Pre-commit hook
+  `qms/hooks/pre-commit` calls it; enable once per clone with
+  `git config core.hooksPath qms/hooks` (not enabled in the cloud clone; recorded gap,
+  and `ims_check` prints that status). Log `logs/secret-scan-2026-12-19.md`. DPIA DP-3,
+  records of processing, IMS manual, REG-05 v1.5 and `ims_check.py` updated. HMAC
+  migration, F-10 custody and the IMS gap audit remain open.
 
 - Phase 6 / paper v3 (18 December 2026): **manuscript, figures and results written**.
   `paper/paper-v3.md` (plus `.pdf` and `.template.md`) built by `pipeline/src/paper_text.py`
