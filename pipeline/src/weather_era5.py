@@ -20,6 +20,14 @@ starts (default 0.35 s); `ERA5_WORKERS` sets how many replies may be in flight
 (default 3).  Sixteen years of daily values take tens of seconds per reply,
 so more workers overlap that wait.
 
+Open-Meteo counts weighted API calls, not HTTP requests: one event (7 daily
+variables x 5,844 days) costs max(1, (7/10) * (5844/14)) = 292.2 calls.  The free
+tier allows 5,000 calls an hour and 10,000 a day, so about 17 events an hour and
+34 a day; a full history panel (583 events, about 170,000 calls) needs weeks on
+the free tier.  On 19 December 2026 a 12-worker burst hit the hourly limit after
+24 files were cached; the fetcher was stopped.  Use it for a small sample, or
+with an API key, and pace requests within the 5,000/hour budget.
+
 Usage:
     PYTHONPATH=pipeline python3 -m src.weather_era5             # fetch what is missing
     PYTHONPATH=pipeline python3 -m src.weather_era5 --report    # count only
@@ -30,6 +38,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import sys
 import threading
 import time
@@ -58,7 +67,6 @@ VARS = (
     "wind_speed_10m_max",
     "shortwave_radiation_sum",
 )
-import os
 
 WORKERS = int(os.environ.get("ERA5_WORKERS", "3"))
 GAP = float(os.environ.get("ERA5_GAP", "0.35"))

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:21:22Z",
+ "generated": "2026-12-19T00:20:00Z",
  "source": "Open-Meteo archive API, ERA5 reanalysis, daily aggregates",
  "licence": "Open-Meteo open data (CC BY 4.0); ERA5 (Copernicus Climate Change Service)",
  "period": [
@@ -15,7 +15,9 @@
   "wind_speed_10m_max",
   "shortwave_radiation_sum"
  ],
- "events_cached": 10,
+ "events_cached": 24,
  "events_requested": 583,
- "note": "fetch stopped when Open-Meteo answered HTTP 429 (daily request limit, X-RateLimit-Window 86400, Retry-After about 6,400 s) on 18 Dec 2026; these ERA5 files are not used in paper v3 (weather validation uses Meteostat stations at 50 events, where 0 ERA5 files were cached)"
+ "note": "fetch stopped on 19 Dec 2026 after 24 files were cached: Open-Meteo counts weighted API calls (7 daily variables x 5,844 days = about 292 calls per event), free tier 5,000 calls/hour and 10,000/day, so about 17 events/hour and 34/day; a 12-worker burst hit the hourly limit (HTTP 429). A full history panel (583 events, about 170,000 calls) is not feasible on the free tier. These ERA5 files are not used in paper v3.",
+ "events_in_validation_sample_cached": 4,
+ "weighted_calls_per_event": 292.2
 }

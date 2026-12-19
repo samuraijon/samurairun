@@ -2,6 +2,40 @@
 
 Log of this pass. The brief is `docs/prereg.md` for the questions and rules fixed before analysis.
 
+## 19 December 2026
+
+### Results sweep speedup; ERA5 quota measured (early morning)
+
+- Cloud run 5 ended at 23:40 UTC on 18 December (350-minute limit) and saved the cache to
+  `sweep-cache`: **1,612 of 2,430 events** walked (1,328 before), 1,240 parsed pages. Run 6
+  started at 23:40 UTC. Cache mix: 909 done, 472 no capture, 189 `found, none parsed`, 42
+  `cdx failed`. Of the 3,593 cached pages, 224 had timed out (`http 0`), 576 had no date.
+- Cause of the slow runs: a single worker waited three 30 s tries on each dead replay (the 224
+  timeouts alone are about 5.6 hours), and 61 `found, none parsed` records with a timed-out,
+  429 or 5xx page plus 42 `cdx failed` records were reused as finished by `--resume`, so a
+  transient failure was frozen instead of retried.
+- `pipeline/src/results_coverage.py`: new `--workers` option with a lock-protected shared
+  start limiter (still one request start a second); atomic cache writes; new status
+  `replay failed` when no page parsed and at least one page failed for a transient reason; new
+  `is_walked()` keeps `replay failed`, `cdx failed` and `found, none parsed` records with a
+  transient page out of the reuse set. Checked with stubbed requests: parallel main path, a
+  `replay failed` event is retried, a `done` event is reused. On the 1,612-event cache the
+  workflow guard now reports 921 missing (818 not yet walked, 61 transient, 42 cdx failed)
+  where it reported 818 before.
+- Workflow `.github/workflows/results-sweep.yml`: sweep passes `--workers 6` (six replies in
+  flight under the one-a-second limiter), guard calls `rc.is_walked`; timeout and 350-minute
+  limit unchanged. Branch pushed (`d905f4f..5f32f45`), so cloud run 7 is pending on the new
+  code; run 6 finishes first and its saved cache is what run 7 restores.
+- ERA5 fetch (Open-Meteo): Open-Meteo counts weighted API calls. One event (7 daily variables
+  x 5,844 days) costs max(1, (7/10) x (5844/14)) = 292.2 calls; free tier 5,000/hour and
+  10,000/day allows about 17 events/hour and 34/day. A 12-worker burst hit HTTP 429 on the
+  hourly window (`X-RateLimit-Limit: 5000`, `Remaining: 0`, Retry-After 2,786 s) after 24
+  files were cached, 4 of them in the 50-event validation sample. The fetcher was stopped;
+  the full history panel (583 events, about 170,000 calls) would take weeks on the free tier.
+  `ERA5_WORKERS`/`ERA5_GAP` added to `pipeline/src/weather_era5.py`; no paper or `results.json`
+  change, and the ERA5 comparison stays recorded as not run.
+- No paper or results number changed.
+
 ## 18 December 2026
 
 ### IMS files built (v7 Q, late evening)
