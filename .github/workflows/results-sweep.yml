@@ -49,7 +49,9 @@ jobs:
         run: |
           if git fetch origin sweep-cache 2>/dev/null; then
             git checkout FETCH_HEAD -- data/results/cache || echo "no cache path on the branch yet"
-            echo "restored $(ls data/results/cache/*.json 2>/dev/null | wc -l) cached events"
+            mkdir -p data/results
+            if git show FETCH_HEAD:data/results/cloud-runs.txt > data/results/cloud-runs.txt 2>/dev/null; then :; else echo 0 > data/results/cloud-runs.txt; fi
+            echo "restored $(ls data/results/cache/*.json 2>/dev/null | wc -l) cached events; cloud runs so far $(cat data/results/cloud-runs.txt)"
           else
             echo "no sweep-cache branch yet; starting from an empty cache"
           fi
